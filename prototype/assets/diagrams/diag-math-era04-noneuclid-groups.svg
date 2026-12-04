@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect x="0" y="0" width="640" height="360" rx="14" fill="#faf9f5" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="24" y="18" width="592" height="46" rx="10" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.2"/>
+  <text x="320" y="39" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">非欧几何、抽象群论与严格分析（1801–1894）</text>
+  <text x="320" y="56" text-anchor="middle" font-size="11.5" fill="#4c1d95">Non-Euclidean Geometry, Group Theory &amp; Rigorous Analysis</text>
+
+  <rect x="28" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#5b21b6" stroke-width="1.5"/>
+  <rect x="42" y="92" width="248" height="28" rx="7" fill="#ede9fe"/>
+  <text x="166" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#5b21b6">几何解放与抽象结构</text>
+    <text x="50" y="142" font-size="13.5" fill="#334155">• 高斯《算术研究》与曲面内蕴曲率</text>
+    <text x="50" y="174" font-size="13.5" fill="#334155">• 罗巴切夫斯基 / 鲍耶：双曲非欧几何</text>
+    <text x="50" y="206" font-size="13.5" fill="#334155">• 黎曼：高维流形度规与 ζ 函数猜想</text>
+    <text x="50" y="238" font-size="13.5" fill="#334155">• 阿贝尔—伽罗瓦：群论与对称性纲领</text>
+
+  <rect x="336" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+  <rect x="350" y="92" width="248" height="28" rx="7" fill="#ffe4e6"/>
+  <text x="474" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#be123c">分析算术化与超限集合</text>
+    <text x="352" y="142" font-size="13.5" fill="#334155">• 傅里叶：任意周期信号分解为谐波</text>
+    <text x="352" y="174" font-size="13.5" fill="#334155">• 柯西 / 魏尔斯特拉斯：ε–δ 严格极限</text>
+    <text x="352" y="206" font-size="13.5" fill="#334155">• 乔治·布尔：逻辑命题代数化</text>
+    <text x="352" y="238" font-size="13.5" fill="#334155">• 康托尔：集合论与可数 / 不可数无穷</text>
+  <path d="M 96 286 Q 166 254 236 286" fill="none" stroke="#5b21b6" stroke-width="2"/>
+  <path d="M 116 264 Q 166 292 216 264" fill="none" stroke="#5b21b6" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="474" y="282" text-anchor="middle" font-size="16" font-weight="700" fill="#be123c">ℵ₀ &lt; 2^(ℵ₀)   |   ∀ε&gt;0 ∃δ&gt;0</text>
+  <line x1="306" y1="192" x2="334" y2="192" stroke="#5b21b6" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <polygon points="334,192 326,187 326,197" fill="#5b21b6"/>
+
+  <rect x="24" y="316" width="592" height="30" rx="8" fill="#f1f5f9"/>
+  <text x="320" y="336" text-anchor="middle" font-size="12" fill="#475569">19 世纪数学摆脱物理直觉束缚，转向严格公理、抽象结构与无限层次</text>
+</svg>

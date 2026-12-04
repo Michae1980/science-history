@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect x="0" y="0" width="640" height="360" rx="14" fill="#faf9f5" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="24" y="18" width="592" height="46" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.2"/>
+  <text x="320" y="39" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">概率公理化、图灵机与现代代数几何（1933–1969）</text>
+  <text x="320" y="56" text-anchor="middle" font-size="11.5" fill="#4c1d95">Probability Axioms, Turing Machines &amp; Modern Algebraic Geometry</text>
+
+  <rect x="28" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
+  <rect x="42" y="92" width="248" height="28" rx="7" fill="#ede9fe"/>
+  <text x="166" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6d28d9">随机、计算与信息底座</text>
+    <text x="50" y="142" font-size="13.5" fill="#334155">• 柯尔莫哥洛夫：测度论公理化概率</text>
+    <text x="50" y="174" font-size="13.5" fill="#334155">• 艾伦·图灵：图灵机定义可计算边界</text>
+    <text x="50" y="206" font-size="13.5" fill="#334155">• 冯·诺依曼：博弈论与存贮程序架构</text>
+    <text x="50" y="238" font-size="13.5" fill="#334155">• 香农：信息熵量化通信信道容量</text>
+
+  <rect x="336" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#047857" stroke-width="1.5"/>
+  <rect x="350" y="92" width="248" height="28" rx="7" fill="#d1fae5"/>
+  <text x="474" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#047857">纤维丛、概形与朗兰兹大统一</text>
+    <text x="352" y="142" font-size="13.5" fill="#334155">• 陈省身示性类与整体微分几何突破</text>
+    <text x="352" y="174" font-size="13.5" fill="#334155">• 华罗庚：解析数论与多复变函数</text>
+    <text x="352" y="206" font-size="13.5" fill="#334155">• 格罗滕迪克：概形与平展上同调重构</text>
+    <text x="352" y="238" font-size="13.5" fill="#334155">• 阿蒂亚—辛格指标定理与朗兰兹纲领</text>
+  <rect x="96" y="264" width="140" height="24" rx="4" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="166" y="281" text-anchor="middle" font-size="12.5" font-weight="700" fill="#6d28d9">0 | 1 | 1 | 0 | 1 → H(X)</text>
+  <text x="474" y="281" text-anchor="middle" font-size="13.5" font-weight="700" fill="#047857">Spec(R) ↔ Galois ↔ Automorphic</text>
+  <line x1="306" y1="192" x2="334" y2="192" stroke="#6d28d9" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <polygon points="334,192 326,187 326,197" fill="#6d28d9"/>
+
+  <rect x="24" y="316" width="592" height="30" rx="8" fill="#f1f5f9"/>
+  <text x="320" y="336" text-anchor="middle" font-size="12" fill="#475569">抽象范畴与可计算理论齐头并进，一边夯实信息时代，一边编织数学大统一</text>
+</svg>

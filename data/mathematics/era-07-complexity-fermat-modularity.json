@@ -1,0 +1,1066 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "mathematics",
+  "era_id": "era-07",
+  "title": "费马大定理、计算复杂性与微分几何突破",
+  "description": "1970–1999 年，涵盖库克—卡普 NP 完全性与 RSA 公钥密码、埃尔德什概率方法、曼德布罗分形几何、丘成桐卡拉比猜想与四色定理计算机证明、瑟斯顿几何化、有限单群分类、非交换几何及怀尔斯证明费马大定理。",
+  "nodes": [
+    {
+      "id": "sci-math-cook-karp",
+      "title": "斯蒂芬·库克与理查德·卡普",
+      "english_title": "Stephen Cook & Richard Karp",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1971,
+      "end_year": 1972,
+      "year_display": "1971–1972",
+      "region": "western",
+      "branches": [
+        "computability_complexity",
+        "combinatorics_applied_math"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "engineering_materials"
+      ],
+      "summary": "1971 年库克（苏联列文独立同期）证明布尔可满足性（SAT）是首个 NP 完全问题，1972 年卡普将旅行商、图着色、背包等 21 个核心组合难题全部归约到 NP 完全类，正式提出数学与计算机界头号难题 P vs NP。",
+      "popular_layer": {
+        "background": "图灵机回答了问题“能不能算出来”，但现实工程中更迫切的问题是：能否在多项式合理时间内（而非耗尽宇宙年龄的指数时间内）算出来？",
+        "core_insight": "库克（Cook）与卡普（Karp）把“快速求解（P）”与“快速验证解是否正确（NP）”精准分层，证明只要攻克任意一个 NP 完全问题，上千个跨行业最棘手的组合优化难题都将迎刃而解。",
+        "evolution_chain": "P vs NP 高居克雷千禧年七大数学难题之列，单向函数与计算难解性假设更成为现代公钥密码学的安全基石。",
+        "external_impact": "指导了全球物流调度、芯片布局布线、药物分子对接与近似启发式算法设计。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据库克 1971 年 STOC 原论文与卡普 1972 年 21 个 NP 完全问题论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-052",
+            "citation": "Cook, S. A. The Complexity of Theorem-Proving Procedures. Proceedings of the 3rd Annual ACM Symposium on Theory of Computing (STOC), 1971: 151–158.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "计算复杂性",
+        "P vs NP",
+        "人物"
+      ],
+      "keywords": [
+        "斯蒂芬库克",
+        "理查德卡普",
+        "NP完全",
+        "P vs NP"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-cook-karp.jpg",
+          "caption": "斯蒂芬·库克公开肖像",
+          "credit": "斯蒂芬·库克公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "库克—卡普 NP 完全性归约与 P vs NP 层级",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-np-completeness-rsa",
+      "title": "NP 完全性理论与公钥密码数论奠基",
+      "english_title": "NP-Completeness & Number-Theoretic Public-Key Cryptography",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1971,
+      "end_year": 1978,
+      "year_display": "1971–1978",
+      "region": "western",
+      "branches": [
+        "computability_complexity",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "military_geopolitics"
+      ],
+      "summary": "1971 年计算复杂性 NP 完全理论确立后，1976–1978 年迪菲—赫尔曼与 RSA 团队（里维斯特、沙米尔、阿德曼）巧妙利用大整数素因子分解与离散对数的“易算难逆”特性，发明现代非对称公钥密码。",
+      "popular_layer": {
+        "background": "传统对称加密要求通信双方事先秘密约定同一把钥匙，在开放互联网上陌生人之间根本无法安全传递密钥。",
+        "core_insight": "RSA 算法把欧拉定理、费马小定理与中国剩余定理化作“公开锁头（公钥）+ 私人钥匙（私钥）”的数学魔术，让曾被哈代标榜“绝对纯洁无用”的初等数论一夜成为全球网络安全防线。",
+        "evolution_chain": "随着 1994 年肖尔量子分解算法提出，学界又将目光投向高维格难题（Lattice Cryptography），开启 21 世纪后量子密码转型。",
+        "external_impact": "支撑起 HTTPS 网页加密、网上银行、数字签名与全球电子商务的信任底座。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据库克（1971）与 RSA（1978, CACM）原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-052",
+            "citation": "Cook, S. A. The Complexity of Theorem-Proving Procedures. Proceedings of the 3rd Annual ACM Symposium on Theory of Computing (STOC), 1971: 151–158.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-016",
+            "citation": "Stillwell, J. Mathematics and Its History (3rd ed.). Springer, 2010.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "公钥密码",
+        "计算难解性"
+      ],
+      "keywords": [
+        "NP完全性",
+        "RSA密码",
+        "大数分解",
+        "非对称加密"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "NP 难解性与 RSA 数论公钥加密原理",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-erdos",
+      "title": "保罗·埃尔德什",
+      "english_title": "Paul Erdős",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1973,
+      "end_year": 1996,
+      "year_display": "1913–1996（《组合学中的概率方法》1974）",
+      "region": "global",
+      "branches": [
+        "combinatorics_applied_math",
+        "arithmetic_number_theory",
+        "probability_statistics"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "20 世纪最富传奇色彩的匈牙利流浪数学家，一生合著逾 1,500 篇论文、遍访全球合作者（由此诞生“埃尔德什数”），开创“概率方法”彻底变革离散组合数学与随机图理论。",
+      "popular_layer": {
+        "background": "许多组合存在性问题（如拉姆齐数下界或具有特定性质的图结构）极难通过显式手工构造加以证明。",
+        "core_insight": "埃尔德什（Erdős）灵机一动：若在一个随机组合空间中，具有所需性质的对象出现概率严格大于 0，那么这种对象就必然存在！他与雷尼共同创立的随机图模型更成为现代复杂网络科学的数学源头。",
+        "evolution_chain": "他提出的数百个悬赏猜想至今持续激励着陶哲轩、塞梅雷迪与格林等当代领军数学家。",
+        "external_impact": "概率方法与随机图模型广泛应用于互联网社交网络分析、通信随机编码与大数据流采样算法。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据埃尔德什与斯宾塞 1974 年《组合学中的概率方法》原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-053",
+            "citation": "Erdős, P., & Spencer, J. Probabilistic Methods in Combinatorics. Academic Press, 1974.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "概率方法",
+        "随机图",
+        "人物"
+      ],
+      "keywords": [
+        "埃尔德什",
+        "概率方法",
+        "随机图",
+        "埃尔德什数"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-erdos.jpg",
+          "caption": "保罗·埃尔德什历史肖像",
+          "credit": "保罗·埃尔德什公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "埃尔德什概率方法与离散组合数学兴起",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-mandelbrot",
+      "title": "本华·曼德布罗",
+      "english_title": "Benoit Mandelbrot",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1975,
+      "end_year": 1982,
+      "year_display": "1924–2010（《分形对象》1975 / 曼德布罗集 1980）",
+      "region": "western",
+      "branches": [
+        "differential_algebraic_geometry",
+        "probability_statistics"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "biology"
+      ],
+      "summary": "法裔美籍数学家与“分形几何之父”，1975 年首创“分形（Fractal）”一词，用分数维数与跨尺度自相似性刻画海岸线、云朵、山脉、血管树与金融市场剧烈波动，并借助计算机绘出举世闻名的曼德布罗集。",
+      "popular_layer": {
+        "background": "欧几里得几何只擅长刻画光滑直线、圆与球面，但真实自然界的“云彩不是球体，山脉不是圆锥，海岸线不是圆弧，闪电也不走直线”。",
+        "core_insight": "曼德布罗（Mandelbrot）发现简单二次复迭代 z → z² + c 竟能在边界生发出无穷精细的自相似分形结构，并用豪斯多夫非整数维度定量衡量自然界与金融价格序列的粗糙程度与肥尾风险。",
+        "evolution_chain": "分形几何与小波分析共同开启了非线性复杂系统可视化与多尺度几何分析浪潮。",
+        "external_impact": "直接催生了电影特效自然地貌生成算法、手机紧凑型分形天线以及金融市场肥尾波动风险研究。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据曼德布罗 1975 年《分形对象》与 1982 年《大自然的分形几何》原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-054",
+            "citation": "Mandelbrot, B. B. Les objets fractals: forme, hasard et dimension (1975) & The Fractal Geometry of Nature, Freeman, 1982.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "分形几何",
+        "自相似",
+        "人物"
+      ],
+      "keywords": [
+        "曼德布罗",
+        "分形几何",
+        "分数维",
+        "曼德布罗集"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-mandelbrot.jpg",
+          "caption": "本华·曼德布罗历史肖像",
+          "credit": "本华·曼德布罗公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "曼德布罗分形自相似与自然粗糙几何",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-yau",
+      "title": "丘成桐",
+      "english_title": "Shing-Tung Yau",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1976,
+      "end_year": 1982,
+      "year_display": "1949–（证明卡拉比猜想 1976 / 菲尔兹奖 1982）",
+      "region": "chinese",
+      "branches": [
+        "differential_algebraic_geometry",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "享誉世界的华裔数学大师与几何分析学派奠基人，1976 年运用高难度非线性偏微分方程（复蒙日—安培方程）完整证明困扰几何界二十余年的“卡拉比猜想”，确立“卡拉比—丘流形”，并证明广义相对论正质量猜想。",
+      "popular_layer": {
+        "background": "微分几何长期偏重线性工具，面对紧致凯勒流形上是否存在里奇平坦度规（卡拉比猜想）这一非线性偏微分方程难题，学界一度普遍怀疑猜想本身是否成立。",
+        "core_insight": "丘成桐（Shing-Tung Yau）以精妙的先验估计攻克复蒙日—安培方程，一举证明卡拉比猜想并荣获 1982 年菲尔兹奖；他与舍恩随后又用极小曲面证明广义相对论中孤立引力系统总质量恒为非负。",
+        "evolution_chain": "他开创的“几何分析”范式（以非线性偏微分方程剖析流形拓扑）直接启发了汉密尔顿里奇流与佩雷尔曼攻克庞加莱猜想。",
+        "external_impact": "卡拉比—丘流形在 1985 年被威滕等弦论物理学家选为十维超弦理论额外六维紧致化的标准几何舞台。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据丘成桐 1977 年 PNAS 与 1978 年《纯粹与应用数学通讯》卡拉比猜想证明原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-055",
+            "citation": "Yau, S.-T. Calabi's Conjecture and Some New Results in Algebraic Geometry. PNAS, 1977, 74(5): 1798–1799; Comm. Pure Appl. Math., 1978, 31: 339–411.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "中国传统",
+        "几何分析",
+        "人物"
+      ],
+      "keywords": [
+        "丘成桐",
+        "卡拉比丘流形",
+        "正质量猜想",
+        "几何分析"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-yau.jpg",
+          "caption": "丘成桐历史肖像",
+          "credit": "丘成桐公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "丘成桐几何分析证明卡拉比猜想与弦论紧致化",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-calabi-yau-four-color",
+      "title": "卡拉比猜想证明与四色定理计算机证明",
+      "english_title": "Proof of Calabi Conjecture & Computer-Assisted Four Color Theorem",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1976,
+      "end_year": 1978,
+      "year_display": "1976–1978",
+      "region": "global",
+      "branches": [
+        "differential_algebraic_geometry",
+        "combinatorics_applied_math"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "1976 年见证数学方法论的双重震撼：丘成桐以纯人类深邃分析证明卡拉比猜想催生几何分析；同年阿佩尔与哈肯耗时逾 1,200 小时计算机穷举 1,936 种构型证明百年“四色定理”，引发“什么才算严格数学证明”的大讨论。",
+      "popular_layer": {
+        "background": "四色猜想（任何平面地图只需四种颜色即可使相邻区域不同色）自 1852 年提出后诱使无数高手折戟，而卡拉比猜想则考验着高维微分几何的分析极限。",
+        "core_insight": "丘成桐展示出非线性偏微分方程破解高维几何结构的巨大威力；阿佩尔（Appel）与哈肯（Haken）则首次让电子计算机成为重大定理证明的不可替代环节。",
+        "evolution_chain": "四色定理计算机证明的可靠性争议直接推动了 21 世纪计算机可验证形式化证明（如 2005 年贡捷在 Coq 中完成四色定理全形式化核验）的兴起。",
+        "external_impact": "一边为高维理论物理提供卡拉比—丘空间，一边开启人机协同数学验证的新纪元。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据丘成桐（1977/1978）与阿佩尔、哈肯（1976）原论文。",
+        "controversies": [
+          {
+            "topic": "四色定理计算机辅助证明引发的“可读性与可验证性”哲学争议",
+            "positions": [
+              "传统数学家质疑：一个人类无法通读核验、依赖数千行程序穷举的证明缺乏数学“理解感”与美学洞见，且程序或硬件可能潜藏隐蔽漏洞。",
+              "支持者认为复杂组合结构天然超出人脑手工核查极限，唯有把证明本身形式化并交给极简内核验证器（如 Coq / Lean）才能同时超越人工笔误与程序缺陷。"
+            ],
+            "takeaway": "这场争议没有阻碍计算机介入数学，反而直接催生了当代严谨的形式化证明运动。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "MATH-BIB-055",
+            "citation": "Yau, S.-T. Calabi's Conjecture and Some New Results in Algebraic Geometry. PNAS, 1977, 74(5): 1798–1799; Comm. Pure Appl. Math., 1978, 31: 339–411.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-056",
+            "citation": "Appel, K., & Haken, W. Every Planar Map is Four Colorable. Bulletin of the AMS, 1976, 82(5): 711–712.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "几何分析",
+        "计算机证明"
+      ],
+      "keywords": [
+        "卡拉比猜想",
+        "四色定理",
+        "计算机辅助证明",
+        "证明范式"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "卡拉比—丘几何分析与四色定理计算机验证对照",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-thurston",
+      "title": "威廉·瑟斯顿",
+      "english_title": "William Thurston",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1982,
+      "end_year": 1997,
+      "year_display": "1946–2012（三维流形几何化纲领 1982）",
+      "region": "western",
+      "branches": [
+        "topology_manifolds",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "美国几何拓扑传奇大师，1982 年凭“三维流形几何化猜想”荣获菲尔兹奖，大胆预言任何紧致三维流形都可沿球面与环面切割为有限块，且每一块都天然拥有八种标准几何（其中绝大多数为双曲几何）之一。",
+      "popular_layer": {
+        "background": "二维闭曲面早已按欧氏、球面与双曲三种常曲率几何完美分类，但高出一维的三维拓扑流形却一度显得杂乱无章，庞加莱猜想也只是其中最特殊的一角。",
+        "core_insight": "瑟斯顿（Thurston）以惊人的空间直觉把庞加莱猜想纳入更宏伟的“几何化猜想”全景图，并亲自证明了哈肯流形等一大类三维流形的双曲几何化，重振了低维几何拓扑的直观想象力。",
+        "evolution_chain": "同年理查德·汉密尔顿引入里奇流方程；二十一年后格里戈里·佩雷尔曼正是循着汉密尔顿—瑟斯顿路线，一举把几何化猜想与庞加莱猜想全部攻克。",
+        "external_impact": "他还撰写名文《论数学中的证明与进步》，深刻阐述数学本质是人类共同体的概念理解传递。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据瑟斯顿 1982 年《美国数学会通报》三维流形几何化纲领原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-057",
+            "citation": "Thurston, W. P. Three Dimensional Manifolds, Kleinian Groups and Hyperbolic Geometry. Bulletin of the AMS, 1982, 6(3): 357–381.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "低维拓扑",
+        "几何化猜想",
+        "人物"
+      ],
+      "keywords": [
+        "威廉瑟斯顿",
+        "三维流形",
+        "几何化猜想",
+        "双曲几何"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-thurston.jpg",
+          "caption": "威廉·瑟斯顿历史肖像",
+          "credit": "威廉·瑟斯顿公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "瑟斯顿三维流形八种标准几何分类蓝图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-math-finite-simple-groups",
+      "title": "有限单群分类定理完成与大协作数学证明时代",
+      "english_title": "Classification of Finite Simple Groups & Collaborative Proofs",
+      "node_kind": "milestone",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1983,
+      "end_year": 1983,
+      "year_display": "1955–1983（2004 补全准薄群）",
+      "region": "global",
+      "branches": [
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "历经全球百余位代数学家跨越近三十年、散布五百余篇论文逾万页篇幅的接力攻关，有限群论的“元素周期表”——有限单群分类定理宣告基本完成，涵盖 18 个无限族与 26 个神秘散在单群（最大者“魔群”阶数高达 8×10⁵³）。",
+      "popular_layer": {
+        "background": "正如整数可唯一分解为素数、物质由化学元素组成，所有有限对称群均可分解为不可再分的“有限单群”，但找出全部有限单群极其艰巨。",
+        "core_insight": "在戈伦斯坦统筹下，费特—汤普森奇数阶定理（255 页）引爆高潮，最终锁定的最大散在群“魔群（Monster Group）”竟与数论模函数 j-不变量的系数出现不可思议的巧合（“魔群月光”现象）。",
+        "evolution_chain": "理查德·博切尔兹随后借弦论顶点算子代数证明了魔群月光猜想（1998 菲尔兹奖）；庞大篇幅也促使学界开启第二代精简重写与形式化检验。",
+        "external_impact": "标志着纯数学从个人书斋英雄时代迈入跨国团队接力的“大定理协作时代”。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据戈伦斯坦 1983 年有限单群分类专著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-058",
+            "citation": "Gorenstein, D. The Classification of Finite Simple Groups. Plenum Press, 1983.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "大协作证明",
+        "有限单群"
+      ],
+      "keywords": [
+        "有限单群分类",
+        "魔群",
+        "魔群月光",
+        "群论元素周期表"
+      ]
+    },
+    {
+      "id": "sci-math-connes-witten",
+      "title": "阿兰·孔涅与爱德华·威滕",
+      "english_title": "Alain Connes & Edward Witten",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1989,
+      "end_year": 1994,
+      "year_display": "1982–1994（威滕 1990 菲尔兹奖 / 孔涅《非交换几何》1994）",
+      "region": "western",
+      "branches": [
+        "differential_algebraic_geometry",
+        "topology_manifolds",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "代表 20 世纪末数学与量子物理深度双向奔赴的两位巨擘：孔涅以非交换算子代数推广黎曼几何创立“非交换几何”；物理学家威滕则用量子场论路径积分革新纽结多项式、四维流形不变量与镜像对称，成为首位获菲尔兹奖的物理学家。",
+      "popular_layer": {
+        "background": "经典几何建立在可交换坐标函数之上，而量子力学位置与动量算符本质上不可交换；同时低维拓扑中突然冒出的琼斯多项式与唐纳森不变量令纯数学家大惑不解。",
+        "core_insight": "孔涅（Connes）用谱三元组将微积分与黎曼距离推广至非交换量子空间；威滕（Witten）则揭示琼斯纽结多项式本质上是三维陈—西蒙斯拓扑量子场论的观测量，并提出塞伯格—威滕方程大幅简化四维流形研究。",
+        "evolution_chain": "物理直觉反哺纯数学成为当代最富创造力的交叉源泉，直接孕育了镜像对称、辛几何福卡亚范畴与物理版几何朗兰兹对偶。",
+        "external_impact": "彻底打破了 20 世纪中叶纯数学与理论物理一度疏离的局面。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据威滕 1989 年拓扑量子场论原论文与孔涅 1994 年《非交换几何》原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-059",
+            "citation": "Connes, A. Noncommutative Geometry (1994) & Witten, E. Quantum Field Theory and the Jones Polynomial, Comm. Math. Phys., 1989, 121: 351–399.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "数学物理交融",
+        "非交换几何",
+        "人物"
+      ],
+      "keywords": [
+        "阿兰孔涅",
+        "爱德华威滕",
+        "非交换几何",
+        "拓扑量子场论"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-connes-witten.jpg",
+          "caption": "爱德华·威滕公开肖像",
+          "credit": "爱德华·威滕公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "非交换几何与拓扑量子场论跨界交汇",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-wiles",
+      "title": "安德鲁·怀尔斯",
+      "english_title": "Andrew Wiles",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1995,
+      "end_year": 1995,
+      "year_display": "1953–（费马大定理完整证明 1995）",
+      "region": "western",
+      "branches": [
+        "arithmetic_number_theory",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "computer_info"
+      ],
+      "summary": "英国数论大师，自十岁立志攻克费马大定理，在普林斯顿闭关七年并携手理查德·泰勒修复关键缺口，1995 年通过证明半稳定椭圆曲线的模性定理（谷山—志村猜想核心部分），终结困扰人类 358 年的数论第一名题。",
+      "popular_layer": {
+        "background": "1980 年代弗雷、塞尔与里贝特证明：若费马方程存在反例，便可构造出一条违背谷山—志村模性猜想的怪异椭圆曲线，从而把古老初等数论题接入朗兰兹纲领主航道。",
+        "core_insight": "安德鲁·怀尔斯（Andrew Wiles）综合伽罗瓦表示形变理论、岩泽理论与赫克代数同构（R = T 定理），以百余页严密论文证明半稳定椭圆曲线皆具模性，一举令费马大定理水到渠成。",
+        "evolution_chain": "他发明的“模性提升定理”随后由布勒伊、康拉德、戴蒙德与泰勒推广到全部有理椭圆曲线，成为当代算术几何与朗兰兹纲领的常规重型武器。",
+        "external_impact": "怀尔斯因此获国际数学联盟特颁菲尔兹银质纪念牌及 2016 年阿贝尔奖。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据怀尔斯 1995 年《数学年刊》费马大定理证明原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-060",
+            "citation": "Wiles, A. Modular Elliptic Curves and Fermat's Last Theorem. Annals of Mathematics, 1995, 141(3): 443–551.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "费马大定理",
+        "算术几何",
+        "人物"
+      ],
+      "keywords": [
+        "安德鲁怀尔斯",
+        "费马大定理",
+        "模性定理",
+        "椭圆曲线"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-wiles.jpg",
+          "caption": "安德鲁·怀尔斯历史肖像",
+          "credit": "安德鲁·怀尔斯公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "怀尔斯借模性定理终结 358 年费马大定理",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-fermat-last-theorem",
+      "title": "模性定理突破与费马大定理终极证明",
+      "english_title": "Modularity Theorem & Proof of Fermat's Last Theorem",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1995,
+      "end_year": 1995,
+      "year_display": "1995",
+      "region": "western",
+      "branches": [
+        "arithmetic_number_theory",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "1995 年《数学年刊》刊出怀尔斯与泰勒的两篇论文，证明半稳定椭圆曲线的模性定理，彻底解决 1637 年费马留下的著名页边猜想 xⁿ + yⁿ ≠ zⁿ（n > 2）。",
+      "popular_layer": {
+        "background": "三个半世纪里，无数尝试直接用初等算术硬碰硬攻击费马大定理的方案都仅能解决个别指数，始终无法一网打尽。",
+        "core_insight": "终极证明并非靠某种初等奇巧，而是调动了伽罗瓦群、椭圆曲线、模形式、概形与朗兰兹对偶等一整座 20 世纪现代数学大厦的合力，展现出跨越不同数学世界的壮丽统一。",
+        "evolution_chain": "模性提升技术随后被用于解决佐藤—泰特猜想与塞尔模性猜想，持续推进朗兰兹纲领向高维迈进。",
+        "external_impact": "成为公众视野中最家喻户晓的当代纯数学胜利，向世界展示了基础数学长期深耕的厚积薄发。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据怀尔斯 1995 年《数学年刊》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-060",
+            "citation": "Wiles, A. Modular Elliptic Curves and Fermat's Last Theorem. Annals of Mathematics, 1995, 141(3): 443–551.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-016",
+            "citation": "Stillwell, J. Mathematics and Its History (3rd ed.). Springer, 2010.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "百年猜想告破",
+        "模性定理"
+      ],
+      "keywords": [
+        "费马大定理",
+        "谷山志村猜想",
+        "模性定理",
+        "伽罗瓦表示"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "从费马页边猜想到椭圆曲线模性定理的 358 年跨越",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-math-complexity-fractal-modularity",
+      "title": "计算复杂性层级、分形自相似与数论模性桥梁",
+      "english_title": "Complexity Hierarchy, Fractal Self-Similarity & Modularity Bridges",
+      "node_kind": "concept",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1995,
+      "end_year": 1999,
+      "year_display": "1970–1999",
+      "region": "global",
+      "branches": [
+        "computability_complexity",
+        "arithmetic_number_theory",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "physics"
+      ],
+      "summary": "20 世纪末三十年展现数学范式的三大新跃迁：从“能否计算”深入“计算复杂度层级”、从光滑欧氏空间拓展到“分形与多尺度粗糙几何”、从单学科攻关升级为“跨分支桥梁 + 计算机协同大证明”。",
+      "popular_layer": {
+        "background": "进入计算机普及与全球合作时代，传统单兵孤立研究模式已不足以应对万页级分类定理与跨分支深水难题。",
+        "core_insight": "NP 完全性刻画了现实算力的边界，分形与小波捕获了自然界非光滑结构，而费马大定理与几何分析则证明跨越数论、微分方程与拓扑的深度桥梁才是破解世纪难题的终极密钥。",
+        "evolution_chain": "这一综合范式无缝衔接到 21 世纪初克雷千禧年难题、庞加莱猜想证明与机器形式化验证时代。",
+        "external_impact": "直接支撑了互联网时代的安全密码体系、数字图形图像技术与现代理论物理几何化。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Katz（2009）与 Stillwell（2010）关于 20 世纪末数学新范式的综合评述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-016",
+            "citation": "Stillwell, J. Mathematics and Its History (3rd ed.). Springer, 2010.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "科学概念",
+        "跨界桥梁"
+      ],
+      "keywords": [
+        "计算复杂性",
+        "分形几何",
+        "模性桥梁",
+        "大协作证明"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "复杂性层级、分形几何与模性桥梁三大新范式",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-math-internet-crypto-graphics",
+      "title": "数论公钥加密、小波分形与卡拉比—丘几何驱动互联网与弦论",
+      "english_title": "Public-Key Crypto, Wavelets/Fractals & Calabi–Yau Driving Internet and String Theory",
+      "node_kind": "impact",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1998,
+      "end_year": 1999,
+      "year_display": "1980s–1999",
+      "region": "global",
+      "branches": [
+        "computability_complexity",
+        "arithmetic_number_theory",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "physics"
+      ],
+      "summary": "RSA 与椭圆曲线公钥密码保障了全球互联网金融与通信安全，分形几何与小波变换（JPEG 2000）重塑数字图像压缩与动画渲染，卡拉比—丘流形与拓扑场论则成为前沿理论物理核心数学底座。",
+      "popular_layer": {
+        "background": "随着万维网在 1990 年代爆发，开放网络急需无需面对面交换密钥的加密协议与高效数字媒体压缩标准。",
+        "core_insight": "初等数论与椭圆曲线算术几何摇身一变为 HTTPS 商业互联网的护城河，多尺度小波分析与分形图形学赋能数字影院与医学影像，而几何分析与非交换几何则在基础物理深处拓展时空想象。",
+        "evolution_chain": "进入 21 世纪后，这股力量进一步汇入深度学习高维数学与抗量子格密码前沿。",
+        "external_impact": "生动印证了“今日最深邃的纯数学，往往是明日信息与基础科技的核心引擎”。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Katz（2009）关于当代数学技术辐射的综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-016",
+            "citation": "Stillwell, J. Mathematics and Its History (3rd ed.). Springer, 2010.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "跨领域影响",
+        "互联网与弦论"
+      ],
+      "keywords": [
+        "互联网加密",
+        "数字图形学",
+        "小波压缩",
+        "超弦几何"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "em07-01",
+      "source": "brk-math-turing-machine",
+      "target": "sci-math-cook-karp",
+      "relation_type": "built_on",
+      "label": "从可计算性深化为多项式时间复杂性",
+      "note": "库克与卡普把图灵可计算理论推进到区分 P 与 NP 难解性的计算复杂性层级。"
+    },
+    {
+      "id": "em07-02",
+      "source": "sci-math-cook-karp",
+      "target": "brk-math-np-completeness-rsa",
+      "relation_type": "authored_or_led",
+      "label": "确立 NP 完全性与计算难解性密码底座",
+      "note": "难解性理论与大数分解数论结合催生 RSA 公钥密码。"
+    },
+    {
+      "id": "em07-03",
+      "source": "sci-math-qin-jiushao",
+      "target": "brk-math-np-completeness-rsa",
+      "relation_type": "built_on",
+      "label": "中国剩余定理与欧拉定理赋能 RSA 加速",
+      "note": "RSA 密钥解密与模幂加速直接运用古老同余数论与费马—欧拉定理。"
+    },
+    {
+      "id": "em07-04",
+      "source": "brk-math-probability-axioms",
+      "target": "sci-math-erdos",
+      "relation_type": "built_on",
+      "label": "概率思维反哺离散组合存在性证明",
+      "note": "埃尔德什创立概率方法与随机图模型，重塑现代组合数学。"
+    },
+    {
+      "id": "em07-05",
+      "source": "sci-math-erdos",
+      "target": "sci-math-cook-karp",
+      "relation_type": "parallel_with",
+      "label": "组合极值与算法复杂性双向共振",
+      "note": "离散图论与组合优化难题共同构筑现代理论计算机科学核心议题。"
+    },
+    {
+      "id": "em07-06",
+      "source": "sci-math-weierstrass",
+      "target": "sci-math-mandelbrot",
+      "relation_type": "built_on",
+      "label": "病态粗糙曲线升华为大自然分形几何",
+      "note": "曼德布罗把 19 世纪连续不可微病态函数重塑为刻画自然粗糙形态的分形语言。"
+    },
+    {
+      "id": "em07-07",
+      "source": "sci-math-mandelbrot",
+      "target": "con-math-complexity-fractal-modularity",
+      "relation_type": "authored_or_led",
+      "label": "确立多尺度自相似分形几何范式",
+      "note": "分形维数突破光滑几何边界，打开复杂系统几何刻画新维度。"
+    },
+    {
+      "id": "em07-08",
+      "source": "sci-math-chern",
+      "target": "sci-math-yau",
+      "relation_type": "built_on",
+      "label": "整体微分几何与非线性方程合流为几何分析",
+      "note": "丘成桐在陈省身开创的整体微分几何土壤上以非线性偏微分方程攻克卡拉比猜想。"
+    },
+    {
+      "id": "em07-09",
+      "source": "sci-math-yau",
+      "target": "brk-math-calabi-yau-four-color",
+      "relation_type": "authored_or_led",
+      "label": "证明卡拉比猜想确立卡拉比—丘流形",
+      "note": "卡拉比猜想证明标志现代几何分析学派全面成熟。"
+    },
+    {
+      "id": "em07-10",
+      "source": "brk-math-analysis-situs",
+      "target": "sci-math-thurston",
+      "relation_type": "built_on",
+      "label": "三维拓扑流形升华为八种标准几何分类",
+      "note": "瑟斯顿提出宏伟几何化猜想，将庞加莱猜想纳入三维流形完整几何图景。"
+    },
+    {
+      "id": "em07-11",
+      "source": "sci-math-thurston",
+      "target": "brk-math-calabi-yau-four-color",
+      "relation_type": "parallel_with",
+      "label": "几何分析与低维几何化同期齐头并进",
+      "note": "微分几何分析工具与低维拓扑直观共同奠定攻克庞加莱猜想的双轨前奏。"
+    },
+    {
+      "id": "em07-12",
+      "source": "brk-math-galois-group-theory",
+      "target": "mil-math-finite-simple-groups",
+      "relation_type": "built_on",
+      "label": "历经百五十年完成有限单群元素周期表",
+      "note": "全球百余位数学家协作终结有限对称群基本构块的完整分类。"
+    },
+    {
+      "id": "em07-13",
+      "source": "mil-math-finite-simple-groups",
+      "target": "sci-math-connes-witten",
+      "relation_type": "catalyzed",
+      "label": "魔群月光与对称结构激发数学物理新桥",
+      "note": "散在单群、算子代数与拓扑场论共同促成 20 世纪末数学物理盛大重逢。"
+    },
+    {
+      "id": "em07-14",
+      "source": "sci-math-atiyah-singer",
+      "target": "sci-math-connes-witten",
+      "relation_type": "built_on",
+      "label": "指标定理直通非交换几何与拓扑量子场论",
+      "note": "孔涅与威滕把指标定理与纤维丛联络推进至非交换空间和量子场论拓扑不变量。"
+    },
+    {
+      "id": "em07-15",
+      "source": "sci-math-langlands",
+      "target": "sci-math-wiles",
+      "relation_type": "built_on",
+      "label": "以朗兰兹模性对偶破解三百年数论名题",
+      "note": "怀尔斯证明半稳定椭圆曲线的模性定理，将朗兰兹纲领转化为攻克费马大定理的决胜武器。"
+    },
+    {
+      "id": "em07-16",
+      "source": "sci-math-fermat",
+      "target": "brk-math-fermat-last-theorem",
+      "relation_type": "verified_or_enabled",
+      "label": "终结 1637 年费马页边猜想的百年悬案",
+      "note": "历经 358 年跨代接力，费马大定理终于在现代算术几何体系下获得完整证明。"
+    },
+    {
+      "id": "em07-17",
+      "source": "sci-math-wiles",
+      "target": "brk-math-fermat-last-theorem",
+      "relation_type": "authored_or_led",
+      "label": "发表模性提升定理终极证明费马大定理",
+      "note": "怀尔斯与泰勒以 R=T 模性提升定理为 20 世纪数论画上最闪耀的句号。"
+    },
+    {
+      "id": "em07-18",
+      "source": "brk-math-fermat-last-theorem",
+      "target": "con-math-complexity-fractal-modularity",
+      "relation_type": "authored_or_led",
+      "label": "彰显跨分支模性桥梁的终极威力",
+      "note": "费马大定理证明成为跨领域数学结构统一解决古典难题的典范。"
+    },
+    {
+      "id": "em07-19",
+      "source": "brk-math-np-completeness-rsa",
+      "target": "imp-math-internet-crypto-graphics",
+      "relation_type": "impacted",
+      "label": "数论公钥加密护航全球商业互联网",
+      "note": "RSA 与椭圆曲线密码把纯数论转化为数字经济安全基础设施。"
+    },
+    {
+      "id": "em07-20",
+      "source": "sci-math-connes-witten",
+      "target": "imp-math-internet-crypto-graphics",
+      "relation_type": "impacted",
+      "label": "卡拉比—丘几何与拓扑场论驱动超弦物理",
+      "note": "现代几何与量子场论深度交织，共同塑形前沿基础物理图景。"
+    },
+    {
+      "id": "em07-21",
+      "source": "con-math-complexity-fractal-modularity",
+      "target": "imp-math-internet-crypto-graphics",
+      "relation_type": "impacted",
+      "label": "复杂性、分形与数论全面辐射信息时代",
+      "note": "20 世纪末数学新范式直接支撑互联网安全、数字媒体与现代物理研究。"
+    },
+    {
+      "id": "em07-22",
+      "source": "brk-math-calabi-yau-four-color",
+      "target": "imp-math-internet-crypto-graphics",
+      "relation_type": "impacted",
+      "label": "卡拉比—丘流形与计算机证明启迪跨界前沿",
+      "note": "一方面成为超弦理论紧致空间，一方面开启机器辅助验证数学先河。"
+    }
+  ]
+}

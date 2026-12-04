@@ -1,0 +1,1053 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "mathematics",
+  "era_id": "era-05",
+  "title": "公理化运动、拓扑学与集合论危机",
+  "description": "1895–1932 年，涵盖庞加莱代数拓扑与三体混沌、希尔伯特 23 个问题与公理化纲领、罗素悖论、勒贝格测度积分、拉马努金模形式、埃米·诺特抽象代数与对称守恒律，以及哥德尔不完备定理。",
+  "nodes": [
+    {
+      "id": "sci-math-poincare",
+      "title": "亨利·庞加莱",
+      "english_title": "Henri Poincaré",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1895,
+      "end_year": 1912,
+      "year_display": "1854–1912（《位置分析》1895）",
+      "region": "western",
+      "branches": [
+        "topology_manifolds",
+        "calculus_analysis",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "physics",
+        "astronomy_earth"
+      ],
+      "summary": "被誉为“最后一位通才数学家”的法国巨匠，1895 年发表《位置分析》一手创立代数拓扑学并提出庞加莱猜想，在研究天体三体问题时发现混沌初值敏感性，并独立逼近狭义相对论洛伦兹群结构。",
+      "popular_layer": {
+        "background": "19 世纪末高维空间几何形态难以用直观绘图标定，太阳系三体轨道长期稳定性亦无法靠传统幂级数解出。",
+        "core_insight": "庞加莱（Poincaré）发明基本群与同调群等代数不变量来分辨不同拓扑空间（1904 年提出著名的三维球面判定——庞加莱猜想），并创立定性动力系统几何方法，揭示确定性微分方程中潜藏的“混沌”现象。",
+        "evolution_chain": "代数拓扑在 20 世纪演变为连接几何、代数与量子场论的通用框架，庞加莱猜想则在百年后由佩雷尔曼借助里奇流终极证明。",
+        "external_impact": "混沌理论与相空间分析重塑了现代气象预报、航天弱稳定轨道设计与生态种群非线性动力学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据庞加莱 1895 年《位置分析》（Analysis Situs）原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-036",
+            "citation": "Poincaré, H. Analysis Situs. Journal de l'École Polytechnique, 1895, Ser. 2, 1: 1–121.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "代数拓扑",
+        "混沌先驱",
+        "人物"
+      ],
+      "keywords": [
+        "庞加莱",
+        "位置分析",
+        "基本群",
+        "三体混沌"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-poincare.jpg",
+          "caption": "亨利·庞加莱历史肖像",
+          "credit": "亨利·庞加莱历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "庞加莱代数拓扑不变量与动力系统混沌",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-analysis-situs",
+      "title": "《位置分析》与代数拓扑、三体混沌动力系统",
+      "english_title": "Analysis Situs, Algebraic Topology & Three-Body Chaos",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1895,
+      "end_year": 1904,
+      "year_display": "1895–1904",
+      "region": "western",
+      "branches": [
+        "topology_manifolds",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics",
+        "astronomy_earth"
+      ],
+      "summary": "将几何图形的连续变形不变性系统编码为代数群（基本群与同调群），并借相空间截面首次揭示三体引力系统对初始条件的极端敏感性，打破拉普拉斯严格可预测机械宇宙梦。",
+      "popular_layer": {
+        "background": "欧拉多面体公式虽早现拓扑端倪，但直到 19 世纪末仍缺乏系统区分高维流形“洞的个数与连通方式”的通用工具。",
+        "core_insight": "《位置分析》（Analysis Situs）及五篇补编把高维拓扑问题转化为代数运算，1904 年提出“任何单连通闭三维流形必同胚于三维球面”的庞加莱猜想；同期的天体力学竞赛论文则开创了现代混沌与动力系统学科。",
+        "evolution_chain": "经布劳威尔、埃米·诺特同调群代数化与瑟斯顿几何化接力，拓扑学成长为 20 世纪最活跃的核心数学支柱之一。",
+        "external_impact": "拓扑不变量如今用于刻画凝聚态拓扑绝缘体、蛋白质空间折叠与大数据拓扑数据分析（TDA）。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据庞加莱 1895 年《位置分析》及补编原典。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-036",
+            "citation": "Poincaré, H. Analysis Situs. Journal de l'École Polytechnique, 1895, Ser. 2, 1: 1–121.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-016",
+            "citation": "Stillwell, J. Mathematics and Its History (3rd ed.). Springer, 2010.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "代数拓扑",
+        "混沌系统"
+      ],
+      "keywords": [
+        "位置分析",
+        "同调群",
+        "庞加莱猜想",
+        "混沌动力系统"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "《位置分析》基本群与三维流形拓扑示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-hilbert",
+      "title": "大卫·希尔伯特",
+      "english_title": "David Hilbert",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1900,
+      "end_year": 1930,
+      "year_display": "1862–1943（巴黎演讲 1900）",
+      "region": "western",
+      "branches": [
+        "mathematical_logic_foundations",
+        "algebra_group_theory",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "德国哥廷根学派领袖，1899 年《几何基础》彻底公理化欧氏几何，1900 年巴黎国际数学家大会提出引领百年的“希尔伯特 23 个问题”，创立希尔伯特空间理论并倡导形式公理化纲领。",
+      "popular_layer": {
+        "background": "19 世纪末数学分支空前繁盛且基础危机初现，学界亟需统领全局的问题清单与严密一致的公理体系。",
+        "core_insight": "希尔伯特（Hilbert）以存在性非构造证明攻克不变量理论难题，建立无穷维内积完备空间（希尔伯特空间），推动将数学整体形式化并企图证明算术系统自身的无矛盾性与完备性（希尔伯特纲领）。",
+        "evolution_chain": "尽管 1931 年哥德尔不完备定理宣告希尔伯特纲领原初目标无法实现，但其催生的证明论与元数学直接孵化了图灵机与现代计算机科学。",
+        "external_impact": "希尔伯特空间成为量子力学波函数与算符的天然数学舞台，他也在 1915 年几乎与爱因斯坦同步导出广义相对论引力场作用量。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据希尔伯特 1900 年巴黎大会《数学问题》原演讲文本。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-037",
+            "citation": "Hilbert, D. Mathematische Probleme. Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, 1900: 253–297.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "公理化",
+        "希尔伯特空间",
+        "人物"
+      ],
+      "keywords": [
+        "希尔伯特",
+        "23个问题",
+        "希尔伯特空间",
+        "形式主义"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-hilbert.jpg",
+          "caption": "大卫·希尔伯特历史肖像",
+          "credit": "大卫·希尔伯特历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "希尔伯特形式公理化纲领与 23 个问题",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-math-hilbert-23-problems",
+      "title": "巴黎国际数学家大会与希尔伯特 23 个问题",
+      "english_title": "Paris ICM 1900 & Hilbert's 23 Problems",
+      "node_kind": "milestone",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1900,
+      "end_year": 1900,
+      "year_display": "1900",
+      "region": "western",
+      "branches": [
+        "mathematical_logic_foundations",
+        "arithmetic_number_theory",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "1900 年 8 月希尔伯特在巴黎第二届国际数学家大会发表《数学问题》演讲，高屋建瓴地列出涵盖数理逻辑、数论、代数、几何与物理公理化的 23 道世纪难题，成为整个 20 世纪数学发展的总路标。",
+      "popular_layer": {
+        "background": "世纪之交的数学界站在承前启后的十字路口，需要一份既能检验既有理论深度又能指引未来数十年攻关方向的共同议程。",
+        "core_insight": "这份清单涵盖连续统假设（第 1 题）、算术相容性（第 2 题）、物理学公理化（第 6 题）、黎曼猜想（第 8 题）、丢番图方程可解性（第 10 题）与拓扑群连续性（第 5 题）等核心深水区。",
+        "evolution_chain": "围绕这 23 个问题的攻关直接催生了哥德尔不完备定理、科恩力迫法、马季亚谢维奇不可解定理与类域论；一百年后克雷研究所效仿推出“千禧年七大数学难题”。",
+        "external_impact": "确立了“以公开重大未解问题牵引全球跨代数学协作”的现代科研文化。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据希尔伯特 1900 年《数学问题》原文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-037",
+            "citation": "Hilbert, D. Mathematische Probleme. Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, 1900: 253–297.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "学术大会",
+        "世纪难题"
+      ],
+      "keywords": [
+        "希尔伯特23题",
+        "巴黎ICM",
+        "连续统假设",
+        "数学议程"
+      ]
+    },
+    {
+      "id": "sci-math-russell",
+      "title": "伯特兰·罗素",
+      "english_title": "Bertrand Russell",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1901,
+      "end_year": 1913,
+      "year_display": "1872–1970（罗素悖论 1901 /《数学原理》1910–1913）",
+      "region": "western",
+      "branches": [
+        "mathematical_logic_foundations"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "computer_info"
+      ],
+      "summary": "英国哲学家与数理逻辑学家，1901 年发现震惊学界的“罗素悖论”（理发师悖论原型）动摇弗雷格朴素集合论根基，并与怀特海合著三卷巨著《数学原理》尝试以类型论和纯逻辑重建全部数学。",
+      "popular_layer": {
+        "background": "康托尔集合论与弗雷格逻辑公理允许人们用任意性质随手构造集合，却未料到“自我指涉”会撕开致命逻辑裂口。",
+        "core_insight": "罗素（Russell）构造“所有不包含自身的集合所组成的集合 R”：若 R 属于自身则推出不属于自身，反之亦然，从而触发第三次数学危机；他随后引入层级化的“类型论”规避恶性循环。",
+        "evolution_chain": "罗素悖论迫使策梅洛与弗兰克尔在 1908–1922 年建立公理集合论（ZFC），而《数学原理》的形式符号系统正是哥德尔 1931 年证明不完备定理的直接靶标。",
+        "external_impact": "罗素的类型论（Type Theory）在当代演变为函数式编程语言与 Lean / Coq 计算机形式化定理证明器的底层逻辑底座。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据罗素 1903 年《数学的原则》及与怀特海合著《数学原理》（1910–1913）。",
+        "controversies": [
+          {
+            "topic": "第三次数学危机中的三大基础学派论战（逻辑主义、形式主义与直觉主义）",
+            "positions": [
+              "罗素逻辑主义主张把全部数学还原为纯逻辑；希尔伯特形式主义主张用有限步元数学证明形式公理系统的相容性。",
+              "布劳威尔（Brouwer）直觉主义拒绝在无穷集合上使用排中律与反证法，坚持只有显式构造出的数学对象才存在。"
+            ],
+            "takeaway": "哥德尔不完备定理表明三派均无法一劳永逸消除基础风险，却共同催生了公理集合论、证明论与可计算构造数学三大繁荣分支。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "MATH-BIB-038",
+            "citation": "Russell, B. The Principles of Mathematics (1903) & Whitehead, A. N., & Russell, B. Principia Mathematica (1910–1913).",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "罗素悖论",
+        "类型论",
+        "人物"
+      ],
+      "keywords": [
+        "伯特兰罗素",
+        "罗素悖论",
+        "数学原理",
+        "类型论"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-russell.jpg",
+          "caption": "伯特兰·罗素历史肖像",
+          "credit": "伯特兰·罗素历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "罗素悖论与第三次数学危机化解路径",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-lebesgue",
+      "title": "亨利·勒贝格",
+      "english_title": "Henri Lebesgue",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1902,
+      "end_year": 1928,
+      "year_display": "1875–1941（博士论文 1902）",
+      "region": "western",
+      "branches": [
+        "calculus_analysis",
+        "probability_statistics"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "法国分析学家，1902 年在博士论文《积分、长度、面积》中创立勒贝格测度与勒贝格积分，通过“按函数值域横切”而非“按定义域竖切”彻底突破黎曼积分局限。",
+      "popular_layer": {
+        "background": "19 世纪末涌现出狄利克雷函数（有理点取 1、无理点取 0）等高度震荡病态函数，传统黎曼积分对其束手无策，也难以保证函数列极限与积分顺序可交换。",
+        "core_insight": "勒贝格（Lebesgue）妙喻“数硬币时按面值分类汇总比逐枚相加更高效”，建立严格的可数可加测度论与控制收敛定理，使 L² 平方可积函数空间成为完备的希尔伯特空间。",
+        "evolution_chain": "勒贝格测度论成为 1933 年柯尔莫哥洛夫概率论公理化的直接数学框架，并奠定了现代泛函分析与偏微分方程弱解理论。",
+        "external_impact": "为量子力学波函数空间、傅里叶调和分析与金融随机微积分提供了不可或缺的严格积分工具。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据勒贝格 1902 年博士论文《积分、长度、面积》原文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-039",
+            "citation": "Lebesgue, H. Intégrale, longueur, aire. Annali di Matematica Pura ed Applicata, 1902, 7: 231–359.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "测度论",
+        "勒贝格积分",
+        "人物"
+      ],
+      "keywords": [
+        "勒贝格",
+        "勒贝格积分",
+        "测度论",
+        "控制收敛"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-lebesgue.jpg",
+          "caption": "亨利·勒贝格历史肖像",
+          "credit": "亨利·勒贝格历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "勒贝格测度积分与完备函数空间奠基",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-ramanujan",
+      "title": "斯里尼瓦萨·拉马努金",
+      "english_title": "Srinivasa Ramanujan",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1914,
+      "end_year": 1920,
+      "year_display": "1887–1920（剑桥合作 1914–1919）",
+      "region": "indian",
+      "branches": [
+        "arithmetic_number_theory",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "印度传奇数论天才，在几乎未受正规大学训练的条件下凭惊人直觉写满数千条深刻恒等式，1914 年受哈代邀请赴剑桥，在整数分拆、模形式、连分数与拟模函数领域留下跨世纪宝藏。",
+      "popular_layer": {
+        "background": "20 世纪初欧陆解析数论高度依赖复分析严谨体系，鲜有人料到南印度马德拉斯一位年轻职员竟独立发现了大批超越时代的模函数公式。",
+        "core_insight": "拉马努金（Ramanujan）与哈代合作创立“圆法”给出整数分拆数 p(n) 的精确渐近公式，发现拉马努金 τ 函数与 τ 同余式，临终前笔记本中留下的“拟模 θ 函数（Mock Theta Functions）”直到 21 世纪才被完全阐明。",
+        "evolution_chain": "他的拉马努金猜想直接启发了德利涅证明韦伊猜想并融入朗兰兹纲领；其高速收敛 π 级数至今用于刷新圆周率万亿位计算纪录。",
+        "external_impact": "拟模函数与拉马努金恒等式竟在数十年后意外现身于黑洞量子熵计算与超弦理论配分函数中。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据哈代与拉马努金 1918 年伦敦数学会分拆渐近公式原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-040",
+            "citation": "Hardy, G. H., & Ramanujan, S. Asymptotic Formulae in Combinatory Analysis. Proceedings of the London Mathematical Society, 1918, s2-17(1): 75–115.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "印度传统",
+        "数论传奇",
+        "人物"
+      ],
+      "keywords": [
+        "拉马努金",
+        "整数分拆",
+        "模形式",
+        "拟模函数"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-ramanujan.jpg",
+          "caption": "斯里尼瓦萨·拉马努金历史肖像",
+          "credit": "斯里尼瓦萨·拉马努金历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "拉马努金模形式与现代解析数论遗产",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-noether",
+      "title": "埃米·诺特",
+      "english_title": "Emmy Noether",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1918,
+      "end_year": 1932,
+      "year_display": "1882–1935（诺特定理 1918 / 理想论 1921）",
+      "region": "western",
+      "branches": [
+        "algebra_group_theory",
+        "topology_manifolds"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "现代抽象代数学之母，1918 年证明揭示物理学对称性与守恒律一一对应的“诺特定理”，随后以环、理想、模与升链条件彻底重构代数学并推动代数拓扑同调群代数化。",
+      "popular_layer": {
+        "background": "19 世纪末至 20 世纪初，广义相对论曾面临能量守恒看似失效的困惑，而代数学也仍沉溺于繁复矩阵与多项式显式计算。",
+        "core_insight": "埃米·诺特（Emmy Noether）在 1918 年证明：物理作用量的每一种连续对称性必然对应一条守恒定律（时间平移→能量守恒、空间平移→动量守恒、旋转→角动量守恒）；1921 年《环中的理想论》则开创以公理化结构替代具体计算的现代抽象代数范式。",
+        "evolution_chain": "她培养的范德瓦尔登据此写出影响全世界的《近世代数》，其结构化公理风格直接孕育了法国布尔巴基学派与格罗滕迪克代数几何。",
+        "external_impact": "诺特定理被公认为整个理论物理学最美、最核心的支柱之一，指导了粒子物理标准模型与规范场论的发现。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺特 1918 年《不变变分问题》与 1921 年《环中的理想论》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-041",
+            "citation": "Noether, E. Invariante Variationsprobleme (1918) & Idealtheorie in Ringbereichen, Mathematische Annalen, 1921, 83: 24–66.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "抽象代数",
+        "诺特定理",
+        "人物"
+      ],
+      "keywords": [
+        "埃米诺特",
+        "诺特定理",
+        "诺特环",
+        "对称与守恒"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-noether.jpg",
+          "caption": "埃米·诺特历史肖像",
+          "credit": "埃米·诺特历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "埃米·诺特对称守恒律与抽象交换代数",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-noether-algebra-symmetry",
+      "title": "诺特定理与抽象交换代数学体系",
+      "english_title": "Noether's Theorem & Abstract Commutative Algebra",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1918,
+      "end_year": 1926,
+      "year_display": "1918–1926",
+      "region": "western",
+      "branches": [
+        "algebra_group_theory",
+        "topology_manifolds"
+      ],
+      "impact_domains": [
+        "physics",
+        "chemistry"
+      ],
+      "summary": "一边以诺特定理打通连续李群对称与物理守恒定律的终极通道，一边以诺特环、理想分解与同调群代数化将代数学彻底推入“概念与结构主导”的 20 世纪现代形态。",
+      "popular_layer": {
+        "background": "古典代数依赖繁琐符号演算，而代数拓扑早期只关注贝蒂数等孤立数字，未能看清背后统一的代数结构。",
+        "core_insight": "诺特提出只要抓住环与模的公理特征（如升链条件），数论、多项式代数几何与线性代数中的诸多定理便可一次统合证明；她还点破庞加莱的贝蒂数本质上属于更丰富的阿贝尔同调群。",
+        "evolution_chain": "交换代数成为格罗滕迪克“概形”理论的直接语言，诺特定理则成为现代粒子物理探索未知守恒荷与对称破缺的指南针。",
+        "external_impact": "深刻展示了概念抽象化如何同时解放纯数学证明与基础物理发现。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺特 1918、1921 年原论文及 Stillwell（2010）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-041",
+            "citation": "Noether, E. Invariante Variationsprobleme (1918) & Idealtheorie in Ringbereichen, Mathematische Annalen, 1921, 83: 24–66.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-016",
+            "citation": "Stillwell, J. Mathematics and Its History (3rd ed.). Springer, 2010.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "抽象代数",
+        "对称守恒"
+      ],
+      "keywords": [
+        "诺特定理",
+        "交换代数",
+        "理想分解",
+        "同调代数"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "诺特定理与抽象代数结构化革命",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-godel",
+      "title": "库尔特·哥德尔",
+      "english_title": "Kurt Gödel",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1931,
+      "end_year": 1932,
+      "year_display": "1906–1978（不完备定理 1931）",
+      "region": "western",
+      "branches": [
+        "mathematical_logic_foundations"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "20 世纪最伟大的数理逻辑学家，年仅 25 岁于 1931 年证明震古烁今的“哥德尔第一、第二不完备定理”，以算术编码自指一举揭示任何包含基本算术的相容形式公理系统都必然存在既不能证真也不能证伪的真命题。",
+      "popular_layer": {
+        "background": "1920 年代希尔伯特纲领雄心勃勃，期盼找到一套有限公理系统，能够一劳永逸地判定所有数学命题的真假并自证无矛盾。",
+        "core_insight": "哥德尔（Gödel）巧妙发明“哥德尔配数法”，把逻辑公式与证明本身映射为自然数，从而在算术系统内部构造出“本命题在系统内不可证明”的自指语句，一举证明完备性与相容性不可兼得，且系统无法在自身内部证明自身无矛盾。",
+        "evolution_chain": "哥德尔的递归函数与编码思想直接启发了邱奇 λ 演算与 1936 年图灵机停机不可判定定理；他随后在 1938 年还证明了选择公理与连续统假设与 ZF 集合论相容。",
+        "external_impact": "彻底改写了 20 世纪数学哲学、认识论与计算机科学对“真理、证明与机械计算边界”的根本认知。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据哥德尔 1931 年《论〈数学原理〉及有关系统中的形式不可判定命题 I》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-042",
+            "citation": "Gödel, K. Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I. Monatshefte für Mathematik und Physik, 1931, 38: 173–198.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "数理逻辑",
+        "不完备定理",
+        "人物"
+      ],
+      "keywords": [
+        "哥德尔",
+        "不完备定理",
+        "哥德尔配数",
+        "形式系统"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-godel.jpg",
+          "caption": "库尔特·哥德尔历史肖像",
+          "credit": "库尔特·哥德尔历史照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "哥德尔配数自指与形式系统可证性边界",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-incompleteness",
+      "title": "哥德尔不完备定理与形式系统边界",
+      "english_title": "Gödel's Incompleteness Theorems & Limits of Formal Systems",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1931,
+      "end_year": 1931,
+      "year_display": "1931",
+      "region": "western",
+      "branches": [
+        "mathematical_logic_foundations",
+        "computability_complexity"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "严格证明“数学真理（Truth）严格大于任何固定公理系统的形式可证性（Provability）”，宣告希尔伯特完备形式主义纲领落幕，同时为递归计算与理论计算机科学打开大门。",
+      "popular_layer": {
+        "background": "《数学原理》与希尔伯特纲领曾让人相信，只要公理足够强、规则足够严，数学终将成为一台自动吐出所有真理的完美机器。",
+        "core_insight": "第一不完备定理指出任何包含皮亚诺算术的一致递归公理系统必然存在不可判定命题；第二不完备定理更指出这类系统若自身相容，就绝不可能在系统内部证明自身的相容性。",
+        "evolution_chain": "这项证明不仅厘清了形式逻辑的终极边界，其将“程序/证明编码为数字数据”的思路直接演化为图灵通用机与冯·诺依曼存储程序计算机。",
+        "external_impact": "成为 20 世纪科学史最具哲学震撼力的定理之一，深刻影响人工智能可计算性边界讨论。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据哥德尔 1931 年原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-042",
+            "citation": "Gödel, K. Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I. Monatshefte für Mathematik und Physik, 1931, 38: 173–198.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-016",
+            "citation": "Stillwell, J. Mathematics and Its History (3rd ed.). Springer, 2010.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "逻辑里程碑",
+        "可证性边界"
+      ],
+      "keywords": [
+        "不完备定理",
+        "相容性",
+        "哥德尔句",
+        "数学基础"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "哥德尔不完备定理揭示真值大于可证性",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-math-axiomatic-crisis-topology",
+      "title": "公理化形式主义、拓扑不变量与可证性极限",
+      "english_title": "Axiomatic Formalism, Topological Invariants & Provability Limits",
+      "node_kind": "concept",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1931,
+      "end_year": 1932,
+      "year_display": "1895–1932",
+      "region": "western",
+      "branches": [
+        "mathematical_logic_foundations",
+        "topology_manifolds",
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "世纪之交三十年重塑了现代数学的底层基因：以公理定义结构（希尔伯特、诺特）、以代数不变量刻画连续空间（庞加莱）、以测度论托底分析（勒贝格），并清醒认识到形式系统的内在边界（哥德尔）。",
+      "popular_layer": {
+        "background": "集合论悖论爆发后，数学家不得不首次把“数学证明本身”作为数学研究对象加以审视。",
+        "core_insight": "这一时期确立了现代数学的双重自觉：一方面高度抽象的公理结构（环、群、希尔伯特空间、同调群）展现出惊人的统一威力，另一方面元数学证明揭示出任何有限机械公理体系都有天然边界。",
+        "evolution_chain": "这份理论成熟度直接孕育了 1930–1960 年代的柯尔莫哥洛夫概率公理、图灵可计算理论、布尔巴基学派与现代代数几何。",
+        "external_impact": "为量子力学、现代通信与计算机科学提供了完整严密的数学元语言。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Kline（1972）与 Katz（2009）关于 20 世纪初数学基础与结构转向的综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-035",
+            "citation": "Kline, M. Mathematical Thought from Ancient to Modern Times (3 vols.). Oxford University Press, 1972.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "科学概念",
+        "数学基础"
+      ],
+      "keywords": [
+        "公理化",
+        "拓扑不变量",
+        "可证性极限",
+        "结构主义"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "公理化运动、拓扑不变量与可证性边界综合图景",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-math-foundations-quantum-symmetry",
+      "title": "希尔伯特空间、诺特对称性与逻辑危机重塑物理与哲学",
+      "english_title": "Hilbert Space, Noether Symmetry & Logic Crisis Reshaping Physics and Philosophy",
+      "node_kind": "impact",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1932,
+      "end_year": 1932,
+      "year_display": "1920s–1932",
+      "region": "western",
+      "branches": [
+        "mathematical_logic_foundations",
+        "algebra_group_theory",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "希尔伯特空间与厄米算符直接为海森堡与薛定谔量子力学提供了统一数学框架，诺特定理成为现代基础物理守恒律总纲，哥德尔定理则彻底改变了人类对理性完备性的哲学信念。",
+      "popular_layer": {
+        "background": "20 世纪初量子物理与广义相对论颠覆了经典直觉，物理学家急需一套不依赖古典几何轨道的抽象算符与对称语言。",
+        "core_insight": "冯·诺依曼于 1932 年用希尔伯特空间公理化量子力学，外尔与维格纳将群论与诺特对称性引入粒子分类，而哥德尔不完备定理则击碎了逻辑实证主义企图将全部知识完全机械化的幻梦。",
+        "evolution_chain": "数学基础与基础物理的深度共生关系由此进入黄金时代，延续至当代弦论与量子信息。",
+        "external_impact": "同时深刻塑造了分析哲学、计算机理论先声与现代科学方法论。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Kline（1972）与 Katz（2009）关于 20 世纪初数学跨学科影响的综合研究。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-035",
+            "citation": "Kline, M. Mathematical Thought from Ancient to Modern Times (3 vols.). Oxford University Press, 1972.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "跨领域影响",
+        "量子与哲学"
+      ],
+      "keywords": [
+        "量子力学底座",
+        "对称守恒律",
+        "科学哲学",
+        "元数学"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "em05-01",
+      "source": "brk-math-konigsberg-euler-analysis",
+      "target": "sci-math-poincare",
+      "relation_type": "built_on",
+      "label": "欧拉示性数升华为代数拓扑学",
+      "note": "庞加莱把欧拉多面体公式与图论思想发展为高维流形基本群与同调理论。"
+    },
+    {
+      "id": "em05-02",
+      "source": "sci-math-poincare",
+      "target": "brk-math-analysis-situs",
+      "relation_type": "authored_or_led",
+      "label": "发表《位置分析》并发现三体混沌",
+      "note": "庞加莱开创代数拓扑与定性动力系统，提出著名的庞加莱猜想。"
+    },
+    {
+      "id": "em05-03",
+      "source": "brk-math-riemann-geometry-zeta",
+      "target": "sci-math-hilbert",
+      "relation_type": "built_on",
+      "label": "承接哥廷根传统推进公理化与谱理论",
+      "note": "希尔伯特继承高斯—黎曼哥廷根学统，将几何公理化并提出 23 个世纪难题。"
+    },
+    {
+      "id": "em05-04",
+      "source": "sci-math-hilbert",
+      "target": "mil-math-hilbert-23-problems",
+      "relation_type": "authored_or_led",
+      "label": "发表巴黎演讲勾勒 20 世纪数学蓝图",
+      "note": "希尔伯特 23 个问题成为整个 20 世纪数学攻关的总路标。"
+    },
+    {
+      "id": "em05-05",
+      "source": "brk-math-set-theory-infinity",
+      "target": "sci-math-russell",
+      "relation_type": "challenged_or_overturned",
+      "label": "罗素悖论暴露朴素集合论逻辑裂口",
+      "note": "罗素构造自指集合悖论，触发第三次数学危机并催生类型论与 ZFC 公理化。"
+    },
+    {
+      "id": "em05-06",
+      "source": "sci-math-russell",
+      "target": "sci-math-godel",
+      "relation_type": "catalyzed",
+      "label": "《数学原理》形式系统成为不完备证明靶标",
+      "note": "哥德尔正是针对罗素《数学原理》及一切等价算术系统证明了不完备定理。"
+    },
+    {
+      "id": "em05-07",
+      "source": "sci-math-weierstrass",
+      "target": "sci-math-lebesgue",
+      "relation_type": "built_on",
+      "label": "由严格极限跃升至测度论与勒贝格积分",
+      "note": "勒贝格以可数可加测度彻底突破黎曼积分对病态函数与极限交换的限制。"
+    },
+    {
+      "id": "em05-08",
+      "source": "sci-math-lebesgue",
+      "target": "con-math-axiomatic-crisis-topology",
+      "relation_type": "authored_or_led",
+      "label": "测度积分与完备空间夯实现代分析底座",
+      "note": "勒贝格积分使 L² 空间与希尔伯特空间成为现代分析与量子物理支柱。"
+    },
+    {
+      "id": "em05-09",
+      "source": "brk-math-riemann-geometry-zeta",
+      "target": "sci-math-ramanujan",
+      "relation_type": "parallel_with",
+      "label": "解析数论与模形式开辟新恒等式宝库",
+      "note": "拉马努金以非凡直觉在整数分拆与模形式领域留下深远数论遗产。"
+    },
+    {
+      "id": "em05-10",
+      "source": "sci-math-ramanujan",
+      "target": "mil-math-hilbert-23-problems",
+      "relation_type": "parallel_with",
+      "label": "印度数论直觉呼应世纪数论难题浪潮",
+      "note": "拉马努金的模形式与 τ 猜想成为 20 世纪解析与算术几何的核心议题之一。"
+    },
+    {
+      "id": "em05-11",
+      "source": "brk-math-galois-group-theory",
+      "target": "sci-math-noether",
+      "relation_type": "built_on",
+      "label": "群论与理想论升华为现代抽象交换代数",
+      "note": "埃米·诺特将代数学彻底推入由环、理想与模公理主导的概念结构时代。"
+    },
+    {
+      "id": "em05-12",
+      "source": "sci-math-noether",
+      "target": "brk-math-noether-algebra-symmetry",
+      "relation_type": "authored_or_led",
+      "label": "确立对称守恒律与抽象交换代数体系",
+      "note": "诺特定理统一物理守恒律，理想论与同调代数化重塑现代数学语言。"
+    },
+    {
+      "id": "em05-13",
+      "source": "brk-math-analysis-situs",
+      "target": "brk-math-noether-algebra-symmetry",
+      "relation_type": "built_on",
+      "label": "贝蒂数升华为代数拓扑同调群结构",
+      "note": "诺特点破拓扑不变量本质上是阿贝尔同调群，彻底打通拓扑与抽象代数。"
+    },
+    {
+      "id": "em05-14",
+      "source": "mil-math-hilbert-23-problems",
+      "target": "sci-math-godel",
+      "relation_type": "challenged_or_overturned",
+      "label": "否定希尔伯特第 2 题算术自证完备构想",
+      "note": "哥德尔以算术编码自指证明任何相容算术系统均不完备且不能自证相容。"
+    },
+    {
+      "id": "em05-15",
+      "source": "sci-math-godel",
+      "target": "brk-math-incompleteness",
+      "relation_type": "authored_or_led",
+      "label": "证明第一与第二不完备定理",
+      "note": "哥德尔严格划定形式公理系统的可证性极限，开启元数学与可计算性时代。"
+    },
+    {
+      "id": "em05-16",
+      "source": "brk-math-incompleteness",
+      "target": "con-math-axiomatic-crisis-topology",
+      "relation_type": "authored_or_led",
+      "label": "确立“真值大于可证性”的基础自觉",
+      "note": "哥德尔定理与公理化结构转向共同定义了 20 世纪现代数学的底层观念。"
+    },
+    {
+      "id": "em05-17",
+      "source": "brk-math-noether-algebra-symmetry",
+      "target": "imp-math-foundations-quantum-symmetry",
+      "relation_type": "impacted",
+      "label": "诺特定理成为现代基础物理守恒律总纲",
+      "note": "对称性即守恒律的深刻洞见指引了相对论与粒子物理规范场论发展。"
+    },
+    {
+      "id": "em05-18",
+      "source": "sci-math-hilbert",
+      "target": "imp-math-foundations-quantum-symmetry",
+      "relation_type": "impacted",
+      "label": "希尔伯特空间成为量子力学标准数学舞台",
+      "note": "无穷维内积空间与谱分解理论直接支撑量子力学算符与波函数体系。"
+    },
+    {
+      "id": "em05-19",
+      "source": "con-math-axiomatic-crisis-topology",
+      "target": "imp-math-foundations-quantum-symmetry",
+      "relation_type": "impacted",
+      "label": "基础危机与结构转向重塑科学哲学观",
+      "note": "公理化与不完备性共同改写了人类对理性、真理与物理规律的理解。"
+    },
+    {
+      "id": "em05-20",
+      "source": "brk-math-analysis-situs",
+      "target": "con-math-axiomatic-crisis-topology",
+      "relation_type": "authored_or_led",
+      "label": "拓扑不变量成为现代数学核心结构支柱",
+      "note": "同调群与流形拓扑思想迅速渗透至代数、分析与理论物理前沿。"
+    }
+  ]
+}

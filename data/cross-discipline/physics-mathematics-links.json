@@ -1,0 +1,128 @@
+{
+  "pack_kind": "cross_links",
+  "title": "物理学与数学跨学科演化关联包",
+  "description": "串联从阿基米德穷竭法、开普勒—牛顿微积分、欧拉—拉格朗日分析力学、黎曼几何与广义相对论、希尔伯特空间与诺特定理，到卡拉比—丘流形、几何朗兰兹与玻尔兹曼方程严格推导的物理—数学双向共生脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xpm-01",
+      "source": "sci-archimedes",
+      "target": "con-math-axiomatic-deduction",
+      "relation_type": "authored_or_led",
+      "label": "穷竭法与杠杆平衡开创数理物理传统",
+      "note": "阿基米德以严密几何穷竭法计算抛物线弓形面积与球体积，成为古典积分学先声。"
+    },
+    {
+      "id": "xpm-02",
+      "source": "sci-ptolemy",
+      "target": "brk-math-elements",
+      "relation_type": "built_on",
+      "label": "弦表与球面几何推动古典三角学发展",
+      "note": "托勒密《天文学大成》发展弦表与托勒密定理，将欧氏几何转化为精密天文计算工具。"
+    },
+    {
+      "id": "xpm-03",
+      "source": "sci-alhazen",
+      "target": "brk-math-al-jabr",
+      "relation_type": "built_on",
+      "label": "以几何与代数求解光学反射四次方程",
+      "note": "伊本·海赛姆在《光学书》中解决著名的阿尔哈曾球面镜反射几何代数难题。"
+    },
+    {
+      "id": "xpm-04",
+      "source": "sci-kepler",
+      "target": "sci-math-napier",
+      "relation_type": "verified_or_enabled",
+      "label": "纳皮尔对数极大加速行星三定律计算",
+      "note": "开普勒盛赞对数表使天文学家算力倍增，迅速完成行星轨道周期第三定律验证。"
+    },
+    {
+      "id": "xpm-05",
+      "source": "sci-pascal",
+      "target": "brk-math-probability-birth",
+      "relation_type": "authored_or_led",
+      "label": "帕斯卡与费马通信共创古典概率论",
+      "note": "布莱兹·帕斯卡以帕斯卡三角递归求解分金问题，与费马共同开启概率数学时代。"
+    },
+    {
+      "id": "xpm-06",
+      "source": "sci-huygens",
+      "target": "brk-math-probability-birth",
+      "relation_type": "built_on",
+      "label": "出版人类首部概率论专著《论赌博中的计算》",
+      "note": "惠更斯 1657 年系统化帕斯卡—费马期望理论，并在摆钟研究中深化渐屈线微分几何。"
+    },
+    {
+      "id": "xpm-07",
+      "source": "sci-newton",
+      "target": "brk-math-calculus-leibniz",
+      "relation_type": "authored_or_led",
+      "label": "创立流数术并与莱布尼茨共启微积分时代",
+      "note": "牛顿从瞬时速度与万有引力出发独立发明微积分，与莱布尼茨符号体系并立推进近代科学。"
+    },
+    {
+      "id": "xpm-08",
+      "source": "sci-euler",
+      "target": "brk-math-konigsberg-euler-analysis",
+      "relation_type": "authored_or_led",
+      "label": "以函数分析与七桥图论统领 18 世纪数学",
+      "note": "欧拉同时作为力学与数学巨匠，将函数、复分析与图论塑造成现代数学核心语言。"
+    },
+    {
+      "id": "xpm-09",
+      "source": "sci-lagrange",
+      "target": "brk-math-variational-pde",
+      "relation_type": "authored_or_led",
+      "label": "以 δ 变分法与分析力学纯解析化经典力学",
+      "note": "拉格朗日将力学完全改写为不依赖几何直观的变分微分方程体系。"
+    },
+    {
+      "id": "xpm-10",
+      "source": "sci-laplace",
+      "target": "brk-math-ars-conjectandi",
+      "relation_type": "built_on",
+      "label": "《概率的分析理论》集 18 世纪概率与误差分析大成",
+      "note": "拉普拉斯推广中心极限定理与贝叶斯推断，将概率论全面引入天体力学误差分析。"
+    },
+    {
+      "id": "xpm-11",
+      "source": "brk-math-riemann-geometry-zeta",
+      "target": "sci-einstein",
+      "relation_type": "verified_or_enabled",
+      "label": "黎曼弯曲流形度规成为广义相对论数学骨架",
+      "note": "爱因斯坦借黎曼几何与里奇张量将引力诠释为四维时空的几何弯曲。"
+    },
+    {
+      "id": "xpm-12",
+      "source": "brk-math-noether-algebra-symmetry",
+      "target": "sci-yang",
+      "relation_type": "built_on",
+      "label": "诺特连续对称守恒律演进为杨—米尔斯规范场",
+      "note": "诺特定理揭示对称与守恒的深层对应，直接指引 20 世纪规范场论与粒子标准模型构建。"
+    },
+    {
+      "id": "xpm-13",
+      "source": "sci-math-hilbert",
+      "target": "brk-quantum-mechanics-1926",
+      "relation_type": "verified_or_enabled",
+      "label": "希尔伯特空间与算符谱论奠基量子力学框架",
+      "note": "无穷维复内积空间为薛定谔波函数与海森堡矩阵力学提供统一数学表述。"
+    },
+    {
+      "id": "xpm-14",
+      "source": "sci-math-yau",
+      "target": "sci-weinberg",
+      "relation_type": "catalyzed",
+      "label": "卡拉比—丘流形为超弦理论提供六维紧致空间",
+      "note": "丘成桐证明的里奇平坦流形几何成为高维统一场论与粒子物理几何化的重要舞台。"
+    },
+    {
+      "id": "xpm-15",
+      "source": "sci-boltzmann",
+      "target": "sci-math-wang-hong-deng-yu",
+      "relation_type": "built_on",
+      "label": "百年后严格完成硬球动力学到玻尔兹曼方程推导",
+      "note": "2026 菲尔兹奖得主邓煜等严格打通微观可逆粒子碰撞与玻尔兹曼宏观不可逆方程。"
+    }
+  ]
+}

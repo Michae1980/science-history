@@ -1,0 +1,1101 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "mathematics",
+  "era_id": "era-01",
+  "title": "古典几何、算术与代数学",
+  "description": "截至 1542 年，涵盖毕达哥拉斯与欧几里得公理化演绎、《九章算术》与刘徽—祖冲之割圆术、婆罗摩笈多零与负数规则、花拉子米《代数学》以及秦九韶与斐波那契算术传承。",
+  "nodes": [
+    {
+      "id": "sci-math-pythagoras",
+      "title": "毕达哥拉斯",
+      "english_title": "Pythagoras of Samos",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": -530,
+      "end_year": -495,
+      "year_display": "约前570–约前495",
+      "region": "western",
+      "branches": [
+        "classical_geometry",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "古希腊哲学家与数学学派创始人，将整数比例与音乐和谐、几何图形紧密联系，开启西方把数学从经验测量提升为抽象证明的传统。",
+      "popular_layer": {
+        "background": "古埃及与巴比伦已掌握土地丈量和勾股数经验公式，但缺乏普遍定理的逻辑证明意识。",
+        "core_insight": "毕达哥拉斯（Pythagoras）学派提出“万物皆数”，证明了直角三角形边长关系与正多面体性质，却在研究单位正方形对角线时意外发现无法表示为两整数之比的“无理数” √2。",
+        "evolution_chain": "无理数的出现引发了第一次数学危机，促使古希腊数学重心从纯整数算术转向几何量比例论，最终由欧多克索斯与欧几里得系统化。",
+        "external_impact": "奠定了西方数理哲学传统，将整数比与声学音律、宇宙秩序联系起来的观念延续至开普勒行星定律。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Katz（2009）与 Boyer（2011）关于古希腊早期数学史的考证。",
+        "controversies": [
+          {
+            "topic": "勾股定理与无理数发现的归属与跨文明源流",
+            "positions": [
+              "古巴比伦泥板 Plimpton 322 与中国《周髀算经》均早于或独立于毕达哥拉斯记载了勾股数与直角三角形关系。",
+              "数学史界普遍认为，毕达哥拉斯学派的独特贡献在于把这一经验关系推进为一般性逻辑证明，并在发现 √2 不可公度后触发了公理几何的兴起。"
+            ],
+            "takeaway": "勾股关系属于多文明独立发现，古希腊学派的里程碑价值在于将其确立为严格演绎定理。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-003",
+            "citation": "Boyer, C. B., & Merzbach, U. C. A History of Mathematics (3rd ed.). Wiley, 2011.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "古希腊数学",
+        "无理数",
+        "人物"
+      ],
+      "keywords": [
+        "毕达哥拉斯",
+        "勾股定理",
+        "无理数",
+        "万物皆数"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-pythagoras.jpg",
+          "caption": "毕达哥拉斯历史肖像",
+          "credit": "毕达哥拉斯历史胸像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "毕达哥拉斯学派与古典公理化演绎传统",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-euclid",
+      "title": "欧几里得",
+      "english_title": "Euclid of Alexandria",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": -300,
+      "end_year": -270,
+      "year_display": "约前325–约前265",
+      "region": "western",
+      "branches": [
+        "classical_geometry",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "亚历山大里亚数学家，集古希腊几何与数论之大成，撰成十三卷《几何原本》，确立公理—定义—定理演绎范式逾两千年。",
+      "popular_layer": {
+        "background": "前 4 世纪古希腊各地几何与数论成果丰硕但分散零乱，亟需一套逻辑严密、自洽统一的教科书体系。",
+        "core_insight": "欧几里得（Euclid）以寥寥数条定义、公理与五条公设出发，严密推演出平面几何、比例论、素数无穷性、辗转相除法与立体几何等 465 条命题。",
+        "evolution_chain": "《几何原本》在两千余年间成为人类理性推理的最高典范，直到 19 世纪学者对第五公设（平行公设）的检验才催生出非欧几何。",
+        "external_impact": "直接塑造了牛顿《自然哲学的数学原理》与斯宾诺莎《伦理学》的公理化写作结构，经徐光启与利玛窦合译传入中国。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据欧几里得《几何原本》传世本（Heath 英译注本）及 Katz（2009）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-001",
+            "citation": "Euclid. Elements (Stoicheia), ca. 300 BCE; Heath, T. L. (trans.), Dover, 1956.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "欧氏几何",
+        "公理化",
+        "人物"
+      ],
+      "keywords": [
+        "欧几里得",
+        "几何原本",
+        "素数无穷",
+        "辗转相除法"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-euclid.jpg",
+          "caption": "欧几里得历史肖像",
+          "credit": "欧几里得历史肖像（拉斐尔《雅典学院》局部），公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "欧几里得《几何原本》五公设演绎体系示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-elements",
+      "title": "《几何原本》与公理化演绎体系",
+      "english_title": "Euclid's Elements & Axiomatic Deductive System",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": -300,
+      "end_year": -290,
+      "year_display": "约前300",
+      "region": "western",
+      "branches": [
+        "classical_geometry",
+        "mathematical_logic_foundations"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "人类科学史上印行最广的数学典籍，首次以“定义—公设—公理—定理”的严密链条系统构建几何与初等数论。",
+      "popular_layer": {
+        "background": "此前古代数学多以具体算题与食谱式步骤呈现，尚未形成全书贯通的公理演绎结构。",
+        "core_insight": "《几何原本》（Elements）十三卷不仅给出平面与立体几何体系，还包含欧多克索斯实数比例论雏形、素数有无穷多个的反证法以及求最大公约数的欧几里得算法。",
+        "evolution_chain": "该书经阿拉伯译本与拉丁译本流传欧洲，明末 1607 年利玛窦与徐光启合译前六卷，成为中西科学交流史的标志性事件。",
+        "external_impact": "为一切后世自然科学树立了“从最少基本假设出发、借严格演绎构建知识大厦”的方法论标杆。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Heath（1956）《几何原本》权威译注本。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-001",
+            "citation": "Euclid. Elements (Stoicheia), ca. 300 BCE; Heath, T. L. (trans.), Dover, 1956.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "著作出版",
+        "公理化",
+        "几何"
+      ],
+      "keywords": [
+        "几何原本",
+        "平行公设",
+        "公理体系",
+        "欧几里得算法"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "《几何原本》公理演绎体系与东亚算法体系对照",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-math-axiomatic-deduction",
+      "title": "公理化证明、无理数与穷竭法",
+      "english_title": "Axiomatic Proof, Irrationals & Method of Exhaustion",
+      "node_kind": "concept",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": -300,
+      "end_year": 1542,
+      "year_display": "前6世纪–16世纪",
+      "region": "global",
+      "branches": [
+        "classical_geometry",
+        "mathematical_logic_foundations"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "古代数学确立的三大核心思想支柱：以逻辑证明替代经验枚举、承认不可公度量（无理数）、用内接外切多边形无限逼近曲线面积（穷竭法与割圆术）。",
+      "popular_layer": {
+        "background": "土地测量、天文历算与商贸计息催生了早期的几何与算术，但面对曲线面积与不可公度线段时，直观计数陷入困境。",
+        "core_insight": "西方以公理演绎和阿基米德穷竭法见长，中国与印度—伊斯兰传统则以构造性算法、方程消元与十进位值制见长，二者共同奠定了古典数学的逻辑与计算底座。",
+        "evolution_chain": "无穷逼近思想在 17 世纪与解析坐标系结合后，直接蜕变为牛顿与莱布尼茨的微积分。",
+        "external_impact": "塑造了人类对“确定性真理”的最初标准，使数学成为物理学、天文学与工程制图的共同语言。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Katz（2009）与 Stillwell（2010）古典数学思想史综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-016",
+            "citation": "Stillwell, J. Mathematics and Its History (3rd ed.). Springer, 2010.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "科学概念",
+        "方法论"
+      ],
+      "keywords": [
+        "公理化",
+        "穷竭法",
+        "割圆术",
+        "构造性算法"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "古典数学公理演绎与算法构造双轨概念图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-nine-chapters",
+      "title": "《九章算术》与古代算法方程体系",
+      "english_title": "The Nine Chapters on the Mathematical Art",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": -100,
+      "end_year": 100,
+      "year_display": "约前1世纪–1世纪（西汉至东汉定型）",
+      "region": "chinese",
+      "branches": [
+        "arithmetic_number_theory",
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "astronomy_earth"
+      ],
+      "summary": "中国古代数学的奠基典籍，收录 246 道应用题与通用算法，系统给出分数运算、正负数加减、线性方程组“方程术”（高斯消元法先声）及开方术。",
+      "popular_layer": {
+        "background": "秦汉大一统帝国在赋税丈量、水利工程、粮仓容积与历法推算中需要高度标准化的实用计算手册。",
+        "core_insight": "《九章算术》以筹算为工具，首创用算筹矩阵列写多元一次方程组并逐行消元求解的“方程术”，并系统引入正负数概念与“正负术”加减法则，领先欧洲千余年。",
+        "evolution_chain": "该书确立了东亚两千年以“问题—算法—算理注疏”为核心的构造性数学传统，孕育了刘徽、祖冲之与宋元四大家。",
+        "external_impact": "支撑了古代中国历法编纂、工程预算与东亚汉字文化圈的数学教育体系。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据沈康身等（1999）《九章算术》英译注本及 Martzloff（1997）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-004",
+            "citation": "Shen, K., Crossley, J. N., & Lun, A. W.-C. The Nine Chapters on the Mathematical Art: Companion and Commentary. Oxford University Press, 1999.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-005",
+            "citation": "Martzloff, J.-C. A History of Chinese Mathematics. Springer, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "中国传统",
+        "著作出版",
+        "算法"
+      ],
+      "keywords": [
+        "九章算术",
+        "方程术",
+        "正负数",
+        "筹算"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "《九章算术》算法体系与欧氏几何双轨对照",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-liu-hui",
+      "title": "刘徽",
+      "english_title": "Liu Hui",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 263,
+      "end_year": 295,
+      "year_display": "约225–约295（《九章算术注》263）",
+      "region": "chinese",
+      "branches": [
+        "classical_geometry",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "astronomy_earth"
+      ],
+      "summary": "魏晋时期杰出数学家，263 年作《九章算术注》，创立“割圆术”极限思想并给出圆周率 3.1416，以“出入相补”与牟合方盖严谨证明立体体积。",
+      "popular_layer": {
+        "background": "《九章算术》给出众多精妙算法，但未附严格算理证明，后世学者对其背后逻辑知之甚少。",
+        "core_insight": "刘徽（Liu Hui）在《九章算术注》中提出“割之弥细，所失弥少，割之又割，以至于不可割，则与圆周合体而无所失矣”，将有限多边形逼近推进到明确极限观念，算得 π ≈ 3.1416，并著《海岛算经》发展重差测量术。",
+        "evolution_chain": "他的割圆术与极限思想直接启发了南北朝祖冲之父子将圆周率推算至小数点后七位并完成球体积“祖暅原理”证明。",
+        "external_impact": "奠定了中国古典数学理论证明的高峰，重差测望术广泛应用于古代地形测绘与天文观测。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据《九章算术注》（263 年）原典及 Shen et al.（1999）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-004",
+            "citation": "Shen, K., Crossley, J. N., & Lun, A. W.-C. The Nine Chapters on the Mathematical Art: Companion and Commentary. Oxford University Press, 1999.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-005",
+            "citation": "Martzloff, J.-C. A History of Chinese Mathematics. Springer, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "中国传统",
+        "极限思想",
+        "人物"
+      ],
+      "keywords": [
+        "刘徽",
+        "割圆术",
+        "九章算术注",
+        "圆周率"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-liu-hui.jpg",
+          "caption": "刘徽历史肖像",
+          "credit": "刘徽历史绘像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "刘徽割圆术极限逼近与古典算法传统",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-zu-chongzhi",
+      "title": "祖冲之",
+      "english_title": "Zu Chongzhi",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 480,
+      "end_year": 500,
+      "year_display": "429–500",
+      "region": "chinese",
+      "branches": [
+        "arithmetic_number_theory",
+        "classical_geometry"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "engineering_materials"
+      ],
+      "summary": "南北朝数学家与天文学家，将圆周率精确计算到 3.1415926 与 3.1415927 之间，提出密率 355/113，并与其子祖暅确立等截面积等体积的祖暅原理。",
+      "popular_layer": {
+        "background": "在筹算手工开方条件下，将圆周率精度从四位推进到七位需要处理极高次内接多边形的庞大运算量。",
+        "core_insight": "祖冲之（Zu Chongzhi）继承刘徽割圆术，算出 π 的盈朒二限（3.1415926 < π < 3.1415927）与极佳有理逼近“密率” 355/113，该精度纪录在世界数学史上保持了近一千年；其《大明历》还首次引入岁差。",
+        "evolution_chain": "祖冲之父子的《缀术》虽已失传，但祖暅原理（西方称卡瓦列里原理）在 17 世纪成为积分学建立的重要直观阶梯。",
+        "external_impact": "高精度圆周率与《大明历》显著提升了古代中国历法预测与大型水利、机械计量精度。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据《隋书·律历志》记载及 Martzloff（1997）、Katz（2009）考证。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-005",
+            "citation": "Martzloff, J.-C. A History of Chinese Mathematics. Springer, 1997.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "中国传统",
+        "圆周率",
+        "人物"
+      ],
+      "keywords": [
+        "祖冲之",
+        "密率",
+        "祖暅原理",
+        "大明历"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-zu-chongzhi.jpg",
+          "caption": "祖冲之历史肖像",
+          "credit": "祖冲之历史绘像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "祖冲之密率与古代精密数值逼近传统",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-brahmagupta",
+      "title": "婆罗摩笈多",
+      "english_title": "Brahmagupta",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 628,
+      "end_year": 668,
+      "year_display": "598–约668（《婆罗摩修正体系》628）",
+      "region": "indian",
+      "branches": [
+        "arithmetic_number_theory",
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "computer_info"
+      ],
+      "summary": "古印度数学与天文学大师，628 年在《婆罗摩修正体系》中首次系统阐明零（0）与负数的四则运算法则，并给出二次方程求根公式与佩尔方程递推法。",
+      "popular_layer": {
+        "background": "古代地中海与近东记数法长期缺乏将“零”既作占位符又作独立运算数的完整算术规则。",
+        "core_insight": "婆罗摩笈多（Brahmagupta）把正数比作财产、负数比作债务，明确定义零与正负数的加减乘运算，并开创性地研究不定方程 Nx² + 1 = y² 与圆内接四边形面积公式。",
+        "evolution_chain": "印度十进位值制与零的运算体系在 8 世纪传入巴格达，经花拉子米与斐波那契西传欧洲，彻底改造了全人类的日常算术。",
+        "external_impact": "没有十进位值制与零的运算规则，近代商贸复式记账、科学数值计算乃至现代计算机编码皆无从谈起。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据婆罗摩笈多 628 年《婆罗摩修正体系》及 Plofker（2009）印度数学史专著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-006",
+            "citation": "Brahmagupta. Brahmasphutasiddhanta (628 CE); analyzed in Plofker, K., Mathematics in India, Princeton University Press, 2009.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "印度传统",
+        "零与负数",
+        "人物"
+      ],
+      "keywords": [
+        "婆罗摩笈多",
+        "零的运算",
+        "十进制",
+        "不定方程"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-brahmagupta.jpg",
+          "caption": "婆罗摩笈多纪念浮雕",
+          "credit": "婆罗摩笈多历史绘像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "婆罗摩笈多零与负数规则及印度算法传统",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-al-khwarizmi",
+      "title": "阿尔·花拉子米",
+      "english_title": "Muhammad ibn Musa al-Khwarizmi",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 820,
+      "end_year": 850,
+      "year_display": "约780–约850（《代数学》约820）",
+      "region": "islamic",
+      "branches": [
+        "algebra_group_theory",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "astronomy_earth"
+      ],
+      "summary": "巴格达智慧宫数学家，“代数学（Algebra）”与“算法（Algorithm）”两词的词源之父，系统化一次与二次方程解法并将印度十进制算术引入伊斯兰与欧洲世界。",
+      "popular_layer": {
+        "background": "9 世纪巴格达阿拔斯王朝汇聚希腊几何、印度算术与波斯历算传统，商贸继承与土地分割亟需通用方程求解方法。",
+        "core_insight": "阿尔·花拉子米（Al-Khwarizmi）在《还原与对消计算概要》中把方程系统归为六类标准型，给出配方法与几何面积证明，使代数学首次作为独立于算术和几何的数学分支诞生。",
+        "evolution_chain": "其著作 12 世纪在托莱多被译为拉丁文，直接催生了欧洲文艺复兴时期的代数学与符号化革命。",
+        "external_impact": "他的拉丁化名字 Algorismi 演变为现代计算机科学最核心的词汇“算法（Algorithm）”，其书名中的 al-jabr 则成为“代数（Algebra）”。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据花拉子米《代数学》原典（Rashed 2009 校注本）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-007",
+            "citation": "Al-Khwarizmi. Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala (ca. 820 CE); Rashed, R. (ed.), Routledge, 2009.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "伊斯兰传统",
+        "代数学",
+        "人物"
+      ],
+      "keywords": [
+        "花拉子米",
+        "代数学",
+        "Algorithm",
+        "智慧宫"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-al-khwarizmi.jpg",
+          "caption": "阿尔·花拉子米历史肖像",
+          "credit": "阿尔·花拉子米历史纪念像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "花拉子米《代数学》与印度—阿拉伯十进制西传",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-al-jabr",
+      "title": "《代数学》与印度—阿拉伯十进位值制西传",
+      "english_title": "Al-Jabr & Transmission of Hindu-Arabic Numerals",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 820,
+      "end_year": 830,
+      "year_display": "约820–830",
+      "region": "islamic",
+      "branches": [
+        "algebra_group_theory",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "engineering_materials"
+      ],
+      "summary": "确立代数学作为独立学科的奠基文献，并通过《印度算术书》系统推广 0–9 十进位值制记数法，最终替代欧洲繁琐的罗马数字。",
+      "popular_layer": {
+        "background": "罗马数字体系难以直接进行笔算乘除与大数运算，严重制约了中世纪欧洲商贸与天文历算效率。",
+        "core_insight": "《代数学》（Al-Jabr）以“移项（还原）”与“合并同类项（对消）”建立通用方程求解程序，将几何直观证明与代数算术步骤融为一体。",
+        "evolution_chain": "经 12 世纪拉丁翻译运动与斐波那契《算盘书》推广，十进位值制与代数学在 15–16 世纪成为欧洲商业簿记与科学计算的标准基础设施。",
+        "external_impact": "把求解未知量的思维从具体数字解放为一般程序，为韦达符号代数与近代数学建模奠定底座。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据花拉子米原典（Rashed 2009）与 Katz（2009）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-007",
+            "citation": "Al-Khwarizmi. Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala (ca. 820 CE); Rashed, R. (ed.), Routledge, 2009.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "伊斯兰传统",
+        "著作出版",
+        "代数学"
+      ],
+      "keywords": [
+        "代数学",
+        "Al-Jabr",
+        "十进位值制",
+        "阿拉伯数字"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "《代数学》方程求解与十进位值制欧亚传播链",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-math-house-of-wisdom-translation",
+      "title": "智慧宫与十二世纪拉丁数学翻译运动",
+      "english_title": "House of Wisdom & 12th-Century Translation Movement",
+      "node_kind": "milestone",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 830,
+      "end_year": 1200,
+      "year_display": "9世纪–12世纪",
+      "region": "global",
+      "branches": [
+        "algebra_group_theory",
+        "classical_geometry"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "astronomy_earth"
+      ],
+      "summary": "横跨巴格达、托莱多与西西里的两次跨文明翻译浪潮，将希腊《几何原本》、印度十进制与阿拉伯代数学完整保存、重构并输入欧洲大学。",
+      "popular_layer": {
+        "background": "西罗马帝国解体后，拉丁欧洲长期仅存极少量古希腊数学残篇，而阿拔斯王朝在巴格达兴起空前的学术翻译与研究赞助。",
+        "core_insight": "智慧宫学者不仅将欧几里得、阿基米德与阿波罗尼奥斯译为阿拉伯文，更结合印度数系创发代数学与球面三角学；12 世纪切斯特的罗伯特、克雷莫纳的杰拉德等人在西班牙托莱多将这批成果转译为拉丁文。",
+        "evolution_chain": "没有这两次跨文明接力，欧洲文艺复兴时期的大学数学课程、三次方程突破与科学革命都难以在 16 世纪如期爆发。",
+        "external_impact": "证明数学进步依赖多文明知识网络的持续交汇与文献开放共享。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Katz（2009）与 Boyer & Merzbach（2011）中世纪数学传播史。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-003",
+            "citation": "Boyer, C. B., & Merzbach, U. C. A History of Mathematics (3rd ed.). Wiley, 2011.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "跨文化传播",
+        "机构建制"
+      ],
+      "keywords": [
+        "智慧宫",
+        "托莱多翻译运动",
+        "拉丁译本",
+        "跨文明交流"
+      ]
+    },
+    {
+      "id": "sci-math-fibonacci",
+      "title": "莱昂纳多·斐波那契",
+      "english_title": "Leonardo of Pisa (Fibonacci)",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 1202,
+      "end_year": 1240,
+      "year_display": "约1170–约1250（《算盘书》1202）",
+      "region": "western",
+      "branches": [
+        "arithmetic_number_theory",
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "biology"
+      ],
+      "summary": "中世纪欧洲最具影响力的数学家，早年随商人在北非学习阿拉伯算术，1202 年著《算盘书》将印度—阿拉伯数字与商贸计算法全面引入欧洲，并提出著名的斐波那契数列。",
+      "popular_layer": {
+        "background": "12 世纪末意大利城邦地中海贸易蓬勃兴起，但欧洲商人与会计仍普遍依赖罗马数字和算板。",
+        "core_insight": "斐波那契（Fibonacci）在《算盘书》（Liber Abaci）开篇即展示 0–9 九数加零的位值记数法，结合货币兑换、复利计算与著名的兔子繁殖数列（1, 1, 2, 3, 5, 8...），直观演示新算术的压倒性效率。",
+        "evolution_chain": "他的著作促成了意大利算术学校（Abbaco Schools）兴起，直接培养出 16 世纪攻克三次与四次方程的意大利代数学派。",
+        "external_impact": "斐波那契数列及其极限黄金分割比在植物叶序形态、计算机算法与金融技术分析中被反复引用。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据斐波那契 1202 年《算盘书》（Sigler 2002 完整英译本）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-008",
+            "citation": "Fibonacci (Leonardo of Pisa). Liber Abaci (1202); Sigler, L. E. (trans.), Springer, 2002.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "算术",
+        "斐波那契数列",
+        "人物"
+      ],
+      "keywords": [
+        "斐波那契",
+        "算盘书",
+        "阿拉伯数字",
+        "兔子数列"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-fibonacci.jpg",
+          "caption": "莱昂纳多·斐波那契历史肖像",
+          "credit": "斐波那契历史雕像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "斐波那契《算盘书》与欧亚算术汇流",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-qin-jiushao",
+      "title": "秦九韶",
+      "english_title": "Qin Jiushao",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 1247,
+      "end_year": 1261,
+      "year_display": "1208–1268（《数书九章》1247）",
+      "region": "chinese",
+      "branches": [
+        "arithmetic_number_theory",
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "computer_info"
+      ],
+      "summary": "南宋杰出数学家，1247 年撰《数书九章》，系统给出一次同余方程组通解“大衍求一术”（中国剩余定理完整算法）及高次方程数值求根的“秦九韶算法”。",
+      "popular_layer": {
+        "background": "中国古代历法推算“上元积年”与田赋水利测量常涉及复杂同余方程与高次多项式方程求根。",
+        "core_insight": "秦九韶（Qin Jiushao）在《数书九章》中系统完整地解决了任意模数一次同余组求解（早于高斯逾五百年），并给出高次多项式嵌套求值与逐位开方算法（西方 19 世纪称霍纳法 Horner's method）。",
+        "evolution_chain": "他与李冶、杨辉、朱世杰并称“宋元数学四大家”，标志着中国古典筹算代数学达到历史巅峰。",
+        "external_impact": "中国剩余定理如今是现代 RSA 公钥密码加速与并行计算机算术的核心数论基石，秦九韶算法则仍是计算机高效计算多项式的标准方法。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据秦九韶《数书九章》（1247）及 Libbrecht（1973）专题研究。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-009",
+            "citation": "Qin, Jiushao. Shushu Jiuzhang (Mathematical Treatise in Nine Sections, 1247); Libbrecht, U., Chinese Mathematics in the Thirteenth Century, MIT Press, 1973.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-005",
+            "citation": "Martzloff, J.-C. A History of Chinese Mathematics. Springer, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "中国传统",
+        "同余数论",
+        "人物"
+      ],
+      "keywords": [
+        "秦九韶",
+        "数书九章",
+        "大衍求一术",
+        "中国剩余定理"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-qin-jiushao.jpg",
+          "caption": "秦九韶历史肖像",
+          "credit": "秦九韶历史绘像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "秦九韶大衍求一术与宋元代数学高峰",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-math-classical-surveying-calendar",
+      "title": "古典几何、十进记数法与欧亚历法商贸核算",
+      "english_title": "Classical Geometry, Decimal Numerals & Eurasian Surveying",
+      "node_kind": "impact",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 1200,
+      "end_year": 1542,
+      "year_display": "12–16世纪初",
+      "region": "global",
+      "branches": [
+        "classical_geometry",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "engineering_materials"
+      ],
+      "summary": "欧氏几何、十进位值制、三角术与方程算法从宫廷与修道院扩散到建筑工程、复式簿记、远洋制图与历法修订，成为近代科学革命前夕的定量底座。",
+      "popular_layer": {
+        "background": "大航海前夜的跨洋贸易、银行业复式簿记与精准历法改革，迫切要求统一高效的计算与几何制图工具。",
+        "core_insight": "阿拉伯数字与代数学在欧洲商业城邦普及，欧氏几何则支撑起文艺复兴透视画法、弹道测量与精密机械制图，中印欧三大传统在 15–16 世纪进入大汇流前夜。",
+        "evolution_chain": "这套成熟的算术与几何素养为 16 世纪符号代数、对数与解析几何的爆发提供了广阔社会与学术土壤。",
+        "external_impact": "直接推动了威尼斯复式记账法、文艺复兴建筑透视学以及大航海时代天文导航表的编制。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Katz（2009）与 Kline（1972）关于古典数学社会影响的综合研究。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-035",
+            "citation": "Kline, M. Mathematical Thought from Ancient to Modern Times (3 vols.). Oxford University Press, 1972.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "跨领域影响",
+        "商贸测绘"
+      ],
+      "keywords": [
+        "十进制",
+        "复式簿记",
+        "透视几何",
+        "历法核算"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "em01-01",
+      "source": "sci-math-pythagoras",
+      "target": "con-math-axiomatic-deduction",
+      "relation_type": "authored_or_led",
+      "label": "发现无理数并开启抽象证明",
+      "note": "毕达哥拉斯学派把数学提升为逻辑证明并遭遇不可公度量危机。"
+    },
+    {
+      "id": "em01-02",
+      "source": "sci-math-pythagoras",
+      "target": "sci-math-euclid",
+      "relation_type": "built_on",
+      "label": "几何比例与定理汇入公理大厦",
+      "note": "欧几里得吸收毕达哥拉斯学派与欧多克索斯成果完成系统重构。"
+    },
+    {
+      "id": "em01-03",
+      "source": "sci-math-euclid",
+      "target": "brk-math-elements",
+      "relation_type": "authored_or_led",
+      "label": "撰成《几何原本》公理体系",
+      "note": "欧几里得以五公设与定义严密推演 465 条几何与数论命题。"
+    },
+    {
+      "id": "em01-04",
+      "source": "brk-math-elements",
+      "target": "con-math-axiomatic-deduction",
+      "relation_type": "authored_or_led",
+      "label": "树立两千年公理化演绎标杆",
+      "note": "《几何原本》将公理—定义—定理演绎法确立为数学典范。"
+    },
+    {
+      "id": "em01-05",
+      "source": "brk-math-elements",
+      "target": "mil-math-house-of-wisdom-translation",
+      "relation_type": "catalyzed",
+      "label": "经阿拉伯与拉丁译本跨文明流传",
+      "note": "《几何原本》是智慧宫与托莱多翻译运动中最核心的典籍。"
+    },
+    {
+      "id": "em01-06",
+      "source": "brk-math-nine-chapters",
+      "target": "sci-math-liu-hui",
+      "relation_type": "built_on",
+      "label": "作注阐发算理并创立割圆术",
+      "note": "刘徽为《九章算术》作注，将实用算法提升至严格极限与几何证明高度。"
+    },
+    {
+      "id": "em01-07",
+      "source": "brk-math-nine-chapters",
+      "target": "con-math-axiomatic-deduction",
+      "relation_type": "parallel_with",
+      "label": "东西方构造算法与公理演绎并行",
+      "note": "《九章算术》以筹算矩阵和正负数开创东亚构造性算法传统。"
+    },
+    {
+      "id": "em01-08",
+      "source": "sci-math-liu-hui",
+      "target": "sci-math-zu-chongzhi",
+      "relation_type": "built_on",
+      "label": "割圆术推进至七位精度密率",
+      "note": "祖冲之沿用刘徽割圆术算得圆周率七位有效数字及密率 355/113。"
+    },
+    {
+      "id": "em01-09",
+      "source": "sci-math-zu-chongzhi",
+      "target": "sci-math-qin-jiushao",
+      "relation_type": "built_on",
+      "label": "承接东亚历算与高次数值传统",
+      "note": "宋元数学家秦九韶在历法推算与高次方程求根中延续中国算学高峰。"
+    },
+    {
+      "id": "em01-10",
+      "source": "sci-math-brahmagupta",
+      "target": "sci-math-al-khwarizmi",
+      "relation_type": "built_on",
+      "label": "印度零与十进位值制传入巴格达",
+      "note": "婆罗摩笈多确立的十进制与零的运算经巴格达学者系统吸收整理。"
+    },
+    {
+      "id": "em01-11",
+      "source": "sci-math-brahmagupta",
+      "target": "brk-math-al-jabr",
+      "relation_type": "catalyzed",
+      "label": "奠定十进位值制与方程算术基础",
+      "note": "印度算术体系是花拉子米算术与代数体系西传的关键源头。"
+    },
+    {
+      "id": "em01-12",
+      "source": "sci-math-al-khwarizmi",
+      "target": "brk-math-al-jabr",
+      "relation_type": "authored_or_led",
+      "label": "确立代数学独立学科与算法范式",
+      "note": "花拉子米《代数学》系统分类并求解一次与二次方程。"
+    },
+    {
+      "id": "em01-13",
+      "source": "brk-math-al-jabr",
+      "target": "mil-math-house-of-wisdom-translation",
+      "relation_type": "catalyzed",
+      "label": "巴格达智慧宫催生跨文明代数传播",
+      "note": "《代数学》与十进制算术在 12 世纪拉丁翻译运动中传入欧洲。"
+    },
+    {
+      "id": "em01-14",
+      "source": "mil-math-house-of-wisdom-translation",
+      "target": "sci-math-fibonacci",
+      "relation_type": "catalyzed",
+      "label": "地中海商路与拉丁译本促成《算盘书》",
+      "note": "斐波那契吸收阿拉伯算术与代数成果，将 0–9 数字系统引入欧洲。"
+    },
+    {
+      "id": "em01-15",
+      "source": "sci-math-fibonacci",
+      "target": "imp-math-classical-surveying-calendar",
+      "relation_type": "impacted",
+      "label": "十进制笔算重塑欧洲商贸与簿记",
+      "note": "《算盘书》推动欧洲告别罗马数字，开启近代商业核算与代数学普及。"
+    },
+    {
+      "id": "em01-16",
+      "source": "sci-math-qin-jiushao",
+      "target": "imp-math-classical-surveying-calendar",
+      "relation_type": "impacted",
+      "label": "同余算法与高次求根服务历法工程",
+      "note": "《数书九章》大衍求一术与田赋测算将中国古典实用数学推至顶峰。"
+    },
+    {
+      "id": "em01-17",
+      "source": "con-math-axiomatic-deduction",
+      "target": "imp-math-classical-surveying-calendar",
+      "relation_type": "impacted",
+      "label": "古典几何与算术铺路科学革命底座",
+      "note": "演绎几何与十进制算法共同成为文艺复兴建筑、航海与天文学的计算工具。"
+    }
+  ]
+}

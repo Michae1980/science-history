@@ -1,0 +1,64 @@
+{
+  "pack_kind": "cross_links",
+  "title": "生物学与数学跨学科演化关联包",
+  "description": "串联从斐波那契叶序、孟德尔组合遗传比例、费舍尔数理统计与群体遗传学、图灵形态发生反应—扩散方程、香农信息编码，到分形血管树与压缩感知医学成像的生物—数学交叉脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xbm-01",
+      "source": "sci-math-fibonacci",
+      "target": "con-bio-humoral-natural-history",
+      "relation_type": "parallel_with",
+      "label": "斐波那契数列与黄金角普遍现身植物叶序与花瓣",
+      "note": "向日葵螺旋种子与松果鳞片排列展现出斐波那契数列的自然生长最优化规律。"
+    },
+    {
+      "id": "xbm-02",
+      "source": "sci-bio-mendel",
+      "target": "brk-math-probability-birth",
+      "relation_type": "built_on",
+      "label": "以二项组合概率揭示 3:1 与 9:3:3:1 遗传定律",
+      "note": "孟德尔将古典组合数学与大样本统计比例引入杂交实验，破译分立遗传因子规律。"
+    },
+    {
+      "id": "xbm-03",
+      "source": "sci-bio-fisher",
+      "target": "brk-math-ars-conjectandi",
+      "relation_type": "built_on",
+      "label": "创立方差分析、最大似然估计与现代实验统计",
+      "note": "费舍尔在统一达尔文与孟德尔的同时，缔造了现代数理统计与随机对照实验设计基石。"
+    },
+    {
+      "id": "xbm-04",
+      "source": "sci-math-turing",
+      "target": "con-bio-central-dogma",
+      "relation_type": "catalyzed",
+      "label": "图灵 1952 年反应—扩散方程揭示生物斑图自组织",
+      "note": "图灵提出化学形态发生数学模型，解释胚胎发育与动物皮毛条纹斑点的自发对称破缺。"
+    },
+    {
+      "id": "xbm-05",
+      "source": "sci-math-shannon",
+      "target": "brk-bio-genetic-code-operon",
+      "relation_type": "catalyzed",
+      "label": "信息熵与离散编码视角重塑遗传密码破译思维",
+      "note": "香农信息论促使分子生物学家以“四进制三联体密码与冗余纠错”视角理解 DNA 转录翻译。"
+    },
+    {
+      "id": "xbm-06",
+      "source": "sci-math-mandelbrot",
+      "target": "brk-bio-microbes-capillaries",
+      "relation_type": "catalyzed",
+      "label": "分形几何定量刻画支气管、毛细血管树与神经网络",
+      "note": "分形自相似标度律解释了生物循环与呼吸系统如何在有限体积内极大化物质交换表面积。"
+    },
+    {
+      "id": "xbm-07",
+      "source": "sci-math-tao",
+      "target": "brk-bio-human-genome-completed",
+      "relation_type": "impacted",
+      "label": "压缩感知数学算法大幅提速临床核磁共振（MRI）成像",
+      "note": "陶哲轩与坎德斯的稀疏采样恢复定理让医疗 MRI 扫描时间成倍缩短并提升精准诊疗效率。"
+    }
+  ]
+}

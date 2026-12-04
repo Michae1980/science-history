@@ -1,0 +1,1030 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "mathematics",
+  "era_id": "era-03",
+  "title": "欧拉分析、变分法与概率论",
+  "description": "1688–1800 年，涵盖伯努利大数定律、棣莫弗正态近似、泰勒级数、欧拉图论与函数分析、达朗贝尔波动方程、欧拉—拉格朗日变分法、贝叶斯推断、勒让德最小二乘与蒙日画法几何。",
+  "nodes": [
+    {
+      "id": "sci-math-bernoulli-jacob",
+      "title": "雅各布·伯努利",
+      "english_title": "Jacob Bernoulli",
+      "node_kind": "scientist",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1713,
+      "end_year": 1713,
+      "year_display": "1654–1705（《猜度术》遗著 1713）",
+      "region": "western",
+      "branches": [
+        "probability_statistics",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "瑞士伯努利数学家族奠基人，推广莱布尼茨微积分并引入“积分”术语，其 1713 年出版的遗著《猜度术》首次严格证明大数定律，并发现自然常数 e 与伯努利数。",
+      "popular_layer": {
+        "background": "帕斯卡与费马处理的是对称骰子等先验等可能问题，现实世界中的死亡率、气象与次品率却无法靠数骰子面算出来。",
+        "core_insight": "雅各布·伯努利（Jacob Bernoulli）耗费二十年证明弱大数定律：只要独立重复试验次数足够多，事件频率将依概率任意逼近真实概率，架起了经验统计与理论概率之间的第一座桥梁。",
+        "evolution_chain": "其弟约翰·伯努利与学生欧拉随后将瑞士巴塞尔学派打造为 18 世纪欧洲分析学引擎，大数定律则成为数理统计的基石。",
+        "external_impact": "在研究连续复利极限时发现常数 e ≈ 2.71828，如今贯穿金融复利、人口增长与放射性衰变模型。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据雅各布·伯努利 1713 年《猜度术》（Ars Conjectandi）原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-017",
+            "citation": "Bernoulli, J. Ars Conjectandi. Basel: Thurnisii, 1713.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "大数定律",
+        "自然常数e",
+        "人物"
+      ],
+      "keywords": [
+        "雅各布伯努利",
+        "猜度术",
+        "大数定律",
+        "伯努利数"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-bernoulli-jacob.jpg",
+          "caption": "雅各布·伯努利历史肖像",
+          "credit": "雅各布·伯努利历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "雅各布·伯努利《猜度术》大数定律示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-ars-conjectandi",
+      "title": "《猜度术》大数定律与贝叶斯条件概率",
+      "english_title": "Ars Conjectandi, Law of Large Numbers & Bayes' Theorem",
+      "node_kind": "breakthrough",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1713,
+      "end_year": 1763,
+      "year_display": "1713–1763",
+      "region": "western",
+      "branches": [
+        "probability_statistics"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "computer_info"
+      ],
+      "summary": "18 世纪概率论实现从“博弈计数”到“统计推断”的关键跨越：伯努利证明大数定律、棣莫弗发现正态钟形近似、贝叶斯建立由证据更新信念的条件概率公式。",
+      "popular_layer": {
+        "background": "面对不完备观测数据，学者迫切需要回答两个相反问题：频率何时能代表真概率（正向大数），以及看到结果后如何反推原因概率（逆向推断）。",
+        "core_insight": "《猜度术》（1713）确立了大样本频率稳定性，1763 年发表的贝叶斯论文则给出逆概率公式 P(A|B) = P(B|A)P(A)/P(B)，让理性信念得以随新证据动态更新。",
+        "evolution_chain": "经拉普拉斯《概率的分析理论》综合后，这套框架分化为现代频率学派与贝叶斯学派两大统计学支柱。",
+        "external_impact": "成为现代医学临床试验、垃圾邮件过滤、机器学习贝叶斯推断与金融风险度量的核心理论底座。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据伯努利 1713 年原著与贝叶斯 1763 年《皇家学会哲学会刊》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-017",
+            "citation": "Bernoulli, J. Ars Conjectandi. Basel: Thurnisii, 1713.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-022",
+            "citation": "Bayes, T. An Essay towards Solving a Problem in the Doctrine of Chances. Philosophical Transactions of the Royal Society, 1763, 53: 370–418.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "概率统计",
+        "统计推断"
+      ],
+      "keywords": [
+        "大数定律",
+        "贝叶斯定理",
+        "猜度术",
+        "逆概率"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "18 世纪大数定律、正态分布与贝叶斯推断体系",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-taylor",
+      "title": "布鲁克·泰勒",
+      "english_title": "Brook Taylor",
+      "node_kind": "scientist",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1715,
+      "end_year": 1731,
+      "year_display": "1685–1731（《增量法》1715）",
+      "region": "western",
+      "branches": [
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "英国数学家，1715 年在《直接与逆向增量法》中系统给出将光滑函数展开为无穷幂级数的泰勒公式，成为微积分近似计算与解析函数研究的万能钥匙。",
+      "popular_layer": {
+        "background": "超越函数（如正弦、指数、对数）难以直接用四则运算求值，物理与工程计算亟需统一的多项式逼近方法。",
+        "core_insight": "泰勒（Taylor）证明：只要知道函数在某一点的各阶导数，便可用多项式幂级数局部精确重构该函数；这一思想也成为有限差分法的早期典范。",
+        "evolution_chain": "18 世纪欧拉与拉格朗日将幂级数展开奉为分析学核心工具，19 世纪柯西为其补全余项估计与收敛半径严格条件。",
+        "external_impact": "从计算器求三角函数值、物理小角度线性化近似，到现代人工智能神经网络二阶优化，泰勒展开无处不在。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据泰勒 1715 年《增量法》（Methodus Incrementorum）原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-018",
+            "citation": "Taylor, B. Methodus Incrementorum Directa et Inversa. London, 1715.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "级数展开",
+        "微积分",
+        "人物"
+      ],
+      "keywords": [
+        "布鲁克泰勒",
+        "泰勒级数",
+        "幂级数",
+        "有限差分"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-taylor.jpg",
+          "caption": "布鲁克·泰勒历史肖像",
+          "credit": "布鲁克·泰勒历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "泰勒级数展开与 18 世纪函数分析工具",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-de-moivre",
+      "title": "亚伯拉罕·棣莫弗",
+      "english_title": "Abraham de Moivre",
+      "node_kind": "scientist",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1733,
+      "end_year": 1754,
+      "year_display": "1667–1754（正态近似 1733）",
+      "region": "western",
+      "branches": [
+        "probability_statistics",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "biology",
+        "engineering_materials"
+      ],
+      "summary": "旅英法国数学家，在《机会学说》与 1733 年短文中首次发现二项分布在大样本下趋近钟形正态曲线（中心极限定理先声），并提出连接三角函数与复数幂次的棣莫弗公式。",
+      "popular_layer": {
+        "background": "计算数千次抛硬币二项系数之和在手工时代几乎不可完成，亟需简明的连续曲线近似公式。",
+        "core_insight": "棣莫弗（De Moivre）借用斯特林公式推导出二项分布的指数钟形极限分布（后称高斯正态分布）并首次算出标准差区间概率，同时给出 (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ。",
+        "evolution_chain": "他的正态近似经拉普拉斯与高斯推广为一般中心极限定理，成为测量误差分析与现代数理统计的核心分布。",
+        "external_impact": "直接应用于 18 世纪伦敦人寿年金精算，也成为自然界与社会科学中随机误差钟形分布的最初数学揭示。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据棣莫弗 1733 年正态近似论文与 1738 年《机会学说》。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-019",
+            "citation": "De Moivre, A. The Doctrine of Chances (2nd ed., 1738) & Approximatio ad Summam Terminorum Binomii (1733).",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "正态分布",
+        "复数公式",
+        "人物"
+      ],
+      "keywords": [
+        "棣莫弗",
+        "中心极限定理先声",
+        "正态曲线",
+        "棣莫弗公式"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-de-moivre.jpg",
+          "caption": "亚伯拉罕·棣莫弗历史肖像",
+          "credit": "棣莫弗历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "棣莫弗钟形正态近似与概率分析演进",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-konigsberg-euler-analysis",
+      "title": "哥尼斯堡七桥问题、欧拉公式与函数分析奠基",
+      "english_title": "Seven Bridges of Königsberg, Euler's Formula & Function Analysis",
+      "node_kind": "breakthrough",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1736,
+      "end_year": 1748,
+      "year_display": "1736–1748",
+      "region": "western",
+      "branches": [
+        "calculus_analysis",
+        "topology_manifolds",
+        "combinatorics_applied_math"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "physics"
+      ],
+      "summary": "莱昂哈德·欧拉以 1736 年哥尼斯堡七桥论文开创图论与拓扑学先声，并在 1748 年《无穷分析引论》中将“函数”确立为分析学核心，给出 e^(iπ)+1=0、多面体公式 V−E+F=2 与现代数学标准记号。",
+      "popular_layer": {
+        "background": "18 世纪初微积分仍附庸于几何曲线，且尚无研究“只看连接关系、不计距离长短”空间结构的数学分支。",
+        "core_insight": "欧拉将七桥抽象为顶点与边，以奇偶度数一举证明不重复走遍七桥无解；在《无穷分析引论》中统一指数、对数、三角与复变函数，确立 f(x)、e、i、π、Σ 等沿用至今的数学通用符号。",
+        "evolution_chain": "七桥问题与多面体欧拉示性数直接孕育了庞加莱代数拓扑与现代网络图论，函数中心观则塑造了此后两百年分析学教材体系。",
+        "external_impact": "图论与欧拉回路如今是互联网路由、芯片布线、基因序列拼接与物流路径优化的基础算法模型。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据欧拉 1736 年七桥原论文与 1748 年《无穷分析引论》。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-020",
+            "citation": "Euler, L. Solutio problematis ad geometriam situs pertinentis (1736) & Introductio in Analysin Infinitorum (1748).",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-016",
+            "citation": "Stillwell, J. Mathematics and Its History (3rd ed.). Springer, 2010.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "图论起源",
+        "函数分析"
+      ],
+      "keywords": [
+        "哥尼斯堡七桥",
+        "欧拉公式",
+        "无穷分析引论",
+        "图论"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "欧拉函数分析、恒等式与图论拓扑起源",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-dalembert",
+      "title": "让·勒朗·达朗贝尔",
+      "english_title": "Jean le Rond d'Alembert",
+      "node_kind": "scientist",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1747,
+      "end_year": 1783,
+      "year_display": "1717–1783（波动方程 1747）",
+      "region": "western",
+      "branches": [
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "法国启蒙运动百科全书派领袖与数学家，1747 年导出并求解一维弦振动偏微分方程（波动方程），率先提出极限观念解释微积分，并首次尝试证明代数基本定理。",
+      "popular_layer": {
+        "background": "牛顿力学主要处理离散质点常微分方程，而琴弦振动、空气声波与流体运动涉及时间与空间两个自变量的连续场演化。",
+        "core_insight": "达朗贝尔（d'Alembert）写下人类历史上第一个核心偏微分方程 ∂²u/∂t² = c² ∂²u/∂x²，给出左右行波叠加通解，并与欧拉、丹尼尔·伯努利就“何种函数可作为初始弦形”展开深刻论战。",
+        "evolution_chain": "这场弦振动论争打破了“函数必须是单一解析公式”的旧框框，直接催生了傅里叶级数与现代广义函数概念。",
+        "external_impact": "偏微分方程从此成为电磁波、热传导、量子波函数与气象数值预报的标准数学载体；他还与狄德罗共同主编法国《百科全书》。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据达朗贝尔 1747 年柏林科学院弦振动原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-021",
+            "citation": "D'Alembert, J. le Rond. Recherches sur la courbe que forme une corde tendue mise en vibration. Mémoires de l'Académie de Berlin, 1747.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "偏微分方程",
+        "波动方程",
+        "人物"
+      ],
+      "keywords": [
+        "达朗贝尔",
+        "波动方程",
+        "弦振动之争",
+        "百科全书"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-dalembert.jpg",
+          "caption": "让·勒朗·达朗贝尔历史肖像",
+          "credit": "达朗贝尔历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "达朗贝尔波动方程与偏微分方程开端",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-variational-pde",
+      "title": "欧拉—拉格朗日变分法与偏微分方程奠基",
+      "english_title": "Euler–Lagrange Variational Calculus & Birth of PDEs",
+      "node_kind": "breakthrough",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1755,
+      "end_year": 1788,
+      "year_display": "1755–1788",
+      "region": "western",
+      "branches": [
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "从最速降线问题出发，欧拉与拉格朗日建立起求解泛函极值的变分法与欧拉—拉格朗日方程，并联手达朗贝尔将连续介质与场演化系统纳入偏微分方程框架。",
+      "popular_layer": {
+        "background": "普通微积分求的是让函数取极值的“点”，但光的最短时间路径、肥皂膜最小面积与力学最小作用量需要寻找让整体积分取极值的“整条曲线或曲面”。",
+        "core_insight": "1755 年年仅 19 岁的拉格朗日致信欧拉提出纯解析的“δ 变分法”，欧拉盛赞并正式命名为变分法（Calculus of Variations），确立了不依赖具体坐标系的普适极值微分方程。",
+        "evolution_chain": "变分原理在 19 世纪经哈密顿深化，20 世纪更成为广义相对论爱因斯坦—希尔伯特作用量、诺特定理与量子场论路径积分的统一语言。",
+        "external_impact": "在航天最优轨道设计、结构力学有限元计算与现代机器学习最优控制中发挥核心作用。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据欧拉 1744/1755 变分法通信及 Katz（2009）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-020",
+            "citation": "Euler, L. Solutio problematis ad geometriam situs pertinentis (1736) & Introductio in Analysin Infinitorum (1748).",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "变分法",
+        "偏微分方程"
+      ],
+      "keywords": [
+        "变分法",
+        "欧拉拉格朗日方程",
+        "最速降线",
+        "泛函极值"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "欧拉—拉格朗日变分法与连续场方程架构",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-math-function-variational-probability",
+      "title": "函数中心分析、变分原理与统计推断范式",
+      "english_title": "Function-Centered Analysis, Variational Principles & Statistical Inference",
+      "node_kind": "concept",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1748,
+      "end_year": 1800,
+      "year_display": "18世纪",
+      "region": "western",
+      "branches": [
+        "calculus_analysis",
+        "probability_statistics"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "18 世纪数学脱离几何附庸而以“函数”为独立主角，确立了用偏微分方程与变分极值刻画连续自然界、用大数定律与条件概率量化不确定性的双轨科学范式。",
+      "popular_layer": {
+        "background": "微积分诞生初期仍大量依赖几何切线图形与直觉无穷小，缺乏统一的概念轴心。",
+        "core_insight": "欧拉以函数概念统一微积分与级数，达朗贝尔和拉格朗日用变分法与偏微分方程实现力学纯解析化，伯努利与贝叶斯则让偶然事件进入严密定量推断轨道。",
+        "evolution_chain": "18 世纪大胆的形式演算极大扩张了数学版图，但也积累了级数发散与极限不严密的隐患，直接触发 19 世纪柯西与魏尔斯特拉斯的严格化革命。",
+        "external_impact": "塑造了启蒙时代“理性可用数学方程与概率法则洞悉自然与社会规律”的深远世界观。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Kline（1972）与 Katz（2009）关于 18 世纪分析学与概率论的综合研究。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-035",
+            "citation": "Kline, M. Mathematical Thought from Ancient to Modern Times (3 vols.). Oxford University Press, 1972.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "科学概念",
+        "分析范式"
+      ],
+      "keywords": [
+        "函数中心",
+        "变分原理",
+        "统计推断",
+        "启蒙数学"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "18 世纪函数分析与统计推断双轨范式",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-bayes",
+      "title": "托马斯·贝叶斯",
+      "english_title": "Thomas Bayes",
+      "node_kind": "scientist",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1763,
+      "end_year": 1763,
+      "year_display": "约1701–1761（《论机会学说问题》遗著 1763）",
+      "region": "western",
+      "branches": [
+        "probability_statistics"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "medicine_health"
+      ],
+      "summary": "英国牧师与数学家，其生前未刊手稿经友人理查德·普莱斯整理发表于 1763 年《皇家学会哲学会刊》，提出由先验概率与观测证据更新后验概率的贝叶斯定理。",
+      "popular_layer": {
+        "background": "当不知道一枚硬币是否均匀、只能看到若干次投掷结果时，如何定量评估它偏向正面的概率？这是传统古典概率未曾解决的逆概率难题。",
+        "core_insight": "贝叶斯（Bayes）构想在台球桌上投球的思想实验，导出条件概率反演规则，把“概率”从纯粹重复频率拓展为“在已知证据下的理性置信度”。",
+        "evolution_chain": "拉普拉斯在 1774 年独立给出更一般的现代形式；20 世纪随着计算机算力与马尔可夫链蒙特卡洛（MCMC）兴起，贝叶斯统计迎来全面复兴。",
+        "external_impact": "广泛应用于临床诊断假阳性评估、阿兰·图灵二战破译恩尼格玛密码、气象预报数据同化与现代人工智能概率推理。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据贝叶斯 1763 年《皇家学会哲学会刊》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-022",
+            "citation": "Bayes, T. An Essay towards Solving a Problem in the Doctrine of Chances. Philosophical Transactions of the Royal Society, 1763, 53: 370–418.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "贝叶斯",
+        "条件概率",
+        "人物"
+      ],
+      "keywords": [
+        "贝叶斯",
+        "贝叶斯定理",
+        "后验概率",
+        "逆概率"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-bayes.jpg",
+          "caption": "托马斯·贝叶斯纪念铭牌",
+          "credit": "托马斯·贝叶斯历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "贝叶斯条件概率更新机制示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-legendre",
+      "title": "阿德里安-马里·勒让德",
+      "english_title": "Adrien-Marie Legendre",
+      "node_kind": "scientist",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1794,
+      "end_year": 1800,
+      "year_display": "1752–1833（《几何原理》1794 /《数论》1798）",
+      "region": "western",
+      "branches": [
+        "arithmetic_number_theory",
+        "probability_statistics",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "physics"
+      ],
+      "summary": "法国数学家，率先公开发表数据拟合的最小二乘法、提出素数分布密度猜想与勒让德多项式，并编写畅销百年的《几何原理》推动初等几何教学现代化。",
+      "popular_layer": {
+        "background": "18 世纪末天文学家与大地测量学家手握大量带有观测误差的彗星与子午线数据，急需客观统一的参数拟合准则。",
+        "core_insight": "勒让德（Legendre）在数论中独立发现二次互反律表述、猜测小于 x 的素数个数近似 x/ln x（素数定理先声），并提出使观测误差平方和最小的最小二乘法；其在椭圆积分上的长期研究则直接铺垫了阿贝尔与雅可比的突破。",
+        "evolution_chain": "虽然高斯早于 1795 年私下使用最小二乘法并在 1809 年给出正态误差证明，勒让德 1805 年率先公开发表并命名，二人围绕优先权曾有争执。",
+        "external_impact": "最小二乘法成为线性回归、卫星定轨与机器学习损失函数的永恒基石，勒让德多项式则是静电势与量子角动量球谐函数的核心组件。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据勒让德 1798 年《数论》与 1805 年彗星轨道原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-023",
+            "citation": "Legendre, A.-M. Nouvelles méthodes pour la détermination des orbites des comètes (1805) & Essai sur la théorie des nombres (1798).",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "数论",
+        "最小二乘法",
+        "人物"
+      ],
+      "keywords": [
+        "勒让德",
+        "最小二乘法",
+        "勒让德多项式",
+        "素数定理猜想"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-legendre.jpg",
+          "caption": "阿德里安-马里·勒让德历史肖像",
+          "credit": "勒让德历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "勒让德最小二乘法与数论分布猜想",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-monge",
+      "title": "加斯帕尔·蒙日",
+      "english_title": "Gaspard Monge",
+      "node_kind": "scientist",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1795,
+      "end_year": 1800,
+      "year_display": "1746–1818（《画法几何》1795 讲义）",
+      "region": "western",
+      "branches": [
+        "differential_algebraic_geometry",
+        "classical_geometry"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "法国几何学家与巴黎综合理工学院主要创始人，创立将三维空间物体精确投影到二维平面的画法几何，并开创用偏微分方程研究三维曲面的现代微分几何先声。",
+      "popular_layer": {
+        "background": "18 世纪军事要塞土方设计、船体放样与复杂机械零件制造长期依靠繁琐的手工算术与经验木模。",
+        "core_insight": "蒙日（Monge）系统建立正交双面投影（三视图原理）的画法几何，曾一度被法国军方列为机密；他同时将偏微分方程几何化，提出曲面曲率线与包络面理论。",
+        "evolution_chain": "作为巴黎综合理工学院的灵魂导师，他培养了柯西、傅里叶、彭赛列与泊松等一整代 19 世纪法国数学与工程大师。",
+        "external_impact": "画法几何成为全世界机械制图、建筑工程图与现代计算机辅助设计（CAD）三视图投影的直接源头。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据蒙日 1795/1799 年《画法几何》原著及 Katz（2009）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-024",
+            "citation": "Monge, G. Géométrie descriptive. Paris: Baudouin, 1799 (lectures 1795).",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "画法几何",
+        "微分几何",
+        "人物"
+      ],
+      "keywords": [
+        "蒙日",
+        "画法几何",
+        "工程制图",
+        "巴黎综合理工"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-monge.jpg",
+          "caption": "加斯帕尔·蒙日历史肖像",
+          "credit": "加斯帕尔·蒙日历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era03-euler-probability.svg",
+          "caption": "蒙日画法几何与工程制图数学化",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-math-ecole-polytechnique",
+      "title": "巴黎综合理工学院创立与欧洲科学院竞赛体系",
+      "english_title": "Founding of École Polytechnique & Academy Prize System",
+      "node_kind": "milestone",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1794,
+      "end_year": 1800,
+      "year_display": "18世纪（1794 建校）",
+      "region": "western",
+      "branches": [
+        "calculus_analysis",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "柏林、圣彼得堡与巴黎科学院的悬赏竞赛驱动了 18 世纪欧洲数学爆发；1794 年法国大革命期间创立的巴黎综合理工学院首次将前沿数学家请上讲台，开创现代理工科高等工程教育模板。",
+      "popular_layer": {
+        "background": "传统欧洲中世纪大学偏重神学与古典文法，数学研究长期依赖宫廷赞助或学者业余通信。",
+        "core_insight": "巴黎综合理工学院（École Polytechnique）汇聚拉格朗日、拉普拉斯、蒙日与傅里叶亲自授课，要求所有工程师接受高强度微积分、解析力学与画法几何训练，随后催生了首批专业数学期刊。",
+        "evolution_chain": "这种“研究与教学合一、数学引领工程”的制度迅速传播至德国哥廷根与全欧，直接托举了 19 世纪严格分析与数学物理的黄金时代。",
+        "external_impact": "彻底职业化了数学家群体，使高阶数学从贵族沙龙走向国家工业化与现代大学核心建制。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Katz（2009）与 Boyer & Merzbach（2011）18 世纪数学建制史。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-003",
+            "citation": "Boyer, C. B., & Merzbach, U. C. A History of Mathematics (3rd ed.). Wiley, 2011.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "机构建制",
+        "理工教育"
+      ],
+      "keywords": [
+        "巴黎综合理工",
+        "科学院竞赛",
+        "数学职业化",
+        "高等工程教育"
+      ]
+    },
+    {
+      "id": "imp-math-enlightenment-mechanics-actuarial",
+      "title": "数学分析与概率论重塑工程力学、测绘与现代统计",
+      "english_title": "Analysis & Probability Reshaping Engineering, Geodesy and Statistics",
+      "node_kind": "impact",
+      "era_id": "era-03",
+      "primary_discipline": "mathematics",
+      "year": 1795,
+      "end_year": 1800,
+      "year_display": "18世纪末",
+      "region": "western",
+      "branches": [
+        "calculus_analysis",
+        "probability_statistics"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "astronomy_earth"
+      ],
+      "summary": "18 世纪成熟的微积分、变分法、画法几何与误差统计走出纯理论殿堂，直接驱动米制国际标准测绘、精密机械制图、水利桥梁设计及国家人口精算体系。",
+      "popular_layer": {
+        "background": "工业革命与法国大革命后的度量衡统一要求将经验工匠技艺全面转化为可计算、可复现的工程标准。",
+        "core_insight": "法国科学院以子午线大地测量定出“米”的标准，拉格朗日与蒙日的分析力学与画法几何成为桥梁、弹道和蒸汽机设计指南，大数定律与误差拟合则奠定了近代人口普查与保险精算。",
+        "evolution_chain": "数学作为“精密工程与国家治理底层操作系统”的现代角色在此阶段基本定型。",
+        "external_impact": "深刻推动了工业革命工程标准化、公制推行与现代数据统计治理的兴起。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Kline（1972）与 Katz（2009）关于 18 世纪数学社会影响的综合研究。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-035",
+            "citation": "Kline, M. Mathematical Thought from Ancient to Modern Times (3 vols.). Oxford University Press, 1972.",
+            "level": "B"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "启蒙与经典",
+        "跨领域影响",
+        "工程与度量衡"
+      ],
+      "keywords": [
+        "公制测绘",
+        "工程力学",
+        "人口统计",
+        "精算标准"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "em03-01",
+      "source": "brk-math-probability-birth",
+      "target": "sci-math-bernoulli-jacob",
+      "relation_type": "built_on",
+      "label": "由赌局计数跃迁至大数定律",
+      "note": "雅各布·伯努利承接帕斯卡—费马概率起点，耗费二十年证明弱大数定律。"
+    },
+    {
+      "id": "em03-02",
+      "source": "sci-math-bernoulli-jacob",
+      "target": "brk-math-ars-conjectandi",
+      "relation_type": "authored_or_led",
+      "label": "出版《猜度术》奠基统计频率理论",
+      "note": "《猜度术》架起了经验频率与理论概率之间的严格桥梁。"
+    },
+    {
+      "id": "em03-03",
+      "source": "sci-math-de-moivre",
+      "target": "brk-math-ars-conjectandi",
+      "relation_type": "built_on",
+      "label": "导出二项分布正态钟形近似",
+      "note": "棣莫弗将伯努利二项试验推进至正态分布近似，开启中心极限定理之路。"
+    },
+    {
+      "id": "em03-04",
+      "source": "sci-math-bayes",
+      "target": "brk-math-ars-conjectandi",
+      "relation_type": "authored_or_led",
+      "label": "确立由证据更新信念的贝叶斯定理",
+      "note": "贝叶斯 1763 年论文开创条件概率逆向推断范式。"
+    },
+    {
+      "id": "em03-05",
+      "source": "brk-math-calculus-leibniz",
+      "target": "sci-math-taylor",
+      "relation_type": "built_on",
+      "label": "以各阶导数展开一般幂级数",
+      "note": "泰勒将微积分推进到用局部导数重构光滑函数的通用幂级数公式。"
+    },
+    {
+      "id": "em03-06",
+      "source": "sci-math-taylor",
+      "target": "brk-math-konigsberg-euler-analysis",
+      "relation_type": "built_on",
+      "label": "幂级数展开融入欧拉函数分析体系",
+      "note": "欧拉在《无穷分析引论》中系统运用无穷级数统一指数、三角与复变函数。"
+    },
+    {
+      "id": "em03-07",
+      "source": "brk-math-konigsberg-euler-analysis",
+      "target": "con-math-function-variational-probability",
+      "relation_type": "authored_or_led",
+      "label": "确立以函数为核心的现代分析观",
+      "note": "欧拉摆脱几何附庸，使函数与标准符号成为分析学主角。"
+    },
+    {
+      "id": "em03-08",
+      "source": "sci-math-dalembert",
+      "target": "brk-math-variational-pde",
+      "relation_type": "authored_or_led",
+      "label": "写出首个波动偏微分方程",
+      "note": "达朗贝尔弦振动方程开启用偏微分方程刻画连续场的新纪元。"
+    },
+    {
+      "id": "em03-09",
+      "source": "brk-math-konigsberg-euler-analysis",
+      "target": "brk-math-variational-pde",
+      "relation_type": "built_on",
+      "label": "欧拉与拉格朗日共创变分法",
+      "note": "变分法将极值求解从单点推广到整条曲线与物理作用量泛函。"
+    },
+    {
+      "id": "em03-10",
+      "source": "brk-math-variational-pde",
+      "target": "con-math-function-variational-probability",
+      "relation_type": "authored_or_led",
+      "label": "确立变分极值与连续场方程范式",
+      "note": "变分原理与偏微分方程构成 18 世纪分析力学的核心支柱。"
+    },
+    {
+      "id": "em03-11",
+      "source": "brk-math-ars-conjectandi",
+      "target": "con-math-function-variational-probability",
+      "relation_type": "authored_or_led",
+      "label": "奠定统计推断与概率量化范式",
+      "note": "大数定律、正态近似与贝叶斯推断共同塑造了近代概率统计学。"
+    },
+    {
+      "id": "em03-12",
+      "source": "sci-math-legendre",
+      "target": "brk-math-ars-conjectandi",
+      "relation_type": "built_on",
+      "label": "最小二乘法将误差分析接入统计",
+      "note": "勒让德提出最小二乘准则，为天文与测绘误差拟合提供普适方法。"
+    },
+    {
+      "id": "em03-13",
+      "source": "sci-math-monge",
+      "target": "mil-math-ecole-polytechnique",
+      "relation_type": "authored_or_led",
+      "label": "主导创立巴黎综合理工并教授画法几何",
+      "note": "蒙日将三维投影几何与前沿数学研究植入现代理工学院教学体系。"
+    },
+    {
+      "id": "em03-14",
+      "source": "mil-math-ecole-polytechnique",
+      "target": "imp-math-enlightenment-mechanics-actuarial",
+      "relation_type": "catalyzed",
+      "label": "现代理工建制推动数学赋能工业工程",
+      "note": "巴黎综合理工培养出大批数学工程师，推动测绘、桥梁与机械标准化。"
+    },
+    {
+      "id": "em03-15",
+      "source": "con-math-function-variational-probability",
+      "target": "imp-math-enlightenment-mechanics-actuarial",
+      "relation_type": "impacted",
+      "label": "分析力学与统计重塑工程与治理",
+      "note": "函数分析、最小二乘与精算统计共同支撑公制测绘与现代工业设计。"
+    },
+    {
+      "id": "em03-16",
+      "source": "sci-math-legendre",
+      "target": "imp-math-enlightenment-mechanics-actuarial",
+      "relation_type": "impacted",
+      "label": "大地测量误差拟合支撑米制标准",
+      "note": "勒让德与法国测绘团队借最小二乘与球面三角精密测定子午线长度。"
+    },
+    {
+      "id": "em03-17",
+      "source": "sci-math-de-moivre",
+      "target": "sci-math-bayes",
+      "relation_type": "parallel_with",
+      "label": "伦敦概率圈共促正态近似与逆概率",
+      "note": "棣莫弗与贝叶斯同在 18 世纪伦敦皇家学会圈层推进概率理论深化。"
+    },
+    {
+      "id": "em03-18",
+      "source": "sci-math-dalembert",
+      "target": "mil-math-ecole-polytechnique",
+      "relation_type": "catalyzed",
+      "label": "启蒙百科与科学院竞赛孕育法国学派",
+      "note": "达朗贝尔等启蒙学者推动的科学院机制直接铺垫了法国大革命后的理工建制。"
+    },
+    {
+      "id": "em03-19",
+      "source": "sci-math-monge",
+      "target": "imp-math-enlightenment-mechanics-actuarial",
+      "relation_type": "impacted",
+      "label": "画法几何成为现代机械与建筑制图标准",
+      "note": "蒙日双面正交投影法把三维空间构件转化为精确可制造的二维工程图纸。"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "pack_kind": "cross_links",
+  "title": "化学与数学跨学科演化关联包",
+  "description": "串联从吉布斯矢量分析与相律、伽罗瓦点群对称与晶体空间群、诺特对称性与量子化学轨道，到图论分子拓扑、高维统计与 AI 蛋白质结构计算的化学—数学交叉脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xcm-01",
+      "source": "sci-chem-gibbs",
+      "target": "con-math-rigor-structure-symmetry",
+      "relation_type": "authored_or_led",
+      "label": "创立现代三维矢量分析与化学热力学相律",
+      "note": "吉布斯独立奠基现代矢量微积分记号，并将自由能几何曲面引入多相化学平衡。"
+    },
+    {
+      "id": "xcm-02",
+      "source": "brk-math-galois-group-theory",
+      "target": "brk-chem-benzene-structure",
+      "relation_type": "catalyzed",
+      "label": "群论对称性解释分子点群、苯环共振与光谱选律",
+      "note": "抽象群论在 20 世纪全面应用于分子对称点群分类、红外拉曼光谱与晶体 230 种空间群。"
+    },
+    {
+      "id": "xcm-03",
+      "source": "sci-math-fourier",
+      "target": "brk-chem-nmr-mass-spec-chromatography",
+      "relation_type": "verified_or_enabled",
+      "label": "傅里叶变换彻底革新核磁共振与红外光谱解析",
+      "note": "脉冲傅里叶变换（FT-NMR / FT-IR）大幅提升复杂有机与生物大分子结构测定灵敏度。"
+    },
+    {
+      "id": "xcm-04",
+      "source": "sci-math-hilbert",
+      "target": "con-chem-quantum-bond",
+      "relation_type": "verified_or_enabled",
+      "label": "希尔伯特空间本征方程支撑量子化学键与杂化轨道",
+      "note": "分子轨道与价键理论均建立在希尔伯特空间多电子薛定谔方程变分近似之上。"
+    },
+    {
+      "id": "xcm-05",
+      "source": "brk-math-konigsberg-euler-analysis",
+      "target": "brk-chem-fullerene-c60",
+      "relation_type": "verified_or_enabled",
+      "label": "欧拉多面体公式 V−E+F=2 锁死富勒烯五元环数目",
+      "note": "欧拉拓扑公式严格决定了包括 C60 在内的任意碳笼富勒烯必然恰好含有 12 个五元环。"
+    },
+    {
+      "id": "xcm-06",
+      "source": "sci-math-viazovska",
+      "target": "brk-chem-mof-reticular",
+      "relation_type": "parallel_with",
+      "label": "高维晶格对称与网状化学空间拓扑遥相呼应",
+      "note": "高维球堆积晶格几何与金属有机框架（MOF）三维周期网格拓扑共同拓展材料空间设计。"
+    },
+    {
+      "id": "xcm-07",
+      "source": "sci-math-talagrand",
+      "target": "brk-chem-alphafold-protein-design",
+      "relation_type": "catalyzed",
+      "label": "高维概率优化与几何深度学习赋能蛋白质结构预测",
+      "note": "高维统计与等变神经网络数学方法推动 AlphaFold2 与计算蛋白质设计突破。"
+    }
+  ]
+}

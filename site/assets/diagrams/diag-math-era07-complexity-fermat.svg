@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect x="0" y="0" width="640" height="360" rx="14" fill="#faf9f5" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="24" y="18" width="592" height="46" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="320" y="39" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">计算复杂性、微分几何与费马大定理（1970–1999）</text>
+  <text x="320" y="56" text-anchor="middle" font-size="11.5" fill="#4c1d95">Computational Complexity, Calabi–Yau &amp; Fermat's Last Theorem</text>
+
+  <rect x="28" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <rect x="42" y="92" width="248" height="28" rx="7" fill="#ede9fe"/>
+  <text x="166" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7c3aed">离散计算与新几何语言</text>
+    <text x="50" y="142" font-size="13.5" fill="#334155">• 库克—卡普：NP 完全性与 P vs NP 难题</text>
+    <text x="50" y="174" font-size="13.5" fill="#334155">• 公钥密码（RSA）：素数分解护航互联网</text>
+    <text x="50" y="206" font-size="13.5" fill="#334155">• 曼德布罗分形与埃尔德什概率组合法</text>
+    <text x="50" y="238" font-size="13.5" fill="#334155">• 四色定理：计算机辅助证明引发反思</text>
+
+  <rect x="336" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="350" y="92" width="248" height="28" rx="7" fill="#fef3c7"/>
+  <text x="474" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#d97706">流形几何化与百年猜想终结</text>
+    <text x="352" y="142" font-size="13.5" fill="#334155">• 丘成桐：证明卡拉比猜想确立 CY 流形</text>
+    <text x="352" y="174" font-size="13.5" fill="#334155">• 瑟斯顿：三维流形八种几何化纲领</text>
+    <text x="352" y="206" font-size="13.5" fill="#334155">• 有限单群分类：跨越万页的大协作定理</text>
+    <text x="352" y="238" font-size="13.5" fill="#334155">• 怀尔斯 1995：经由模性定理证明费马大定理</text>
+  <text x="166" y="281" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">P ≟ NP   |   c ≡ m^e (mod n)</text>
+  <text x="474" y="281" text-anchor="middle" font-size="14" font-weight="700" fill="#d97706">x^n + y^n ≠ z^n (n &gt; 2)</text>
+  <line x1="306" y1="192" x2="334" y2="192" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <polygon points="334,192 326,187 326,197" fill="#7c3aed"/>
+
+  <rect x="24" y="316" width="592" height="30" rx="8" fill="#f1f5f9"/>
+  <text x="320" y="336" text-anchor="middle" font-size="12" fill="#475569">数论、几何与计算科学深度交织，百年经典难题在跨分支工具汇流下告破</text>
+</svg>

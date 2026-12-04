@@ -757,27 +757,24 @@
   },
   {
     "filename": "sci-chem-liebig.jpg",
-    "source": "wiki:Justus von Liebig",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Justus_von_Liebig_NIH.jpg/330px-Justus_von_Liebig_NIH.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Justus von Liebig",
     "credit": "尤斯图斯·冯·李比希历史照片，公有领域（Wikimedia Commons）",
     "bytes": 41492,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-chem-gibbs.jpg",
-    "source": "wiki:Josiah Willard Gibbs",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Josiah_Willard_Gibbs_-from_MMS-.jpg/330px-Josiah_Willard_Gibbs_-from_MMS-.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Josiah Willard Gibbs",
     "credit": "约西亚·威拉德·吉布斯历史照片，公有领域（Wikimedia Commons）",
     "bytes": 38007,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-chem-franklin.jpg",
-    "source": "wiki:Rosalind Franklin",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rosalind_Franklin_%28retouched%29.jpg/330px-Rosalind_Franklin_%28retouched%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Rosalind Franklin",
     "credit": "罗莎琳德·富兰克林历史照片，开放许可（Wikimedia Commons）",
     "bytes": 32306,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-bio-hippocrates.jpg",
@@ -1134,6 +1131,443 @@
     "source": "Shimon Sakaguchi",
     "credit": "坂口志文公开照片，开放许可（Wikimedia Commons）",
     "bytes": 52498,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-pythagoras.jpg",
+    "source": "Pythagoras",
+    "credit": "毕达哥拉斯历史胸像，公有领域（Wikimedia Commons）",
+    "bytes": 36968,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-euclid.jpg",
+    "source": "Euclid",
+    "credit": "欧几里得历史肖像（拉斐尔《雅典学院》局部），公有领域（Wikimedia Commons）",
+    "bytes": 27765,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-liu-hui.jpg",
+    "source": "Liu Hui",
+    "credit": "刘徽历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 18979,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-zu-chongzhi.jpg",
+    "source": "Zu Chongzhi",
+    "credit": "祖冲之历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 41274,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-brahmagupta.jpg",
+    "source": "commons:Bas-relief of Brahmagupta.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bas-relief_of_Brahmagupta.jpg/500px-Bas-relief_of_Brahmagupta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "婆罗摩笈多历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 62953,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-math-al-khwarizmi.jpg",
+    "source": "Al-Khwarizmi",
+    "credit": "阿尔·花拉子米历史纪念像，公有领域（Wikimedia Commons）",
+    "bytes": 64276,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-fibonacci.jpg",
+    "source": "Fibonacci",
+    "credit": "斐波那契历史雕像，公有领域（Wikimedia Commons）",
+    "bytes": 26319,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-qin-jiushao.jpg",
+    "source": "Qin Jiushao",
+    "credit": "秦九韶历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 20748,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-cardano.jpg",
+    "source": "Gerolamo Cardano",
+    "credit": "卡尔达诺历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 463057,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-vieta.jpg",
+    "source": "François Viète",
+    "credit": "韦达历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 90264,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-napier.jpg",
+    "source": "John Napier",
+    "credit": "约翰·纳皮尔历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 26944,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-descartes.jpg",
+    "source": "René Descartes",
+    "credit": "哈尔斯绘笛卡尔肖像，公有领域（Wikimedia Commons）",
+    "bytes": 33230,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-fermat.jpg",
+    "source": "Pierre de Fermat",
+    "credit": "费马历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 37723,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-leibniz.jpg",
+    "source": "Gottfried Wilhelm Leibniz",
+    "credit": "莱布尼茨历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 22566,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-bernoulli-jacob.jpg",
+    "source": "Jacob Bernoulli",
+    "credit": "雅各布·伯努利历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 28587,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-taylor.jpg",
+    "source": "Brook Taylor",
+    "credit": "布鲁克·泰勒历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 31663,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-de-moivre.jpg",
+    "source": "Abraham de Moivre",
+    "credit": "棣莫弗历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 27436,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-dalembert.jpg",
+    "source": "Jean le Rond d'Alembert",
+    "credit": "达朗贝尔历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 31543,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-bayes.jpg",
+    "source": "commons:Bayes tab.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Bayes_tab.jpg/500px-Bayes_tab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "托马斯·贝叶斯历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 78129,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-math-legendre.jpg",
+    "source": "Adrien-Marie Legendre",
+    "credit": "勒让德历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 10310,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-monge.jpg",
+    "source": "Gaspard Monge",
+    "credit": "加斯帕尔·蒙日历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 27368,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-gauss.jpg",
+    "source": "Carl Friedrich Gauss",
+    "credit": "高斯历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 31148,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-cauchy.jpg",
+    "source": "Augustin-Louis Cauchy",
+    "credit": "柯西历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 24171,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-fourier.jpg",
+    "source": "Joseph Fourier",
+    "credit": "约瑟夫·傅里叶历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 45417,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-abel.jpg",
+    "source": "Niels Henrik Abel",
+    "credit": "阿贝尔历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 18715,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-lobachevsky-bolyai.jpg",
+    "source": "Nikolai Lobachevsky",
+    "credit": "罗巴切夫斯基历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 37129,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-galois.jpg",
+    "source": "Évariste Galois",
+    "credit": "伽罗瓦历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 66783,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-boole.jpg",
+    "source": "George Boole",
+    "credit": "乔治·布尔历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 57089,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-riemann.jpg",
+    "source": "Bernhard Riemann",
+    "credit": "波恩哈德·黎曼历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 32592,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-weierstrass.jpg",
+    "source": "Karl Weierstrass",
+    "credit": "卡尔·魏尔斯特拉斯历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 23741,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-cantor.jpg",
+    "source": "Georg Cantor",
+    "credit": "格奥尔格·康托尔历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 41393,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-poincare.jpg",
+    "source": "Henri Poincaré",
+    "credit": "亨利·庞加莱历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 39557,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-hilbert.jpg",
+    "source": "David Hilbert",
+    "credit": "大卫·希尔伯特历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 34787,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-russell.jpg",
+    "source": "Bertrand Russell",
+    "credit": "伯特兰·罗素历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 32273,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-lebesgue.jpg",
+    "source": "Henri Lebesgue",
+    "credit": "亨利·勒贝格历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 20223,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-ramanujan.jpg",
+    "source": "Srinivasa Ramanujan",
+    "credit": "斯里尼瓦萨·拉马努金历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 23530,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-noether.jpg",
+    "source": "Emmy Noether",
+    "credit": "埃米·诺特历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 37951,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-godel.jpg",
+    "source": "Kurt Gödel",
+    "credit": "库尔特·哥德尔历史照片，开放许可（Wikimedia Commons）",
+    "bytes": 25000,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-kolmogorov.jpg",
+    "source": "Andrey Kolmogorov",
+    "credit": "安德烈·柯尔莫哥洛夫历史照片，开放许可（Wikimedia Commons）",
+    "bytes": 43656,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-turing.jpg",
+    "source": "Alan Turing",
+    "credit": "艾伦·图灵历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 37645,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-von-neumann.jpg",
+    "source": "commons:JohnvonNeumann-LosAlamos.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/JohnvonNeumann-LosAlamos.jpg/500px-JohnvonNeumann-LosAlamos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "约翰·冯·诺依曼历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 71824,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-math-chern.jpg",
+    "source": "Shiing-Shen Chern",
+    "credit": "陈省身公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 42952,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-shannon.jpg",
+    "source": "Claude Shannon",
+    "credit": "克劳德·香农历史照片，开放许可（Wikimedia Commons）",
+    "bytes": 37601,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-hua-luogeng.jpg",
+    "source": "Hua Luogeng",
+    "credit": "华罗庚历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 32546,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-grothendieck.jpg",
+    "source": "Alexander Grothendieck",
+    "credit": "亚历山大·格罗滕迪克公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 12046,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-atiyah-singer.jpg",
+    "source": "Michael Atiyah",
+    "credit": "迈克尔·阿蒂亚公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 50685,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-langlands.jpg",
+    "source": "Robert Langlands",
+    "credit": "罗伯特·朗兰兹公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 32013,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-cook-karp.jpg",
+    "source": "Stephen Cook",
+    "credit": "斯蒂芬·库克公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 23448,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-erdos.jpg",
+    "source": "Paul Erdős",
+    "credit": "保罗·埃尔德什公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 67268,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-mandelbrot.jpg",
+    "source": "Benoit Mandelbrot",
+    "credit": "本华·曼德布罗公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 33750,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-yau.jpg",
+    "source": "Shing-Tung Yau",
+    "credit": "丘成桐公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 36589,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-thurston.jpg",
+    "source": "William Thurston",
+    "credit": "威廉·瑟斯顿公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 15413,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-connes-witten.jpg",
+    "source": "Edward Witten",
+    "credit": "爱德华·威滕公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 45358,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-wiles.jpg",
+    "source": "Andrew Wiles",
+    "credit": "安德鲁·怀尔斯公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 23272,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-perelman.jpg",
+    "source": "Grigori Perelman",
+    "credit": "格里戈里·佩雷尔曼公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 36032,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-tao.jpg",
+    "source": "Terence Tao",
+    "credit": "陶哲轩公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 49980,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-mirzakhani.jpg",
+    "source": "Maryam Mirzakhani",
+    "credit": "玛丽亚姆·米尔扎哈尼公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 14135,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-viazovska.jpg",
+    "source": "Maryna Viazovska",
+    "credit": "玛丽娜·维亚佐夫斯卡公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 35765,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-scholze.jpg",
+    "source": "Peter Scholze",
+    "credit": "彼得·舒尔策公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 31036,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-talagrand.jpg",
+    "source": "Michel Talagrand",
+    "credit": "米歇尔·塔拉格兰公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 17601,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-gaitsgory-raskin.jpg",
+    "source": "Dennis Gaitsgory",
+    "credit": "丹尼斯·盖茨戈里公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 15575,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-wang-hong-deng-yu.jpg",
+    "source": "Hong Wang (mathematician)",
+    "credit": "王虹公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 43475,
     "status": "cached"
   }
 ]

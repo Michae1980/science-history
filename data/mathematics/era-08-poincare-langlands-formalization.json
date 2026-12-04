@@ -1,0 +1,1119 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "mathematics",
+  "era_id": "era-08",
+  "title": "庞加莱猜想、几何朗兰兹与形式化证明",
+  "description": "2000 年至今，涵盖千禧年七大难题与阿贝尔奖、佩雷尔曼证明庞加莱猜想、陶哲轩跨分支研究、米尔扎哈尼模空间、维亚佐夫斯卡球堆积、舒尔策拟完备空间、塔拉格兰高维概率、2024 几何朗兰兹证明、Lean 形式化证明及 2026 菲尔兹奖前沿。",
+  "nodes": [
+    {
+      "id": "mil-math-millennium-prizes",
+      "title": "克雷千禧年七大数学难题与阿贝尔奖设立",
+      "english_title": "Clay Millennium Prize Problems & Founding of the Abel Prize",
+      "node_kind": "milestone",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2000,
+      "end_year": 2003,
+      "year_display": "2000–2003",
+      "region": "global",
+      "branches": [
+        "arithmetic_number_theory",
+        "topology_manifolds",
+        "computability_complexity"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "computer_info"
+      ],
+      "summary": "2000 年克雷数学研究所仿照希尔伯特 1900 年巴黎演讲公布七大“千禧年大奖难题”（每题百万美元），涵盖黎曼猜想、P vs NP、庞加莱猜想、杨—米尔斯存在性、纳维—斯托克斯方程、BSD 猜想与霍奇猜想；2003 年挪威正式颁发首届“阿贝尔奖”填补数学终身成就最高奖空白。",
+      "popular_layer": {
+        "background": "跨入 21 世纪，数学共同体需要新的全球标志性议程与对标诺贝尔奖的年度终身荣誉体系。",
+        "core_insight": "截至 2026 年，七大千禧年难题中仅有庞加莱猜想被佩雷尔曼攻克，其余六题依然矗立在人类理性最前沿；阿贝尔奖则先后嘉奖塞尔、阿蒂亚—辛格、怀尔斯、朗兰兹、塔拉格兰、柏原正树（2025）与法尔廷斯（2026）等巨匠。",
+        "evolution_chain": "千禧年议程与阿贝尔奖、菲尔兹奖共同构筑起当代全球数学研究的激励与传播生态。",
+        "external_impact": "极大提升了基础数学在公众与青年学者中的全球影响力。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据克雷数学研究所 2000 年公告与挪威科学院阿贝尔奖官方记录（2003–2026）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-061",
+            "citation": "Clay Mathematics Institute. The Millennium Prize Problems (2000); Abel Prize Foundation, Norwegian Academy of Science and Letters (2003–2026).",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-002",
+            "citation": "Katz, V. J. A History of Mathematics: An Introduction (3rd ed.). Addison-Wesley, 2009.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "学术建制",
+        "千禧年难题"
+      ],
+      "keywords": [
+        "千禧年七大难题",
+        "阿贝尔奖",
+        "克雷研究所",
+        "世纪议程"
+      ]
+    },
+    {
+      "id": "sci-math-perelman",
+      "title": "格里戈里·佩雷尔曼",
+      "english_title": "Grigori Perelman",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2003,
+      "end_year": 2006,
+      "year_display": "1966–（里奇流三篇论文 2002–2003）",
+      "region": "western",
+      "branches": [
+        "topology_manifolds",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "俄罗斯几何学家，2002–2003 年直接在预印本平台 arXiv 发表三篇精炼论文，引入熵单调公式并彻底驯服汉密尔顿里奇流奇点手术，一举证明百年庞加莱猜想与瑟斯顿三维流形几何化猜想，随后谢绝菲尔兹奖与百万美元千禧年奖金。",
+      "popular_layer": {
+        "background": "自 1982 年汉密尔顿提出用类似热传导方程的里奇流把弯曲三维流形“熨平”以来，方程演化中突然出现的“雪茄奇点”曾卡死学界近二十年。",
+        "core_insight": "佩雷尔曼（Perelman）以极具物理直觉的熵泛函排除局部坍塌，建立精确的奇点切割手术控制机制，经全球多支顶尖团队耗时三年逐行核验无误，成为迄今唯一被攻克的千禧年难题。",
+        "evolution_chain": "他通过开放预印本 arXiv 发布划时代证明的方式深刻改变了当代数学发表文化，其几何流分析技巧亦持续辐射高维微分几何。",
+        "external_impact": "其纯粹追求真理、淡泊名利的传奇抉择成为当代科学史最广为传颂的佳话之一。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据佩雷尔曼 2002–2003 年 arXiv 原论文（math/0211159, math/0303109）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-062",
+            "citation": "Perelman, G. The Entropy Formula for the Ricci Flow and Its Geometric Applications (arXiv:math/0211159, 2002) & Ricci Flow with Surgery on Three-Manifolds (arXiv:math/0303109, 2003).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "庞加莱猜想",
+        "里奇流",
+        "人物"
+      ],
+      "keywords": [
+        "佩雷尔曼",
+        "庞加莱猜想",
+        "里奇流",
+        "几何化猜想"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-perelman.jpg",
+          "caption": "格里戈里·佩雷尔曼历史肖像",
+          "credit": "格里戈里·佩雷尔曼公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "佩雷尔曼里奇流手术攻克庞加莱猜想",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-poincare-conjecture",
+      "title": "里奇流手术与庞加莱猜想、几何化猜想证明",
+      "english_title": "Ricci Flow with Surgery & Proof of Poincaré Conjecture",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2003,
+      "end_year": 2006,
+      "year_display": "2002–2003（2006 核验完成）",
+      "region": "western",
+      "branches": [
+        "topology_manifolds",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "彻底解决 1904 年庞加莱提出的三维球面拓扑判定难题以及更一般的瑟斯顿三维流形几何化猜想，完美收官低维三维空间分类的百年史诗。",
+      "popular_layer": {
+        "background": "高维（≥5 维）与四维庞加莱猜想分别在 1961 年（斯梅尔）与 1982 年（弗里德曼）告破，反倒是人类最熟悉的三维空间成了最后也是最顽固的堡垒。",
+        "core_insight": "佩雷尔曼以非线性几何热流 ∂g/∂t = −2 Ric(g) 配合精密奇点手术，把三维拓扑问题彻底转化为微分几何与偏微分方程演化分析，实现分析、几何与拓扑的巅峰融合。",
+        "evolution_chain": "成为 21 世纪首个获得公认的千禧年难题完整证明，并推动里奇流与平均曲率流成为当代几何分析核心工具。",
+        "external_impact": "对宇宙宏观三维空间可能拓扑形态的研究提供了完整数学分类清单。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据佩雷尔曼 2002–2003 年 arXiv 原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-062",
+            "citation": "Perelman, G. The Entropy Formula for the Ricci Flow and Its Geometric Applications (arXiv:math/0211159, 2002) & Ricci Flow with Surgery on Three-Manifolds (arXiv:math/0303109, 2003).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "千禧年突破",
+        "三维流形"
+      ],
+      "keywords": [
+        "庞加莱猜想",
+        "里奇流手术",
+        "几何化证明",
+        "三维球面"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "里奇流平滑三维流形与奇点手术示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-tao",
+      "title": "陶哲轩",
+      "english_title": "Terence Tao",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2006,
+      "end_year": 2026,
+      "year_display": "1975–（菲尔兹奖 2006）",
+      "region": "global",
+      "branches": [
+        "arithmetic_number_theory",
+        "calculus_analysis",
+        "combinatorics_applied_math"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "engineering_materials"
+      ],
+      "summary": "澳大利亚裔美籍华裔全能数学大师，2006 年获菲尔兹奖，与本·格林证明“素数序列中存在任意长的等差数列”（格林—陶定理），与坎德斯开创压缩感知理论，并在当代大力推动 Polymath 开放协作与 Lean 形式化证明。",
+      "popular_layer": {
+        "background": "当代数学高度细分，极少有学者能同时在调和分析、偏微分方程、解析数论、随机矩阵与加性组合五大领域作出奠基性贡献。",
+        "core_insight": "陶哲轩（Terence Tao）将遍历理论、傅里叶分析与组合数学融会贯通证明格林—陶定理，近年又积极用 Lean 4 将多项式弗赖曼—鲁扎猜想等前沿定理形式化，探索人类数学家与 AI/形式验证器协同的新工作流。",
+        "evolution_chain": "他的开放博客与 Polymath 大规模在线协同证明模式重塑了互联网时代数学家公开交流与协作的生态。",
+        "external_impact": "与坎德斯共同奠基的“压缩感知（Compressed Sensing）”数学理论直接将医院核磁共振（MRI）扫描时间缩短数倍，惠及亿万患者。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据格林与陶哲轩 2008 年《数学年刊》原论文及 IMU 菲尔兹奖颁奖词。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-063",
+            "citation": "Green, B., & Tao, T. The Primes Contain Arbitrarily Long Arithmetic Progressions. Annals of Mathematics, 2008, 167(2): 481–547.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-069",
+            "citation": "De Moura, L., & Ullrich, S. The Lean 4 Theorem Prover and Programming Language. CADE 28, Springer LNCS 12699, 2021: 625–635.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "全能大师",
+        "压缩感知",
+        "人物"
+      ],
+      "keywords": [
+        "陶哲轩",
+        "格林陶定理",
+        "压缩感知",
+        "形式化协作"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-tao.jpg",
+          "caption": "陶哲轩历史肖像",
+          "credit": "陶哲轩公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "陶哲轩跨分支研究、压缩感知与形式化协作",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-mirzakhani",
+      "title": "玛丽亚姆·米尔扎哈尼",
+      "english_title": "Maryam Mirzakhani",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2014,
+      "end_year": 2017,
+      "year_display": "1977–2017（首位女性菲尔兹奖 2014）",
+      "region": "global",
+      "branches": [
+        "differential_algebraic_geometry",
+        "topology_manifolds"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "伊朗裔美国数学家、史上首位女性菲尔兹奖得主，在双曲黎曼曲面上简单闭测地线计数、模空间韦伊—彼得森体积计算以及与埃斯金合作的“魔杖定理”（多边形台球轨道动力学）上作出里程碑贡献。",
+      "popular_layer": {
+        "background": "在曲面所有可能双曲几何形态构成的抽象“模空间”中，测地线与台球轨道的长期统计行为极度复杂，长期缺乏统一刻画。",
+        "core_insight": "米尔扎哈尼（Mirzakhani）以充满想象力的几何构造给出简单闭测地线渐近计数公式与模空间体积递推关系，并顺带给出了弦论威滕猜想的全新直观证明；她与埃斯金证明的轨道闭包刚性定理被誉为动力系统“魔杖定理”。",
+        "evolution_chain": "她以卓越才华打破了菲尔兹奖 78 年无女性获奖的历史纪录，激励了全球新一代女性投身基础数学（其后维亚佐夫斯卡 2022、王虹 2026 接连摘得菲尔兹奖）。",
+        "external_impact": "其模空间与台球动力学深刻连接了复分析、遍历理论与二维量子引力研究。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据米尔扎哈尼 2007 年《数学发明》原论文及 2014 年 IMU 菲尔兹奖颁奖词。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-064",
+            "citation": "Mirzakhani, M. Simple Geodesics and Weil-Petersson Volumes of Moduli Spaces of Bordered Riemann Surfaces. Inventiones Mathematicae, 2007, 167: 179–222.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "黎曼曲面",
+        "女性里程碑",
+        "人物"
+      ],
+      "keywords": [
+        "米尔扎哈尼",
+        "模空间",
+        "双曲测地线",
+        "魔杖定理"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-mirzakhani.jpg",
+          "caption": "玛丽亚姆·米尔扎哈尼历史肖像",
+          "credit": "玛丽亚姆·米尔扎哈尼公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "米尔扎哈尼黎曼曲面模空间与动力学突破",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-viazovska",
+      "title": "玛丽娜·维亚佐夫斯卡",
+      "english_title": "Maryna Viazovska",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2016,
+      "end_year": 2022,
+      "year_display": "1984–（8维球堆积证明 2016 / 菲尔兹奖 2022）",
+      "region": "western",
+      "branches": [
+        "arithmetic_number_theory",
+        "combinatorics_applied_math",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "engineering_materials"
+      ],
+      "summary": "乌克兰数学家与 2022 年菲尔兹奖得主，2016 年以仅二十余页极具美感的模形式魔术函数，一举证明 8 维空间中 E8 晶格构成最密等球堆积，并迅速与合作者攻克 24 维利奇晶格（Leech Lattice）最密球堆积。",
+      "popular_layer": {
+        "background": "开普勒早在 1611 年就猜想三维橙子堆法最密，却耗时近四百年才由黑尔斯借庞大计算机穷举证出；高维空间中的最密球堆积长期被视为几乎无法触及的绝壁。",
+        "core_insight": "维亚佐夫斯卡（Viazovska）将科恩—埃尔基斯线性规划界与数论模形式精妙对接，显式构造出恰好在 E8 晶格半径处归零的神奇傅里叶插值函数，令整个数学界为其简洁优雅拍案叫绝。",
+        "evolution_chain": "她随后与合作者证明 E8 与利奇晶格满足“普适最优性”，在所有排斥势能下均处于能量最低态。",
+        "external_impact": "高维球堆积与格点结构直接对应无线通信中最优高维纠错码与当代抗量子格密码的核心几何模型。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据维亚佐夫斯卡 2016/2017 年《数学年刊》8 维球堆积原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-065",
+            "citation": "Viazovska, M. S. The Sphere Packing Problem in Dimension 8. Annals of Mathematics, 2017, 185(3): 991–1015 (preprint 2016).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "高维球堆积",
+        "模形式",
+        "人物"
+      ],
+      "keywords": [
+        "维亚佐夫斯卡",
+        "E8晶格",
+        "球堆积",
+        "傅里叶插值"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-viazovska.jpg",
+          "caption": "玛丽娜·维亚佐夫斯卡历史肖像",
+          "credit": "玛丽娜·维亚佐夫斯卡公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "维亚佐夫斯卡 8 维 E8 晶格最密球堆积证明",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-scholze",
+      "title": "彼得·舒尔策",
+      "english_title": "Peter Scholze",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2018,
+      "end_year": 2024,
+      "year_display": "1987–（拟完备空间 2012 / 菲尔兹奖 2018）",
+      "region": "western",
+      "branches": [
+        "differential_algebraic_geometry",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "computer_info"
+      ],
+      "summary": "德国算术几何新一代领军人物与 2018 年菲尔兹奖得主，创立“拟完备空间（Perfectoid Spaces）”打通特征 0 与正特征 p-进算术世界，并携手克劳森发起“凝聚数学”计划重构拓扑代数基础，率先邀请 Lean 团队形式化检验其核心前沿定理。",
+      "popular_layer": {
+        "background": "算术几何中，实数/p-进特征 0 世界与有限域特征 p 世界之间横亘着巨大鸿沟，许多在特征 p 下相对容易的定理难以直接平移回特征 0。",
+        "core_insight": "舒尔策（Scholze）构造出具有奇妙“倾斜等价（Tilting Equivalence）”的拟完备空间，在两个特征世界之间架起精密传送门，大幅推进 p-进霍奇理论与局部朗兰兹对应；2020 年他主动发起“液态张量实验”挑战，促成 Lean 4 成功形式化核验人类最前沿数学定理。",
+        "evolution_chain": "拟完备空间与棱柱上同调（与巴特合作）正成为 21 世纪算术几何的新标准基础设施，延续了格罗滕迪克的宏大衣钵。",
+        "external_impact": "“液态张量实验”的圆满成功，标志计算机形式化验证首次真正具备核验当代最尖端纯数学研究的能力。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据舒尔策 2012 年 IHÉS《拟完备空间》原论文与 2018 年菲尔兹奖颁奖词。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-066",
+            "citation": "Scholze, P. Perfectoid Spaces. Publications Mathématiques de l'IHÉS, 2012, 116: 245–313; Fields Medal Citation, IMU, 2018.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-069",
+            "citation": "De Moura, L., & Ullrich, S. The Lean 4 Theorem Prover and Programming Language. CADE 28, Springer LNCS 12699, 2021: 625–635.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "算术几何",
+        "拟完备空间",
+        "人物"
+      ],
+      "keywords": [
+        "彼得舒尔策",
+        "拟完备空间",
+        "凝聚数学",
+        "液态张量实验"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-scholze.jpg",
+          "caption": "彼得·舒尔策历史肖像",
+          "credit": "彼得·舒尔策公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "舒尔策拟完备空间倾斜等价与前沿形式化验证",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-lean-formalization",
+      "title": "计算机形式化证明（Lean）与 AI 辅助数学发现",
+      "english_title": "Lean Formalized Proofs & AI-Assisted Mathematical Discovery",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2021,
+      "end_year": 2026,
+      "year_display": "2021–2026",
+      "region": "global",
+      "branches": [
+        "mathematical_logic_foundations",
+        "computability_complexity"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "以依值类型论为核心的交互式定理证明器 Lean 4 与 Mathlib 百万行开源数学库迅速成熟，成功核验舒尔策液态张量实验与多项式弗赖曼—鲁扎猜想，并与大语言模型/神经符号推理融合，开启“可机检、可复用、AI 协同”的现代数学新范式。",
+      "popular_layer": {
+        "background": "当代顶尖数学证明动辄数百上千页、跨越多门分支，传统人工同行评议耗时数年且仍难以彻底杜绝细微逻辑疏漏。",
+        "core_insight": "Lean 4 将数学定义与定理编译为严格类型检查代码，任何未经公理推导的跳跃都会被内核立刻拦截；配合 AI 自动补全引理与搜索反例，数学家正尝试将费马大定理等宏大工程逐步转化为全球共享的可机检数字遗产。",
+        "evolution_chain": "形式化数学打通了罗素类型论、哥德尔编码、图灵机与当代纯数学实践的百年闭环。",
+        "external_impact": "同样的形式化验证技术已广泛用于芯片硬件指令集、航空航天飞控软件与金融智能合约的零漏洞安全证明。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 De Moura & Ullrich（2021）Lean 4 原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-069",
+            "citation": "De Moura, L., & Ullrich, S. The Lean 4 Theorem Prover and Programming Language. CADE 28, Springer LNCS 12699, 2021: 625–635.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "形式化证明",
+        "AI数学"
+      ],
+      "keywords": [
+        "Lean4",
+        "Mathlib",
+        "形式化验证",
+        "AI辅助证明"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "Lean 4 类型论内核与人机协同形式化证明闭环",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-talagrand",
+      "title": "米歇尔·塔拉格兰",
+      "english_title": "Michel Talagrand",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2024,
+      "end_year": 2024,
+      "year_display": "1952–（阿贝尔奖 2024）",
+      "region": "western",
+      "branches": [
+        "probability_statistics",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "法国概率论与泛函分析大师，2024 年阿贝尔奖得主，创立高维随机过程上确界的“泛型链（Generic Chaining）”理论、塔拉格兰测度集中不等式，并严格证明统计物理自旋玻璃领域的帕里西公式。",
+      "popular_layer": {
+        "background": "当随机变量维度高达成千上万维时，经典大数定律无法精准告诉我们：众多相互关联的随机涨落最大值究竟有多稳定、如何避免剧烈偏离期望？",
+        "core_insight": "塔拉格兰（Talagrand）揭示高维乘积空间中的“测度集中现象”——依赖众多独立随机因素且受控于光滑条件的宏观量几乎必然紧紧聚集在均值附近，并攻克了困扰理论物理与数学界二十年的自旋玻璃帕里西自由能公式。",
+        "evolution_chain": "高维概率与测度集中不等式成为当代高维统计学、随机矩阵与深度学习泛化误差分析的核心数学工具。",
+        "external_impact": "直接支撑了大规模机器学习模型稳定性分析、无线通信随机信道评估与复杂无序材料统计物理。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2024 年挪威科学院阿贝尔奖官方颁奖词。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-067",
+            "citation": "The Abel Prize 2024 Citation: Michel Talagrand, Norwegian Academy of Science and Letters, 2024.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "高维概率",
+        "阿贝尔奖",
+        "人物"
+      ],
+      "keywords": [
+        "塔拉格兰",
+        "测度集中",
+        "自旋玻璃",
+        "高维统计"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-talagrand.jpg",
+          "caption": "米歇尔·塔拉格兰历史肖像",
+          "credit": "米歇尔·塔拉格兰公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "塔拉格兰高维测度集中与自旋玻璃严格证明",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-gaitsgory-raskin",
+      "title": "丹尼斯·盖茨戈里与山姆·拉斯金",
+      "english_title": "Dennis Gaitsgory & Sam Raskin",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2024,
+      "end_year": 2026,
+      "year_display": "2024（几何朗兰兹五篇系列论文）",
+      "region": "western",
+      "branches": [
+        "differential_algebraic_geometry",
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "2024 年由丹尼斯·盖茨戈里（Dennis Gaitsgory）与山姆·拉斯金（Sam Raskin）领衔九人国际合作团队，发布总计近千页的五篇系列论文，正式宣告完成特征 0 无分歧“范畴几何朗兰兹猜想”的完整证明。",
+      "popular_layer": {
+        "background": "自 1980–1990 年代贝林森、德林费尔德与弗伦克尔提出朗兰兹纲领的几何版本以来，如何建立自守侧 D-模范畴与谱侧准凝聚层范畴之间的严格等价，曾是当代代数几何最艰深的珠峰之一。",
+        "core_insight": "盖茨戈里、拉斯金与阿林金等九位数学家历经近三十年铺路与协同，依托导出代数几何与无限范畴工具，最终在 2024 年 5 月至 9 月连续放出五篇论文闭合最后缺口（包括关键的重数一定理）。",
+        "evolution_chain": "这一突破把朗兰兹大统一从数论预言推进到了高阶范畴几何的宏伟实证阶段，被视为 21 世纪纯数学最具里程碑意义的大协作胜利之一。",
+        "external_impact": "为理论物理量子规范场论中的电磁 S-对偶提供了坚实的数学等价基石。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据盖茨戈里、拉斯金等 2024 年《几何朗兰兹猜想证明 I–V》arXiv 系列原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-068",
+            "citation": "Gaitsgory, D., Raskin, S., Arinkin, D., et al. Proof of the Geometric Langlands Conjecture I–V. arXiv:2405.03599 – arXiv:2409.09856, 2024.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "几何朗兰兹",
+        "大统一证明",
+        "人物"
+      ],
+      "keywords": [
+        "盖茨戈里",
+        "拉斯金",
+        "几何朗兰兹",
+        "导出代数几何"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-gaitsgory-raskin.jpg",
+          "caption": "丹尼斯·盖茨戈里公开肖像",
+          "credit": "丹尼斯·盖茨戈里公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "盖茨戈里—拉斯金九人团队几何朗兰兹证明",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-geometric-langlands",
+      "title": "几何朗兰兹猜想证明与五篇系列论文完成",
+      "english_title": "Proof of the Geometric Langlands Conjecture (2024)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2024,
+      "end_year": 2026,
+      "year_display": "2024（2025–2026 修订定稿）",
+      "region": "global",
+      "branches": [
+        "differential_algebraic_geometry",
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "2024 年九位数学家以五篇系列论文（arXiv:2405.03599 至 2409.09856）完成范畴几何朗兰兹猜想证明，严格确立紧致黎曼曲面上自守侧与谱侧高阶范畴的精确对偶等价。",
+      "popular_layer": {
+        "background": "几何朗兰兹猜想试图把数论朗兰兹纲领移植到复代数曲线的几何舞台，其难度在于需处理无穷维丛模叠上的奇异层与高阶范畴局部化。",
+        "core_insight": "团队系统构造了从自守侧到谱侧的朗兰兹函子，借卡茨—穆迪局部化、抛物诱导相容性、双灵巧性与重数一定理五步合围，成功打通复几何与表示论间的终极镜像通道。",
+        "evolution_chain": "与 2025 年柏原正树（代数分析 D-模奠基人）获阿贝尔奖、2026 年法尔廷斯获阿贝尔奖遥相呼应，标志现代代数几何与大统一纲领进入全新收获期。",
+        "external_impact": "成为继费马大定理与庞加莱猜想之后，当代数学大统一主线上最宏伟的新高峰。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据盖茨戈里与拉斯金等 2024 年系列原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-068",
+            "citation": "Gaitsgory, D., Raskin, S., Arinkin, D., et al. Proof of the Geometric Langlands Conjecture I–V. arXiv:2405.03599 – arXiv:2409.09856, 2024.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "大统一突破",
+        "朗兰兹纲领"
+      ],
+      "keywords": [
+        "几何朗兰兹证明",
+        "自守范畴",
+        "谱范畴",
+        "重数一定理"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "2024 年几何朗兰兹自守侧与谱侧范畴等价示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-wang-hong-deng-yu",
+      "title": "王虹与邓煜",
+      "english_title": "Hong Wang & Yu Deng",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2026,
+      "end_year": 2026,
+      "year_display": "2026（费城 ICM 菲尔兹奖）",
+      "region": "global",
+      "branches": [
+        "calculus_analysis",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "2026 年费城国际数学家大会（ICM 2026）菲尔兹奖代表性得主（同届还有帕登与齐默曼）：王虹成为史上第三位女性菲尔兹奖得主（突破三维挂谷猜想等调和分析核心难题）；邓煜凭借从硬球粒子微观动力学严格推导稀薄气体玻尔兹曼方程（破解希尔伯特第 6 问题关键里程碑）与波动力学方程摘得桂冠。",
+      "popular_layer": {
+        "background": "1900 年希尔伯特第 6 问题追问如何从微观牛顿粒子碰撞严格推出宏观热力学与流体方程；而挂谷猜想则是百年来制约高维调和分析与傅里叶限制猜想的核心几何障碍。",
+        "core_insight": "王虹（Hong Wang）与合作者在三维挂谷集维数等调和分析核心问题上取得历史性突破；邓煜（Yu Deng）与合作者（马骁、扎哈尔·哈尼）严格完成稀薄气体从微观可逆硬球动力学到宏观不可逆玻尔兹曼方程的长期推导。",
+        "evolution_chain": "2026 届菲尔兹奖展现了当代偏微分方程、调和分析、辛几何（帕登）与算术几何 o-极小性（齐默曼）多线并进的蓬勃生机。",
+        "external_impact": "玻尔兹曼方程严格推导打通了牛顿微观力学与宏观热力学不可逆时间箭头之间长达百年的数学断层。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据国际数学联盟（IMU）2026 年费城 ICM 菲尔兹奖官方颁奖词。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-070",
+            "citation": "International Mathematical Union (IMU). Fields Medals 2026 Citations (Hong Wang, Yu Deng, John Pardon, Jacob Tsimerman). ICM Philadelphia, 2026.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "2026菲尔兹奖",
+        "调和分析与PDE",
+        "人物"
+      ],
+      "keywords": [
+        "王虹",
+        "邓煜",
+        "玻尔兹曼方程",
+        "挂谷猜想"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-wang-hong-deng-yu.jpg",
+          "caption": "王虹公开肖像",
+          "credit": "王虹公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "2026 菲尔兹奖：调和分析挂谷猜想与玻尔兹曼方程严格推导",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-math-formal-proof-highdim",
+      "title": "形式化可验证证明、高维几何对称与跨界大统一",
+      "english_title": "Formalized Proof, High-Dimensional Geometry & Grand Unification",
+      "node_kind": "concept",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2024,
+      "end_year": 2026,
+      "year_display": "2000–2026",
+      "region": "global",
+      "branches": [
+        "mathematical_logic_foundations",
+        "differential_algebraic_geometry",
+        "probability_statistics"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "physics"
+      ],
+      "summary": "21 世纪前四分之一勾勒出当代数学的三重演进主轴：以几何朗兰兹与拟完备空间推进跨分支大统一、以高维球堆积与测度集中驾驭超高维复杂结构、以 Lean 形式化与 AI 协同重塑数学证明的可靠性与协作方式。",
+      "popular_layer": {
+        "background": "当人类探索的数学结构突破数百页篇幅与高维直觉极限时，传统个体纸笔范式面临全新挑战。",
+        "core_insight": "当代数学正走向“深邃概念统一 + 全球大协作 + 机器内核可验证”的三位一体：既有佩雷尔曼与维亚佐夫斯卡式的个人灵光，也有几何朗兰兹九人长征与 Mathlib 全球开源共筑。",
+        "evolution_chain": "未来数十年，随着 AI 自动推理与形式化库持续壮大，黎曼猜想、P vs NP 与纳维—斯托克斯方程等剩余千禧年堡垒或将迎来全新攻关工具。",
+        "external_impact": "使数学既是探索宇宙与逻辑终极秩序的纯思想艺术，也是人工智能与量子时代最底层的可信基础设施。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 IMU 2022/2026 菲尔兹奖、阿贝尔奖官方公报及 Lean 4 发展综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-068",
+            "citation": "Gaitsgory, D., Raskin, S., Arinkin, D., et al. Proof of the Geometric Langlands Conjecture I–V. arXiv:2405.03599 – arXiv:2409.09856, 2024.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-069",
+            "citation": "De Moura, L., & Ullrich, S. The Lean 4 Theorem Prover and Programming Language. CADE 28, Springer LNCS 12699, 2021: 625–635.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-070",
+            "citation": "International Mathematical Union (IMU). Fields Medals 2026 Citations (Hong Wang, Yu Deng, John Pardon, Jacob Tsimerman). ICM Philadelphia, 2026.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "科学概念",
+        "当代范式"
+      ],
+      "keywords": [
+        "形式化证明",
+        "高维几何",
+        "朗兰兹大统一",
+        "人机协同"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era08-langlands-lean.svg",
+          "caption": "21 世纪跨分支大统一、高维几何与形式化验证三轴",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-math-ai-postquantum-verification",
+      "title": "格密码抗量子安全、深度学习数学底座与形式化验证工程",
+      "english_title": "Post-Quantum Lattice Crypto, Deep Learning Theory & Formal Verification",
+      "node_kind": "impact",
+      "era_id": "era-08",
+      "primary_discipline": "mathematics",
+      "year": 2026,
+      "end_year": 2026,
+      "year_display": "2016–2026",
+      "region": "global",
+      "branches": [
+        "combinatorics_applied_math",
+        "probability_statistics",
+        "mathematical_logic_foundations"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "engineering_materials"
+      ],
+      "summary": "当代前沿数学正以前所未有的速度直通现实产业：高维格几何孕育出美国 NIST 标准化的后量子加密算法，高维概率、最优化与矩阵分析托举生成式人工智能，而 Lean 形式化验证正成为高安全芯片与软件的零缺陷防线。",
+      "popular_layer": {
+        "background": "量子计算威胁着传统 RSA 加密安全，超大规模神经网络的涌现能力亟待数学解释，复杂关键软件系统则急需数学级无漏洞保证。",
+        "core_insight": "源自数论与球堆积几何的格密码（ML-KEM / ML-DSA）正全面接管全球互联网后量子安全升级，压缩感知与高维统计重塑医学成像与 AI 训练，形式化定理证明则将人类理性严密性直接编译进现代数字基础设施。",
+        "evolution_chain": "标志着纯数学从发现到工程落地的周期已从昔日的数百年缩短至短短数年。",
+        "external_impact": "数学作为全人类科技文明“通用底层操作系统”的核心地位在 21 世纪空前凸显。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Viazovska（2017）、Talagrand（2024）与 De Moura（2021）跨领域应用综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "MATH-BIB-065",
+            "citation": "Viazovska, M. S. The Sphere Packing Problem in Dimension 8. Annals of Mathematics, 2017, 185(3): 991–1015 (preprint 2016).",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-067",
+            "citation": "The Abel Prize 2024 Citation: Michel Talagrand, Norwegian Academy of Science and Letters, 2024.",
+            "level": "A"
+          },
+          {
+            "id": "MATH-BIB-069",
+            "citation": "De Moura, L., & Ullrich, S. The Lean 4 Theorem Prover and Programming Language. CADE 28, Springer LNCS 12699, 2021: 625–635.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "跨领域影响",
+        "AI与后量子安全"
+      ],
+      "keywords": [
+        "后量子格密码",
+        "深度学习数学",
+        "形式化验证",
+        "压缩感知"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "em08-01",
+      "source": "mil-math-hilbert-23-problems",
+      "target": "mil-math-millennium-prizes",
+      "relation_type": "built_on",
+      "label": "百年后延续重大未解问题议程传统",
+      "note": "2000 年克雷千禧年七大难题仿照希尔伯特 23 题为 21 世纪设立攻关标杆。"
+    },
+    {
+      "id": "em08-02",
+      "source": "sci-math-thurston",
+      "target": "sci-math-perelman",
+      "relation_type": "built_on",
+      "label": "借里奇流手术完成三维流形几何化蓝图",
+      "note": "佩雷尔曼以熵泛函与奇点手术彻底实现瑟斯顿三维流形几何化纲领。"
+    },
+    {
+      "id": "em08-03",
+      "source": "sci-math-perelman",
+      "target": "brk-math-poincare-conjecture",
+      "relation_type": "authored_or_led",
+      "label": "在 arXiv 发表三篇论文证明庞加莱猜想",
+      "note": "佩雷尔曼攻克迄今唯一被解决的千禧年数学大奖难题。"
+    },
+    {
+      "id": "em08-04",
+      "source": "mil-math-millennium-prizes",
+      "target": "brk-math-poincare-conjecture",
+      "relation_type": "catalyzed",
+      "label": "庞加莱猜想成为首个告破的千禧年难题",
+      "note": "全球顶尖团队耗时三年完成核验，树立当代开放预印本验证典范。"
+    },
+    {
+      "id": "em08-05",
+      "source": "sci-math-erdos",
+      "target": "sci-math-tao",
+      "relation_type": "built_on",
+      "label": "承接组合数论与开放协作精神",
+      "note": "陶哲轩在加性组合、素数等差数列与 Polymath 开放协作上发扬埃尔德什传统。"
+    },
+    {
+      "id": "em08-06",
+      "source": "sci-math-tao",
+      "target": "brk-math-lean-formalization",
+      "relation_type": "catalyzed",
+      "label": "推动前沿定理 Lean 形式化与 AI 协同",
+      "note": "陶哲轩主导将多项式弗赖曼—鲁扎猜想等前沿证明全面形式化。"
+    },
+    {
+      "id": "em08-07",
+      "source": "sci-math-thurston",
+      "target": "sci-math-mirzakhani",
+      "relation_type": "built_on",
+      "label": "深化双曲曲面几何与模空间动力学",
+      "note": "米尔扎哈尼在黎曼曲面模空间测地线计数与台球动力学上实现里程碑突破。"
+    },
+    {
+      "id": "em08-08",
+      "source": "sci-math-mirzakhani",
+      "target": "sci-math-wang-hong-deng-yu",
+      "relation_type": "catalyzed",
+      "label": "开启女性数学家摘得菲尔兹奖新篇章",
+      "note": "继米尔扎哈尼与维亚佐夫斯卡后，王虹于 2026 年成为第三位女性菲尔兹奖得主。"
+    },
+    {
+      "id": "em08-09",
+      "source": "sci-math-ramanujan",
+      "target": "sci-math-viazovska",
+      "relation_type": "built_on",
+      "label": "以模形式魔术函数破解 8 维最密球堆积",
+      "note": "维亚佐夫斯卡巧妙借模形式与傅里叶插值攻克 8 维 E8 与 24 维球堆积难题。"
+    },
+    {
+      "id": "em08-10",
+      "source": "sci-math-viazovska",
+      "target": "imp-math-ai-postquantum-verification",
+      "relation_type": "impacted",
+      "label": "高维晶格几何赋能纠错码与后量子格密码",
+      "note": "高维球堆积与格点结构直接支撑抗量子密码与高维通信编码。"
+    },
+    {
+      "id": "em08-11",
+      "source": "brk-math-schemes-topos",
+      "target": "sci-math-scholze",
+      "relation_type": "built_on",
+      "label": "以拟完备空间延续格罗滕迪克算术几何革命",
+      "note": "舒尔策创立拟完备空间与凝聚数学，打通特征 0 与正特征算术桥梁。"
+    },
+    {
+      "id": "em08-12",
+      "source": "sci-math-scholze",
+      "target": "brk-math-lean-formalization",
+      "relation_type": "catalyzed",
+      "label": "液态张量实验推动前沿数学首次机检通关",
+      "note": "舒尔策主动邀请 Lean 团队形式化核验其核心凝聚数学定理并获圆满成功。"
+    },
+    {
+      "id": "em08-13",
+      "source": "sci-math-russell",
+      "target": "brk-math-lean-formalization",
+      "relation_type": "built_on",
+      "label": "类型论演变为现代 Lean 形式化证明内核",
+      "note": "罗素类型论经百年演化成为可机检数学库 Mathlib 的逻辑引擎。"
+    },
+    {
+      "id": "em08-14",
+      "source": "brk-math-probability-axioms",
+      "target": "sci-math-talagrand",
+      "relation_type": "built_on",
+      "label": "拓展至高维测度集中与自旋玻璃严格证明",
+      "note": "塔拉格兰建立高维随机过程泛型链与测度集中不等式，荣获 2024 阿贝尔奖。"
+    },
+    {
+      "id": "em08-15",
+      "source": "sci-math-talagrand",
+      "target": "imp-math-ai-postquantum-verification",
+      "relation_type": "impacted",
+      "label": "高维概率与测度集中支撑深度学习理论",
+      "note": "高维随机稳定性理论为现代人工智能泛化与高维统计提供数学底座。"
+    },
+    {
+      "id": "em08-16",
+      "source": "sci-math-langlands",
+      "target": "sci-math-gaitsgory-raskin",
+      "relation_type": "built_on",
+      "label": "三十年长征攻克朗兰兹纲领几何版本",
+      "note": "盖茨戈里与拉斯金领衔九人团队以导出代数几何实现几何朗兰兹大统一证明。"
+    },
+    {
+      "id": "em08-17",
+      "source": "sci-math-gaitsgory-raskin",
+      "target": "brk-math-geometric-langlands",
+      "relation_type": "authored_or_led",
+      "label": "发表五篇系列论文完成几何朗兰兹证明",
+      "note": "2024 年系列论文确立自守侧与谱侧高阶范畴精确等价。"
+    },
+    {
+      "id": "em08-18",
+      "source": "brk-math-geometric-langlands",
+      "target": "con-math-formal-proof-highdim",
+      "relation_type": "authored_or_led",
+      "label": "树立当代跨分支大统一协作新高峰",
+      "note": "几何朗兰兹证明成为 21 世纪纯数学大统一主线的标志性里程碑。"
+    },
+    {
+      "id": "em08-19",
+      "source": "mil-math-hilbert-23-problems",
+      "target": "sci-math-wang-hong-deng-yu",
+      "relation_type": "verified_or_enabled",
+      "label": "严格推导玻尔兹曼方程推进希尔伯特第 6 题",
+      "note": "邓煜等完成稀薄气体硬球动力学到玻尔兹曼方程推导，王虹突破三维挂谷猜想。"
+    },
+    {
+      "id": "em08-20",
+      "source": "sci-math-wang-hong-deng-yu",
+      "target": "con-math-formal-proof-highdim",
+      "relation_type": "authored_or_led",
+      "label": "2026 菲尔兹奖彰显高维分析与物理方程新突破",
+      "note": "调和分析与偏微分方程前沿突破丰富了当代高维数学图景。"
+    },
+    {
+      "id": "em08-21",
+      "source": "brk-math-lean-formalization",
+      "target": "con-math-formal-proof-highdim",
+      "relation_type": "authored_or_led",
+      "label": "确立人机协同可验证数学新范式",
+      "note": "Lean 4 与 AI 辅助推理正重塑 21 世纪数学证明验证与知识共享方式。"
+    },
+    {
+      "id": "em08-22",
+      "source": "brk-math-poincare-conjecture",
+      "target": "con-math-formal-proof-highdim",
+      "relation_type": "authored_or_led",
+      "label": "几何分析与拓扑融合树立千禧年范本",
+      "note": "庞加莱猜想证明开启 21 世纪开放预印本与跨分支协同攻关风气。"
+    },
+    {
+      "id": "em08-23",
+      "source": "con-math-formal-proof-highdim",
+      "target": "imp-math-ai-postquantum-verification",
+      "relation_type": "impacted",
+      "label": "当代数学三轴直通后量子安全与 AI 时代",
+      "note": "高维几何、高维概率与形式化证明正加速转化为数字文明核心安全与智能底座。"
+    },
+    {
+      "id": "em08-24",
+      "source": "brk-math-lean-formalization",
+      "target": "imp-math-ai-postquantum-verification",
+      "relation_type": "impacted",
+      "label": "形式化验证技术护航高安全芯片与软件",
+      "note": "定理证明器内核已外溢至航空飞控、处理器指令集与密码协议零漏洞验证。"
+    },
+    {
+      "id": "em08-25",
+      "source": "mil-math-millennium-prizes",
+      "target": "sci-math-talagrand",
+      "relation_type": "catalyzed",
+      "label": "阿贝尔奖嘉奖高维概率与跨学科数学巨匠",
+      "note": "2024 年阿贝尔奖彰显高维概率分析在当代科学与数学中的核心地位。"
+    }
+  ]
+}
