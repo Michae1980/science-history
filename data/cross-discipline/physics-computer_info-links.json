@@ -1,0 +1,56 @@
+{
+  "pack_kind": "cross_links",
+  "title": "物理学与计算机及信息科学跨学科演化关联包",
+  "description": "串联从帕斯卡加法器、约翰·巴丁晶体管芯片、量子力学叠加态与费曼量子模拟构想，到 CERN 物理合作催生万维网、2024 诺贝尔物理奖 AI 交叉及容错量子纠错芯片的物理—计算机双向赋能脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xpcs-01",
+      "source": "sci-pascal",
+      "target": "brk-cs-mechanical-calculators",
+      "relation_type": "authored_or_led",
+      "label": "帕斯卡 1642 年研制人类首台实用齿轮加法器",
+      "note": "布莱兹·帕斯卡为解决税务核算发明重力棘爪进位计算器 Pascaline。"
+    },
+    {
+      "id": "xpcs-02",
+      "source": "brk-transistor",
+      "target": "mil-cs-moores-law-1965",
+      "relation_type": "verified_or_enabled",
+      "label": "半导体晶体管彻底替代笨重真空管引爆摩尔定律",
+      "note": "巴丁等发明的晶体管与平面集成电路工艺直接支撑电脑微型化与算力狂飙。"
+    },
+    {
+      "id": "xpcs-03",
+      "source": "sci-feynman",
+      "target": "sci-cs-bennett-brassard",
+      "relation_type": "catalyzed",
+      "label": "1981 年提出“用量子计算机模拟量子自然”构想",
+      "note": "理查德·费曼指出经典电脑模拟量子多体指数困难，直接点燃量子计算研究浪潮。"
+    },
+    {
+      "id": "xpcs-04",
+      "source": "brk-quantum-mechanics-1926",
+      "target": "brk-cs-quantum-error-correction",
+      "relation_type": "verified_or_enabled",
+      "label": "量子叠加与纠缠原理落地为容错量子计算芯片",
+      "note": "百年量子力学原理经表面码纠错演化为新一代非经典信息处理平台。"
+    },
+    {
+      "id": "xpcs-05",
+      "source": "sci-boltzmann",
+      "target": "sci-cs-hinton-lecun-bengio",
+      "relation_type": "built_on",
+      "label": "统计物理玻尔兹曼分布与自旋玻璃孕育神经网络",
+      "note": "霍普菲尔德与辛顿借用物理能量景观与玻尔兹曼机奠基深度学习（2024 诺贝尔物理学奖）。"
+    },
+    {
+      "id": "xpcs-06",
+      "source": "brk-bell-mozi-quantum",
+      "target": "sci-cs-bennett-brassard",
+      "relation_type": "parallel_with",
+      "label": "贝尔实验与墨子号卫星实证 BB84 量子密钥分发",
+      "note": "量子非定域性物理验证与 BB84 量子通信协议共同推进全球量子安全网络。"
+    }
+  ]
+}

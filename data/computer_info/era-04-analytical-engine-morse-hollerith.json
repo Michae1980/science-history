@@ -1,0 +1,729 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "computer_info",
+  "era_id": "era-04",
+  "title": "分析机、首位程序员与全球电报网",
+  "description": "1801–1894 年，涵盖雅卡尔穿孔卡片提花机、巴贝奇差分机与分析机、埃达·洛夫莱斯首位计算机程序、莫尔斯电码与跨洋海底电缆以及霍勒里斯电动制表机。",
+  "nodes": [
+    {
+      "id": "sci-cs-jacquard",
+      "title": "约瑟夫-马里·雅卡尔",
+      "english_title": "Joseph Marie Jacquard",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "computer_info",
+      "year": 1804,
+      "end_year": 1810,
+      "year_display": "1752–1834（雅卡尔提花机 1804）",
+      "region": "western",
+      "branches": [
+        "mechanical_computing_automata",
+        "computability_automata_theory"
+      ],
+      "impact_domains": [
+        "engineering_materials"
+      ],
+      "summary": "法国织工与发明家，1804 年整合前人穿孔纸带与卡片构想，成功研制出结构紧凑、可靠耐用的“雅卡尔穿孔卡片自动提花机”，使织出极其精美复杂的丝绸肖像画只需串起数千张穿孔卡片即可全自动完成。",
+      "popular_layer": {
+        "background": "此前布雄与沃康松的实验机过于精密娇贵，难以承受纺织工厂的高强度连续作业。",
+        "core_insight": "雅卡尔（Jacquard）用首尾相连的硬质穿孔卡片链取代脆弱纸带，实现每分钟数十梭的稳定自动提花，短短十几年间全法国安装逾万台雅卡尔织机。",
+        "evolution_chain": "雅卡尔不仅掀起工业自动化浪潮（甚至引发里昂织工砸毁机器的抗议），他挂满客厅的“穿孔卡片织成雅卡尔丝绸肖像”更直接震撼了英国数学家查尔斯·巴贝奇。",
+        "external_impact": "成为 19 世纪通用机械计算机“指令输入与循环控制”最直接的硬件灵感来源。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Essinger（2004）《雅卡尔之网》专著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-009",
+            "citation": "Essinger, J. Jacquard's Web: How a Hand-Loom Led to the Birth of the Information Age. Oxford University Press, 2004.",
+            "level": "B"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "穿孔卡片",
+        "雅卡尔织机",
+        "人物"
+      ],
+      "keywords": [
+        "雅卡尔",
+        "穿孔卡片",
+        "提花机",
+        "工业自动化"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-jacquard.jpg",
+          "caption": "约瑟夫-马里·雅卡尔历史肖像",
+          "credit": "约瑟夫-马里·雅卡尔历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era04-babbage-lovelace-hollerith.svg",
+          "caption": "雅卡尔穿孔卡片提花机启发通用编程",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-babbage",
+      "title": "查尔斯·巴贝奇",
+      "english_title": "Charles Babbage",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "computer_info",
+      "year": 1822,
+      "end_year": 1871,
+      "year_display": "1791–1871（分析机构想 1837）",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os",
+        "mechanical_computing_automata"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "英国剑桥数学家与“计算机先驱之父”，因痛恨当时航海与对数数表错漏百出，先设计自动计算多项式的“差分机”，继而在 1837 年突破性地设计出人类史上首台通用可编程计算机蓝图——“分析机（Analytical Engine）”。",
+      "popular_layer": {
+        "background": "19 世纪航海、天文与保险精算极度依赖人工算出的对数表与三角函数表，但人工计算与排字错误频发甚至导致海难。",
+        "core_insight": "巴贝奇（Babbage）在“分析机”蓝图中惊人地独立划分出“运算厂（Mill，即现代 CPU）”“仓库（Store，即现代内存）”，并用三组雅卡尔穿孔卡片分别输入运算指令、数据变量与实现条件分支和循环跳转。",
+        "evolution_chain": "受限于维多利亚时代机械加工公差与政府撤资，分析机生前未能整机建成（伦敦科学博物馆于 1991 年按其图纸成功制出差分机 2 号并完美运转），但其架构原则与百年后电子计算机高度一致。",
+        "external_impact": "把人类计算工具从“专用计算器”彻底升华为“图灵完备的通用可编程机器”。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据巴贝奇 1837 年论文及 1864 年《哲学家生涯片段》自述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-010",
+            "citation": "Babbage, C. Passages from the Life of a Philosopher (1864) & On the Mathematical Powers of the Calculating Engine (1837).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "分析机",
+        "计算机先驱",
+        "人物"
+      ],
+      "keywords": [
+        "巴贝奇",
+        "差分机",
+        "分析机",
+        "Mill与Store"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-babbage.jpg",
+          "caption": "查尔斯·巴贝奇历史肖像",
+          "credit": "查尔斯·巴贝奇历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era04-babbage-lovelace-hollerith.svg",
+          "caption": "巴贝奇分析机运算厂与仓库现代架构蓝图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-lovelace",
+      "title": "埃达·洛夫莱斯",
+      "english_title": "Ada Lovelace",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "computer_info",
+      "year": 1843,
+      "end_year": 1852,
+      "year_display": "1815–1852（《注释》1843）",
+      "region": "western",
+      "branches": [
+        "programming_languages_compilers",
+        "artificial_intelligence_ml"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "philosophy_worldview"
+      ],
+      "summary": "英国诗人拜伦之女、杰出数学家与公认的“人类史上第一位计算机程序员”，1843 年在翻译意大利学者关于巴贝奇分析机的文章时，亲手写下七篇篇幅远超原文的《注释》，完整编出世上首个供分析机执行的计算伯努利数程序，并预言计算机未来能创作音乐与处理一切符号。",
+      "popular_layer": {
+        "background": "当时连巴贝奇本人也主要把分析机视作“高速计算纯数学数表的超级计算器”，很少有人想到机器能超越数字。",
+        "core_insight": "埃达·洛夫莱斯（Ada Lovelace）在《注释 G》中用带状态追踪与嵌套循环的表格写下人类首个正式计算机算法；她更以惊人的哲学洞察指出：分析机“编织代数模式恰如雅卡尔织机编织花叶”，只要能把音乐、图形或符号关系化为规律，机器就能处理超越数字的万物，同时冷静提醒“机器没有自主原创意志，只能执行我们命令它做的一切”（洛夫莱斯异议）。",
+        "evolution_chain": "她的远见沉睡近百年后，在艾伦·图灵 1950 年讨论机器智能的经典论文中被郑重回应；美国国防部 1980 年代研制的 Ada 编程语言即以她命名。",
+        "external_impact": "确立了“软件算法独立于硬件价值”与“通用符号计算”两大核心理念。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据洛夫莱斯 1843 年《科学回忆录》所刊《分析机注释》原文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-011",
+            "citation": "Lovelace, A. A. Sketch of the Analytical Engine Invented by Charles Babbage... with Notes upon the Memoir by the Translator. Scientific Memoirs, 1843, 3: 666–731.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "首位程序员",
+        "通用符号",
+        "人物"
+      ],
+      "keywords": [
+        "埃达洛夫莱斯",
+        "首位程序员",
+        "伯努利数程序",
+        "洛夫莱斯异议"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-lovelace.jpg",
+          "caption": "埃达·洛夫莱斯历史肖像",
+          "credit": "埃达·洛夫莱斯历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era04-babbage-lovelace-hollerith.svg",
+          "caption": "埃达·洛夫莱斯首位计算机程序与通用符号远见",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-analytical-engine-program",
+      "title": "差分机分析机架构与首个通用计算机程序",
+      "english_title": "Analytical Engine Architecture & First Computer Program (1837–1843)",
+      "node_kind": "breakthrough",
+      "era_id": "era-04",
+      "primary_discipline": "computer_info",
+      "year": 1837,
+      "end_year": 1843,
+      "year_display": "1837–1843",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "philosophy_worldview"
+      ],
+      "summary": "巴贝奇分析机架构与洛夫莱斯《注释》算法合璧，在电子管发明前一个世纪便已完整勾勒出“存储器—处理器—输入/输出—条件分支循环—通用符号编程”的现代计算机全套概念框架。",
+      "popular_layer": {
+        "background": "如何让一台机器不再只会算一种固定公式，而是靠更换指令完成任意复杂计算？",
+        "core_insight": "分析机引入依据计算结果决定是否跳转卡片的条件分支，洛夫莱斯则清晰区分了“通用计算引擎”与“运行其上的抽象算法程序”，率先提出“通用计算机（General-Purpose Computer）”的核心边界。",
+        "evolution_chain": "虽然机械摩擦力阻断了维多利亚时代的实现，但当 1940 年代真空管与继电器登场时，整套逻辑概念瞬间被完美激活。",
+        "external_impact": "标志着计算机科学思想史上的第一座理论高峰。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据巴贝奇（1837）与洛夫莱斯（1843）原文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-010",
+            "citation": "Babbage, C. Passages from the Life of a Philosopher (1864) & On the Mathematical Powers of the Calculating Engine (1837).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-011",
+            "citation": "Lovelace, A. A. Sketch of the Analytical Engine Invented by Charles Babbage... with Notes upon the Memoir by the Translator. Scientific Memoirs, 1843, 3: 666–731.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "架构蓝图",
+        "通用计算"
+      ],
+      "keywords": [
+        "分析机",
+        "首个程序",
+        "条件分支",
+        "通用符号计算"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era04-babbage-lovelace-hollerith.svg",
+          "caption": "从雅卡尔卡片到分析机与首个算法程序",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-morse",
+      "title": "塞缪尔·莫尔斯",
+      "english_title": "Samuel F. B. Morse",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "computer_info",
+      "year": 1837,
+      "end_year": 1866,
+      "year_display": "1791–1872（专利 1840 / 华盛顿—巴尔的摩线路 1844）",
+      "region": "western",
+      "branches": [
+        "networking_internet_web",
+        "cryptography_security"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "美国画家与电报发明家，借助约瑟夫·亨利电磁铁与阿尔弗雷德·韦尔合作，1838–1844 年建成实用单线有线电报并发明按英语字母使用频率分配短长脉冲的“莫尔斯电码”（高频 E 用单点，低频 Q 用长组合），开创全球电气化即时通信时代。",
+      "popular_layer": {
+        "background": "夏普光学电报在黑夜、浓雾与跨越大西洋时完全失效，人类亟需不受天气阻隔且能跨越重洋的通信载体。",
+        "core_insight": "莫尔斯（Morse）与韦尔直接调研印刷厂铅字用量统计字母频率，设计出人类史上首个实用的“变长最优前缀编码（霍夫曼编码百年先声）”，并配合电磁继电器实现数百公里长途信号再生中继。",
+        "evolution_chain": "1844 年首句电文“上帝创造了何等奇迹”传遍北美，1866 年跨大西洋海底电缆最终稳定贯通，把欧亚美大陆的通信延迟从两周轮船压缩至几分钟。",
+        "external_impact": "奠定了现代通信“信号离散编码 + 频率压缩 + 中继放大”的工程基石。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据莫尔斯 1840 年美国专利第 1,647 号及 Campbell-Kelly 等（2013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-012",
+            "citation": "Morse, S. F. B. US Patent 1,647 (Improvement in the Mode of Communicating Information by Signals by the Application of Electro-Magnetism, 1840).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "莫尔斯电码",
+        "有线电报",
+        "人物"
+      ],
+      "keywords": [
+        "塞缪尔莫尔斯",
+        "莫尔斯电码",
+        "变长编码",
+        "跨洋电缆"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-morse.jpg",
+          "caption": "塞缪尔·莫尔斯历史肖像",
+          "credit": "塞缪尔·莫尔斯历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era04-babbage-lovelace-hollerith.svg",
+          "caption": "莫尔斯频率压缩点划编码与有线电报网",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-morse-telegraph-network",
+      "title": "莫尔斯电码与跨洋电报实时通信网",
+      "english_title": "Morse Code & Global Submarine Telegraph Network",
+      "node_kind": "breakthrough",
+      "era_id": "era-04",
+      "primary_discipline": "computer_info",
+      "year": 1844,
+      "end_year": 1866,
+      "year_display": "1844–1866",
+      "region": "global",
+      "branches": [
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "将电学信号、高频短码信息压缩（莫尔斯电码）与深海绝缘电缆结合，在 19 世纪中叶织就了“维多利亚时代的互联网”——人类史上第一次使信息传递速度彻底超越交通运输速度。",
+      "popular_layer": {
+        "background": "几千年来消息传递只能附着在信鸽、快马或轮船之上，洲际商业与外交决策动辄滞后数月。",
+        "core_insight": "1866 年大东方号敷设成功的跨大西洋海底电报电缆（开尔文勋爵同时为此发明镜式检流计与传输线方程）实现了伦敦与纽约即时对话，随后埃米尔·波多更发明五位定长“波多码（Baudot Code）”支持电传打字机自动化。",
+        "evolution_chain": "波多码的“比特率单位波特（Baud）”沿用至今，海底光缆路由体系也高度继承了 19 世纪海底电报走廊。",
+        "external_impact": "彻底重构了全球金融市场套利、新闻通讯社（路透社、美联社）与现代气象预警网络。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据莫尔斯专利（1840）与 Campbell-Kelly 等（2013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-012",
+            "citation": "Morse, S. F. B. US Patent 1,647 (Improvement in the Mode of Communicating Information by Signals by the Application of Electro-Magnetism, 1840).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "海底电缆",
+        "信息压缩"
+      ],
+      "keywords": [
+        "有线电报",
+        "海底电缆",
+        "波多码",
+        "维多利亚互联网"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era04-babbage-lovelace-hollerith.svg",
+          "caption": "莫尔斯电码与跨大西洋海底电报网络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-hollerith",
+      "title": "赫尔曼·霍勒里斯",
+      "english_title": "Herman Hollerith",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "computer_info",
+      "year": 1889,
+      "end_year": 1894,
+      "year_display": "1860–1929（电动制表机 1889–1890）",
+      "region": "western",
+      "branches": [
+        "mechanical_computing_automata",
+        "databases_distributed_systems"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "美国工程师、现代自动数据处理工业奠基人，受火车检票员穿孔车票启发，1889 年发明“霍勒里斯电动穿孔卡片制表机”，以通电探针读取卡片孔位并自动驱动计数器与分类箱，一举将原本预计耗时十年的 1890 年美国人口普查缩短至一年半完成。",
+      "popular_layer": {
+        "background": "1880 年美国人口普查手工汇总耗时整整七年多，面对 1890 年人口激增，人口普查局面临新数据还没算完下一次十年普查就已到来的绝境。",
+        "core_insight": "霍勒里斯（Hollerith）把每位公民的年龄、性别、职业等属性打孔在美元钞票大小的卡片上，机器每读过一张卡片便自动给对应电磁计数器加 1 并按条件弹出分类格，开创了大规模结构化数据自动化批处理先河。",
+        "evolution_chain": "1896 年他创立制表机公司，该公司于 1924 年更名为大名鼎鼎的国际商业机器公司（IBM），霍勒里斯穿孔卡尺寸也沿用了近八十年。",
+        "external_impact": "把信息处理从“纯科学计算”全面推进到“商业、政府与社会大数据管理”时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据霍勒里斯 1889 年《矿业学院季刊》电动制表系统原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-013",
+            "citation": "Hollerith, H. An Electric Tabulating System. School of Mines Quarterly, 1889, 10(3): 238–255.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "电动制表机",
+        "IBM前身",
+        "人物"
+      ],
+      "keywords": [
+        "霍勒里斯",
+        "穿孔卡片制表机",
+        "人口普查",
+        "IBM起源"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-hollerith.jpg",
+          "caption": "赫尔曼·霍勒里斯历史肖像",
+          "credit": "赫尔曼·霍勒里斯历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era04-babbage-lovelace-hollerith.svg",
+          "caption": "霍勒里斯电动穿孔制表机开启大数据批处理",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-cs-19c-programmable-data-network",
+      "title": "通用架构蓝图、离散编码与自动化数据处理",
+      "english_title": "General-Purpose Blueprint, Discrete Coding & Automated Data Processing",
+      "node_kind": "concept",
+      "era_id": "era-04",
+      "primary_discipline": "computer_info",
+      "year": 1843,
+      "end_year": 1894,
+      "year_display": "19世纪",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os",
+        "networking_internet_web",
+        "databases_distributed_systems"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "mathematics"
+      ],
+      "summary": "19 世纪完成了从纯机械构想到电气化实用信息系统的关键跨跃：分析机确立了通用计算机逻辑架构，莫尔斯与波多证明电气离散编码可跨越地球即时传输，霍勒里斯则用机电穿孔卡跑通了商业与社会数据批处理。",
+      "popular_layer": {
+        "background": "理论计算机蓝图（巴贝奇—洛夫莱斯）与实用电气通信/统计机械（莫尔斯—霍勒里斯）在 19 世纪尚处于两条平行轨道。",
+        "core_insight": "正是这两条轨道——“通用逻辑编程”与“高速电气开关统计”——在 20 世纪三四十年代的图灵机、香农开关电路与电子管中终于剧烈碰撞合流。",
+        "evolution_chain": "奠定了 20 世纪信息处理产业、电信网络与计算机工程的全部前提条件。",
+        "external_impact": "彻底重塑了 19 世纪全球贸易节奏、人口治理能力与科学数据整理方式。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Campbell-Kelly 等（2013）与 Ceruzzi（2003）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "科学概念",
+        "电气与通用蓝图"
+      ],
+      "keywords": [
+        "通用架构",
+        "离散编码",
+        "批处理",
+        "信息产业前夜"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era04-babbage-lovelace-hollerith.svg",
+          "caption": "19 世纪通用架构、离散通信与批处理三线汇聚",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-cs-19c-global-markets-census",
+      "title": "跨洋电报重构全球金融新闻与穿孔卡开启现代企业管理",
+      "english_title": "Submarine Telegraphy Reshaping Finance & Punched Cards Launching Data Management",
+      "node_kind": "impact",
+      "era_id": "era-04",
+      "primary_discipline": "computer_info",
+      "year": 1870,
+      "end_year": 1894,
+      "year_display": "19世纪下半叶",
+      "region": "global",
+      "branches": [
+        "networking_internet_web",
+        "databases_distributed_systems"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "engineering_materials"
+      ],
+      "summary": "跨洋海底电报消除了伦敦与纽约证券、大宗商品的跨周信息差并催生实时新闻通讯社，霍勒里斯穿孔制表机则迅速从人口普查扩展到铁路货运清算、保险精算与大型工厂成本核算。",
+      "popular_layer": {
+        "background": "第二次工业革命带来跨国铁路网、全球棉粮贸易与百万级城市人口，传统手工账簿体系已全面超载。",
+        "core_insight": "电气化点划通信与机械穿孔制表首次让人类在洲际尺度上实现了“分钟级信息同步”与“百万级人口数据快速统计”。",
+        "evolution_chain": "这股商业数据处理需求直接养大了 IBM、巴勒斯等早期信息机器巨头，为二战后商用电子计算机普及铺平商业市场。",
+        "external_impact": "深刻改变了现代金融定价效率、跨国公司治理与国家统计科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Campbell-Kelly 等（2013）综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "跨领域影响",
+        "金融与数据管理"
+      ],
+      "keywords": [
+        "全球金融同步",
+        "通讯社",
+        "铁路清算",
+        "现代企业数据"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ecs04-01",
+      "source": "brk-cs-punched-tape-control",
+      "target": "sci-cs-jacquard",
+      "relation_type": "built_on",
+      "label": "完善穿孔卡片链制成工业级提花织机",
+      "note": "雅卡尔吸收布雄与法尔孔先驱设计，使穿孔卡片控制大规模落地欧洲纺织业。"
+    },
+    {
+      "id": "ecs04-02",
+      "source": "sci-cs-jacquard",
+      "target": "sci-cs-babbage",
+      "relation_type": "catalyzed",
+      "label": "穿孔卡片织机直接启发分析机指令输入",
+      "note": "巴贝奇受雅卡尔卡片启发，将控制指令与数据卡片引入通用分析机蓝图。"
+    },
+    {
+      "id": "ecs04-03",
+      "source": "brk-cs-mechanical-calculators",
+      "target": "sci-cs-babbage",
+      "relation_type": "built_on",
+      "label": "从专用四则计算器跃升为通用分析机",
+      "note": "巴贝奇突破齿轮加法器局限，构想带 CPU（Mill）与内存（Store）的可编程机器。"
+    },
+    {
+      "id": "ecs04-04",
+      "source": "sci-cs-babbage",
+      "target": "brk-cs-analytical-engine-program",
+      "relation_type": "authored_or_led",
+      "label": "完成差分机与分析机通用机械计算架构",
+      "note": "分析机确立了存储器、运算器与条件分支循环的现代计算机逻辑雏形。"
+    },
+    {
+      "id": "ecs04-05",
+      "source": "sci-cs-lovelace",
+      "target": "brk-cs-analytical-engine-program",
+      "relation_type": "authored_or_led",
+      "label": "编出首个算法程序并提出通用符号计算远见",
+      "note": "洛夫莱斯在《注释》中预见计算机将超越数字而处理音乐、图形与万物符号。"
+    },
+    {
+      "id": "ecs04-06",
+      "source": "brk-cs-analytical-engine-program",
+      "target": "con-cs-19c-programmable-data-network",
+      "relation_type": "authored_or_led",
+      "label": "奠定通用软件独立于硬件的理论蓝图",
+      "note": "巴贝奇与洛夫莱斯在 19 世纪提前一个世纪点亮了现代计算机架构之光。"
+    },
+    {
+      "id": "ecs04-07",
+      "source": "brk-cs-optical-telegraph-network",
+      "target": "sci-cs-morse",
+      "relation_type": "built_on",
+      "label": "从受雾阻挡的光学塔升级为全天候有线电报",
+      "note": "莫尔斯结合电磁铁与频率压缩电码彻底突破光学电报的距离与天气局限。"
+    },
+    {
+      "id": "ecs04-08",
+      "source": "sci-cs-morse",
+      "target": "brk-cs-morse-telegraph-network",
+      "relation_type": "authored_or_led",
+      "label": "发明莫尔斯电码并贯通跨大西洋海底电缆",
+      "note": "高频短码与电气中继使全球信息传递首次超越交通工具物理速度。"
+    },
+    {
+      "id": "ecs04-09",
+      "source": "brk-cs-morse-telegraph-network",
+      "target": "con-cs-19c-programmable-data-network",
+      "relation_type": "authored_or_led",
+      "label": "确立离散电气编码与实时远程通信底座",
+      "note": "莫尔斯与波多电传编码开启了电气比特通信的百年演化。"
+    },
+    {
+      "id": "ecs04-10",
+      "source": "sci-cs-jacquard",
+      "target": "sci-cs-hollerith",
+      "relation_type": "built_on",
+      "label": "穿孔卡片与电磁检测结合诞生电动制表机",
+      "note": "霍勒里斯把穿孔卡片用于人口数据批处理，将十年普查缩短至一年半并奠基 IBM。"
+    },
+    {
+      "id": "ecs04-11",
+      "source": "sci-cs-hollerith",
+      "target": "con-cs-19c-programmable-data-network",
+      "relation_type": "authored_or_led",
+      "label": "开创大规模结构化数据自动化批处理",
+      "note": "霍勒里斯机电制表机打通了政府统计与商业数据处理市场。"
+    },
+    {
+      "id": "ecs04-12",
+      "source": "con-cs-19c-programmable-data-network",
+      "target": "imp-cs-19c-global-markets-census",
+      "relation_type": "impacted",
+      "label": "电报同步金融与穿孔卡重塑现代企业管理",
+      "note": "全球证券新闻同步与百万级数据制表彻底改变了现代经济与治理效率。"
+    },
+    {
+      "id": "ecs04-13",
+      "source": "brk-cs-morse-telegraph-network",
+      "target": "imp-cs-19c-global-markets-census",
+      "relation_type": "impacted",
+      "label": "海底电缆催生全球实时证券套利与通讯社",
+      "note": "跨洋电报消除洲际信息滞后，塑形现代全球化市场结构。"
+    },
+    {
+      "id": "ecs04-14",
+      "source": "sci-cs-lovelace",
+      "target": "con-cs-19c-programmable-data-network",
+      "relation_type": "authored_or_led",
+      "label": "提出“软件算法独立于硬件”的通用符号思想",
+      "note": "洛夫莱斯在《注释》中预言计算机将超越算术而处理音乐、图形与万物符号。"
+    }
+  ]
+}

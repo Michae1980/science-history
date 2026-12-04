@@ -1,0 +1,1167 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "computer_info",
+  "era_id": "era-07",
+  "title": "个人电脑、关系数据库、TCP/IP 与万维网",
+  "description": "1970–1999 年，涵盖科德关系数据库与 SQL、高德纳算法体系、瑟夫与卡恩 TCP/IP、迪菲—赫尔曼公钥交换、以太网、姚期智多方安全计算、RISC 芯片、GNU/Linux、兰伯特 Paxos 及伯纳斯-李发明万维网。",
+  "nodes": [
+    {
+      "id": "sci-cs-codd",
+      "title": "埃德加·科德",
+      "english_title": "Edgar F. Codd",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1970,
+      "end_year": 1981,
+      "year_display": "1923–2003（关系模型论文 1970 / 1981 图灵奖）",
+      "region": "western",
+      "branches": [
+        "databases_distributed_systems"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "IBM 英国裔计算机科学家、关系数据库之父，1970 年发表颠覆性论文提出“关系数据模型”——用严格的一阶谓词逻辑与集合论二维表彻底取代当时繁琐脆弱的树状/网状指针数据库，直接催生了沿用至今的 SQL 语言与整个现代企业数据基建。",
+      "popular_layer": {
+        "background": "1960 年代层次与网状数据库要求程序员手动沿着物理磁盘指针穿行查找数据，数据结构稍一变动整个应用软件便会崩溃。",
+        "core_insight": "科德（Codd）主张将数据逻辑结构（行与列组成的二维关系表）与底层物理存储彻底分离，用户只需用声明式集合运算说“我要什么数据”，而由数据库优化器自动决定“如何高效去取”。",
+        "evolution_chain": "IBM System R 与伯克利 Ingres 团队随后据此研发出 SQL 语言与 Oracle、DB2、PostgreSQL 等关系数据库系统，吉姆·格雷更补齐了事务 ACID 原子性铁律。",
+        "external_impact": "迄今全球银行账务、电商订单、民航调度与政务档案仍绝大多数运行在关系数据库之上。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据科德 1970 年 CACM《大型共享数据库的关系模型》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-028",
+            "citation": "Codd, E. F. A Relational Model of Data for Large Shared Data Banks. Communications of the ACM, 1970, 13(6): 377–387.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "关系数据库",
+        "SQL",
+        "人物"
+      ],
+      "keywords": [
+        "埃德加科德",
+        "关系模型",
+        "SQL",
+        "ACID事务"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-codd.jpg",
+          "caption": "埃德加·科德历史肖像",
+          "credit": "埃德加·科德公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "埃德加·科德关系二维表模型与 SQL 数据独立",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-relational-db-sql",
+      "title": "关系数据库模型与 SQL 结构化查询",
+      "english_title": "Relational Database Model & SQL Standard",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1970,
+      "end_year": 1986,
+      "year_display": "1970–1986（SQL ANSI 标准 1986）",
+      "region": "western",
+      "branches": [
+        "databases_distributed_systems"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "mathematics"
+      ],
+      "summary": "将数学集合论与关系代数转化为全球通用的商业数据管理标准，通过主外键约束、范式分解与 ACID 事务保证海量并发读写下的严密数据一致性。",
+      "popular_layer": {
+        "background": "多用户高并发场景下同时改写同一份账户余额或库存，极易产生数据覆盖与脏读灾难。",
+        "core_insight": "关系模型叠加锁机制与预写日志事务（吉姆·格雷 1998 图灵奖），使成千上万用户可安全并发查询更新同一核心数据库而互不破坏一致性。",
+        "evolution_chain": "1986 年 SQL 成为国际标准，21 世纪虽出现面向非结构化大数据的 NoSQL 浪潮，关系模型与分布式 NewSQL 依然稳居数据基座核心。",
+        "external_impact": "支撑了信用卡清算、全球供应链 ERP 与互联网早期动态网站的全部后台数据持久层。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据科德 1970 年原论文与 Ceruzzi（2003）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-028",
+            "citation": "Codd, E. F. A Relational Model of Data for Large Shared Data Banks. Communications of the ACM, 1970, 13(6): 377–387.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "数据库",
+        "事务一致性"
+      ],
+      "keywords": [
+        "关系数据库",
+        "SQL",
+        "关系代数",
+        "企业数据底座"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "关系表集合运算与 ACID 并发事务基石",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-knuth",
+      "title": "唐纳德·高德纳（高德纳）",
+      "english_title": "Donald E. Knuth",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1973,
+      "end_year": 1984,
+      "year_display": "1938–（《计算机程序设计艺术》/ 1974 图灵奖 / TeX）",
+      "region": "western",
+      "branches": [
+        "algorithms_data_structures",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "mathematics"
+      ],
+      "summary": "“算法分析之父”与文学化编程倡导者，自 1968 年起持续撰写的巨著《计算机程序设计艺术》（TAOCP）将零散编程技巧升华为严密数学分析的算法科学，系统推广大 O 渐近复杂度表示法；为把书排印得足够优美，他还顺手发明了统治全球数理学术出版近半世纪的 TeX 排版系统与 Metafont。",
+      "popular_layer": {
+        "background": "早期软件编写全凭个人经验直觉，缺乏统一衡量“排序或查找算法在海量输入下究竟谁更快”的数学分析框架。",
+        "core_insight": "高德纳（Knuth）率先用组合数学与渐近分析精确剖析每一步算法运行次数与存储开销，发明 KMP 字符串匹配算法与 LR 语法分析器，确立“算法与数据结构”作为计算机科学独立核心支柱。",
+        "evolution_chain": "他提出的“过早优化是万恶之源”与文学化编程理念影响了几代开发者；其创立的 TeX / LaTeX 系统成为全球数学、物理与计算机论文事实标准。",
+        "external_impact": "凡写过一段排序代码或排版过一篇数学公式论文的学者，几乎无不直接受惠于高德纳。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据高德纳《计算机程序设计艺术》系列及 1974 年图灵奖文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-029",
+            "citation": "Knuth, D. E. The Art of Computer Programming, Vols. 1–3 (1968–1973) & Literate Programming / TeX.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "算法之父",
+        "TeX排版",
+        "人物"
+      ],
+      "keywords": [
+        "高德纳",
+        "TAOCP",
+        "算法分析",
+        "TeX"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-knuth.jpg",
+          "caption": "唐纳德·高德纳（高德纳）历史肖像",
+          "credit": "唐纳德·高德纳公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "高德纳算法渐近分析与 TeX 学术排版系统",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-cerf-kahn",
+      "title": "文特·瑟夫与鲍勃·卡恩",
+      "english_title": "Vint Cerf & Bob Kahn",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1974,
+      "end_year": 1983,
+      "year_display": "1974–1983（TCP 论文 1974 / ARPANET 切换 1983 / 2004 图灵奖）",
+      "region": "western",
+      "branches": [
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "“互联网之父”双雄：1974 年联手发表划时代论文设计出“传输控制协议（TCP）”（随后拆分为网际互联 IP 与可靠传输 TCP），允许结构完全不同的无线电、卫星与局域网通过通用“网关路由器”无缝拼成一张无边界“网络之网（Internet）”。",
+      "popular_layer": {
+        "background": "1970 年代初 ARPANET 之外又冒出夏威夷 ALOHA 无线网、卫星网与以太网，各网络数据包尺寸与协议互不兼容，彼此如同孤岛。",
+        "core_insight": "瑟夫（Cerf）与卡恩（Kahn）贯彻极简“沙漏模型”与端到端原则：中间网络层（IP）只管尽最大努力把数据包送到目标地址而无需理解上层应用，可靠性、重传与顺序重组全由终端主机（TCP）负责。",
+        "evolution_chain": "1983 年 1 月 1 日 ARPANET 全面切换至 TCP/IP 协议，标志着现代互联网（Internet）正式诞生；这套开放免专利费的协议栈随后吞并了所有专有商业网络协议。",
+        "external_impact": "使地球上每一台手机、服务器与物联网设备都能在统一 IP 寻址下自由互联。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据瑟夫与卡恩 1974 年 IEEE 通信汇刊《分组网络互联协议》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-030",
+            "citation": "Cerf, V. G., & Kahn, R. E. A Protocol for Packet Network Intercommunication. IEEE Transactions on Communications, 1974, 22(5): 637–648.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "互联网之父",
+        "TCP/IP",
+        "人物"
+      ],
+      "keywords": [
+        "文特瑟夫",
+        "鲍勃卡恩",
+        "TCP/IP",
+        "沙漏模型"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-cerf-kahn.jpg",
+          "caption": "文特·瑟夫公开照片",
+          "credit": "文特·瑟夫公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "瑟夫—卡恩 TCP/IP 沙漏模型联通异构网络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-diffie-hellman",
+      "title": "惠特菲尔德·迪菲与马丁·赫尔曼",
+      "english_title": "Whitfield Diffie & Martin Hellman",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1976,
+      "end_year": 1976,
+      "year_display": "1976（《密码学的新方向》/ 2015 图灵奖）",
+      "region": "western",
+      "branches": [
+        "cryptography_security"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "military_geopolitics"
+      ],
+      "summary": "现代公钥密码学革命的引爆者，1976 年发表《密码学的新方向》，石破天惊地提出“非对称加密”与“数字签名”概念，并给出基于离散对数的迪菲—赫尔曼密钥交换协议，让互不相识的双方能在完全公开窃听的信道上商定出一把共同秘密钥匙。",
+      "popular_layer": {
+        "background": "几千年来密码学有一条不可动摇的铁律：通信双方必须提前秘密碰头约定同一把密钥，这在开放互联网大规模商业化面前完全行不通。",
+        "core_insight": "迪菲（Diffie）与赫尔曼（Hellman）利用“单向陷门函数”思想（如模幂运算易算而离散对数极难逆推），犹如在公开场合交换混合颜料般凭空协商出只有双方知道的共享密钥，彻底解放了安全通信。",
+        "evolution_chain": "受这篇论文直接激发，里维斯特、沙米尔与阿德曼次年即发明首个完备公钥加密算法 RSA；后来才解密英国 GCHQ 埃利斯与考克斯曾于 1970 年代初秘密发现过类似构想但因保密未发表。",
+        "external_impact": "奠定了全球网上银行、TLS/HTTPS 加密协议与区块链数字签名的信任基石。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据迪菲与赫尔曼 1976 年 IEEE 信息论汇刊原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-031",
+            "citation": "Diffie, W., & Hellman, M. E. New Directions in Cryptography. IEEE Transactions on Information Theory, 1976, 22(6): 644–654.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "公钥密码",
+        "密钥交换",
+        "人物"
+      ],
+      "keywords": [
+        "迪菲",
+        "赫尔曼",
+        "非对称加密",
+        "数字签名"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-diffie-hellman.jpg",
+          "caption": "惠特菲尔德·迪菲公开照片",
+          "credit": "惠特菲尔德·迪菲公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "迪菲—赫尔曼公开信道密钥交换原理",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-tcpip-ethernet-internet",
+      "title": "TCP/IP 互联网协议栈与以太网局域网",
+      "english_title": "TCP/IP Internet Suite & Ethernet LAN",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1976,
+      "end_year": 1983,
+      "year_display": "1976–1983",
+      "region": "western",
+      "branches": [
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "向外由 TCP/IP 协议栈打通跨洲广域互联，向内由罗伯特·梅特卡夫（1976 论文 / 2022 图灵奖）在施乐帕克发明的以太网（Ethernet）用一根共享电缆加冲突检测（CSMA/CD）低成本连起办公室内全部电脑，内外合围铸就现代网络基础设施。",
+      "popular_layer": {
+        "background": "个人电脑与工作站开始涌入企业与高校后，昂贵的大型机专线无法满足高密度局域共享打印与文件传输。",
+        "core_insight": "以太网简单、廉价且即插即用，迅速统一全球局域网；1983 年 TCP/IP 正式成为互联网标准传输底座，加上 DNS 域名系统把冰冷 IP 地址转化为人类可读网址。",
+        "evolution_chain": "在“先修好高速公路，再跑万维网超级跑车”的接力下，互联网在 1990 年代迎来了全球商业与公众大爆发。",
+        "external_impact": "催生了“网络价值与节点数平方成正比”的梅特卡夫定律，深刻改变人类社会组织与信息流动形态。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据瑟夫与卡恩（1974）及梅特卡夫与博格斯 1976 年 CACM 以太网原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-030",
+            "citation": "Cerf, V. G., & Kahn, R. E. A Protocol for Packet Network Intercommunication. IEEE Transactions on Communications, 1974, 22(5): 637–648.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-032",
+            "citation": "Metcalfe, R. M., & Boggs, D. R. Ethernet: Distributed Packet Switching for Local Computer Networks. Communications of the ACM, 1976, 19(7): 395–404.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "互联网协议",
+        "以太网"
+      ],
+      "keywords": [
+        "TCP/IP",
+        "以太网",
+        "DNS域名",
+        "梅特卡夫定律"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "以太网局域连接与 TCP/IP 全球互联架构",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-yao-andrew",
+      "title": "姚期智",
+      "english_title": "Andrew Chi-Chih Yao",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1979,
+      "end_year": 1995,
+      "year_display": "1946–（通信复杂性 1979 / 安全多方计算 1982 / 2000 图灵奖）",
+      "region": "chinese",
+      "branches": [
+        "algorithms_data_structures",
+        "cryptography_security",
+        "quantum_computing_info"
+      ],
+      "impact_domains": [
+        "mathematics"
+      ],
+      "summary": "华裔计算理论大师与迄今唯一获图灵奖的华人学者（2000 年），开创分布式“通信复杂性”理论、证明伪随机数生成与单向函数的严格等价关系，并在 1982 年提出著名的“百万富翁问题”奠基安全多方计算（MPC）与混乱电路，90 年代还奠基量子通信复杂性。",
+      "popular_layer": {
+        "background": "当多个互相不信任的参与方既想联合计算某个共同结果（如比谁更富有或联合训练医疗模型），又不愿泄露各自私密数据时，传统加密通信无能为力。",
+        "core_insight": "姚期智（Andrew Yao）证明无需可信第三方裁判，仅凭密码学协议（混乱电路 Garbled Circuits）就能让各方在全程不暴露原始输入的前提下算出精确函数结果；其极小极大“姚氏原则”则是分析随机算法下界的万能工具。",
+        "evolution_chain": "2004 年他全职回国创办清华“姚班”，培养出大批活跃在当代 AI、算法与量子信息最前沿的青年领军人才。",
+        "external_impact": "安全多方计算与联邦隐私计算如今正广泛应用于跨机构金融风控、医疗联合科研与零知识证明区块链。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据姚期智 1979 年 STOC 与 1982 年 FOCS 原始奠基论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-033",
+            "citation": "Yao, A. C.-C. Some Complexity Questions Related to Distributive Computing (STOC 1979) & Protocols for Secure Computations (FOCS 1982).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "中国传统",
+        "多方安全计算",
+        "人物"
+      ],
+      "keywords": [
+        "姚期智",
+        "百万富翁问题",
+        "安全多方计算",
+        "通信复杂性"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-yao-andrew.jpg",
+          "caption": "姚期智历史肖像",
+          "credit": "姚期智公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "姚期智安全多方计算与混乱电路隐私保护",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-hennessy-patterson",
+      "title": "约翰·轩尼诗与大卫·帕特森",
+      "english_title": "John L. Hennessy & David A. Patterson",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1981,
+      "end_year": 1990,
+      "year_display": "1981–1990（RISC 架构 / 2017 图灵奖）",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os"
+      ],
+      "impact_domains": [
+        "engineering_materials"
+      ],
+      "summary": "现代微处理器体系结构量化设计宗师，1980 年代初挑战“指令集越复杂越好（CISC）”的行业惯例，分别在斯坦福（MIPS）与伯克利（RISC）倡导“精简指令集计算机（RISC）”——把芯片硅片面积省下来做多级流水线与片上高速缓存，合著经典圣经《计算机体系结构：量化研究方法》。",
+      "popular_layer": {
+        "background": "1970 年代末微处理器盲目堆砌复杂指令，导致译码电路臃肿不堪，芯片宝贵的晶体管被浪费在极少使用的冷僻指令上。",
+        "core_insight": "轩尼诗（Hennessy）与帕特森（Patterson）用详尽程序统计数据证明 80% 的运行时间只用到 20% 的简单指令，遂大刀阔斧精简定长指令，使每个时钟周期执行一条指令成为可能，推动芯片性能连续十余年以每年 50% 惊人速度跃升。",
+        "evolution_chain": "英国 ARM 公司吸收 RISC 理念后横扫全球智能手机与嵌入式设备；2010 年代后帕特森团队更发起开放免费的 RISC-V 指令集革命。",
+        "external_impact": "重塑了微处理器工程教育与全球移动芯片产业格局。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据轩尼诗与帕特森 1990 年经典专著及 2017 年图灵奖颁奖文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-034",
+            "citation": "Hennessy, J. L., & Patterson, D. A. Computer Architecture: A Quantitative Approach (1990); ACM Turing Award Citation, 2017.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "RISC架构",
+        "芯片量化设计",
+        "人物"
+      ],
+      "keywords": [
+        "轩尼诗",
+        "帕特森",
+        "RISC",
+        "ARM与RISC-V"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-hennessy-patterson.jpg",
+          "caption": "约翰·轩尼诗公开照片",
+          "credit": "约翰·轩尼诗公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "轩尼诗—帕特森 RISC 精简指令集芯片设计",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-stallman-torvalds",
+      "title": "理查德·斯托曼与林纳斯·托瓦兹",
+      "english_title": "Richard Stallman & Linus Torvalds",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1985,
+      "end_year": 1991,
+      "year_display": "1985–1991（GNU 1985 / Linux 0.01 1991）",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "全球自由与开源软件运动双核心缔造者：1980 年代斯托曼发起 GNU 计划、创建 GCC 编译器与“著佐权（Copyleft）GPL 许可”捍卫用户修改分享软件源码自由；1991 年芬兰大学生托瓦兹在邮件组发布类 UNIX 开源内核“Linux”，借互联网全球程序员协同迅速成长为数字世界基础设施底座（后来还顺手发明了分布式版本工具 Git）。",
+      "popular_layer": {
+        "background": "1980 年代商业软件兴起，源代码被锁进黑盒保密，连修复打印机驱动里的一个小错误都变成非法行为。",
+        "core_insight": "GNU 工具链与 Linux 内核一拍即合（GNU/Linux），证明全球分散志愿者通过开放协作写出的操作系统在稳定性与性能上甚至能超越闭源商业巨头。",
+        "evolution_chain": "Linux 如今运行着全球前五百强超级计算机的 100%、绝大多数云计算服务器以及数十亿部 Android 智能手机。",
+        "external_impact": "深刻重构了人类知识生产与科技协同的“开源共创”文化模式。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据斯托曼 1985 年《GNU 宣言》与托瓦兹 1991 年 8 月 Linux 0.01 公开帖。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-037",
+            "citation": "Torvalds, L. Linux 0.01 Announcement (comp.os.minix, August 25, 1991); Stallman, R., GNU Manifesto (1985).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "开源运动",
+        "Linux",
+        "人物"
+      ],
+      "keywords": [
+        "斯托曼",
+        "托瓦兹",
+        "Linux",
+        "开源协议"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-stallman-torvalds.jpg",
+          "caption": "林纳斯·托瓦兹公开照片",
+          "credit": "林纳斯·托瓦兹公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "GNU/Linux 自由开源软件全球协同生态",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-pc-gnu-linux",
+      "title": "GNU/Linux 自由开源软件运动与个人电脑普及",
+      "english_title": "GNU/Linux Open-Source Movement & Personal Computer Revolution",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1975,
+      "end_year": 1995,
+      "year_display": "1975–1995",
+      "region": "global",
+      "branches": [
+        "computer_architecture_os"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "1975 年起微处理器催生 Altair 8800、Apple II 与 IBM PC 把计算机从空调机房请进普通家庭与书桌；1985–1991 年兴起的 GNU/Linux 自由开源运动则打破了商业垄断，让任何学生和初创公司都能免费获得工业级服务器与开发工具链。",
+      "popular_layer": {
+        "background": "个人电脑解决了“硬件买得起”的难题，而自由开源软件则解决了“底层操作系统与编译器用得起、改得了”的瓶颈。",
+        "core_insight": "个人桌面图形化（Macintosh / Windows）与服务器端开源生态（Linux / Apache / MySQL / PHP，即 LAMP 架构）联手引爆了 1990 年代末消费互联网创业狂潮。",
+        "evolution_chain": "开源协同模式随后进一步延伸到 Python、Git、Kubernetes 与当代开源大语言模型生态。",
+        "external_impact": "实现了算力民主化与软件基础设施的全球公共品化。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Ceruzzi（2003）及 GNU/Linux 原文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-037",
+            "citation": "Torvalds, L. Linux 0.01 Announcement (comp.os.minix, August 25, 1991); Stallman, R., GNU Manifesto (1985).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "个人电脑",
+        "开源生态"
+      ],
+      "keywords": [
+        "个人电脑",
+        "Linux",
+        "LAMP架构",
+        "算力民主化"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "个人电脑桌面普及与开源服务器双轮驱动",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-berners-lee",
+      "title": "蒂姆·伯纳斯-李",
+      "english_title": "Tim Berners-Lee",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1989,
+      "end_year": 1994,
+      "year_display": "1955–（WWW 提案 1989 / 2016 图灵奖）",
+      "region": "western",
+      "branches": [
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "英国计算机科学家与“万维网（World Wide Web）之父”，1989 年在欧洲核子研究中心（CERN）为解决跨国物理学家共享海量实验文档难题，提议将互联网 TCP/IP 与超文本嫁接，亲自写就全球首个网页服务器、浏览器以及 URL、HTTP、HTML 三大开放标准，并说服 CERN 放弃专利将万维网无偿献给全人类。",
+      "popular_layer": {
+        "background": "1980 年代末互联网（TCP/IP）已经存在，但普通人要使用 FTP、Gopher 等命令才能艰难获取零散文件，信息之间缺乏点击即达的统一超链接。",
+        "core_insight": "伯纳斯-李（Berners-Lee）用“统一资源定位符（URL）”“超文本传输协议（HTTP）”与“超文本标记语言（HTML）”三把极简钥匙，让任何人在任何电脑上发布的文档都能被全球任何人一键链接浏览。",
+        "evolution_chain": "1993 年 NCSA Mosaic 图形浏览器与随后 Netscape、Google 搜索引擎相继登场，万维网在几年内把互联网从学者小圈子变成全人类的数字广场。",
+        "external_impact": "被公认为 20 世纪末改变人类信息获取、商业交易与社交方式最深远的单一技术发明。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据伯纳斯-李 1989 年 3 月 CERN《信息管理：一项提案》原始文档。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-036",
+            "citation": "Berners-Lee, T. Information Management: A Proposal (CERN, March 1989) & Weaving the Web, HarperSanFrancisco, 1999.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "万维网之父",
+        "开放标准",
+        "人物"
+      ],
+      "keywords": [
+        "蒂姆伯纳斯李",
+        "万维网",
+        "HTTP",
+        "HTML与URL"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-berners-lee.jpg",
+          "caption": "蒂姆·伯纳斯-李历史肖像",
+          "credit": "蒂姆·伯纳斯-李公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "伯纳斯-李 URL/HTTP/HTML 打造万维网",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-world-wide-web",
+      "title": "万维网（WWW）、HTTP 与超文本浏览革命",
+      "english_title": "World Wide Web, HTTP & Hypertext Browsing Revolution",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1989,
+      "end_year": 1995,
+      "year_display": "1989–1995",
+      "region": "global",
+      "branches": [
+        "networking_internet_web",
+        "databases_distributed_systems"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "基于开放免专利标准的全球分布式超文本信息空间：只要遵循 URL 寻址、HTTP 无状态请求响应与 HTML 标记，任何节点均可平等发布、互链与检索信息，瞬间激活了互联网沉睡二十年的商业与文化潜能。",
+      "popular_layer": {
+        "background": "在万维网之前，互联网应用彼此割裂，且封闭商业在线服务（如 CompuServe）试图各自圈地收费。",
+        "core_insight": "CERN 于 1993 年宣布万维网核心代码进入公有领域，开放性彻底战胜了封闭围墙花园，催生了浏览器、门户搜索（Yahoo / Google）、电子商务（Amazon）与维基百科等全新物种。",
+        "evolution_chain": "进入 21 世纪，Web 2.0 社交网络、RESTful API 与云计算服务全部生长在 HTTP/Web 标准架构之上。",
+        "external_impact": "构建了人类历史上规模最大、门槛最低的知识共享与数字经济公共空间。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据伯纳斯-李 1989 年提案与《编织万维网》（1999）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-036",
+            "citation": "Berners-Lee, T. Information Management: A Proposal (CERN, March 1989) & Weaving the Web, HarperSanFrancisco, 1999.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "万维网",
+        "开放互联网"
+      ],
+      "keywords": [
+        "WWW",
+        "超文本",
+        "公有领域",
+        "浏览器时代"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "万维网三大开放协议串联全球超文本空间",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-lamport",
+      "title": "莱斯利·兰伯特",
+      "english_title": "Leslie Lamport",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1978,
+      "end_year": 1998,
+      "year_display": "1941–（逻辑时钟 1978 / Paxos 1998 / 2013 图灵奖）",
+      "region": "western",
+      "branches": [
+        "databases_distributed_systems",
+        "algorithms_data_structures"
+      ],
+      "impact_domains": [
+        "mathematics"
+      ],
+      "summary": "分布式系统理论奠基大师，1978 年发表经典论文阐明没有全局物理时钟的分布式节点如何用“逻辑时钟（Lamport Timestamps）”定义事件因果先后顺序，并提出拜占庭将军问题与容错分布式共识算法 Paxos（他还顺手为高德纳的 TeX 编写了风靡全球的宏包 LaTeX）。",
+      "popular_layer": {
+        "background": "当系统扩展到成百上千台跨机房服务器时，单机硬件随时可能宕机、网络延迟与丢包防不胜防，多台机器如何对同一份状态达成一致成为噩梦。",
+        "core_insight": "兰伯特（Lamport）把物理时间相对论直觉引入计算机网络，证明即使在少数节点崩溃甚至恶意叛变（拜占庭容错）的情况下，系统依然能通过严谨的多数派投票协议（Paxos）保证永不分叉一致。",
+        "evolution_chain": "Paxos 及其简化版 Raft 如今是谷歌 Spanner/Chubby、etcd、ZooKeeper 与全部现代云原生分布式数据库的“心脏共识引擎”。",
+        "external_impact": "没有兰伯特的分布式一致性理论，21 世纪的全球云计算与高可用数据中心便无从谈起。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据兰伯特 1978 年 CACM 逻辑时钟论文与 1998 年 Paxos 原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-035",
+            "citation": "Lamport, L. Time, Clocks, and the Ordering of Events in a Distributed System (CACM 1978) & The Part-Time Parliament (Paxos, 1998).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "分布式共识",
+        "LaTeX",
+        "人物"
+      ],
+      "keywords": [
+        "莱斯利兰伯特",
+        "Paxos",
+        "逻辑时钟",
+        "拜占庭容错"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-lamport.jpg",
+          "caption": "莱斯利·兰伯特历史肖像",
+          "credit": "莱斯利·兰伯特公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "兰伯特逻辑时钟与 Paxos 分布式共识基石",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-cs-open-protocols-distributed-data",
+      "title": "开放互联协议、关系数据与开源分布式系统",
+      "english_title": "Open Protocols, Relational Data & Open Distributed Systems",
+      "node_kind": "concept",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1989,
+      "end_year": 1999,
+      "year_display": "1970–1999",
+      "region": "global",
+      "branches": [
+        "networking_internet_web",
+        "databases_distributed_systems",
+        "cryptography_security"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "20 世纪末三十年塑造了互联网数字文明的“黄金铁三角”：以关系数据库与 Paxos 保证数据有序一致、以开放免专利协议（TCP/IP + HTTP + 公钥密码）保证全球无壁垒安全连接、以 GNU/Linux 开源生态保证软件基础设施普惠共享。",
+      "popular_layer": {
+        "background": "1970 年代起，计算机工业曾面临封闭专有网络协议、私有操作系统与脆弱文件系统的重重壁垒。",
+        "core_insight": "开放标准与数学化工程设计最终压倒封闭围墙：软件不再只是单机工具，而成为跨越全球服务器与个人桌面的协同网络生态。",
+        "evolution_chain": "这套 1990 年代末成熟的技术底座，在 21 世纪初立即托举起移动互联网、云计算大数据与人工智能爆发。",
+        "external_impact": "确立了现代数字经济“开放协议 + 开源底座 + 数据驱动”的基本运行逻辑。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Ceruzzi（2003）与 Campbell-Kelly 等（2013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "科学概念",
+        "黄金铁三角"
+      ],
+      "keywords": [
+        "开放协议",
+        "分布式一致",
+        "开源底座",
+        "数字广场"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "开放协议、关系数据与开源软件黄金铁三角",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-cs-ecommerce-digital-society",
+      "title": "电子商务、搜索引擎与全球数字媒体社会成型",
+      "english_title": "E-Commerce, Search Engines & Global Digital Society",
+      "node_kind": "impact",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1995,
+      "end_year": 1999,
+      "year_display": "1990s 末",
+      "region": "global",
+      "branches": [
+        "networking_internet_web",
+        "cryptography_security",
+        "databases_distributed_systems"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "万维网、关系数据库、HTTPS 加密与个人电脑在 1990 年代末汇流，短短五年间催生出搜索引擎（Google PageRank 图算法）、在线购物（Amazon / 阿里巴巴前夜）、在线百科与全球数字化办公浪潮。",
+      "popular_layer": {
+        "background": "当数亿普通家庭通过调制解调器与宽带接入万维网时，人类社会首次面临“信息爆炸过载”与“远程商业信任”两大全新需求。",
+        "core_insight": "基于图论特征向量的链接排序算法让海量网页瞬息可查，基于迪菲—赫尔曼与 RSA 的 SSL/TLS 锁头图标则让消费者敢于在网上输入信用卡号。",
+        "evolution_chain": "互联网泡沫破灭后幸存的开放平台在 21 世纪初演化为改变人类生活全部维度的移动与云端智能生态。",
+        "external_impact": "人类文明由此正式迈入“全天候在线的数字信息社会”。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Ceruzzi（2003）与 Campbell-Kelly 等（2013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "跨领域影响",
+        "数字社会"
+      ],
+      "keywords": [
+        "电子商务",
+        "搜索引擎",
+        "TLS加密",
+        "数字经济成型"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ecs07-01",
+      "source": "sci-cs-codd",
+      "target": "brk-cs-relational-db-sql",
+      "relation_type": "authored_or_led",
+      "label": "提出关系二维表模型并直接催生 SQL 标准",
+      "note": "科德将数学集合论引入数据库，实现数据逻辑与物理存储分离。"
+    },
+    {
+      "id": "ecs07-02",
+      "source": "brk-cs-relational-db-sql",
+      "target": "con-cs-open-protocols-distributed-data",
+      "relation_type": "authored_or_led",
+      "label": "确立并发事务一致性数据底座",
+      "note": "关系模型与 ACID 事务成为互联网后台与企业系统的基石。"
+    },
+    {
+      "id": "ecs07-03",
+      "source": "sci-cs-knuth",
+      "target": "con-cs-open-protocols-distributed-data",
+      "relation_type": "authored_or_led",
+      "label": "将编程技巧升华为严密算法分析科学",
+      "note": "高德纳 TAOCP 与渐近复杂度体系统一了算法设计与数据结构评估标准。"
+    },
+    {
+      "id": "ecs07-04",
+      "source": "brk-cs-arpanet-packet-switching",
+      "target": "sci-cs-cerf-kahn",
+      "relation_type": "built_on",
+      "label": "将单网分组交换扩展为跨异构网络 TCP/IP",
+      "note": "瑟夫与卡恩提出端到端沙漏协议，实现全球异构网络无缝互联。"
+    },
+    {
+      "id": "ecs07-05",
+      "source": "sci-cs-cerf-kahn",
+      "target": "brk-cs-tcpip-ethernet-internet",
+      "relation_type": "authored_or_led",
+      "label": "确立 TCP/IP 协议栈统合全球互联网",
+      "note": "1983 年 ARPANET 全面切换 TCP/IP，现代互联网正式诞生。"
+    },
+    {
+      "id": "ecs07-06",
+      "source": "sci-cs-diffie-hellman",
+      "target": "brk-cs-tcpip-ethernet-internet",
+      "relation_type": "catalyzed",
+      "label": "公钥交换与非对称签名护航开放互联网通信",
+      "note": "迪菲—赫尔曼密钥交换解决了开放网络陌生人安全通信的根本难题。"
+    },
+    {
+      "id": "ecs07-07",
+      "source": "sci-cs-diffie-hellman",
+      "target": "sci-cs-yao-andrew",
+      "relation_type": "built_on",
+      "label": "从双方密钥加密拓展至多方隐私协同计算",
+      "note": "姚期智把现代密码学推进到不泄露各自输入的安全多方计算与混乱电路。"
+    },
+    {
+      "id": "ecs07-08",
+      "source": "sci-cs-knuth",
+      "target": "sci-cs-yao-andrew",
+      "relation_type": "parallel_with",
+      "label": "共同夯实算法分析与计算复杂性理论大厦",
+      "note": "高德纳算法剖析与姚氏分布通信复杂性理论共同塑造现代算法科学。"
+    },
+    {
+      "id": "ecs07-09",
+      "source": "sci-cs-hennessy-patterson",
+      "target": "brk-cs-pc-gnu-linux",
+      "relation_type": "verified_or_enabled",
+      "label": "RISC 精简指令集大幅拉升微处理器性价比",
+      "note": "量化芯片设计与流水线缓存优化加速了高性能桌面与移动芯片普及。"
+    },
+    {
+      "id": "ecs07-10",
+      "source": "sci-cs-thompson-ritchie",
+      "target": "sci-cs-stallman-torvalds",
+      "relation_type": "built_on",
+      "label": "类 UNIX 哲学在自由开源 Linux 内核重获新生",
+      "note": "斯托曼 GNU 工具链与托瓦兹 Linux 内核联手打破商业闭源垄断。"
+    },
+    {
+      "id": "ecs07-11",
+      "source": "sci-cs-stallman-torvalds",
+      "target": "brk-cs-pc-gnu-linux",
+      "relation_type": "authored_or_led",
+      "label": "开创全球互联网志愿者共创开源操作系统模式",
+      "note": "GNU/Linux 成为全球超算、云端服务器与开源文化的核心基石。"
+    },
+    {
+      "id": "ecs07-12",
+      "source": "brk-cs-tcpip-ethernet-internet",
+      "target": "sci-cs-berners-lee",
+      "relation_type": "verified_or_enabled",
+      "label": "TCP/IP 互联网高速公路托举万维网诞生",
+      "note": "伯纳斯-李在 TCP/IP 之上构建出 URL、HTTP 与 HTML 超文本系统。"
+    },
+    {
+      "id": "ecs07-13",
+      "source": "sci-cs-berners-lee",
+      "target": "brk-cs-world-wide-web",
+      "relation_type": "authored_or_led",
+      "label": "无偿公开 WWW 开放标准引发全球网络爆炸",
+      "note": "放弃专利使万维网迅速成为全人类的公共信息与商业广场。"
+    },
+    {
+      "id": "ecs07-14",
+      "source": "brk-cs-world-wide-web",
+      "target": "con-cs-open-protocols-distributed-data",
+      "relation_type": "authored_or_led",
+      "label": "确立开放免专利标准压倒封闭围墙花园",
+      "note": "HTTP/HTML 成为 21 世纪数字信息文明最核心的互联语言。"
+    },
+    {
+      "id": "ecs07-15",
+      "source": "sci-cs-lamport",
+      "target": "con-cs-open-protocols-distributed-data",
+      "relation_type": "authored_or_led",
+      "label": "Paxos 与逻辑时钟奠定分布式强一致基石",
+      "note": "兰伯特解决了大规模服务器集群在故障与异步网络下的共识难题。"
+    },
+    {
+      "id": "ecs07-16",
+      "source": "con-cs-open-protocols-distributed-data",
+      "target": "imp-cs-ecommerce-digital-society",
+      "relation_type": "impacted",
+      "label": "开放协议、数据库与开源生态催生数字社会",
+      "note": "搜索引擎、电子商务与全球数字化办公在 1990 年代末全面成形。"
+    },
+    {
+      "id": "ecs07-17",
+      "source": "brk-cs-world-wide-web",
+      "target": "imp-cs-ecommerce-digital-society",
+      "relation_type": "impacted",
+      "label": "浏览器与超文本引爆消费互联网大潮",
+      "note": "网页与在线加密交易把数十亿普通用户接入统一数字市场。"
+    },
+    {
+      "id": "ecs07-18",
+      "source": "sci-cs-codd",
+      "target": "con-cs-open-protocols-distributed-data",
+      "relation_type": "authored_or_led",
+      "label": "以关系代数分离数据逻辑与物理存储",
+      "note": "科德的关系模型成为现代企业与互联网后台数据基石。"
+    },
+    {
+      "id": "ecs07-19",
+      "source": "sci-cs-hennessy-patterson",
+      "target": "con-cs-open-protocols-distributed-data",
+      "relation_type": "authored_or_led",
+      "label": "RISC 量化设计支撑桌面与服务器芯片狂飙",
+      "note": "精简指令集架构大幅提升个人电脑与网络服务器算力密度。"
+    }
+  ]
+}

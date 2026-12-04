@@ -1,0 +1,32 @@
+{
+  "pack_kind": "cross_links",
+  "title": "天文学与地球科学及计算机信息科学跨学科演化关联包",
+  "description": "串联从阿波罗登月飞控软件工程、盖亚卫星 PB 级十亿恒星大数据与 IPCC 超级计算气候模式，到 AI 气象大模型加速极端天气预警的天地科学—计算交叉脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xacs-01",
+      "source": "mil-astro-sputnik-apollo11",
+      "target": "imp-cs-coldwar-moonshot-banking",
+      "relation_type": "catalyzed",
+      "label": "阿波罗制导计算机工程实战确立高可靠软件工程规范",
+      "note": "登月任务倒逼发明强容错实时调度软件与软件工程纪律。"
+    },
+    {
+      "id": "xacs-02",
+      "source": "brk-cs-cloud-mapreduce-mobile",
+      "target": "brk-astro-kepler-gaia-surveys",
+      "relation_type": "verified_or_enabled",
+      "label": "分布式大数据存储与检索支撑盖亚十亿恒星三维图谱",
+      "note": "PB 级天体测量数据与全球公开科学数据库依赖现代分布式存储与索引技术。"
+    },
+    {
+      "id": "xacs-03",
+      "source": "brk-cs-transformer-llm",
+      "target": "imp-astro-climate-ai-space-economy",
+      "relation_type": "verified_or_enabled",
+      "label": "AI 物理大模型将全球中期天气预报提速数千倍",
+      "note": "神经网络气象预报模型正与传统超级计算流体模式融合护航全球防灾减灾。"
+    }
+  ]
+}

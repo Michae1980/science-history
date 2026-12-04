@@ -1,0 +1,939 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "computer_info",
+  "era_id": "era-06",
+  "title": "电子通用计算机、编译器、AI 诞生与 ARPANET",
+  "description": "1933–1969 年，涵盖楚泽 Z3 与 ENIAC、维纳控制论、霍珀编译器与巴克斯 FORTRAN、1956 达特茅斯 AI 诞生、摩尔定律、恩格尔巴特“所有演示之母”、ARPANET 首包与 UNIX 起航。",
+  "nodes": [
+    {
+      "id": "sci-cs-zuse",
+      "title": "康拉德·楚泽",
+      "english_title": "Konrad Zuse",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1941,
+      "end_year": 1945,
+      "year_display": "1910–1995（Z3 1941 / Plankalkül 1945）",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "engineering_materials"
+      ],
+      "summary": "德国土木工程师与现代实用计算机先驱，在父母客厅从零起步，1941 年用两千余枚电话继电器建成人类史上首台二进制浮点、程序可控、具图灵完备能力的实用数字计算机“Z3”，随后还设计了世界首个高级算法语言构想 Plankalkül。",
+      "popular_layer": {
+        "background": "二战前夕英美德学者互相隔绝，楚泽因厌倦大学繁琐的建筑结构静力学矩阵计算而立志造出自动算机器。",
+        "core_insight": "楚泽（Zuse）独立采用二进制（用废旧电影胶片打孔作程序带）、浮点表示与机电继电器，使 Z3 在 1941 年成功运转于柏林空气动力学机翼颤振计算；他在 1945 年阿尔卑斯山避难期间更写出包含数组与断言的高级语言笔记。",
+        "evolution_chain": "由于战火封锁与纳粹高层短视未予重视，Z3 原机在 1943 年盟军轰炸中损毁，直到战后才获国际计算机界补认其历史首创地位。",
+        "external_impact": "他随后创办 Zuse KG 公司，成为战后欧洲计算机工业重要先驱。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据楚泽 1993 年回忆录及 Z3 原始设计档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-018",
+            "citation": "Zuse, K. The Computer—My Life. Springer, 1993 (documenting Z3, 1941 & Plankalkül).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "Z3计算机",
+        "二进制浮点",
+        "人物"
+      ],
+      "keywords": [
+        "康拉德楚泽",
+        "Z3",
+        "二进制计算机",
+        "Plankalkul"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-zuse.jpg",
+          "caption": "康拉德·楚泽历史肖像",
+          "credit": "康拉德·楚泽公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "楚泽 Z3 首台二进制程控计算机与高级语言萌芽",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-z3-eniac-electronic",
+      "title": "Z3 机电可编程机与 ENIAC 全电子计算机",
+      "english_title": "Z3 Programmable Machine (1941) & ENIAC Electronic Computer (1945)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1941,
+      "end_year": 1946,
+      "year_display": "1941–1946",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "physics"
+      ],
+      "summary": "1941 年德国 Z3 与英国布莱奇利园破译专用全电子机 Colossus（1943），以及 1945 年底美国宾夕法尼亚大学莫奇利与埃克特率领团队（含凯·麦克纳尔蒂等六位首批电子机女程序员）建成的全电子通用计算机 ENIAC，正式以每秒五千次加法把计算速度从机电毫秒级推入电子微秒级。",
+      "popular_layer": {
+        "background": "二战高射炮弹道表计算与原子弹内爆流体力学模拟完全压垮了手工计算员与机械微分分析仪。",
+        "core_insight": "ENIAC 动用近一万八千只真空管，首次彻底摆脱机械运动部件惯性束缚；为它手动插拔电缆编程的六位杰出女性先驱在实战中摸索出子程序与断点调试技巧，直接促使莫奇利—埃克特—冯·诺依曼团队立即转向“存储程序（EDVAC / IAS）”架构。",
+        "evolution_chain": "1946–1951 年存储程序架构落地为 EDSAC、BINAC 与商用 UNIVAC I，人类彻底迈入现代电子计算机纪元。",
+        "external_impact": "开启了科学数值模拟、核物理计算与商业电子化时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据戈德斯坦夫妇 1946 年 ENIAC 首篇公开技术报告及楚泽档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-019",
+            "citation": "Goldstine, H. H., & Goldstine, A. The Electronic Numerical Integrator and Computer (ENIAC). Mathematical Tables and Other Aids to Computation, 1946, 2(15): 97–110.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-018",
+            "citation": "Zuse, K. The Computer—My Life. Springer, 1993 (documenting Z3, 1941 & Plankalkül).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "全电子计算",
+        "ENIAC"
+      ],
+      "keywords": [
+        "Z3",
+        "ENIAC",
+        "真空管",
+        "六位女程序员"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "从机电 Z3 到全电子高速计算机 ENIAC",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-wiener",
+      "title": "诺伯特·维纳",
+      "english_title": "Norbert Wiener",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1948,
+      "end_year": 1961,
+      "year_display": "1894–1964（《控制论》1948）",
+      "region": "western",
+      "branches": [
+        "artificial_intelligence_ml",
+        "computability_automata_theory"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "美国 MIT 数学神童与“控制论（Cybernetics）”创始人，1948 年出版划时代名著《控制论：关于在动物和机器中控制和通信的科学》，揭示无论是高射炮自动追踪、恒温器还是人类小脑抓起水杯，本质上都受同一套“信息反馈闭环”定律支配。",
+      "popular_layer": {
+        "background": "二战期间维纳在研究自动防空火炮预测算法时惊奇发现，机器目标追踪与人类神经系统震颤失调竟有惊人相似的数学机制。",
+        "core_insight": "维纳（Wiener）将“负反馈、信息熵、稳态调节与预测滤波（维纳滤波）”统一为一门跨学科新科学，首次把生物有机体与电子机器置于同一信息控制框架下审视。",
+        "evolution_chain": "控制论不仅直接催化了现代自动控制工程、导弹制导与机器人学，更与梅西会议、麦卡洛克—皮茨神经元模型一起孕育了早期人工智能与认知科学。",
+        "external_impact": "深刻影响了生态学、社会系统工程与当代自动化社会伦理讨论（维纳很早就警告自动化可能导致大规模技术性失业）。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据维纳 1948 年《控制论》（Cybernetics）原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-020",
+            "citation": "Wiener, N. Cybernetics: Or Control and Communication in the Animal and the Machine. MIT Press / Hermann, 1948.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "控制论",
+        "负反馈",
+        "人物"
+      ],
+      "keywords": [
+        "诺伯特维纳",
+        "控制论",
+        "负反馈闭环",
+        "维纳滤波"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-wiener.jpg",
+          "caption": "诺伯特·维纳历史肖像",
+          "credit": "诺伯特·维纳历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "维纳控制论统一动物与机器反馈机制",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-hopper",
+      "title": "格蕾丝·霍珀",
+      "english_title": "Grace Hopper",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1952,
+      "end_year": 1959,
+      "year_display": "1906–1992（首个编译器 1952 / COBOL 1959）",
+      "region": "western",
+      "branches": [
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "engineering_materials"
+      ],
+      "summary": "美国海军少将与软件工程先驱，1952 年顶着“计算机只能懂数字机器码”的普遍质疑研制出世界首个编译器（A-0 系统），主张“程序应该用接近人类英文的语言来写、让机器自己去翻译”，并深度主导推动商业通用语言 COBOL 诞生。",
+      "popular_layer": {
+        "background": "早期程序员必须记忆枯燥的八进制/二进制操作码与绝对内存地址，开发效率极低且软件完全无法跨机器移植。",
+        "core_insight": "霍珀（Grace Hopper）证明计算机完全可以运行“把高级符号指令翻译成机器指令”的编译器程序，大幅降低了编程门槛与出错率；她还因 1947 年在 Mark II 继电器中抓出一只导致故障的真实飞蛾而令“Debug（除虫）”一词风靡世界。",
+        "evolution_chain": "编译器思想解放了软件生产力，随后与巴克斯的 FORTRAN 并肩开启了高级编程语言百花齐放的黄金时代。",
+        "external_impact": "COBOL 语言至今仍在支撑着全球绝大多数银行核心账务与航空订票后台系统。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据霍珀 1952 年 ACM 年会经典论文《计算机的教育》。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-021",
+            "citation": "Hopper, G. M. The Education of a Computer. Proceedings of the ACM National Meeting, Pittsburgh, May 1952: 243–249.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "编译器之母",
+        "COBOL",
+        "人物"
+      ],
+      "keywords": [
+        "格蕾丝霍珀",
+        "编译器",
+        "COBOL",
+        "Debug"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-hopper.jpg",
+          "caption": "格蕾丝·霍珀历史肖像",
+          "credit": "格蕾丝·霍珀海军少将公开照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "格蕾丝·霍珀编译器实现英文高级编程",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-backus",
+      "title": "约翰·巴克斯",
+      "english_title": "John Backus",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1957,
+      "end_year": 1960,
+      "year_display": "1924–2007（FORTRAN 1957 / BNF 1959）",
+      "region": "western",
+      "branches": [
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "physics",
+        "mathematics"
+      ],
+      "summary": "IBM 团队领袖与 1977 年图灵奖得主，1957 年率队发布世界上首个广泛成功的高级科学计算编程语言 FORTRAN（公式翻译器），证明编译器生成的机器代码速度足以匹敌顶尖汇编程序员；随后与彼得·诺尔共同发明描述一切现代编程语言语法的巴科斯—诺尔范式（BNF）。",
+      "popular_layer": {
+        "background": "1950 年代中叶汇编程序员普遍认为高级语言编译器生成的代码必然臃肿低效，绝不可能用于科学计算。",
+        "core_insight": "巴克斯（Backus）团队投入巨力打造高效优化编译器，让物理学家与工程师得以直接写出接近数学公式的 `E = M * C**2` 代码，彻底引爆了科学计算软件化革命；晚年他还在图灵奖演讲中大力倡导无副作用的函数式编程。",
+        "evolution_chain": "BNF 形式文法与乔姆斯基上下文无关文法结合，让编译原理从手工作坊升华为严格科学；FORTRAN 至今仍是气象超算与流体力学主力语言之一。",
+        "external_impact": "直接促成计算机软件产业从硬件附庸独立成长为万亿级行业。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据巴克斯等 1957 年 FORTRAN 自动编码系统原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-022",
+            "citation": "Backus, J. W., et al. The FORTRAN Automatic Coding System. Proceedings of the Western Joint Computer Conference, 1957: 188–198.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "FORTRAN",
+        "编译原理",
+        "人物"
+      ],
+      "keywords": [
+        "约翰巴克斯",
+        "FORTRAN",
+        "BNF范式",
+        "优化编译器"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-backus.jpg",
+          "caption": "约翰·巴克斯历史肖像",
+          "credit": "约翰·巴克斯公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "巴克斯 FORTRAN 优化编译器与 BNF 语法",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-cs-dartmouth-ai-1956",
+      "title": "1956 达特茅斯会议与人工智能学科诞生",
+      "english_title": "1956 Dartmouth Conference & Birth of Artificial Intelligence",
+      "node_kind": "milestone",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1956,
+      "end_year": 1959,
+      "year_display": "1956（提案 1955 / 塞缪尔跳棋 1959）",
+      "region": "western",
+      "branches": [
+        "artificial_intelligence_ml"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "biology"
+      ],
+      "summary": "1956 年夏，约翰·麦卡锡、马文·明斯基、克劳德·香农与内森·罗切斯特在达特茅斯学院召集两个月研讨会，正式定名“Artificial Intelligence（人工智能）”，提出“学习的任何方面或智能的任何特征原则上都可被精确描述从而用机器模拟”；纽厄尔与西蒙在会上展示了首个自动定理证明程序“逻辑理论家”。",
+      "popular_layer": {
+        "background": "图灵 1950 年提出模仿游戏（图灵测试）后，分散在控制论、神经模拟与启发式搜索的学者急需一面统一学科旗帜。",
+        "core_insight": "会议确立了符号主义 AI 阵营（麦卡锡发明 LISP 语言）与联结主义/机器学习探索（罗森布拉特 1957 年感知机、阿瑟·塞缪尔 1959 年提出“Machine Learning”一词并做出能击败州冠军的自适应跳棋程序）两大技术路线。",
+        "evolution_chain": "此后数十年人工智能在“符号专家系统”与“神经网络深度学习”的波浪式交替寒冬与复兴中前行，最终在 21 世纪初彻底汇流爆发。",
+        "external_impact": "开启了人类用硅基机器模拟、延伸乃至挑战自身最高智力的宏大科学征程。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据麦卡锡等 1955 年 8 月达特茅斯人工智能暑期项目原始提案。",
+        "controversies": [
+          {
+            "topic": "人工智能早期两条核心技术路线之争：符号主义 vs. 联结主义（神经网络）",
+            "positions": [
+              "以麦卡锡、明斯基、西蒙为代表的符号主义主张智能源自清晰的逻辑符号操作与知识推理规则（明斯基 1969 年《感知机》指出单层感知机无法解决异或问题，一度引发第一次神经网络寒冬）。",
+              "以罗森布拉特和后来辛顿为代表的联结主义坚持应模仿大脑突触权重分布式自学习，反向传播与大算力最终在 2010 年代证明多层神经网络具备惊人的表征与涌现能力。"
+            ],
+            "takeaway": "当代前沿 AI（如神经符号推理与大模型工具调用）正走向两条路线的深度融合。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "CS-BIB-023",
+            "citation": "McCarthy, J., Minsky, M. L., Rochester, N., & Shannon, C. E. A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence (August 31, 1955; held 1956).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "人工智能诞生",
+        "达特茅斯"
+      ],
+      "keywords": [
+        "达特茅斯会议",
+        "人工智能",
+        "机器学习",
+        "LISP与感知机"
+      ]
+    },
+    {
+      "id": "mil-cs-moores-law-1965",
+      "title": "戈登·摩尔提出“摩尔定律”开启芯片指数狂飙",
+      "english_title": "Gordon Moore's Law (1965) & Exponential Integrated Circuit Scaling",
+      "node_kind": "milestone",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1965,
+      "end_year": 1969,
+      "year_display": "1965（每 18–24 个月晶体管翻倍）",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "physics"
+      ],
+      "summary": "1965 年仙童半导体联合创始人戈登·摩尔（后与诺伊斯共同创立 Intel）在《电子学》杂志发表短文观察到：集成电路上可容纳的晶体管数量约每隔一至两年便会翻倍，而性能提升、成本骤降。",
+      "popular_layer": {
+        "background": "1958–1959 年基尔比与诺伊斯相继发明集成电路，但当时一块芯片仅能集成几个到几十个晶体管，无人预料到硅微电子会演变成吞噬一切的指数洪流。",
+        "core_insight": "“摩尔定律”不仅是经验观察，更化作整个半导体光刻、材料与计算机体系结构产业自我实现的路线图铁律，连续精准驱动芯片算力提升逾亿倍。",
+        "evolution_chain": "没有摩尔定律带来的算力暴涨与价格雪崩，1970 年代个人电脑、1990 年代互联网以及当代大模型训练都绝对不可能实现。",
+        "external_impact": "创造了人类工业史上持续时间最长、单位成本下降最剧烈的指数级生产力奇迹。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据戈登·摩尔 1965 年《电子学》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-024",
+            "citation": "Moore, G. E. Cramming More Components onto Integrated Circuits. Electronics, 1965, 38(8): 114–117.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "摩尔定律",
+        "集成电路"
+      ],
+      "keywords": [
+        "摩尔定律",
+        "戈登摩尔",
+        "集成电路",
+        "指数增长"
+      ]
+    },
+    {
+      "id": "sci-cs-engelbart",
+      "title": "道格拉斯·恩格尔巴特",
+      "english_title": "Douglas Engelbart",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1968,
+      "end_year": 1968,
+      "year_display": "1925–2013（所有演示之母 1968）",
+      "region": "western",
+      "branches": [
+        "networking_internet_web",
+        "computer_architecture_os"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "人机交互与现代桌面办公之父，1968 年 12 月在旧金山举行震撼科技史的 90 分钟现场直播——“所有演示之母（The Mother of All Demos）”，向世界首次同台演示了计算机鼠标、位图多窗口、超文本链接、实时协同编辑文档与视频会议。",
+      "popular_layer": {
+        "background": "1960 年代计算机仍是昂贵的后台批处理巨兽，普通人必须递交穿孔卡片排队等上一整天才能看到打印纸结果。",
+        "core_insight": "恩格尔巴特（Engelbart）坚信计算机应当超越冰冷算术机器的定位，化作“增强人类集体智力的工具（Augmenting Human Intellect）”，为此带领斯坦福研究院团队耗时多年打造出面向知识工作者的交互式 NLS 系统。",
+        "evolution_chain": "他的理念经由施乐帕克研究中心（Xerox PARC）吸收为 Alto 图形工作站，最终通过苹果 Macintosh 与微软 Windows 普及到全球每张办公桌。",
+        "external_impact": "今天人类点击鼠标、拖动窗口、在线协作文档与打开网页超链接的几乎全部交互直觉，均诞生于 1968 年那场演示。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据恩格尔巴特与英格利希 1968 年 AFIPS 秋季计算机会议原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-025",
+            "citation": "Engelbart, D. C., & English, W. K. A Research Center for Augmenting Human Intellect (The Mother of All Demos). AFIPS Fall Joint Computer Conference, 1968: 395–410.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "人机交互",
+        "所有演示之母",
+        "人物"
+      ],
+      "keywords": [
+        "恩格尔巴特",
+        "鼠标发明",
+        "图形界面",
+        "超文本协同"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-engelbart.jpg",
+          "caption": "道格拉斯·恩格尔巴特历史肖像",
+          "credit": "道格拉斯·恩格尔巴特公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "恩格尔巴特 1968 年“所有演示之母”开启交互桌面",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-arpanet-packet-switching",
+      "title": "ARPANET 首包传输与分组交换网络诞生",
+      "english_title": "ARPANET First Message & Birth of Packet Switching (1969)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1964,
+      "end_year": 1969,
+      "year_display": "1964–1969（1969-10-29 首条消息）",
+      "region": "western",
+      "branches": [
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "engineering_materials"
+      ],
+      "summary": "1960 年代保罗·巴兰（美国兰德公司）与唐纳德·戴维斯（英国国家物理实验室）各自独立发明“分布式分组交换（Packet Switching）”理论——把长消息切碎成带地址的小数据包独立路由传输；1969 年 10 月 29 日伦纳德·克兰罗克团队在加州大学洛杉矶分校与斯坦福研究院之间发出 ARPANET 首条分组消息“LO”（原想发 LOGIN，发到 O 时崩溃），现代互联网正式破壳。",
+      "popular_layer": {
+        "background": "传统电话电路交换必须为每次通话独占一条物理线路，既浪费带宽，又在冷战核威慑下因中心枢纽脆弱而一击即瘫。",
+        "core_insight": "分组交换彻底抛弃“中心控制”与“独占线路”，让数据包像明信片一样共享干线、在去中心化网状节点间动态绕行拥堵或损毁路段，实现“高容错、高复用”的健壮通信。",
+        "evolution_chain": "ARPANET 在 1970 年代迅速连接全美高校与研究机构，并在 1983 年全面切换至 TCP/IP 协议正式演变为今天的全球互联网（Internet）。",
+        "external_impact": "重塑了人类通信基础设施的底层拓扑哲学：没有单一中心、端到端智能与弹性容错。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据巴兰、戴维斯与克兰罗克 1964–1969 年分组交换与 ARPANET 原始文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-026",
+            "citation": "Kleinrock, L., Roberts, L. G., Baran, P., & Davies, D. W. ARPANET & Packet Switching Early Papers (1964–1969).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "互联网起源",
+        "分组交换"
+      ],
+      "keywords": [
+        "ARPANET",
+        "分组交换",
+        "LO首包",
+        "去中心化网络"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "分组交换切包路由与 1969 ARPANET 首条消息",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-thompson-ritchie",
+      "title": "肯·汤普逊与丹尼斯·里奇",
+      "english_title": "Ken Thompson & Dennis Ritchie",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1969,
+      "end_year": 1973,
+      "year_display": "1969–1973（UNIX 1969 / C 语言 1972 / 1983 图灵奖）",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "贝尔实验室软件传奇双雄：在退出臃肿失败的 Multics 大型操作系统项目后，汤普逊于 1969 年在闲置的 PDP-7 小型机上写下精简优雅的 UNIX 操作系统雏形；里奇随后创造出兼具底层硬件操控力与高级表达力的“C 语言”，二人携手用 C 语言重写 UNIX 内核，彻底开创了可跨硬件平台移植的现代操作系统范式。",
+      "popular_layer": {
+        "background": "1960 年代操作系统都是用特定机器汇编语言硬编码的庞然大物，换一家厂商的电脑就得彻底推倒重来。",
+        "core_insight": "汤普逊（Thompson）与里奇（Ritchie）确立了“一切皆文件”“小型单一工具通过管道（Pipe）组合”“内核简洁可移植”的 UNIX 哲学，并用 C 语言实现人类历史上首次高阶语言编写通用操作系统。",
+        "evolution_chain": "UNIX 衍生出 BSD、macOS 与 Android/Linux 家族，C 语言则直接孕育了 C++、Java、Python 解释器与几乎全部现代操作系统内核。",
+        "external_impact": "塑造了全球几代系统程序员的工程审美与工具文化。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据里奇与汤普逊 1974 年 CACM《UNIX 分时系统》原论文（起源于 1969）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-027",
+            "citation": "Ritchie, D. M., & Thompson, K. The UNIX Time-Sharing System. Communications of the ACM, 1974, 17(7): 365–375 (originated 1969).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "UNIX",
+        "C语言",
+        "人物"
+      ],
+      "keywords": [
+        "肯汤普逊",
+        "丹尼斯里奇",
+        "UNIX",
+        "C语言"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-thompson-ritchie.jpg",
+          "caption": "丹尼斯·里奇公开照片",
+          "credit": "丹尼斯·里奇公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "汤普逊—里奇 UNIX 哲学与 C 语言跨平台革命",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-cs-stored-program-os-network",
+      "title": "存储程序体系、软件抽象层与分组互联网络",
+      "english_title": "Stored-Program Stack, Software Abstraction & Packet Networks",
+      "node_kind": "concept",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1968,
+      "end_year": 1969,
+      "year_display": "1933–1969",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os",
+        "programming_languages_compilers",
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "1933–1969 年在短短三十余年间奠定了现代计算机科学几乎全部核心抽象层：硅晶体管与摩尔定律提供底层算力，存储程序与操作系统管理硬件，高级语言编译器解耦软件与机器，鼠标图形界面拉近人与机器，分组交换网络则把单机连成网。",
+      "popular_layer": {
+        "background": "二战前后计算机最初只是孤立、难用且仅服务于弹道密码的庞大电子机器。",
+        "core_insight": "层层“抽象（Abstraction）”成为计算机科学对抗复杂性的终极法宝：写软件的人不必懂晶体管物理，上网的人不必懂底层路由细节，每一层只需通过清晰接口向下一层对话。",
+        "evolution_chain": "正是这套清晰优雅的分层体系，在 1970–1990 年代瞬间容纳了微处理器个人电脑、TCP/IP 与万维网的爆发式增长。",
+        "external_impact": "定义了现代信息工程“分层解耦、标准接口、持续迭代”的基本方法论。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Ceruzzi（2003）与 Campbell-Kelly 等（2013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "科学概念",
+        "分层抽象"
+      ],
+      "keywords": [
+        "存储程序",
+        "抽象层",
+        "UNIX哲学",
+        "分组互联"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "硬件—OS—编译器—GUI—网络五层现代抽象栈",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-cs-coldwar-moonshot-banking",
+      "title": "阿波罗登月飞控、航空订票与早期科研计算网络",
+      "english_title": "Apollo Guidance Computing, Airline Reservations & Research Networks",
+      "node_kind": "impact",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1965,
+      "end_year": 1969,
+      "year_display": "1960s",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os",
+        "databases_distributed_systems",
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "astronomy_earth"
+      ],
+      "summary": "1960 年代初生的实时数字计算机立即担纲起人类最惊心动魄的实时任务：阿波罗登月舱机载 AGC 计算机（玛格丽特·汉密尔顿领衔提出“软件工程”一词并设计防过载优先调度）护送人类安全落月；IBM SABRE 系统则实现跨美实时机票联网预订。",
+      "popular_layer": {
+        "background": "登月飞船着陆月球时毫秒级姿态控制绝不容许蓝屏死机，而民航客流激增也使人工电话核对座位彻底崩溃。",
+        "core_insight": "阿波罗制导计算机首次在极端严苛空间受限条件下验证了高可靠实时抢占式软件工程；SABRE 联网交易系统则成为现代在线事务处理（OLTP）与银行实时联网的原型。",
+        "evolution_chain": "高可靠软件工程与实时在线交易处理由此成为现代航天、民航、金融与电网不可或缺的隐形支柱。",
+        "external_impact": "向世界证明硅基实时软件系统足以托付人类生命安全与现代经济命脉。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Ceruzzi（2003）与 Campbell-Kelly 等（2013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "跨领域影响",
+        "实时系统"
+      ],
+      "keywords": [
+        "阿波罗AGC",
+        "软件工程",
+        "SABRE订票",
+        "实时交易"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ecs06-01",
+      "source": "sci-cs-torres-quevedo",
+      "target": "sci-cs-zuse",
+      "relation_type": "built_on",
+      "label": "将继电器开关构想建成首台二进制可编程机 Z3",
+      "note": "楚泽用两千余枚电话继电器建成二进制浮点计算机并提出高级语言。"
+    },
+    {
+      "id": "ecs06-02",
+      "source": "sci-cs-zuse",
+      "target": "brk-cs-z3-eniac-electronic",
+      "relation_type": "authored_or_led",
+      "label": "Z3 机电实用机与 ENIAC 全电子机共启计算纪元",
+      "note": "计算速度从机械秒级跃入电子微秒级，六位女程序员率先探索程序调试。"
+    },
+    {
+      "id": "ecs06-03",
+      "source": "sci-cs-bush",
+      "target": "brk-cs-z3-eniac-electronic",
+      "relation_type": "challenged_or_overturned",
+      "label": "全电子通用数字机全面超越笨重模拟分析仪",
+      "note": "ENIAC 以电子脉冲取代机械转轴，彻底开启通用数字计算时代。"
+    },
+    {
+      "id": "ecs06-04",
+      "source": "brk-cs-z3-eniac-electronic",
+      "target": "sci-cs-hopper",
+      "relation_type": "catalyzed",
+      "label": "硬件高速化倒逼发明解放程序员的编译器",
+      "note": "霍珀在 Mark I 与 UNIVAC 实战中创造出世界首个编译器与 COBOL。"
+    },
+    {
+      "id": "ecs06-05",
+      "source": "sci-cs-hopper",
+      "target": "sci-cs-backus",
+      "relation_type": "built_on",
+      "label": "从早期编译系统推进至科学计算 FORTRAN 与 BNF",
+      "note": "巴克斯打造出性能媲美汇编的优化编译器，确立高级编程语言形式文法。"
+    },
+    {
+      "id": "ecs06-06",
+      "source": "sci-cs-backus",
+      "target": "con-cs-stored-program-os-network",
+      "relation_type": "authored_or_led",
+      "label": "确立高级语言与形式文法软件抽象层",
+      "note": "编程语言从此摆脱特定机器硬件指令束缚。"
+    },
+    {
+      "id": "ecs06-07",
+      "source": "sci-cs-wiener",
+      "target": "mil-cs-dartmouth-ai-1956",
+      "relation_type": "catalyzed",
+      "label": "控制论反馈与神经模拟孕育人工智能学科",
+      "note": "维纳控制论启发麦卡锡、明斯基等人在 1956 达特茅斯会议创立 AI。"
+    },
+    {
+      "id": "ecs06-08",
+      "source": "sci-cs-church",
+      "target": "mil-cs-dartmouth-ai-1956",
+      "relation_type": "catalyzed",
+      "label": "λ 演算直接催生人工智能首门语言 LISP",
+      "note": "麦卡锡将邱奇 λ 演算理念化为支持符号表处理的 LISP 语言。"
+    },
+    {
+      "id": "ecs06-09",
+      "source": "mil-cs-moores-law-1965",
+      "target": "con-cs-stored-program-os-network",
+      "relation_type": "verified_or_enabled",
+      "label": "芯片晶体管指数增长为操作系统与 GUI 提供算力",
+      "note": "摩尔定律使个人小型机拥有了运行复杂操作系统与图形界面的硬件空间。"
+    },
+    {
+      "id": "ecs06-10",
+      "source": "sci-cs-bush",
+      "target": "sci-cs-engelbart",
+      "relation_type": "catalyzed",
+      "label": "《诚如所思》Memex 构想直接点亮鼠标与超文本",
+      "note": "恩格尔巴特受布什论文感召，在 1968 年呈现“所有演示之母”人机交互原型。"
+    },
+    {
+      "id": "ecs06-11",
+      "source": "sci-cs-engelbart",
+      "target": "con-cs-stored-program-os-network",
+      "relation_type": "authored_or_led",
+      "label": "奠定鼠标、多窗口与超文本交互范式",
+      "note": "知识工作者从此得以实时交互操纵计算机信息。"
+    },
+    {
+      "id": "ecs06-12",
+      "source": "brk-cs-nyquist-hartley-info",
+      "target": "brk-cs-arpanet-packet-switching",
+      "relation_type": "built_on",
+      "label": "离散信道编码演进为分布式分组交换网",
+      "note": "巴兰与戴维斯发明分组切包路由，1969 ARPANET 发出历史性首包。"
+    },
+    {
+      "id": "ecs06-13",
+      "source": "brk-cs-arpanet-packet-switching",
+      "target": "con-cs-stored-program-os-network",
+      "relation_type": "authored_or_led",
+      "label": "确立去中心化分组互联网络底层原则",
+      "note": "ARPANET 为随后 TCP/IP 与全球互联网铺设实验床。"
+    },
+    {
+      "id": "ecs06-14",
+      "source": "sci-cs-thompson-ritchie",
+      "target": "con-cs-stored-program-os-network",
+      "relation_type": "authored_or_led",
+      "label": "UNIX 哲学与 C 语言铸就现代可移植 OS 底座",
+      "note": "小型单功能工具组合与高级语言写内核彻底改变系统软件工程。"
+    },
+    {
+      "id": "ecs06-15",
+      "source": "con-cs-stored-program-os-network",
+      "target": "imp-cs-coldwar-moonshot-banking",
+      "relation_type": "impacted",
+      "label": "分层抽象支撑阿波罗登月飞控与民航实时订票",
+      "note": "高可靠实时软件工程与在线事务系统成为航天与经济命脉。"
+    },
+    {
+      "id": "ecs06-16",
+      "source": "mil-cs-moores-law-1965",
+      "target": "imp-cs-coldwar-moonshot-banking",
+      "relation_type": "impacted",
+      "label": "小型化集成电路芯片使阿波罗制导计算机上天",
+      "note": "阿波罗登月舱 AGC 大规模采购集成电路直接拉动早期硅谷芯片成熟。"
+    },
+    {
+      "id": "ecs06-17",
+      "source": "sci-cs-wiener",
+      "target": "con-cs-stored-program-os-network",
+      "relation_type": "authored_or_led",
+      "label": "控制论反馈闭环奠定自适应信息系统思想",
+      "note": "维纳将负反馈与信息熵引入自动控制与计算机科学视野。"
+    }
+  ]
+}

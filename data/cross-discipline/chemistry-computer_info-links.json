@@ -1,0 +1,32 @@
+{
+  "pack_kind": "cross_links",
+  "title": "化学与计算机及信息科学跨学科演化关联包",
+  "description": "串联高纯度半导体硅材料提纯光刻支撑芯片制造，以及 Transformer 注意力与深度学习驱动 AlphaFold2 蛋白质结构预测和自动化 AI 化学实验室的化学—计算双向赋能脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xccs-01",
+      "source": "brk-chem-nmr-mass-spec-chromatography",
+      "target": "brk-cs-cloud-mapreduce-mobile",
+      "relation_type": "parallel_with",
+      "label": "精密纯化与分析检测支撑高纯度半导体硅晶圆工艺",
+      "note": "超纯化学试剂与元素痕量分析确保了现代纳米级光刻芯片良率。"
+    },
+    {
+      "id": "xccs-02",
+      "source": "brk-cs-transformer-llm",
+      "target": "brk-chem-alphafold-protein-design",
+      "relation_type": "verified_or_enabled",
+      "label": "注意力架构与等变神经网络破解五十年蛋白质折叠难题",
+      "note": "Evoformer 注意力机制直接赋能 AlphaFold2 预测逾两亿种蛋白质三维结构。"
+    },
+    {
+      "id": "xccs-03",
+      "source": "sci-chem-baker-jumper",
+      "target": "sci-cs-hinton-lecun-bengio",
+      "relation_type": "built_on",
+      "label": "深度学习表征方法助力生命分子从头计算设计",
+      "note": "现代 AI 蛋白质设计全面建立在深度神经网络与生成模型技术栈之上。"
+    }
+  ]
+}

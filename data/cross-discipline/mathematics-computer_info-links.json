@@ -1,0 +1,72 @@
+{
+  "pack_kind": "cross_links",
+  "title": "数学与计算机及信息科学跨学科演化关联包",
+  "description": "串联从花拉子米算法词源、莱布尼茨二进制、布尔代数、图灵机与可计算性、冯·诺依曼架构、香农信息熵、库克—卡普 NP 完全性与 RSA，到 Lean 形式化证明的数学—计算机共生脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xmcs-01",
+      "source": "sci-math-al-khwarizmi",
+      "target": "brk-cs-abacus-counting-rods",
+      "relation_type": "parallel_with",
+      "label": "“算法（Algorithm）”词源与古代计算传统汇流",
+      "note": "花拉子米拉丁译名 Algorismi 演变为现代计算机科学基石词汇“算法”。"
+    },
+    {
+      "id": "xmcs-02",
+      "source": "sci-math-leibniz",
+      "target": "brk-cs-mechanical-calculators",
+      "relation_type": "authored_or_led",
+      "label": "发明阶梯鼓轮计算器并阐明二进制算术",
+      "note": "莱布尼茨既造出机械四则计算机，又提出 0/1 二进制系统。"
+    },
+    {
+      "id": "xmcs-03",
+      "source": "sci-math-boole",
+      "target": "brk-cs-z3-eniac-electronic",
+      "relation_type": "verified_or_enabled",
+      "label": "布尔逻辑代数为电子数字开关电路提供底层语言",
+      "note": "0 与 1 布尔运算直接化作电子管、晶体管与逻辑门电路的运算规则。"
+    },
+    {
+      "id": "xmcs-04",
+      "source": "brk-math-turing-machine",
+      "target": "brk-cs-z3-eniac-electronic",
+      "relation_type": "verified_or_enabled",
+      "label": "通用图灵机理论原型落地为存储程序电子计算机",
+      "note": "艾伦·图灵严格界定了“可计算性”，直接指导二战后电子通用机诞生。"
+    },
+    {
+      "id": "xmcs-05",
+      "source": "sci-math-von-neumann",
+      "target": "brk-cs-z3-eniac-electronic",
+      "relation_type": "authored_or_led",
+      "label": "提出指令与数据共居内存的“冯·诺依曼架构”",
+      "note": "1945 年 EDVAC 报告奠定了此后八十年通用计算机硬件结构标准。"
+    },
+    {
+      "id": "xmcs-06",
+      "source": "sci-math-shannon",
+      "target": "brk-cs-arpanet-packet-switching",
+      "relation_type": "verified_or_enabled",
+      "label": "信息熵与信道容量定理护航分组网络可靠纠错通信",
+      "note": "香农信息论从根本上定义了数字网络传输与压缩的数学极限。"
+    },
+    {
+      "id": "xmcs-07",
+      "source": "brk-math-np-completeness-rsa",
+      "target": "sci-cs-diffie-hellman",
+      "relation_type": "built_on",
+      "label": "迪菲—赫尔曼公钥思想与 RSA 算法合流铸就现代密码",
+      "note": "NP 难解性、大数分解与离散对数共同构筑互联网安全加密基石。"
+    },
+    {
+      "id": "xmcs-08",
+      "source": "brk-math-lean-formalization",
+      "target": "brk-cs-transformer-llm",
+      "relation_type": "catalyzed",
+      "label": "形式化定理证明器与大语言模型推理验证双向赋能",
+      "note": "Lean 4 类型检查内核与 AI 证明生成正在融合开启自动数学验证。"
+    }
+  ]
+}

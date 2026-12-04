@@ -1,0 +1,880 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "computer_info",
+  "era_id": "era-08",
+  "title": "云计算、深度学习、大模型与量子信息前沿",
+  "description": "2000 年至今，涵盖 MapReduce 云计算与移动生态、中本聪区块链、深度学习三巨头与 AlexNet、萨顿—巴托强化学习、Transformer 大模型、维格森复杂性、贝内特—布拉萨德量子信息与容错纠错芯片。",
+  "nodes": [
+    {
+      "id": "brk-cs-cloud-mapreduce-mobile",
+      "title": "云计算大数据（MapReduce）与移动智能生态",
+      "english_title": "Cloud Computing, MapReduce & Mobile Smart Ecosystem",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2004,
+      "end_year": 2015,
+      "year_display": "2004–2015",
+      "region": "global",
+      "branches": [
+        "databases_distributed_systems",
+        "computer_architecture_os"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "2004 年谷歌发布 GFS 与 MapReduce 论文（迪恩与格马瓦特）开启用成千上万台廉价商用服务器集群处理 PB 级海量网页数据的“大数据与云计算”时代；2007 年起多点触控智能手机与移动应用商店（iOS / Android）则将随身联网算力普及至全球逾五十亿人口。",
+      "popular_layer": {
+        "background": "单台超级计算机已无法低成本吞吐万维网爆炸增长的网页索引与视频流，而传统桌面电脑也难以随身携带随时联网。",
+        "core_insight": "MapReduce 把“计算推向数据所在节点”并以自动容错分治大规模并行；云计算（AWS、容器化 Kubernetes）把算力变成像水电一样的按需公用设施；移动智能终端配合高速无线网络则彻底重构了人类日常社交、支付与出行习惯。",
+        "evolution_chain": "正是云计算积攒的巨量 GPU 集群与互联网多模态语料，为随后 2012 年深度学习与 2020 年代大语言模型备齐了“算力 + 数据”燃料。",
+        "external_impact": "重塑了全球软件工程形态（云原生微服）与移动互联网数字经济。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据迪恩与格马瓦特 2004 年 OSDI MapReduce 原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-038",
+            "citation": "Dean, J., & Ghemawat, S. MapReduce: Simplified Data Processing on Large Clusters. OSDI, 2004: 137–150.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "云计算",
+        "移动互联网"
+      ],
+      "keywords": [
+        "MapReduce",
+        "云计算",
+        "智能手机",
+        "大数据集群"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "MapReduce 云原生算力与全球移动智能终端",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-nakamoto",
+      "title": "中本聪与去中心化分布式账本",
+      "english_title": "Satoshi Nakamoto & Decentralized Distributed Ledgers",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2008,
+      "end_year": 2009,
+      "year_display": "2008–2009（比特币白皮书 2008）",
+      "region": "global",
+      "branches": [
+        "cryptography_security",
+        "databases_distributed_systems"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "philosophy_worldview"
+      ],
+      "summary": "化名“中本聪（Satoshi Nakamoto）”的神秘学者于 2008 年发布九页论文《比特币：一种点对点的电子现金系统》，巧妙将密码学哈希链、非对称数字签名、工作量证明（PoW）与经济激励博弈结合，首次在完全开放无准入的互联网上无需银行或中央清算机构解决了“双花问题”。",
+      "popular_layer": {
+        "background": "在数字世界复制一段数据几乎零成本，因此此前所有电子货币构想都不得不依赖中心化银行服务器记账防伪。",
+        "core_insight": "比特币区块链（Blockchain）通过全网节点竞争算力将交易打包成不可篡改的密码学时间戳链条，在“去中心化共识”与“博弈抗女巫攻击”之间开辟出全新的分布式账本工程范式。",
+        "evolution_chain": "随后以太坊将其扩展为图灵完备“智能合约”平台，零知识证明（zk-SNARKs）与高吞吐共识研究则推动密码学在真实互联网场景大规模落地。",
+        "external_impact": "引发了全球关于数字资产、跨国清算架构与去中心化信任机制的长期技术与金融变革。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据中本聪 2008 年比特币白皮书原文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-039",
+            "citation": "Nakamoto, S. Bitcoin: A Peer-to-Peer Electronic Cash System. 2008.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "区块链",
+        "去中心化共识",
+        "人物"
+      ],
+      "keywords": [
+        "中本聪",
+        "比特币",
+        "区块链",
+        "工作量证明"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-nakamoto.jpg",
+          "caption": "比特币去中心化账本标志",
+          "credit": "比特币去中心化网络标志，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "密码学哈希链与博弈共识解决数字双花难题",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-hinton-lecun-bengio",
+      "title": "杰弗里·辛顿、杨立昆与约书亚·本吉奥",
+      "english_title": "Geoffrey Hinton, Yann LeCun & Yoshua Bengio",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2006,
+      "end_year": 2024,
+      "year_display": "1986–2024（2018 图灵奖 / 霍普菲尔德与辛顿 2024 诺贝尔物理学奖）",
+      "region": "western",
+      "branches": [
+        "artificial_intelligence_ml"
+      ],
+      "impact_domains": [
+        "physics",
+        "biology"
+      ],
+      "summary": "被誉为“深度学习三巨头”的三位人工智能宗师：在 1990–2000 年代神经网络沦为冷门绝学的寒冬里坚持深耕反向传播、受限玻尔兹曼机（辛顿）、卷积神经网络 LeNet（杨立昆）与神经语言模型/注意力机制（本吉奥），最终在 2012 年凭 GPU 算力引爆席卷全球的深度学习革命；2024 年约翰·霍普菲尔德与辛顿因以统计物理能量函数奠基人工神经网络荣获诺贝尔物理学奖。",
+      "popular_layer": {
+        "background": "2000 年前主流机器学习偏重支持向量机等手工特征工程，学界普遍怀疑多层神经网络难以训练且极易陷入局部极小值。",
+        "core_insight": "三巨头证明只要配合恰当的逐层预训练、ReLU 激活、Dropout 正则化与海量数据/GPU 并行计算，深度神经网络就能自动从原始像素、声波和文本中逐层抽取出超越人类手工设计的复杂表征。",
+        "evolution_chain": "2018 年三人共享 ACM 图灵奖；2024 年诺贝尔物理学奖更罕见嘉奖霍普菲尔德自旋玻璃联想记忆与辛顿玻尔兹曼机，印证统计物理与现代 AI 之间深刻血缘。",
+        "external_impact": "使计算机视觉、语音识别与自然语言理解准确率实现跨越式突破。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2012 年 AlexNet 论文与 2024 年诺贝尔物理学奖官方公告。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-040",
+            "citation": "Krizhevsky, A., Sutskever, I., & Hinton, G. E. ImageNet Classification with Deep Convolutional Neural Networks. NeurIPS, 2012: 1097–1105.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-044",
+            "citation": "NobelPrize.org. The Nobel Prize in Physics 2024: John J. Hopfield and Geoffrey Hinton Press Release (October 8, 2024).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "深度学习三巨头",
+        "2024诺奖",
+        "人物"
+      ],
+      "keywords": [
+        "辛顿",
+        "杨立昆",
+        "本吉奥",
+        "深度学习"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-hinton-lecun-bengio.jpg",
+          "caption": "杰弗里·辛顿公开照片",
+          "credit": "杰弗里·辛顿公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "深度学习三巨头与统计物理能量神经网络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-alexnet-deep-learning",
+      "title": "AlexNet 深度卷积网络与深度学习浪潮",
+      "english_title": "AlexNet & Rise of Deep Learning (2012)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2012,
+      "end_year": 2015,
+      "year_display": "2012–2015",
+      "region": "western",
+      "branches": [
+        "artificial_intelligence_ml"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "medicine_health"
+      ],
+      "summary": "2012 年克里热夫斯基、苏茨克维与辛顿在 ImageNet 百万级图像分类竞赛中推出使用两块游戏显卡（GPU）训练的 8 层深度卷积网络“AlexNet”，将 Top-5 错误率从 26% 断崖式压低至 15.3%，一举引爆当代人工智能黄金浪潮。",
+      "popular_layer": {
+        "background": "此前计算机视觉依赖人工精心设计 SIFT 等边缘纹理特征，识别准确率长期在瓶颈处徘徊。",
+        "core_insight": "AlexNet 首次展示了“深度网络 + GPU 矩阵并行 + 大规模标注数据集（李飞飞 ImageNet）”三要素相乘的恐怖威力；随后残差网络（ResNet，何恺明等 2015）突破百层深度训练瓶颈，使机器视觉在多项指标超越人类肉眼。",
+        "evolution_chain": "GPU 从游戏渲染图形芯片摇身一变为 AI 时代“算力石油”，直接催生了自动驾驶感知、医学影像筛查、人脸识别与科研 AI 浪潮。",
+        "external_impact": "开启了软件工程从“人类手写规则代码（Software 1.0）”迈向“数据驱动训练权重（Software 2.0）”的范式转型。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据克里热夫斯基、苏茨克维与辛顿 2012 年 NeurIPS 原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-040",
+            "citation": "Krizhevsky, A., Sutskever, I., & Hinton, G. E. ImageNet Classification with Deep Convolutional Neural Networks. NeurIPS, 2012: 1097–1105.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "AlexNet",
+        "GPU算力"
+      ],
+      "keywords": [
+        "AlexNet",
+        "ImageNet",
+        "卷积神经网络",
+        "ResNet"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "AlexNet 三要素引爆深度学习革命",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-sutton-barto",
+      "title": "理查德·萨顿与安德鲁·巴托",
+      "english_title": "Richard S. Sutton & Andrew G. Barto",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2015,
+      "end_year": 2024,
+      "year_display": "1980s–2024（AlphaGo 2016 / 2024 图灵奖）",
+      "region": "western",
+      "branches": [
+        "artificial_intelligence_ml"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "biology"
+      ],
+      "summary": "强化学习（Reinforcement Learning）现代学科概念与算法体系的奠基导师——“师徒双雄”于 2024 年荣获 ACM 图灵奖。他们将动物行为学试错强化与动态规划结合，创立时序差分学习（TD Learning）与策略梯度算法，赋予智能体通过与环境交互试错自主习得长期最优策略的能力。",
+      "popular_layer": {
+        "background": "监督学习只能模仿人类已标注的静态答案，无法回答智能体如何在变化未知的环境中为追求长远回报而自主决策。",
+        "core_insight": "萨顿（Sutton）与巴托（Barto）建立起马尔可夫决策过程下的价值函数迭代与探索—利用权衡框架；这一理论与深度神经网络结合后，在 2016 年由 DeepMind 团队（大卫·西尔弗等）化作震撼世界的 AlphaGo 与完全不依赖人类棋谱自我对弈登峰造极的 AlphaZero。",
+        "evolution_chain": "近年强化学习更成为大语言模型对齐人类偏好（RLHF）与推理链自主搜索（如推理模型）的关键后训练引擎。",
+        "external_impact": "正加速推动机器人具身智能控制、芯片自动布线与核聚变等离子体磁约束控制突破。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2016 年《自然》AlphaGo 原论文与 2024 年 ACM 图灵奖官方颁奖词。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-042",
+            "citation": "Silver, D., Huang, A., Maddison, C. J., et al. Mastering the game of Go with deep neural networks and tree search. Nature, 2016, 529: 484–489; ACM Turing Award 2024 (Barto & Sutton).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "强化学习",
+        "2024图灵奖",
+        "人物"
+      ],
+      "keywords": [
+        "理查德萨顿",
+        "安德鲁巴托",
+        "强化学习",
+        "AlphaGo"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-sutton-barto.jpg",
+          "caption": "理查德·萨顿公开照片",
+          "credit": "理查德·萨顿公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "萨顿—巴托强化学习与 AlphaGo 自我博弈突破",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-transformer-llm",
+      "title": "《Attention Is All You Need》Transformer 架构与大语言模型",
+      "english_title": "Transformer Architecture & Large Language Models (2017–2026)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2017,
+      "end_year": 2026,
+      "year_display": "2017–2026",
+      "region": "global",
+      "branches": [
+        "artificial_intelligence_ml",
+        "algorithms_data_structures"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "2017 年谷歌八位研究者发表《Attention Is All You Need》，彻底抛弃循环神经网络逐词串行处理的瓶颈，提出全靠“自注意力（Self-Attention）”机制并行捕捉长距离上下文关联的 Transformer 架构；配合无监督海量文本预训练与缩放定律（Scaling Laws），催生出具备通用编程、翻译、多模态推理与智能体协作能力的大语言模型（LLM）时代。",
+      "popular_layer": {
+        "background": "传统 RNN/LSTM 在处理长文档时容易遗忘前文且无法在万卡 GPU 集群上高效并行训练。",
+        "core_insight": "Transformer 架构像一束全域聚光灯，让句子中任意两个词无论相隔多远都能一步计算关联权重，使模型参数与训练算力得以顺利扩展至万亿级并展现出惊人的“涌现能力（Emergent Abilities）”。",
+        "evolution_chain": "2022 年末起以 ChatGPT/GPT-4、Gemini、Claude 与开源权重模型（Llama / DeepSeek 等）为代表的基础模型正全面重塑软件开发、科研检索与知识工作方式，并与推理强化学习及形式化工具结合向通用人工智能（AGI）探索迈进。",
+        "external_impact": "成为继个人电脑与万维网之后，21 世纪影响力最深远的技术浪潮。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Vaswani 等 2017 年 NeurIPS《Attention Is All You Need》原论文。",
+        "controversies": [
+          {
+            "topic": "大语言模型“智能本质与 Scaling Laws 边界”之争",
+            "positions": [
+              "扩展派认为在自回归预测与推理时计算（Test-Time Compute）驱动下，大模型正形成内部世界模型并持续解锁复杂推理与科学发现能力。",
+              "谨慎派（如杨立昆及部分认知学者）认为纯文本统计预测缺乏物理世界因果经验与真实具身接地，未来需结合世界模型、符号验证与新型架构才能跨越可靠性瓶颈。"
+            ],
+            "takeaway": "当前前沿正通过“预训练缩放 + 强化学习推理验证 + 多模态具身交互”多路径并进检验这一边界。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "CS-BIB-041",
+            "citation": "Vaswani, A., Shazeer, N., Parmar, N., et al. Attention Is All You Need. NeurIPS, 2017: 5998–6008.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "Transformer",
+        "大语言模型"
+      ],
+      "keywords": [
+        "Transformer",
+        "自注意力",
+        "大语言模型",
+        "缩放定律"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "Transformer 自注意力架构与大模型能力涌现",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-wigderson",
+      "title": "阿维·维格森",
+      "english_title": "Avi Wigderson",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2001,
+      "end_year": 2023,
+      "year_display": "1956–（2023 图灵奖 / 2021 阿贝尔奖）",
+      "region": "western",
+      "branches": [
+        "algorithms_data_structures",
+        "cryptography_security"
+      ],
+      "impact_domains": [
+        "mathematics"
+      ],
+      "summary": "普林斯顿高等研究院理论计算机巨匠，史上首位同时包揽数学界最高奖“阿贝尔奖（2021）”与计算机界最高奖“图灵奖（2023）”的跨界宗师。他在计算复杂性中深刻重塑人类对“随机性（Randomness）”的认知——提出并强力论证只要存在足够难算的伪随机函数，“任何能用抛硬币随机加速的算法原则上都可用确定性算法在多项式时间内模拟（P = BPP 猜想）”——并共同奠基零知识证明与扩展图（Expander Graphs）理论。",
+      "popular_layer": {
+        "background": "长期以来算法界以为引入“随机抛硬币”能本质性地解决某些确定性算法束手无策的难题，且理论计算机与纯数学联系尚待打通。",
+        "core_insight": "维格森（Wigderson）与合作者（如 Impagliazzo）揭示出震撼性的“难解性换随机性（Hardness vs. Randomness）”对偶原理：计算困难性本身就是制造高质量伪随机数的最佳矿藏，使确定性计算与概率计算在深层归于统一。",
+        "evolution_chain": "他联合确立的零知识证明（ZKP）与交互式证明（PCP 定理前奏）成为现代隐私保护区块链与可验证外包计算的理论心脏。",
+        "external_impact": "以其数十年学术领导力将计算复杂性打造为与物理、数学并驾齐驱的基础基础科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据维格森 2019 年专著《数学与计算》及 2023 年 ACM 图灵奖官方颁奖词。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-043",
+            "citation": "Wigderson, A. Mathematics and Computation: A Theory Revolutionizing Technology and Science. Princeton University Press, 2019; ACM Turing Award 2023.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "阿贝尔与图灵双冠",
+        "去随机化",
+        "人物"
+      ],
+      "keywords": [
+        "阿维维格森",
+        "去随机化",
+        "扩展图",
+        "零知识证明"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-wigderson.jpg",
+          "caption": "阿维·维格森历史肖像",
+          "credit": "阿维·维格森公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "阿维·维格森“难解性换随机性”对偶原理",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-bennett-brassard",
+      "title": "查尔斯·贝内特与吉尔斯·布拉萨德",
+      "english_title": "Charles H. Bennett & Gilles Brassard",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2025,
+      "end_year": 2025,
+      "year_display": "1984–2025（BB84 / 量子隐形传态 / 2025 图灵奖）",
+      "region": "western",
+      "branches": [
+        "quantum_computing_info",
+        "cryptography_security"
+      ],
+      "impact_domains": [
+        "physics",
+        "mathematics"
+      ],
+      "summary": "2025 年 ACM 图灵奖共同得主，以“点燃并塑形计算机科学中的量子信息革命”载入史册：早在 1984 年共同发明人类首个量子密钥分发协议（BB84），利用量子不可克隆原理在物理定律层面保证任何窃听必留痕迹；1993 年又与合作者共同发现“量子隐形传态（Quantum Teleportation）”，并提出量子信息“纠缠蒸馏”与可逆计算熵理论。",
+      "popular_layer": {
+        "background": "经典计算机比特非 0 即 1 且可无损无限复制，而 1980 年代费曼与多伊奇提出量子计算概念时，计算机学界尚不知量子叠加与纠缠如何转化为通信与计算协议。",
+        "core_insight": "贝内特（Bennett）与布拉萨德（Brassard）把量子力学测不准原理和纠缠态变成了信息处理的全新资源：BB84 开创无条件安全的量子密码，量子隐形传态则揭示“1 份量子纠缠 + 2 比特经典通信 = 传送未知量子态”的信息守恒奥秘。",
+        "evolution_chain": "他们点燃的量子信息火种在 1994 年肖尔量子分解算法、1995 年肖尔量子纠错码后一路燃烧至当代超导与中性原子量子处理器。",
+        "external_impact": "荣获 2025 年图灵奖标志着量子信息与量子计算正式成为现代计算机科学的核心主流分支。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2025 年 ACM 图灵奖官方颁奖词（Bennett & Brassard）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-045",
+            "citation": "ACM. 2025 ACM A.M. Turing Award: Charles H. Bennett and Gilles Brassard (Quantum Information & Quantum Cryptography); Google Quantum AI, Nature, 2024 (Willow QEC).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "2025图灵奖",
+        "量子信息",
+        "人物"
+      ],
+      "keywords": [
+        "查尔斯贝内特",
+        "吉尔斯布拉萨德",
+        "BB84协议",
+        "量子隐形传态"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-bennett-brassard.jpg",
+          "caption": "查尔斯·贝内特公开照片",
+          "credit": "查尔斯·贝内特公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "贝内特—布拉萨德 2025 图灵奖：量子通信与纠缠",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-quantum-error-correction",
+      "title": "量子密码与容错量子纠错芯片前沿",
+      "english_title": "Quantum Cryptography & Fault-Tolerant Quantum Error Correction",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2023,
+      "end_year": 2026,
+      "year_display": "2019–2026（Willow 阈值突破 2024）",
+      "region": "global",
+      "branches": [
+        "quantum_computing_info",
+        "cryptography_security"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "量子计算跨越三十年理论积淀后迎来工程质变的关键拐点：逻辑量子比特表面码纠错首次在超导与中性原子平台跨过“盈亏平衡阈值”（增加物理比特数量反而指数压低逻辑错误率，如 2024 年谷歌 Willow 芯片实证），与抗量子格密码部署共同勾勒出未来十年的安全与算力新版图。",
+      "popular_layer": {
+        "background": "物理量子比特极其脆弱，环境微小热噪声便会迅速破坏叠加态导致计算崩溃；长久以来增加比特数反而会引入更多错误。",
+        "core_insight": "以表面码（Surface Code）为核心的量子纠错通过把 1 个逻辑比特编码到数十上百个物理比特的拓扑关联中，首次验证了“码距越大、逻辑寿命越长”的可扩展容错定律，迈出了通往百万比特实用容错量子计算机的第一步。",
+        "evolution_chain": "与此同时，为防范未来容错量子计算机破解 RSA，全球互联网正加速向基于数学格难题的后量子密码（PQC）迁移。",
+        "external_impact": "预示着材料分子精确模拟、新药研发与催化设计即将迎来量子模拟算力突破。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2025 图灵奖公报与 2024 年《自然》Willow 量子纠错突破文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-045",
+            "citation": "ACM. 2025 ACM A.M. Turing Award: Charles H. Bennett and Gilles Brassard (Quantum Information & Quantum Cryptography); Google Quantum AI, Nature, 2024 (Willow QEC).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "量子纠错",
+        "容错计算"
+      ],
+      "keywords": [
+        "量子纠错",
+        "Willow芯片",
+        "表面码",
+        "后量子迁移"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "量子纠错跨越阈值开启容错量子计算新纪元",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-cs-cloud-neural-quantum-trinity",
+      "title": "云端大算力、神经自注意力智能与量子信息范式",
+      "english_title": "Cloud Scale, Neural Self-Attention & Quantum Information Paradigm",
+      "node_kind": "concept",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2022,
+      "end_year": 2026,
+      "year_display": "2000–2026",
+      "region": "global",
+      "branches": [
+        "artificial_intelligence_ml",
+        "databases_distributed_systems",
+        "quantum_computing_info"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "21 世纪前二十六年把信息科学推升至全新高度：计算对象从确定性逻辑指令跃升为“统计学习 + 自注意力涌现 + 强化试错”，计算载体则沿“云原生分布式集群”与“量子纠缠容错比特”双轨并进。",
+      "popular_layer": {
+        "background": "传统人类手写确定性算法已难以处理自然语言理解、蛋白质折叠与真实开放世界感知决策。",
+        "core_insight": "以矩阵张量并行、反向传播梯度优化、缩放定律与量子纠错为核心的新范式，让计算机第一次拥有了接近泛化理解与科学辅助发现的能力。",
+        "evolution_chain": "这一综合范式正与物理、化学、生物与数学全面深度融合（AI for Science & Quantum for Science）。",
+        "external_impact": "正在重新定义人类知识生产、软件工程与科学发现本身的组织方式。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Vaswani（2017）、NobelPrize（2024）与 ACM Turing Award（2023–2025）综合综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-041",
+            "citation": "Vaswani, A., Shazeer, N., Parmar, N., et al. Attention Is All You Need. NeurIPS, 2017: 5998–6008.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-044",
+            "citation": "NobelPrize.org. The Nobel Prize in Physics 2024: John J. Hopfield and Geoffrey Hinton Press Release (October 8, 2024).",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-045",
+            "citation": "ACM. 2025 ACM A.M. Turing Award: Charles H. Bennett and Gilles Brassard (Quantum Information & Quantum Cryptography); Google Quantum AI, Nature, 2024 (Willow QEC).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "科学概念",
+        "三浪叠加"
+      ],
+      "keywords": [
+        "大模型范式",
+        "云端算力",
+        "量子信息",
+        "AI科学发现"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "21 世纪云端算力、神经网络智能与量子计算三轴",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-cs-ai-society-code-science",
+      "title": "生成式 AI 重塑软件工程、科学发现与数字经济治理",
+      "english_title": "Generative AI Reshaping Software, Scientific Discovery & Digital Governance",
+      "node_kind": "impact",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2024,
+      "end_year": 2026,
+      "year_display": "2020–2026",
+      "region": "global",
+      "branches": [
+        "artificial_intelligence_ml",
+        "networking_internet_web",
+        "cryptography_security"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "大模型代码智能体、AlphaFold 结构预测与自动化实验室正在倍增科研与软件开发效率；移动支付、去中心化密码协议与云计算支撑起全球数字经济日常运转；同时 AI 对齐安全、算力能耗与数据版权治理也成为人类共同面临的核心议题。",
+      "popular_layer": {
+        "background": "当人工智能开始自主编写代码、合成语音影像、辅助提出科学猜想时，传统人机分工与信息可信认证面临空前挑战。",
+        "core_insight": "软件工程正由“逐行手写”转向“意图规范 + AI 智能体协同 + 形式化验证”；基础科学则借助深度学习在蛋白质设计、天气预报与核聚变控制等领域接连打破百年瓶颈。",
+        "evolution_chain": "计算机与信息科学由此完成从“辅助计算工具”到“重塑人类文明全行业基础设施与科研方法论”的壮阔跃迁。",
+        "external_impact": "深刻影响未来数十年全球生产力分配、教育模式与科技伦理治理体系。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Vaswani（2017）、Wigderson（2019）与 2024 诺奖/图灵奖综合评述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-041",
+            "citation": "Vaswani, A., Shazeer, N., Parmar, N., et al. Attention Is All You Need. NeurIPS, 2017: 5998–6008.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-043",
+            "citation": "Wigderson, A. Mathematics and Computation: A Theory Revolutionizing Technology and Science. Princeton University Press, 2019; ACM Turing Award 2023.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-044",
+            "citation": "NobelPrize.org. The Nobel Prize in Physics 2024: John J. Hopfield and Geoffrey Hinton Press Release (October 8, 2024).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "跨领域影响",
+        "AI与社会治理"
+      ],
+      "keywords": [
+        "代码智能体",
+        "AI科研加速",
+        "AI安全对齐",
+        "数字治理"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ecs08-01",
+      "source": "con-cs-open-protocols-distributed-data",
+      "target": "brk-cs-cloud-mapreduce-mobile",
+      "relation_type": "built_on",
+      "label": "分布式一致性与开源系统演进为云计算大数据",
+      "note": "MapReduce 与移动智能生态把互联网推向云端海量并行与随身互联时代。"
+    },
+    {
+      "id": "ecs08-02",
+      "source": "brk-cs-cloud-mapreduce-mobile",
+      "target": "brk-cs-alexnet-deep-learning",
+      "relation_type": "verified_or_enabled",
+      "label": "云端大数据集与 GPU 集群燃料引爆深度学习",
+      "note": "ImageNet 海量数据与高并发算力成为 AlexNet 突破的必备土壤。"
+    },
+    {
+      "id": "ecs08-03",
+      "source": "sci-cs-lamport",
+      "target": "sci-cs-nakamoto",
+      "relation_type": "built_on",
+      "label": "由拜占庭容错共识拓展至开放无准入区块链",
+      "note": "中本聪结合密码学哈希链与工作量证明博弈构建去中心化比特币账本。"
+    },
+    {
+      "id": "ecs08-04",
+      "source": "sci-cs-diffie-hellman",
+      "target": "sci-cs-nakamoto",
+      "relation_type": "verified_or_enabled",
+      "label": "非对称数字签名验证点对点交易所有权",
+      "note": "椭圆曲线公钥签名构成去中心化数字资产防伪核心。"
+    },
+    {
+      "id": "ecs08-05",
+      "source": "mil-cs-dartmouth-ai-1956",
+      "target": "sci-cs-hinton-lecun-bengio",
+      "relation_type": "built_on",
+      "label": "坚守联结主义半世纪终成深度学习革命",
+      "note": "辛顿、杨立昆与本吉奥以统计物理能量视角与反向传播复兴神经网络。"
+    },
+    {
+      "id": "ecs08-06",
+      "source": "sci-cs-hinton-lecun-bengio",
+      "target": "brk-cs-alexnet-deep-learning",
+      "relation_type": "authored_or_led",
+      "label": "打造 AlexNet 深度卷积网络引爆视觉突破",
+      "note": "2012 年 ImageNet 错误率断崖式下降宣告深度学习时代全面到来。"
+    },
+    {
+      "id": "ecs08-07",
+      "source": "brk-cs-alexnet-deep-learning",
+      "target": "brk-cs-transformer-llm",
+      "relation_type": "built_on",
+      "label": "从局部卷积感知跃升为全域自注意力大模型",
+      "note": "Transformer 架构解除串行计算瓶颈，凭借缩放定律开启大语言模型时代。"
+    },
+    {
+      "id": "ecs08-08",
+      "source": "sci-cs-sutton-barto",
+      "target": "brk-cs-transformer-llm",
+      "relation_type": "catalyzed",
+      "label": "强化学习（RLHF/推理搜索）驱动大模型对齐突破",
+      "note": "萨顿与巴托奠基的强化学习为 AlphaGo 与推理型大语言模型注入决策灵魂。"
+    },
+    {
+      "id": "ecs08-09",
+      "source": "sci-cs-hinton-lecun-bengio",
+      "target": "sci-cs-sutton-barto",
+      "relation_type": "parallel_with",
+      "label": "深度学习表征与强化学习决策双翼合流",
+      "note": "深度网络感知与强化试错策略结合创造出 AlphaGo 等里程碑系统。"
+    },
+    {
+      "id": "ecs08-10",
+      "source": "brk-cs-transformer-llm",
+      "target": "con-cs-cloud-neural-quantum-trinity",
+      "relation_type": "authored_or_led",
+      "label": "确立神经自注意力与通用基础模型范式",
+      "note": "软件开发迈向“自然语言意图 + 模型推理生成”新阶段。"
+    },
+    {
+      "id": "ecs08-11",
+      "source": "sci-cs-yao-andrew",
+      "target": "sci-cs-wigderson",
+      "relation_type": "built_on",
+      "label": "共同把随机性、零知识与复杂性推向新高度",
+      "note": "维格森揭示难解性与伪随机深层对偶，成为理论计算机最高双料得主。"
+    },
+    {
+      "id": "ecs08-12",
+      "source": "sci-cs-wigderson",
+      "target": "sci-cs-nakamoto",
+      "relation_type": "catalyzed",
+      "label": "零知识证明与复杂性理论赋能现代隐私计算",
+      "note": "可验证计算与零知识协议正在重构分布式账本与隐私系统。"
+    },
+    {
+      "id": "ecs08-13",
+      "source": "sci-cs-bennett-brassard",
+      "target": "brk-cs-quantum-error-correction",
+      "relation_type": "built_on",
+      "label": "量子通信与纠缠协议迈向容错量子纠错芯片",
+      "note": "贝内特与布拉萨德开启的量子信息革命在表面码阈值突破中迎来工程拐点。"
+    },
+    {
+      "id": "ecs08-14",
+      "source": "brk-cs-quantum-error-correction",
+      "target": "con-cs-cloud-neural-quantum-trinity",
+      "relation_type": "authored_or_led",
+      "label": "容错量子纠错开辟超越经典硅基算力新维度",
+      "note": "量子算力与 AI 模型共同构筑 21 世纪前沿计算版图。"
+    },
+    {
+      "id": "ecs08-15",
+      "source": "sci-cs-nakamoto",
+      "target": "con-cs-cloud-neural-quantum-trinity",
+      "relation_type": "authored_or_led",
+      "label": "去中心化密码共识拓展网络信任架构",
+      "note": "区块链与云端大数据各自代表分布式系统的不同设计哲学。"
+    },
+    {
+      "id": "ecs08-16",
+      "source": "con-cs-cloud-neural-quantum-trinity",
+      "target": "imp-cs-ai-society-code-science",
+      "relation_type": "impacted",
+      "label": "AI 智能体与量子信息全面重塑科研与产业",
+      "note": "代码生成、AI 科研加速与数据治理成为当代数字文明核心议题。"
+    },
+    {
+      "id": "ecs08-17",
+      "source": "brk-cs-transformer-llm",
+      "target": "imp-cs-ai-society-code-science",
+      "relation_type": "impacted",
+      "label": "大语言模型掀起生产力革命与安全对齐挑战",
+      "note": "基础模型在加速各行业效率的同时也提出了全球 AI 安全治理命题。"
+    },
+    {
+      "id": "ecs08-18",
+      "source": "brk-cs-cloud-mapreduce-mobile",
+      "target": "imp-cs-ai-society-code-science",
+      "relation_type": "impacted",
+      "label": "云端集群与移动生态承载全球数字经济日常",
+      "note": "云计算与智能手机为 AI 普惠触达数十亿用户提供终端与基础设施。"
+    },
+    {
+      "id": "ecs08-19",
+      "source": "sci-cs-bennett-brassard",
+      "target": "con-cs-cloud-neural-quantum-trinity",
+      "relation_type": "authored_or_led",
+      "label": "量子密钥分发与隐形传态开启量子信息纪元",
+      "note": "贝内特与布拉萨德奠定现代量子信息与量子密码学理论基石。"
+    }
+  ]
+}

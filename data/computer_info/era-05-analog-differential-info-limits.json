@@ -1,0 +1,548 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "computer_info",
+  "era_id": "era-05",
+  "title": "模拟微分分析机与信道信息容量先声",
+  "description": "1895–1932 年，涵盖托雷斯·克韦多机电自动机与自动棋手、奈奎斯特采样界与哈特利对数信息量公式、范内瓦·布什微分分析仪以及阿隆佐·邱奇 λ 演算。",
+  "nodes": [
+    {
+      "id": "sci-cs-torres-quevedo",
+      "title": "莱昂纳多·托雷斯·克韦多",
+      "english_title": "Leonardo Torres Quevedo",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "computer_info",
+      "year": 1914,
+      "end_year": 1920,
+      "year_display": "1852–1936（自动棋手 1914 / 机电分析机论文 1915）",
+      "region": "western",
+      "branches": [
+        "mechanical_computing_automata",
+        "artificial_intelligence_ml"
+      ],
+      "impact_domains": [
+        "engineering_materials"
+      ],
+      "summary": "西班牙杰出工程师与“自动化之父”之一，1914 年制成世界上首台机电自动国际象棋残局对弈机（El Ajedrecista），并在 1915–1920 年提出用机电继电器取代纯机械齿轮实现巴贝奇分析机与“浮点算术”的革命性构想。",
+      "popular_layer": {
+        "background": "巴贝奇纯机械分析机因上万枚金属齿轮摩擦力过大而屡遭质疑，亟需引入电磁继电器实现更灵活可靠的开关控制。",
+        "core_insight": "托雷斯·克韦多（Torres Quevedo）在《自动学论稿》中率先提出用有限状态机电继电器执行逻辑判断与条件分支，并在 1920 年巴黎研制出机电打字机自动算术演示机，其论文还首次清晰勾勒出“浮点表示法”雏形。",
+        "evolution_chain": "他的机电自动棋手成为电子博弈与人工智能的早期实物先声，继电器开关思路则很快在楚泽与贝尔实验室落地。",
+        "external_impact": "把自动化控制从固定机械凸轮推向了电气化状态机时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据托雷斯·克韦多 1915 年《自动学论稿》（Essais sur l'Automatique）原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-014",
+            "citation": "Torres Quevedo, L. Essais sur l'Automatique. Revue Générale des Sciences Pures et Appliquées, 1915, 26: 601–611.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "机电自动机",
+        "自动棋手",
+        "人物"
+      ],
+      "keywords": [
+        "托雷斯克韦多",
+        "自动棋手",
+        "机电继电器",
+        "浮点构想"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-torres-quevedo.jpg",
+          "caption": "莱昂纳多·托雷斯·克韦多历史肖像",
+          "credit": "莱昂纳多·托雷斯·克韦多历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era05-bush-teletype-zuse.svg",
+          "caption": "托雷斯·克韦多机电自动棋手与继电器构想",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-nyquist-hartley",
+      "title": "哈里·奈奎斯特与拉尔夫·哈特利",
+      "english_title": "Harry Nyquist & Ralph Hartley",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "computer_info",
+      "year": 1924,
+      "end_year": 1928,
+      "year_display": "1924–1928（贝尔实验室信息度量）",
+      "region": "western",
+      "branches": [
+        "networking_internet_web",
+        "algorithms_data_structures"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "贝尔实验室信息论前夜的两位奠基先驱：奈奎斯特（1924/1928）定量导出带宽受限信道的最大无码间串扰传输速率与“奈奎斯特采样定理”（采样率至少为最高信号频率两倍）；哈特利（1928）首次提出用对数函数 H = n log S 客观度量传输“信息量”。",
+      "popular_layer": {
+        "background": "20 世纪初电报、越洋电话与图像传真飞速普及，工程师急需一套不依赖具体语言语义的“传输能力定量公式”。",
+        "core_insight": "奈奎斯特（Nyquist）证明连续模拟波形只要按 2B 频率离散采样即可无损重构；哈特利（Hartley）更首次指出一条电报消息承载的信息量与可能消息总数的对数成正比，从而剔除了主观语义干扰。",
+        "evolution_chain": "克劳德·香农在 1948 年正是直接站在奈奎斯特采样定理与哈特利对数度量之上，加上概率分布与噪声信道容量，一举创立了现代信息论。",
+        "external_impact": "奈奎斯特采样定理至今仍是每一部手机 ADC 模数转换、CD 音质（44.1 kHz）与数字通信系统的硬性物理铁律。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据奈奎斯特（1924/1928）与哈特利（1928）《贝尔系统技术杂志》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-015",
+            "citation": "Nyquist, H. Certain Factors Affecting Telegraph Speed (BSTJ, 1924) & Certain Topics in Telegraph Transmission Theory (Trans. AIEE, 1928); Hartley, R. V. L., Transmission of Information, BSTJ, 1928, 7(3): 535–563.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "采样定理",
+        "信息度量",
+        "人物"
+      ],
+      "keywords": [
+        "奈奎斯特",
+        "哈特利",
+        "采样定理",
+        "哈特利信息量"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-nyquist-hartley.jpg",
+          "caption": "哈里·奈奎斯特历史照片",
+          "credit": "哈里·奈奎斯特历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era05-bush-teletype-zuse.svg",
+          "caption": "奈奎斯特采样边界与哈特利对数信息量度量",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-cs-nyquist-hartley-info",
+      "title": "奈奎斯特采样界与哈特利对数信息量公式",
+      "english_title": "Nyquist Sampling Limit & Hartley Logarithmic Information Measure",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "primary_discipline": "computer_info",
+      "year": 1924,
+      "end_year": 1928,
+      "year_display": "1924–1928",
+      "region": "western",
+      "branches": [
+        "networking_internet_web",
+        "algorithms_data_structures"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "physics"
+      ],
+      "summary": "首次用严格数学公式在连续模拟波形与离散数字符号之间架起无损桥梁（f_s ≥ 2B），并诞生“信息（Information）”作为一个可对数计量的客观物理工程量。",
+      "popular_layer": {
+        "background": "在 1920 年代以前，“信息”只是一个模糊的日常词汇，没有人知道一秒钟电话语音或一页电报究竟包含多少“信息”。",
+        "core_insight": "哈特利证明 10 个二元开关等价于承载 10 比特（他称为 10 个二进制数位）的对数信息量；奈奎斯特则划定了在给定赫兹带宽内每秒最多能发送多少个独立符号脉冲的物理极限。",
+        "evolution_chain": "这两篇贝尔实验室经典论文直接孕育了战后香农信息熵定理（H = −Σ p log p）与全部现代数字音视频编码。",
+        "external_impact": "使人类在电子数字计算机尚未诞生前，便已提前备好“模拟世界数字化转换”的数学钥匙。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据奈奎斯特与哈特利 1924–1928 年原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-015",
+            "citation": "Nyquist, H. Certain Factors Affecting Telegraph Speed (BSTJ, 1924) & Certain Topics in Telegraph Transmission Theory (Trans. AIEE, 1928); Hartley, R. V. L., Transmission of Information, BSTJ, 1928, 7(3): 535–563.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "数字转换",
+        "信息论先声"
+      ],
+      "keywords": [
+        "采样定理",
+        "对数信息量",
+        "模拟转数字",
+        "带宽速率"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era05-bush-teletype-zuse.svg",
+          "caption": "连续波形离散采样与对数信息量度量",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-bush",
+      "title": "范内瓦·布什",
+      "english_title": "Vannevar Bush",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "computer_info",
+      "year": 1931,
+      "end_year": 1932,
+      "year_display": "1890–1974（微分分析仪 1931 / 战时科研统帅）",
+      "region": "western",
+      "branches": [
+        "mechanical_computing_automata"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "physics"
+      ],
+      "summary": "美国 MIT 电机工程教授与美国战时科学研究与发展办公室（OSRD）灵魂统帅，1931 年建成由精密轮盘积分器、转矩放大器与电动马达驱动的巨型模拟计算机“微分分析仪”，大幅加速电力网暂态与弹道微分方程求解，1945 年更以名文《诚如所思》预言超文本“Memex”记忆扩展机。",
+      "popular_layer": {
+        "background": "20 世纪二三十年代美国高压交流电网稳定性分析与核物理散射计算面临大量非线性微分方程，人工数值积分动辄耗时数月。",
+        "core_insight": "布什（Bush）的微分分析仪把微积分积分运算直接化作物理圆盘的机械转动角度，通过数十根联动轴与齿轮箱把原本几周的手算压缩到几小时，成为二战前全球威力最强的科学计算机器。",
+        "evolution_chain": "尽管 1940 年代末更灵活通用的电子数字计算机（ENIAC 等）迅速取代了笨重的模拟微分分析仪，布什本人作为美国科研政策架构师主导推动了二战科研体制与战后美国国家科学基金会（NSF）建立。",
+        "external_impact": "他 1945 年构想的关联索引桌面机器“Memex”直接启发了恩格尔巴特超文本与蒂姆·伯纳斯-李万维网。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据布什 1931 年《富兰克林学会期刊》微分分析仪原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-016",
+            "citation": "Bush, V. The Differential Analyzer: A New Machine for Solving Differential Equations. Journal of the Franklin Institute, 1931, 212(4): 447–488.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "模拟计算机",
+        "Memex先驱",
+        "人物"
+      ],
+      "keywords": [
+        "范内瓦布什",
+        "微分分析仪",
+        "Memex",
+        "模拟计算巅峰"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-bush.jpg",
+          "caption": "范内瓦·布什历史肖像",
+          "credit": "范内瓦·布什历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era05-bush-teletype-zuse.svg",
+          "caption": "范内瓦·布什微分分析仪模拟计算巅峰",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-church",
+      "title": "阿隆佐·邱奇",
+      "english_title": "Alonzo Church",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "computer_info",
+      "year": 1932,
+      "end_year": 1932,
+      "year_display": "1903–1995（λ 演算 1932 / 邱奇—图灵论题）",
+      "region": "western",
+      "branches": [
+        "computability_automata_theory",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "philosophy_worldview"
+      ],
+      "summary": "美国普林斯顿数理逻辑大师，1932 年发表奠基性论文提出以纯函数抽象与变量替换为核心的形式系统——“λ 演算（Lambda Calculus）”，并在 1936 年独立于图灵证明一阶逻辑判定问题不可解，与学生艾伦·图灵共同确立计算理论基石“邱奇—图灵论题”。",
+      "popular_layer": {
+        "background": "在追求数学基础形式化的 1930 年代初，逻辑学家迫切需要一种比集合论更贴近“函数计算过程”的形式语言。",
+        "core_insight": "邱奇（Church）仅用“变量、λ 函数定义、函数应用”三条极简规则便构造出能表达全部自然数算术与递归计算的 λ 演算，并培养出图灵、克莱尼、达纳·斯科特等一整代理论计算机奠基人。",
+        "evolution_chain": "图灵证明图灵机与邱奇 λ 演算计算能力完全等价：图灵机演变为命令式硬件（C / 冯·诺依曼机），而邱奇 λ 演算则演变为 LISP、Haskell、ML 等现代函数式编程语言及 Lean/Coq 证明器核心。",
+        "external_impact": "今天几乎所有主流编程语言（Python、JavaScript、Rust、C++）中的匿名函数“Lambda 表达式”皆直接源于他。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据邱奇 1932 年《数学年刊》λ 演算奠基原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-017",
+            "citation": "Church, A. A Set of Postulates for the Foundation of Logic. Annals of Mathematics, 1932, 33(2): 346–366.",
+            "level": "A"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "λ演算",
+        "函数式编程",
+        "人物"
+      ],
+      "keywords": [
+        "阿隆佐邱奇",
+        "λ演算",
+        "邱奇图灵论题",
+        "函数式编程"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-church.jpg",
+          "caption": "阿隆佐·邱奇历史肖像",
+          "credit": "阿隆佐·邱奇历史照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era05-bush-teletype-zuse.svg",
+          "caption": "阿隆佐·邱奇 λ 演算奠基函数式计算模型",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-cs-analog-peak-lambda-info",
+      "title": "模拟计算巅峰、信号数字化界限与 λ 函数演算",
+      "english_title": "Peak of Analog Computing, Sampling Limits & Lambda Calculus",
+      "node_kind": "concept",
+      "era_id": "era-05",
+      "primary_discipline": "computer_info",
+      "year": 1928,
+      "end_year": 1932,
+      "year_display": "1895–1932",
+      "region": "western",
+      "branches": [
+        "mechanical_computing_automata",
+        "computability_automata_theory",
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "世纪之交至 1932 年形成一个耐人寻味的历史交汇点：模拟计算在布什微分分析仪上抵达工程巅峰，但几乎同一时刻，奈奎斯特—哈特利、托雷斯·克韦多与邱奇分别从通信、机电开关与函数逻辑三端备好了转向“电子数字通用计算”的全套钥匙。",
+      "popular_layer": {
+        "background": "模拟机械装置虽能高速求解特定微分方程，却面临物理齿轮精度上限（~0.1%）且每次换题都要花几天重新拧螺丝改接机械轴。",
+        "core_insight": "历史正站在转折点上：离散逻辑函数（λ 演算）、对数信息量度量（比特先声）与机电继电器开关思维即将汇入即将到来的图灵机与电子脉冲革命。",
+        "evolution_chain": "短短四年后的 1936 年，图灵机与香农开关布尔代数相继问世，彻底引爆电子数字时代。",
+        "external_impact": "深刻展示了“物理极限倒逼范式转换”的技术演化规律。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Ceruzzi（2003）与 Campbell-Kelly 等（2013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "科学概念",
+        "数模转折"
+      ],
+      "keywords": [
+        "模拟计算巅峰",
+        "数字转折",
+        "λ演算",
+        "采样极限"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era05-bush-teletype-zuse.svg",
+          "caption": "模拟机械巅峰与离散数字逻辑前夜交汇",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-cs-interwar-tabulating-telecom",
+      "title": "战间期穿孔制表工业与全球自动电话交换网扩张",
+      "english_title": "Interwar Punched-Card Industry & Automatic Telephone Switching",
+      "node_kind": "impact",
+      "era_id": "era-05",
+      "primary_discipline": "computer_info",
+      "year": 1925,
+      "end_year": 1932,
+      "year_display": "1920s–1932",
+      "region": "global",
+      "branches": [
+        "databases_distributed_systems",
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "1920 年代起，IBM 80 列穿孔卡制表机与自动步进/纵横制电话交换机成为跨国企业财务核算与城市电信交换的标准基建，锻炼出规模庞大的机电继电器制造与维护产业链。",
+      "popular_layer": {
+        "background": "跨国企业账务剧增与城市电话用户爆发使人工接线员与手工会计迅速饱和。",
+        "core_insight": "贝尔实验室为提高长途电话交换效率与抗噪传输，养活了奈奎斯特、哈特利、香农等一批顶尖信息理论大师；IBM 制表机则在科研天文学（如科姆里计算月球表）中初试牛刀。",
+        "evolution_chain": "正是电话交换机大量使用的电磁继电器与电子管放大器，在二战期间直接被拿来组装第一批机电与全电子通用计算机。",
+        "external_impact": "成为现代数字计算机诞生前最关键的工业元件与市场孵化器。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Ceruzzi（2003）与 Campbell-Kelly 等（2013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CS-BIB-001",
+            "citation": "Ceruzzi, P. E. A History of Modern Computing (2nd ed.). MIT Press, 2003.",
+            "level": "B"
+          },
+          {
+            "id": "CS-BIB-002",
+            "citation": "Campbell-Kelly, M., Aspray, W., Ensmenger, N., & Yost, J. R. Computer: A History of the Information Machine (3rd ed.). Westview Press, 2013.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "跨领域影响",
+        "电信与制表"
+      ],
+      "keywords": [
+        "80列穿孔卡",
+        "自动电话交换",
+        "继电器产业链",
+        "贝尔实验室"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ecs05-01",
+      "source": "brk-cs-analytical-engine-program",
+      "target": "sci-cs-torres-quevedo",
+      "relation_type": "built_on",
+      "label": "以机电继电器实现分析机与浮点构想",
+      "note": "托雷斯·克韦多论证用电磁继电器克服纯机械齿轮摩擦，并造出自动棋手。"
+    },
+    {
+      "id": "ecs05-02",
+      "source": "sci-cs-torres-quevedo",
+      "target": "con-cs-analog-peak-lambda-info",
+      "relation_type": "authored_or_led",
+      "label": "开创机电继电器自动控制与状态机思路",
+      "note": "自动学论稿将计算机器引向电气离散开关时代。"
+    },
+    {
+      "id": "ecs05-03",
+      "source": "brk-cs-morse-telegraph-network",
+      "target": "sci-cs-nyquist-hartley",
+      "relation_type": "built_on",
+      "label": "电报电信实践升华为采样定理与信息度量",
+      "note": "贝尔实验室在研究越洋电报电话极限时导出采样率与对数信息量公式。"
+    },
+    {
+      "id": "ecs05-04",
+      "source": "sci-cs-nyquist-hartley",
+      "target": "brk-cs-nyquist-hartley-info",
+      "relation_type": "authored_or_led",
+      "label": "确立带宽采样下限与对数信息量公式",
+      "note": "奈奎斯特与哈特利首次把“信息”转化为严格可测量的物理工程量。"
+    },
+    {
+      "id": "ecs05-05",
+      "source": "brk-cs-nyquist-hartley-info",
+      "target": "con-cs-analog-peak-lambda-info",
+      "relation_type": "authored_or_led",
+      "label": "架起连续模拟波形与离散数字化的桥梁",
+      "note": "采样定理为一切数字信号处理与信息压缩打下数学前哨。"
+    },
+    {
+      "id": "ecs05-06",
+      "source": "sci-cs-bush",
+      "target": "con-cs-analog-peak-lambda-info",
+      "relation_type": "authored_or_led",
+      "label": "以微分分析仪将机械模拟计算推向顶峰",
+      "note": "布什大型微分分析仪成为战前求解科学与工程微分方程的主力。"
+    },
+    {
+      "id": "ecs05-07",
+      "source": "sci-cs-church",
+      "target": "con-cs-analog-peak-lambda-info",
+      "relation_type": "authored_or_led",
+      "label": "创立 λ 演算奠基抽象函数计算模型",
+      "note": "邱奇形式函数系统揭示计算本质可还原为极简符号替换规则。"
+    },
+    {
+      "id": "ecs05-08",
+      "source": "con-cs-analog-peak-lambda-info",
+      "target": "imp-cs-interwar-tabulating-telecom",
+      "relation_type": "impacted",
+      "label": "制表设备与自动电话交换网孕育元件产业",
+      "note": "电话继电器与 IBM 穿孔机工业为二战电子数字计算机备齐元件与人才。"
+    },
+    {
+      "id": "ecs05-09",
+      "source": "brk-cs-nyquist-hartley-info",
+      "target": "imp-cs-interwar-tabulating-telecom",
+      "relation_type": "impacted",
+      "label": "传输理论直接提升长途电信载波复用效率",
+      "note": "载波通信与频分复用技术大幅降低了跨洲通信成本。"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect x="0" y="0" width="640" height="360" rx="14" fill="#faf9f5" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="24" y="18" width="592" height="46" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="320" y="39" text-anchor="middle" font-size="16" font-weight="700" fill="#0c4a6e">云计算、深度学习、大模型与量子信息前沿（2000–至今）</text>
+  <text x="320" y="56" text-anchor="middle" font-size="11.5" fill="#0369a1">Cloud Computing, Deep Learning, Transformers &amp; Quantum Info</text>
+
+  <rect x="28" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="42" y="92" width="248" height="28" rx="7" fill="#e0f2fe"/>
+  <text x="166" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0284c7">云原生、移动生态与区块链</text>
+    <text x="50" y="142" font-size="13.5" fill="#334155">• 云计算与分布式存储（MapReduce / K8s）</text>
+    <text x="50" y="174" font-size="13.5" fill="#334155">• 移动智能终端、多点触控与全球应用生态</text>
+    <text x="50" y="206" font-size="13.5" fill="#334155">• 中本聪 2008：比特币与去中心化账本共识</text>
+    <text x="50" y="238" font-size="13.5" fill="#334155">• 维格森 2023 图灵奖：随机性与去随机化</text>
+
+  <rect x="336" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
+  <rect x="350" y="92" width="248" height="28" rx="7" fill="#ede9fe"/>
+  <text x="474" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6d28d9">深度学习、大模型与量子计算</text>
+    <text x="352" y="142" font-size="13.5" fill="#334155">• 2012 AlexNet 与三巨头：深度神经网络爆发</text>
+    <text x="352" y="174" font-size="13.5" fill="#334155">• 2017 Transformer：自注意力驱动大语言模型</text>
+    <text x="352" y="206" font-size="13.5" fill="#334155">• 2024 萨顿—巴托强化学习 &amp; 霍普菲尔德—辛顿诺奖</text>
+    <text x="352" y="238" font-size="13.5" fill="#334155">• 2025 贝内特—布拉萨德量子信息与容错纠错</text>
+  <text x="166" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#0284c7">Cloud + Mobile + Consensus</text>
+  <text x="474" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#6d28d9">Attention(Q,K,V)  |  QEC</text>
+  <line x1="306" y1="192" x2="334" y2="192" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <polygon points="334,192 326,187 326,197" fill="#0284c7"/>
+
+  <rect x="24" y="316" width="592" height="30" rx="8" fill="#f1f5f9"/>
+  <text x="320" y="336" text-anchor="middle" font-size="12" fill="#475569">21 世纪见证“云端大算力 × 大模型智能涌现 × 量子信息革命”三浪叠加</text>
+</svg>

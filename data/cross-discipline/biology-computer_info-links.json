@@ -1,0 +1,32 @@
+{
+  "pack_kind": "cross_links",
+  "title": "生物学与计算机及信息科学跨学科演化关联包",
+  "description": "串联大脑神经元突触启发人工神经网络、达尔文与强化试错演化启发强化学习，以及大算力测序云平台赋能人类基因组与古基因组解码的生物—计算双向灵感脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xbcs-01",
+      "source": "brk-bio-neuron-doctrine",
+      "target": "sci-cs-hinton-lecun-bengio",
+      "relation_type": "catalyzed",
+      "label": "卡哈尔分立神经元与突触可塑性启发人工神经网络",
+      "note": "生物大脑多层神经元信号传递原型直接激发了感知机与深度卷积网络架构。"
+    },
+    {
+      "id": "xbcs-02",
+      "source": "sci-bio-pavlov",
+      "target": "sci-cs-sutton-barto",
+      "relation_type": "built_on",
+      "label": "动物行为学试错奖惩机制演化为时序差分强化学习",
+      "note": "巴甫洛夫经典条件反射与桑代克效果律启发了现代智能体奖惩学习算法。"
+    },
+    {
+      "id": "xbcs-03",
+      "source": "brk-cs-cloud-mapreduce-mobile",
+      "target": "brk-bio-human-genome-completed",
+      "relation_type": "verified_or_enabled",
+      "label": "大规模分布式并行计算加速全基因组测序拼接",
+      "note": "生物信息学序列比对与云计算集群成为现代精准医学与古基因组学核心工具。"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const CACHE_NAME = "science-history-pwa-47c03e57";
+const CACHE_NAME = "science-history-pwa-933243f8";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -53,6 +53,22 @@ const CORE_ASSETS = [
   "./data/ft/ft_chemistry_era_07.js",
   "./data/docs/docs_chemistry_era_08.js",
   "./data/ft/ft_chemistry_era_08.js",
+  "./data/docs/docs_computer_info_era_01.js",
+  "./data/ft/ft_computer_info_era_01.js",
+  "./data/docs/docs_computer_info_era_02.js",
+  "./data/ft/ft_computer_info_era_02.js",
+  "./data/docs/docs_computer_info_era_03.js",
+  "./data/ft/ft_computer_info_era_03.js",
+  "./data/docs/docs_computer_info_era_04.js",
+  "./data/ft/ft_computer_info_era_04.js",
+  "./data/docs/docs_computer_info_era_05.js",
+  "./data/ft/ft_computer_info_era_05.js",
+  "./data/docs/docs_computer_info_era_06.js",
+  "./data/ft/ft_computer_info_era_06.js",
+  "./data/docs/docs_computer_info_era_07.js",
+  "./data/ft/ft_computer_info_era_07.js",
+  "./data/docs/docs_computer_info_era_08.js",
+  "./data/ft/ft_computer_info_era_08.js",
   "./data/docs/docs_mathematics_era_01.js",
   "./data/ft/ft_mathematics_era_01.js",
   "./data/docs/docs_mathematics_era_02.js",

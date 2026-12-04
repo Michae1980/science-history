@@ -1716,11 +1716,10 @@
   },
   {
     "filename": "sci-astro-mohorovicic.jpg",
-    "source": "commons:Andrija Mohorovicic crop.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Andrija_Mohorovicic_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "Andrija Mohorovičić",
     "credit": "安德里亚·莫霍洛维奇历史照片，公有领域（Wikimedia Commons）",
     "bytes": 30573,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-astro-leavitt.jpg",
@@ -1840,5 +1839,277 @@
     "credit": "米歇尔·马约尔公开照片，开放许可（Wikimedia Commons）",
     "bytes": 49195,
     "status": "cached"
+  },
+  {
+    "filename": "sci-cs-hero-banu-musa.jpg",
+    "source": "wiki:Hero of Alexandria",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Heron_Alexandrie.jpg/330px-Heron_Alexandrie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "亚历山大里亚的希罗历史版画，公有领域（Wikimedia Commons）",
+    "bytes": 36000,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-ramon-llull.jpg",
+    "source": "wiki:Ramon Llull",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Francisco_Ribalta_-_Ramon_Llull_-_Google_Art_Project.jpg/330px-Francisco_Ribalta_-_Ramon_Llull_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "雷蒙·卢尔历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 32414,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-schickard.jpg",
+    "source": "wiki:Wilhelm Schickard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/C_Melperger_-_Wilhelm_Schickard_1632.jpg/330px-C_Melperger_-_Wilhelm_Schickard_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "威廉·席卡德历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 47445,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-bouchon-falcon-vaucanson.jpg",
+    "source": "wiki:Jacques de Vaucanson",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jacques_de_Vaucanson_rectangular.jpg/330px-Jacques_de_Vaucanson_rectangular.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "雅克·沃康松历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 47042,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-chappe.jpg",
+    "source": "wiki:Claude Chappe",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/AduC_175_Chappe_%28Claude%2C_1765-1828%29.JPG/330px-AduC_175_Chappe_%28Claude%2C_1765-1828%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "克劳德·夏普历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 61659,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-jacquard.jpg",
+    "source": "wiki:Joseph Marie Jacquard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/LW_SCMU_1921_1078-001.jpg/330px-LW_SCMU_1921_1078-001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "约瑟夫-马里·雅卡尔历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 31291,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-babbage.jpg",
+    "source": "wiki:Charles Babbage",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Charles_Babbage_-_1860.jpg/330px-Charles_Babbage_-_1860.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "查尔斯·巴贝奇历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 32244,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-lovelace.jpg",
+    "source": "wiki:Ada Lovelace",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png/330px-Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "埃达·洛夫莱斯历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 265463,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-morse.jpg",
+    "source": "wiki:Samuel Morse",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Samuel_Morse.jpg/330px-Samuel_Morse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "塞缪尔·莫尔斯历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 32328,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-hollerith.jpg",
+    "source": "wiki:Herman Hollerith",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hollerith.jpg/330px-Hollerith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "赫尔曼·霍勒里斯历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 29686,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-torres-quevedo.jpg",
+    "source": "wiki:Leonardo Torres Quevedo",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1921_Leonardo_Torres_Quevedo.jpg/330px-1921_Leonardo_Torres_Quevedo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "莱昂纳多·托雷斯·克韦多历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 26897,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-nyquist-hartley.jpg",
+    "source": "wiki:Harry Nyquist",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b4/Harry_Nyquist.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "哈里·奈奎斯特历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 11335,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-bush.jpg",
+    "source": "wiki:Vannevar Bush",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Vannevar_Bush%2C_1938%2C_Harris_%26_Ewing_%28cropped%29.jpg/330px-Vannevar_Bush%2C_1938%2C_Harris_%26_Ewing_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "范内瓦·布什历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 27850,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-church.jpg",
+    "source": "wiki:Alonzo Church",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Alonzo_Church.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "阿隆佐·邱奇历史照片，开放许可（Wikimedia Commons）",
+    "bytes": 39499,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-zuse.jpg",
+    "source": "wiki:Konrad Zuse",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Konrad_Zuse_%281992%29.jpg/330px-Konrad_Zuse_%281992%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "康拉德·楚泽公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 25544,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-wiener.jpg",
+    "source": "wiki:Norbert Wiener",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Norbert_Wiener.png/330px-Norbert_Wiener.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "诺伯特·维纳历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 70719,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-hopper.jpg",
+    "source": "wiki:Grace Hopper",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg/330px-Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "格蕾丝·霍珀海军少将公开照片，公有领域（Wikimedia Commons）",
+    "bytes": 33546,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-backus.jpg",
+    "source": "wiki:John Backus",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/John_Backus_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "约翰·巴克斯公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 27528,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-engelbart.jpg",
+    "source": "wiki:Douglas Engelbart",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/SRI_Douglas_Engelbart_1968_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "道格拉斯·恩格尔巴特公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 62917,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-thompson-ritchie.jpg",
+    "source": "wiki:Dennis Ritchie",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dennis_Ritchie_2011.jpg/330px-Dennis_Ritchie_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "丹尼斯·里奇公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 31875,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-codd.jpg",
+    "source": "wiki:Edgar F. Codd",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/58/Edgar_F_Codd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "埃德加·科德公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 42656,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-knuth.jpg",
+    "source": "wiki:Donald Knuth",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Donald_Ervin_Knuth_%28cropped%29.jpg/330px-Donald_Ervin_Knuth_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "唐纳德·高德纳公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 40664,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-cerf-kahn.jpg",
+    "source": "wiki:Vint Cerf",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Dr_Vint_Cerf_ForMemRS_%28cropped%29.jpg/330px-Dr_Vint_Cerf_ForMemRS_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "文特·瑟夫公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 28968,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-diffie-hellman.jpg",
+    "source": "wiki:Whitfield Diffie",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Whitfield_Diffie_Royal_Society.jpg/330px-Whitfield_Diffie_Royal_Society.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "惠特菲尔德·迪菲公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 34953,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-yao-andrew.jpg",
+    "source": "wiki:Andrew Yao",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Andrew_Yao_P1130016_%28cropped%29.jpg/330px-Andrew_Yao_P1130016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "姚期智公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 34592,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-hennessy-patterson.jpg",
+    "source": "wiki:John L. Hennessy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/John_L._Hennessy_by_Christopher_Michel_in_2024_01.jpg/330px-John_L._Hennessy_by_Christopher_Michel_in_2024_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "约翰·轩尼诗公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 15625,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-stallman-torvalds.jpg",
+    "source": "wiki:Linus Torvalds",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/LinuxCon_Europe_Linus_Torvalds_03_%28cropped%29.jpg/330px-LinuxCon_Europe_Linus_Torvalds_03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "林纳斯·托瓦兹公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 24336,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-berners-lee.jpg",
+    "source": "wiki:Tim Berners-Lee",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg/330px-Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "蒂姆·伯纳斯-李公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 19328,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-lamport.jpg",
+    "source": "wiki:Leslie Lamport",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Leslie_Lamport.jpg/330px-Leslie_Lamport.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "莱斯利·兰伯特公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 52505,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-nakamoto.jpg",
+    "source": "wiki:Bitcoin",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bitcoin.svg/330px-Bitcoin.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "比特币去中心化网络标志，公有领域（Wikimedia Commons）",
+    "bytes": 14066,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-hinton-lecun-bengio.jpg",
+    "source": "wiki:Geoffrey Hinton",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Geoffrey_Hinton_in_2026.jpg/330px-Geoffrey_Hinton_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "杰弗里·辛顿公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 22969,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-sutton-barto.jpg",
+    "source": "wiki:Richard S. Sutton",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/SD_2025_-_Richard_Sutton_01_%28cropped%29.jpg/330px-SD_2025_-_Richard_Sutton_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "理查德·萨顿公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 32666,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-wigderson.jpg",
+    "source": "wiki:Avi Wigderson",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Avi_Wigderson_%28London_2012%29_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "阿维·维格森公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 12760,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-cs-bennett-brassard.jpg",
+    "source": "wiki:Charles H. Bennett (physicist)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Dr._Charles_Bennett_IBM_Fellow.jpg/330px-Dr._Charles_Bennett_IBM_Fellow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "查尔斯·贝内特公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 16459,
+    "status": "downloaded"
   }
 ]
