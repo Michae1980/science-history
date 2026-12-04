@@ -1,0 +1,1180 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "physics",
+  "era_id": "era-06",
+  "title": "核物理与粒子物理奠基（1933–1969）",
+  "description": "人类打开原子核释放百万倍能量并引发核威慑与冷战格局；量子电动力学、宇称不守恒与夸克模型铺就粒子物理之路，晶体管、超导与激光催生现代半导体信息文明，物理方法亦深刻改变分子生物学。",
+  "nodes": [
+    {
+      "id": "sci-meitner",
+      "title": "莉泽·迈特纳",
+      "english_title": "Lise Meitner",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "year": 1939,
+      "end_year": 1968,
+      "year_display": "1878–1968（核裂变物理解释 1939）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "engineering_info"
+      ],
+      "summary": "奥地利—瑞典核物理学家，在流亡瑞典期间与外甥弗里施（Otto Frisch）最先给出哈恩—施特拉斯曼铀核分裂实验的正确物理机制并首次提出“核裂变”概念。",
+      "popular_layer": {
+        "background": "1938 年底德国化学家哈恩（Otto Hahn）与施特拉斯曼（Fritz Strassmann）用中子轰击铀后困惑地测出产物里竟然出现质量只有铀一半的钡元素。",
+        "core_insight": "迈特纳（Lise Meitner）与弗里施（Otto Frisch）运用玻尔（Niels Bohr）液滴模型分析：重原子核吸收中子后剧烈拉伸变形，最终像水滴一样一分为二；更关键的是，分裂后总质量轻微亏损，按爱因斯坦（Albert Einstein）E=mc² 换算每次裂变竟释放出两亿电子伏特惊人能量。",
+        "evolution_chain": "迈特纳与弗里施 1939 年初发表“核裂变（Nuclear Fission）”论文瞬间震动全球核实验室，各国随即验证次级中子链式反应可能性。",
+        "external_impact": "既开启人类核电站裂变能源技术，也触发二战期间研制原子弹的军事竞赛，迈特纳本人因道德立场断然拒绝加入曼哈顿计划。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1939 年《Nature》裂变论文及物理学史关于 1944 年诺贝尔化学奖归属争议研究。",
+        "controversies": [
+          {
+            "topic": "1944 年诺贝尔化学奖独授哈恩而未包含迈特纳的科学史争议",
+            "positions": [
+              "1944 年诺贝尔化学奖仅授予哈恩（Otto Hahn）一人表彰发现重核裂变。",
+              "20 世纪末解密档案与科学史研究公认，迈特纳（Lise Meitner）既是长期实验合作主导者，更是唯一率先阐明裂变物理机制与能量亏损来源的学者，将其排除属于历史性遗憾。"
+            ],
+            "takeaway": "后续国际纯粹与应用化学联合会将第 109 号元素命名为 Meitnerium（鿏，Mt）以纪念其科学地位。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "核物理",
+        "优先权争议",
+        "人物"
+      ],
+      "keywords": [
+        "迈特纳",
+        "核裂变",
+        "哈恩",
+        "链式反应"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-meitner.jpg",
+          "caption": "莉泽·迈特纳历史照片",
+          "credit": "莉泽·迈特纳历史照片，公有领域/开放档案（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-fermi",
+      "title": "恩里科·费米",
+      "english_title": "Enrico Fermi",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "year": 1942,
+      "end_year": 1954,
+      "year_display": "1901–1954（芝加哥一号堆 1942，1938 诺奖）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "engineering_info",
+        "military_geopolitics"
+      ],
+      "summary": "意大利—美国少有的理论与实验双全大师，提出弱相互作用 β 衰变理论与费米—狄拉克统计，并在 1942 年主导建成人类首座受控自持核反应堆。",
+      "popular_layer": {
+        "background": "快中子穿过铀核概率极低，而可控核裂变必须知道如何让中子减速并精确维持每一代中子增殖率恰好等于 1。",
+        "core_insight": "费米（Enrico Fermi）早在罗马时期就发现石蜡慢化热中子能使核反应截面暴增百倍；1942 年 12 月他在芝加哥大学球场看台下用石墨砖块堆砌铀燃料，亲手拔出控制棒实现了世界第一次受控自持核链式反应（Chicago Pile-1）。",
+        "evolution_chain": "他同时奠定弱相互作用理论原型，并培养出包括杨振宁（C. N. Yang）、李政道（T. D. Lee）等在内的整整一代战后物理学领军人物。",
+        "external_impact": "证明人类既可和平驯服核能发电与生产医用同位素，也握有决定现代地缘威慑的核反应堆技术。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（1938）及物理学史教材（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-910",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1938 (Enrico Fermi). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "核物理",
+        "诺贝尔奖",
+        "人物"
+      ],
+      "keywords": [
+        "费米",
+        "反应堆",
+        "慢中子",
+        "弱相互作用"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-fermi.jpg",
+          "caption": "恩里科·费米历史照片",
+          "credit": "恩里科·费米历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-feynman",
+      "title": "理查德·费曼",
+      "english_title": "Richard P. Feynman",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "year": 1948,
+      "end_year": 1988,
+      "year_display": "1918–1988（QED 重整化 1948，1965 诺奖）",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "nuclear_particle",
+        "quantum_information"
+      ],
+      "impact_domains": [
+        "engineering_info",
+        "philosophy_worldview"
+      ],
+      "summary": "美国理论物理学家，创立量子电动力学路径积分与直观费曼图语言，并与施温格、朝永振一郎共同解决量子场论发散重整化危机，晚年率先提出量子计算机设想。",
+      "popular_layer": {
+        "background": "1930–1940 年代将量子力学与狭义相对论电磁场结合时，计算电子自我相互作用竟统统得出毫无意义的无穷大。",
+        "core_insight": "费曼（Richard Feynman）绕开繁琐微扰方程，直接把粒子运动理解成遍历时空全部可能路径的叠加（路径积分），并用简洁线条与波浪线（费曼图）画出电子交换虚光子相互作用；与施温格（Julian Schwinger）、朝永振一郎（Sin-Itiro Tomonaga）分别独立证明无穷大可安全吸收重整化进实验质量与电荷之中。",
+        "evolution_chain": "费曼图随后成为弱力、强力乃至凝聚态多体物理的通用语言；1982 年他又开创性地提出“用量子系统模拟量子自然”的量子计算构想。",
+        "external_impact": "所算出电子反常磁矩与实验精密测量吻合到小数点后十余位，成为人类科学史上最精确的理论预言之一，其《费曼物理学讲义》影响全球物理科普与纳米技术视野。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（1965）及物理学史教材（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-911",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1965 (Richard P. Feynman). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "量子场论",
+        "诺贝尔奖",
+        "人物"
+      ],
+      "keywords": [
+        "费曼",
+        "量子电动力学",
+        "费曼图",
+        "路径积分",
+        "重整化"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-feynman.jpg",
+          "caption": "理查德·费曼历史照片",
+          "credit": "理查德·费曼历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-bardeen",
+      "title": "约翰·巴丁",
+      "english_title": "John Bardeen",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "year": 1947,
+      "end_year": 1991,
+      "year_display": "1908–1991（晶体管 1947，BCS 超导 1957，两获诺贝尔物理学奖）",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "engineering_info",
+        "chemistry_materials"
+      ],
+      "summary": "美国凝聚态物理学家，历史上唯一两次荣获诺贝尔物理学奖的学者：1947 年参与发明改变信息时代的晶体管，1957 年联合创立低温超导微观理论（BCS 理论）。",
+      "popular_layer": {
+        "background": "二战后电话交换机与早期电子计算机依赖庞大易碎、高耗电的真空电子管，急需固态微型电子开关；同时低温下金属零电阻“超导”已困惑物理界四十六年。",
+        "core_insight": "巴丁（John Bardeen）在贝尔实验室洞察半导体表面态效应，与布拉顿（Walter Brattain）、肖克利（William Shockley）研制出第一枚点接触晶体管；十年后他与库珀（Leon Cooper）、施里弗（Robert Schrieffer）证明极低温下电子借晶格振动两两配对（库珀对）从而无损耗凝聚流动（BCS 理论）。",
+        "evolution_chain": "晶体管直接衍生出硅集成电路与微处理器；BCS 配对机制后来更跨越凝聚态启发粒子物理对称性自发破缺与希格斯机制。",
+        "external_impact": "晶体管被称为 20 世纪最伟大的工业发明，构成了现代互联网、智能手机与人工智能算力芯片的物理基石；超导磁体则撑起了医院 MRI 核磁共振与粒子对撞机。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖官方档案（1956 与 1972）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-912",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1956 & 1972 (John Bardeen). nobelprize.org.",
+            "level": "A"
+          },
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "凝聚态",
+        "诺贝尔奖",
+        "人物"
+      ],
+      "keywords": [
+        "巴丁",
+        "晶体管",
+        "超导",
+        "BCS理论",
+        "双料诺奖"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bardeen.jpg",
+          "caption": "约翰·巴丁历史照片（唯一两度获诺贝尔物理学奖）",
+          "credit": "约翰·巴丁历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-yang",
+      "title": "杨振宁",
+      "english_title": "Chen-Ning Yang (C. N. Yang)",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "year": 1956,
+      "end_year": 2025,
+      "year_display": "1922–（1954 杨—米尔斯规范场，1956 宇称不守恒，1957 诺奖）",
+      "region": "global",
+      "branches": [
+        "nuclear_particle",
+        "quantum_physics",
+        "condensed_matter"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "美籍华裔（晚年恢复中国国籍）理论物理巨匠，1954 年提出非阿贝尔规范场论（杨—米尔斯理论）奠基标准模型数学框架，1956 年与李政道提出弱相互作用宇称不守恒获诺贝尔物理学奖。",
+      "popular_layer": {
+        "background": "1950 年代粒子物理面临两大谜团：如何将麦克斯韦（James Clerk Maxwell）规范对称推广到强、弱核力；以及为何两种除了衰变产物左右镜像相反外性质一模一样的 K 介子（θ-τ 之谜）会同时存在。",
+        "core_insight": "杨振宁（C. N. Yang）与米尔斯（Robert Mills）在 1954 年推广定域对称性写出支配非阿贝尔场力的核心方程；1956 年杨振宁与李政道（Tsung-Dao Lee）逐一检查实验文献后震惊发现：过去所有检验只测了电磁和强力，从未有人检验过弱相互作用下左右镜像是否依然对称。",
+        "evolution_chain": "吴健雄（Chien-Shiung Wu）低温实验证实弱力宇称不守恒之后，杨—米尔斯规范场论结合对称性破缺机制成为粒子物理标准模型的统一核心。",
+        "external_impact": "将“对称性支配相互作用”提升为现代理论物理的最高指导原则，同时极大激励了全球华人青年投身基础科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（1957）及物理学史专著（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-913",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1957 (Chen Ning Yang & Tsung-Dao Lee). nobelprize.org.",
+            "level": "A"
+          },
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "规范场论",
+        "诺贝尔奖",
+        "人物"
+      ],
+      "keywords": [
+        "杨振宁",
+        "李政道",
+        "宇称不守恒",
+        "杨米尔斯理论"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-yang.jpg",
+          "caption": "杨振宁历史照片（1957 年诺贝尔物理学奖得主）",
+          "credit": "杨振宁历史照片，公开档案（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-wu",
+      "title": "吴健雄",
+      "english_title": "Chien-Shiung Wu",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "year": 1957,
+      "end_year": 1997,
+      "year_display": "1912–1997（钴-60 宇称验证实验 1956–1957）",
+      "region": "global",
+      "branches": [
+        "nuclear_particle",
+        "measurement_instruments"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "life_medicine"
+      ],
+      "summary": "美籍华裔核物理实验大师，受杨振宁—李政道启发，于 1956 年底联合低温团队完成极低温钴-60 β 衰变不对称实验，一举推翻物理学界奉为金科玉律的左右镜像守恒信条。",
+      "popular_layer": {
+        "background": "当年几乎所有顶尖理论家（包括泡利 Wolfgang Pauli 与费曼 Richard Feynman）都直觉相信自然界绝不会偏爱左手或右手，甚至不愿花时间设计实验去验证杨—李假设。",
+        "core_insight": "吴健雄（Chien-Shiung Wu）凭借“β 衰变实验第一权威”的功力取消度假，携团队将放射性钴-60 冷却到接近绝对零度 0.01 K 并用强磁场对齐核自旋方向，结果清晰测出电子压倒性地偏向自旋反方向射出——在弱力世界里，镜像世界与真实世界运行结果截然不同。",
+        "evolution_chain": "该决定性实验不仅让宇称不守恒立刻获得诺贝尔奖肯定，后续她还用实验验证了弱相互作用流守恒（CVC）理论。",
+        "external_impact": "“自然界在基本弱相互作用层面存在手性偏好”震撼了整个科学哲学界，并与生命分子偏爱左旋氨基酸的神秘手性起源形成深刻呼应。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1957 年《Physical Review》实验论文与科学史关于 1957 年诺贝尔奖未囊括实验验证者的长期评述。",
+        "controversies": [
+          {
+            "topic": "1957 年诺贝尔物理学奖授予杨—李而未授予关键实验验证者吴健雄",
+            "positions": [
+              "当届评奖委员会在极短时间内仅将奖项授给提出理论假说的杨振宁（C. N. Yang）与李政道（T. D. Lee）。",
+              "物理学史界普遍认为，吴健雄（Chien-Shiung Wu）在极低温极化核衰变实验上的技术难度与判决性意义丝毫不亚于理论提出，后世因此授予她首届沃尔夫物理学奖以弥补遗憾。"
+            ],
+            "takeaway": "这是科学史上最常被讨论的实验家贡献被奖项遗漏的经典案例。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "实验观测",
+        "诺奖遗珠",
+        "人物"
+      ],
+      "keywords": [
+        "吴健雄",
+        "钴60",
+        "宇称不守恒",
+        "弱相互作用"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-wu.jpg",
+          "caption": "吴健雄历史照片（实验验证弱相互作用宇称不守恒）",
+          "credit": "吴健雄历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-gellmann",
+      "title": "默里·盖尔曼",
+      "english_title": "Murray Gell-Mann",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "year": 1964,
+      "end_year": 2019,
+      "year_display": "1929–2019（夸克模型 1964，1969 诺奖）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "美国理论物理学家，梳理 1950 年代粒子加速器炸出的上百种混乱强子，提出“八重法”对称分类并预言质子、中子由更深层的分数电荷“夸克”组成。",
+      "popular_layer": {
+        "background": "随着高能加速器和宇宙线探测普及，人们发现的新强子多到像一锅字母汤（费米 Enrico Fermi 曾笑称若要记住全部粒子名不如改行学植物学）。",
+        "core_insight": "盖尔曼（Murray Gell-Mann）与茨威格（George Zweig）在 1964 年各自独立发现，所有这些强子其实都能由仅三种带有 2/3 或 -1/3 分数电荷的更基本单元（盖尔曼借用乔伊斯小说词命名为“夸克 Quark”）按二三组合拼出来，正如百种化学元素归结为质子中子电子一样。",
+        "evolution_chain": "不久后 SLAC 深度非弹性电子散射实验果然在质子内部“打”到了点状硬核（部分子/夸克），直接催生强相互作用理论——量子色动力学（QCD）。",
+        "external_impact": "把微观物质结构探查推向比原子核再小一万倍的亚核夸克层级，晚年他又参与创立圣菲研究所推动跨学科复杂性科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（1969）及粒子物理学史文献（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-914",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1969 (Murray Gell-Mann). nobelprize.org.",
+            "level": "A"
+          },
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "粒子物理",
+        "诺贝尔奖",
+        "人物"
+      ],
+      "keywords": [
+        "盖尔曼",
+        "夸克",
+        "八重法",
+        "强子"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-gellmann.jpg",
+          "caption": "默里·盖尔曼历史照片（夸克模型提出者）",
+          "credit": "盖尔曼历史照片，开放档案（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "brk-nuclear-fission",
+      "title": "核裂变发现与链式反应反应堆",
+      "english_title": "Discovery of Nuclear Fission & Controlled Chain Reaction (1938–1942)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "year": 1939,
+      "end_year": 1942,
+      "year_display": "1938–1942",
+      "region": "western",
+      "branches": [
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "engineering_info"
+      ],
+      "summary": "从哈恩—迈特纳阐明铀核分裂释放 E=mc² 巨能，到费米 1942 年点亮人类首座自持核反应堆，正式迈入原子能时代。",
+      "popular_layer": {
+        "background": "化学燃烧只重排外层电子云（每原子几电子伏特），原子核内部束缚能则高达数百万电子伏特，过去人类找不到解锁钥匙。",
+        "core_insight": "一个慢中子即可诱发重铀核不稳定分裂为两个中等原子核，同时吐出两三个新中子去撞击旁边铀核，形成指数级“链式反应”。用吸收中子的镉棒插拔控制节奏，即可平稳取热发电；若瞬间高纯度超临界引爆，则形成空前核武器。",
+        "evolution_chain": "战后裂变堆逐步商业化为压水堆等核电站，同时聚变氢弹与受控核聚变研究随之展开。",
+        "external_impact": "直接决定了二战终局，塑造了冷战核威慑政治架构与现代电力零碳基荷能源格局。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据物理学史教材（PHY-BIB-119, 121）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "实验观测",
+        "核物理"
+      ],
+      "keywords": [
+        "核裂变",
+        "链式反应",
+        "芝加哥一号堆",
+        "原子能"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "铀-235 核裂变链式反应概念图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-qed-feynman",
+      "title": "量子电动力学（QED）重整化与规范场提出",
+      "english_title": "Renormalized QED & Yang–Mills Gauge Theory (1948–1954)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "year": 1948,
+      "end_year": 1954,
+      "year_display": "1948–1954",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "费曼、施温格与朝永振一郎成功驯服量子场论无穷大完成 QED 重整化；1954 年杨振宁与米尔斯推广定域对称写出非阿贝尔规范场方程。",
+      "popular_layer": {
+        "background": "把光子与电子写成量子场后，虚粒子环路积分导致无穷大发散，一度让人怀疑量子场论根本不成立。",
+        "core_insight": "重整化技术证明所有无穷大都能一致地归并进可测物理质量与电荷之中，剩余有限修正（如兰姆移位和电子反常磁矩）精确到十亿分之一；接着杨—米尔斯理论发现，只要要求粒子物理规律在空间每一点的抽象对称变换下保持不变，就必然自动长出传递相互作用的规范玻色子场。",
+        "evolution_chain": "QED 的精确与杨—米尔斯理论的对称蓝图合流，直接孕育出 1970 年代完整的粒子物理标准模型。",
+        "external_impact": "把“定域规范对称性决定物理基本力”确立为人类探索自然底层的最核心思想方法。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（1965）与量子场论史综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-911",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1965. nobelprize.org.",
+            "level": "A"
+          },
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "理论提出",
+        "量子场论"
+      ],
+      "keywords": [
+        "QED",
+        "重整化",
+        "杨米尔斯规范场",
+        "费曼图"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "量子电动力学费曼图与规范玻色子交换示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-transistor",
+      "title": "晶体管、超导理论与激光诞生",
+      "english_title": "Transistor, BCS Superconductivity & Laser (1947–1960)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "year": 1947,
+      "end_year": 1960,
+      "year_display": "1947–1960",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "quantum_physics",
+        "optics"
+      ],
+      "impact_domains": [
+        "engineering_info",
+        "life_medicine",
+        "military_geopolitics"
+      ],
+      "summary": "量子力学走出高能原子核，在固体半导体、低温宏观量子态（BCS 超导）与受激辐射相干光（激光）三线并进，直接改写现代科技面貌。",
+      "popular_layer": {
+        "background": "很多人误以为量子力学只跟微观孤立原子有关，实际上正是固体量子能带与受激辐射规律支撑起现代日常电子产品。",
+        "core_insight": "1947 年巴丁（John Bardeen）等借助半导体掺杂能带工程制造出固体放大与开关晶体管；1957 年 BCS 理论破解电子配对零电阻超导奥秘；1960 年梅曼（Theodore Maiman）基于爱因斯坦（Albert Einstein）受激辐射与汤斯（Charles Townes）微波激射原理造出第一台红宝石激光器。",
+        "evolution_chain": "晶体管微缩至纳米级集成电路，激光走向光纤通信与精密干涉（如 LIGO 引力波探测），超导成为大型对撞机磁体核心。",
+        "external_impact": "共同引爆半导体芯片与光通信信息革命、激光医疗手术及核磁共振临床成像。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（1956, 1964, 1972）与物理学史教材。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-912",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1956 & 1972 (John Bardeen). nobelprize.org.",
+            "level": "A"
+          },
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "仪器发明",
+        "凝聚态",
+        "激光"
+      ],
+      "keywords": [
+        "晶体管",
+        "激光",
+        "BCS超导",
+        "半导体能带"
+      ],
+      "media": [
+        {
+          "type": "plate",
+          "src": "assets/media/brk-first-transistor.jpg",
+          "caption": "1947 年贝尔实验室首枚点接触晶体管历史复制品",
+          "credit": "贝尔实验室首枚晶体管复制品，开放许可（Wikimedia Commons）",
+          "aspect": "landscape"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "半导体导带—价带调控与晶体管量子原理示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-parity-violation",
+      "title": "宇称不守恒发现与夸克模型建立",
+      "english_title": "Parity Violation & Quark Model (1956–1964)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "year": 1957,
+      "end_year": 1964,
+      "year_display": "1956–1964",
+      "region": "western",
+      "branches": [
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "1956–1957 年杨振宁、李政道提出并由吴健雄实验推翻弱作用左右镜像对称；1964 年盖尔曼、茨威格提出夸克层级，揭示物质更深层结构。",
+      "popular_layer": {
+        "background": "物理学家长期假设一切基本定律在照镜子前后应当完全一致，同时数百种亚原子强子的出现令核子家族极其杂乱。",
+        "core_insight": "钴-60 极化衰变证实弱力具有绝对“左旋”偏好，打破了空间反演对称教条；七年后夸克模型发现质子、中子以及百余种强子其实全部由少数分数电荷夸克组成，复杂粒子动物园瞬间变得井井有条。",
+        "evolution_chain": "宇称破缺直接提示弱力只耦合左手性粒子（V-A 理论），从而成为温伯格（Steven Weinberg）构建电弱统一理论的关键约束。",
+        "external_impact": "打破了“自然基本定律必然绝对左右对称”的先验哲学预设，加深了人类对宇宙正反物质不对称起源的追问。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（1957, 1969）及物理学史专著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-913",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1957. nobelprize.org.",
+            "level": "A"
+          },
+          {
+            "id": "PHY-BIB-914",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1969. nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "理论提出",
+        "实验观测",
+        "对称性"
+      ],
+      "keywords": [
+        "宇称不守恒",
+        "夸克模型",
+        "手性",
+        "对称性破缺"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era07-standard-model-cosmos.svg",
+          "caption": "由夸克与对称性破缺通向粒子物理标准模型",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-gauge-symmetry-breaking",
+      "title": "规范对称性与自发对称破缺范式",
+      "english_title": "Gauge Symmetry & Spontaneous Symmetry Breaking",
+      "node_kind": "concept",
+      "era_id": "era-06",
+      "year": 1964,
+      "end_year": 1969,
+      "year_display": "1954–1964",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "condensed_matter"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "现代基础物理最核心的思想引擎：基本相互作用源于定域规范对称性，而看似复杂的粒子质量差异源于真空自身的“自发对称破缺”。",
+      "popular_layer": {
+        "background": "杨—米尔斯规范方程虽极其优美，但起初要求传力粒子质量必须为零——这显然与传递极短程弱核力的重玻色子不符。",
+        "core_insight": "南部阳一郎（Yoichiro Nambu）从超导 BCS 理论汲取灵感，随后希格斯（Peter Higgs）、恩格勒（François Englert）与布鲁特（Robert Brout）等提出：方程本身保持完美对称，就像竖立在桌上的铅笔四面等价，但真实宇宙真空像倾倒的铅笔一样选择了某一个方向（自发对称破缺），从而在不破坏底层对称方程的前提下赋予粒子质量。",
+        "evolution_chain": "这一“凝聚态启发高能物理”的跨分支灵感直接完成了标准模型最关键的一跃。",
+        "external_impact": "揭示出“底层规律高度统一对称，表象世界多样纷繁只因对称破缺”的深刻自然哲学观。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（2008 南部阳一郎，2013 希格斯—恩格勒）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学概念",
+        "对称性"
+      ],
+      "keywords": [
+        "规范对称",
+        "自发对称破缺",
+        "南部阳一郎",
+        "希格斯机制"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era07-standard-model-cosmos.svg",
+          "caption": "规范玻色子与希格斯破缺赋予粒子质量图景",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-quantum-solids",
+      "title": "宏观量子物态与固体能带范式",
+      "english_title": "Quantum Band Theory & Macroscopic Quantum States",
+      "node_kind": "concept",
+      "era_id": "era-06",
+      "year": 1957,
+      "end_year": 1969,
+      "year_display": "1947–1969",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "engineering_info",
+        "chemistry_materials"
+      ],
+      "summary": "突破单原子视野，用晶格周期势场中的电子能带结构与多体准粒子集体激发解释半导体调控、激光相干与超导宏观量子现象。",
+      "popular_layer": {
+        "background": "固体一块金属里挤着十的二十三次方个互相强碰撞的电子，用孤立单原子计算根本无从下手。",
+        "core_insight": "凝聚态能带理论表明亿万电子在周期晶格中集体形成允许导电的“导带”、束缚的“价带”和中间“禁带”，少量掺杂即可把绝缘体变为精准电子开关；而在极低温超导或激光腔里，无数粒子甚至会齐步进入同一个宏观量子态协同运行。",
+        "evolution_chain": "孕育了整个信息硬件底座以及后来二维石墨烯与拓扑绝缘体等新奇物态前沿。",
+        "external_impact": "让物理学家能够像设计建筑一样“按需设计新材料光电属性”。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据凝聚态物理学史与半导体物理基础综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学概念",
+        "凝聚态"
+      ],
+      "keywords": [
+        "能带理论",
+        "宏观量子态",
+        "准粒子",
+        "半导体"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "固体能带禁带调控与晶体管量子原理示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-manhattan-cern",
+      "title": "曼哈顿计划、冷战大科学与 CERN 创立",
+      "english_title": "Manhattan Project, Big Science & Founding of CERN (1942–1954)",
+      "node_kind": "milestone",
+      "era_id": "era-06",
+      "year": 1954,
+      "end_year": 1969,
+      "year_display": "1942–1954",
+      "region": "global",
+      "branches": [
+        "methodology_institution",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "philosophy_worldview"
+      ],
+      "summary": "1942–1945 年美国曼哈顿计划首创国家超级工程科研组织，1954 年欧洲核子研究中心（CERN）创立则开启跨国和平协作“大科学装置”时代。",
+      "popular_layer": {
+        "background": "二战危机与战后高能物理对巨型加速器的天文数字造价，使单个大学实验室再也无力独立承担前沿探索。",
+        "core_insight": "曼哈顿计划汇聚数千名一流物理学家与工程师，以系统工程在三年内完成从核裂变原理到武器工程化全链条；战后欧洲联合多国建立 CERN 坚持纯粹开放基础研究（只搞和平科研），打造超越国界的大型粒子加速器。",
+        "evolution_chain": "从此实验粒子物理、深空射电阵列与引力波天文台全面进入动辄数千人署名的“大科学（Big Science）”建制时代。",
+        "external_impact": "既永远改变了现代国家安全与核不扩散外交架构，也催生了 CERN 日后无偿向全人类开放的万维网（WWW）。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据科学建制史与 CERN 公开历史档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "机构建制",
+        "大科学",
+        "军事"
+      ],
+      "keywords": [
+        "曼哈顿计划",
+        "CERN",
+        "大科学",
+        "核威慑"
+      ]
+    },
+    {
+      "id": "imp-semiconductor-coldwar",
+      "title": "核时代地缘格局与半导体电子信息革命",
+      "english_title": "Nuclear Geopolitics & Semiconductor Information Revolution",
+      "node_kind": "impact",
+      "era_id": "era-06",
+      "year": 1958,
+      "end_year": 1969,
+      "year_display": "1945–1969",
+      "region": "global",
+      "branches": [
+        "nuclear_particle",
+        "condensed_matter"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "engineering_info"
+      ],
+      "summary": "原子弹与核电站重塑冷战全球政治安全格局，晶体管与集成电路同步启动摩尔定律与计算机微型化浪潮，奠定当代数字社会硬件根基。",
+      "popular_layer": {
+        "background": "1945 年前的世界没有全球核威慑，早期计算机占满整间屋子且几分钟烧坏一只真空管。",
+        "core_insight": "核物理释放的毁灭威慑迫使超级大国建立相互确保摧毁的战略平衡与国际核能监管体系；与此同时，晶体管演进为集成电路芯片（基尔比 Jack Kilby / 诺伊斯 Robert Noyce 1958–1959），使阿波罗登月制导计算机得以装进飞船。",
+        "evolution_chain": "硅芯片、光纤激光与卫星通信在随后五十年叠加成长，演变为全球互联网与人工智能时代。",
+        "external_impact": "物理学成为大国科技竞争与数字经济生产力的直接决定性引擎。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据物理学史与现代技术史综合综述（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "跨领域影响",
+        "军事",
+        "信息时代"
+      ],
+      "keywords": [
+        "核武器",
+        "集成电路",
+        "摩尔定律",
+        "阿波罗登月"
+      ]
+    },
+    {
+      "id": "imp-dna-molecular-biology",
+      "title": "X 射线衍射解析 DNA 双螺旋与分子生物学革命",
+      "english_title": "X-Ray Crystallography Enabling DNA Double Helix & Molecular Biology",
+      "node_kind": "impact",
+      "era_id": "era-06",
+      "year": 1953,
+      "end_year": 1969,
+      "year_display": "1944–1962",
+      "region": "western",
+      "branches": [
+        "optics",
+        "quantum_physics",
+        "measurement_instruments"
+      ],
+      "impact_domains": [
+        "life_medicine",
+        "chemistry_materials"
+      ],
+      "summary": "薛定谔《生命是什么》吸引大批物理学家跨界生物学，而卡文迪许实验室的 X 射线晶体衍射技术直接拍摄出决定遗传奥秘的 DNA 第 51 号照片。",
+      "popular_layer": {
+        "background": "20 世纪中叶前生物学多停留在细胞形态观察与孟德尔杂交统计层面，没人知道基因究竟是什么三维化学分子、如何精准自我复制。",
+        "core_insight": "物理学家威尔金斯（Maurice Wilkins）、富兰克林（Rosalind Franklin）、克里克（Francis Crick）与生物学家沃森（James Watson）联手，用物理 X 射线衍射斑点几何规律与氢键能量原则破译了 DNA 反向平行双螺旋结构。",
+        "evolution_chain": "物理实验仪器与结构解析方法随后继续催生冷冻电镜等结构生物学重器，彻底接通生命科学定量底层。",
+        "external_impact": "直接开启现代基因工程、生物制药、精准医疗与基因组测序时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据主资料库《生命科学史》相关考据档案及诺贝尔生理学或医学奖档案（1962）。",
+        "controversies": [
+          {
+            "topic": "富兰克林第 51 号 X 射线衍射照片与 DNA 双螺旋优先权",
+            "positions": [
+              "早年《双螺旋》回忆录淡化了富兰克林（Rosalind Franklin）的定量分析作用。",
+              "现代科学史考证确认，富兰克林不仅拍出决定性的 B 型 DNA 清晰 X 射线衍射图，其未公开报告中的精确螺距与磷酸骨架外置数据也是沃森—克里克建模不可或缺的实证依据。"
+            ],
+            "takeaway": "这是物理实验技术跨界生物学与科学史归功公正修正的经典例证。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "跨领域影响",
+        "生命科学",
+        "X射线衍射"
+      ],
+      "keywords": [
+        "DNA双螺旋",
+        "富兰克林",
+        "分子生物学",
+        "冷冻电镜"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e06-001",
+      "source": "brk-special-relativity",
+      "target": "brk-nuclear-fission",
+      "relation_type": "built_on",
+      "label": "E=mc² 解释质量亏损巨能",
+      "note": "迈特纳（Lise Meitner）与弗里施（Otto Frisch）用质能等价算出核裂变释放能量。"
+    },
+    {
+      "id": "e06-002",
+      "source": "brk-rutherford-nucleus",
+      "target": "brk-nuclear-fission",
+      "relation_type": "built_on",
+      "label": "延续核蜕变与液滴模型",
+      "note": "在原子核结构及玻尔（Niels Bohr）液滴模型基础上理解重核分裂。"
+    },
+    {
+      "id": "e06-003",
+      "source": "brk-quantum-mechanics-1926",
+      "target": "brk-nuclear-fission",
+      "relation_type": "verified_or_enabled",
+      "label": "中子发现打开裂变钥匙",
+      "note": "不带电中子克服库仑排斥直接打入重铀核引发分裂。"
+    },
+    {
+      "id": "e06-004",
+      "source": "sci-meitner",
+      "target": "brk-nuclear-fission",
+      "relation_type": "authored_or_led",
+      "label": "阐明核裂变物理机制",
+      "note": "迈特纳（Lise Meitner）首次给出铀分裂释放巨能的物理阐释并命名核裂变。"
+    },
+    {
+      "id": "e06-005",
+      "source": "sci-fermi",
+      "target": "brk-nuclear-fission",
+      "relation_type": "authored_or_led",
+      "label": "建成首座自持核反应堆",
+      "note": "费米（Enrico Fermi）实现慢化热中子受控自持链式反应。"
+    },
+    {
+      "id": "e06-006",
+      "source": "brk-nuclear-fission",
+      "target": "mil-manhattan-cern",
+      "relation_type": "catalyzed",
+      "label": "推动大科学工程建制",
+      "note": "核链式反应可行性直接促成战时曼哈顿工程及战后核物理大装置崛起。"
+    },
+    {
+      "id": "e06-007",
+      "source": "mil-manhattan-cern",
+      "target": "imp-semiconductor-coldwar",
+      "relation_type": "impacted",
+      "label": "重塑冷战核威慑政治格局",
+      "note": "核武器与核能设施深刻改变了现代国际政治秩序。"
+    },
+    {
+      "id": "e06-008",
+      "source": "con-quantum-mechanics",
+      "target": "brk-qed-feynman",
+      "relation_type": "built_on",
+      "label": "量子力学与相对论深度结合",
+      "note": "消除量子场论微扰无穷大发散确立精确量子电动力学。"
+    },
+    {
+      "id": "e06-009",
+      "source": "sci-feynman",
+      "target": "brk-qed-feynman",
+      "relation_type": "authored_or_led",
+      "label": "创立路径积分与费曼图",
+      "note": "费曼（Richard Feynman）完成 QED 重整化并普及直观粒子相互作用图语言。"
+    },
+    {
+      "id": "e06-010",
+      "source": "sci-yang",
+      "target": "brk-qed-feynman",
+      "relation_type": "built_on",
+      "label": "推广非阿贝尔规范场",
+      "note": "杨振宁（C. N. Yang）与米尔斯（Robert Mills）将电磁规范对称推广至强弱相互作用。"
+    },
+    {
+      "id": "e06-011",
+      "source": "con-quantum-mechanics",
+      "target": "brk-transistor",
+      "relation_type": "verified_or_enabled",
+      "label": "能带理论与受激辐射实现",
+      "note": "量子固体物理直接诞生点接触晶体管、BCS 超导与激光器。"
+    },
+    {
+      "id": "e06-012",
+      "source": "sci-bardeen",
+      "target": "brk-transistor",
+      "relation_type": "authored_or_led",
+      "label": "发明晶体管与 BCS 超导",
+      "note": "巴丁（John Bardeen）领衔突破半导体三极管并解释电子库珀对超导。"
+    },
+    {
+      "id": "e06-013",
+      "source": "brk-transistor",
+      "target": "con-quantum-solids",
+      "relation_type": "authored_or_led",
+      "label": "确立固体能带与宏观量子态",
+      "note": "揭示亿万电子在晶格中的集体能带调控与宏观量子相干。"
+    },
+    {
+      "id": "e06-014",
+      "source": "con-quantum-solids",
+      "target": "imp-semiconductor-coldwar",
+      "relation_type": "impacted",
+      "label": "开启硅芯片与激光信息时代",
+      "note": "集成电路与激光光通信奠定当代信息产业与航天计算机基石。"
+    },
+    {
+      "id": "e06-015",
+      "source": "sci-yang",
+      "target": "brk-parity-violation",
+      "relation_type": "authored_or_led",
+      "label": "提出弱力宇称不守恒",
+      "note": "杨振宁（C. N. Yang）与李政道（T. D. Lee）指出弱相互作用下左右对称尚未检验。"
+    },
+    {
+      "id": "e06-016",
+      "source": "sci-wu",
+      "target": "brk-parity-violation",
+      "relation_type": "verified_or_enabled",
+      "label": "极低温钴60实验一锤定音",
+      "note": "吴健雄（Chien-Shiung Wu）以放射性极化衰变决定性证实弱力宇称破缺。"
+    },
+    {
+      "id": "e06-017",
+      "source": "sci-gellmann",
+      "target": "brk-parity-violation",
+      "relation_type": "built_on",
+      "label": "提出夸克模型理顺强子谱",
+      "note": "盖尔曼（Murray Gell-Mann）提出分数电荷夸克，将百余种强子归结为基本单元组合。"
+    },
+    {
+      "id": "e06-018",
+      "source": "brk-qed-feynman",
+      "target": "con-gauge-symmetry-breaking",
+      "relation_type": "authored_or_led",
+      "label": "融合规范对称与对称破缺",
+      "note": "由杨—米尔斯理论与超导对称破缺类比共同构成标准模型核心思想。"
+    },
+    {
+      "id": "e06-019",
+      "source": "brk-transistor",
+      "target": "con-gauge-symmetry-breaking",
+      "relation_type": "built_on",
+      "label": "超导破缺跨界启发质量机制",
+      "note": "BCS 超导电子对破缺直接启发南部阳一郎（Yoichiro Nambu）与希格斯（Peter Higgs）机制。"
+    },
+    {
+      "id": "e06-020",
+      "source": "brk-parity-violation",
+      "target": "con-gauge-symmetry-breaking",
+      "relation_type": "built_on",
+      "label": "手性弱力锁定电弱对称结构",
+      "note": "弱力仅作用左手粒子的实验事实约束了后续电弱规范理论。"
+    },
+    {
+      "id": "e06-021",
+      "source": "brk-xray-radioactivity",
+      "target": "imp-dna-molecular-biology",
+      "relation_type": "impacted",
+      "label": "X 射线衍射破译双螺旋",
+      "note": "物理衍射斑点几何解码出遗传物质 DNA 分子结构。"
+    },
+    {
+      "id": "e06-022",
+      "source": "sci-schrodinger",
+      "target": "imp-dna-molecular-biology",
+      "relation_type": "catalyzed",
+      "label": "《生命是什么》感召物理学者跨界",
+      "note": "薛定谔（Erwin Schrödinger）名著直接推动克里克（Francis Crick）等跨入分子生物学。"
+    },
+    {
+      "id": "e06-023",
+      "source": "mil-manhattan-cern",
+      "target": "brk-parity-violation",
+      "relation_type": "parallel_with",
+      "label": "战后高能物理实验体系协同",
+      "note": "CERN 与美国国家实验室加速器共同推动粒子物理井喷式发现。"
+    }
+  ]
+}

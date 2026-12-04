@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Zero-dependency static site builder for Physics History Workbench."""
+"""Zero-dependency static site builder for Science History Workbench."""
 
 from __future__ import annotations
 
+import hashlib
 import json
 import shutil
 from collections import Counter
@@ -26,39 +27,53 @@ def era_slug(era_id: str) -> str:
 
 def build() -> dict:
     taxonomy = load_json(SCHEMA_DIR / "taxonomy.v1.json")
-    data_files = sorted(DATA_DIR.glob("*.json"))
+    data_files = sorted(DATA_DIR.rglob("*.json"))
     if not data_files:
         raise RuntimeError("data/ 目录下未找到任何数据包 JSON 文件")
 
     all_nodes_meta: list[dict] = []
     all_edges: list[dict] = []
-    docs_by_era: dict[str, dict[str, dict]] = {}
-    ft_by_era: dict[str, dict[str, str]] = {}
+    docs_by_shard: dict[tuple[str, str], dict[str, dict]] = {}
+    ft_by_shard: dict[tuple[str, str], dict[str, str]] = {}
     degree_counter: Counter[str] = Counter()
 
-    raw_nodes: list[dict] = []
+    raw_nodes: list[tuple[str, dict]] = []
+    active_era_set: set[str] = set()
+    primary_disc_counts: Counter[str] = Counter()
+
     for data_file in data_files:
         pack = load_json(data_file)
-        era_id = pack["era_id"]
-        docs_by_era.setdefault(era_id, {})
-        ft_by_era.setdefault(era_id, {})
+        pack_kind = pack.get("pack_kind", "discipline_era")
+        pack_disc = pack.get("discipline") or (data_file.parent.name if data_file.parent != DATA_DIR else "physics")
 
-        for edge in pack["edges"]:
+        for edge in pack.get("edges", []):
             all_edges.append(edge)
             degree_counter[edge["source"]] += 1
             degree_counter[edge["target"]] += 1
 
-        for node in pack["nodes"]:
-            raw_nodes.append(node)
+        if pack_kind == "cross_links":
+            continue
+
+        for node in pack.get("nodes", []):
+            primary_disc = node.get("primary_discipline") or pack_disc
+            era_id = node["era_id"]
+            active_era_set.add(era_id)
+            primary_disc_counts[primary_disc] += 1
+            shard_key = (primary_disc, era_id)
+            docs_by_shard.setdefault(shard_key, {})
+            ft_by_shard.setdefault(shard_key, {})
+
+            raw_nodes.append((primary_disc, node))
             nid = node["id"]
             popular = node["popular_layer"]
             scholarly = node["scholarly_layer"]
 
             media_list = node.get("media", [])
-            docs_by_era[era_id][nid] = {
+            docs_by_shard[shard_key][nid] = {
                 "popular_layer": popular,
                 "scholarly_layer": scholarly,
                 "media": media_list,
+                "discipline_roles": node.get("discipline_roles") or {},
             }
 
             ft_parts = [
@@ -72,11 +87,12 @@ def build() -> dict:
                 popular["external_impact"],
                 " ".join(node.get("tags", [])),
                 " ".join(node.get("keywords", [])),
+                " ".join((node.get("discipline_roles") or {}).values()),
                 " ".join(c["topic"] + " " + c["takeaway"] for c in scholarly.get("controversies", [])),
             ]
-            ft_by_era[era_id][nid] = "\n".join(part for part in ft_parts if part)
+            ft_by_shard[shard_key][nid] = "\n".join(part for part in ft_parts if part)
 
-    for node in raw_nodes:
+    for primary_disc, node in raw_nodes:
         nid = node["id"]
         scholarly = node["scholarly_layer"]
         media_list = node.get("media", [])
@@ -84,6 +100,7 @@ def build() -> dict:
         if media_list:
             m0 = media_list[0]
             thumb = {"src": m0["src"], "type": m0["type"], "aspect": m0["aspect"]}
+        disc_list = list(dict.fromkeys([primary_disc, *(node.get("disciplines") or [])]))
         all_nodes_meta.append(
             {
                 "id": nid,
@@ -91,6 +108,9 @@ def build() -> dict:
                 "english_title": node["english_title"],
                 "node_kind": node["node_kind"],
                 "era_id": node["era_id"],
+                "primary_discipline": primary_disc,
+                "disciplines": disc_list,
+                "discipline_roles": node.get("discipline_roles") or {},
                 "year": node["year"],
                 "end_year": node.get("end_year"),
                 "year_display": node["year_display"],
@@ -110,7 +130,16 @@ def build() -> dict:
         )
 
     all_nodes_meta.sort(key=lambda n: (n["year"], n["node_kind"], n["id"]))
-    active_eras = sorted(docs_by_era.keys())
+    active_eras = sorted(active_era_set)
+    active_disciplines = sorted(primary_disc_counts.keys())
+
+    # Update discipline status dynamically from active primary nodes
+    for disc in taxonomy.get("disciplines", []):
+        did = disc["id"]
+        if did in active_disciplines:
+            disc["status"] = "active"
+        disc["primary_count"] = primary_disc_counts[did]
+        disc["node_count"] = sum(1 for n in all_nodes_meta if did in n["disciplines"])
 
     # Update era status dynamically if data exists
     for era in taxonomy["eras"]:
@@ -136,7 +165,8 @@ def build() -> dict:
 
     index_payload = {
         "version": taxonomy["version"],
-        "title": taxonomy["title"],
+        "title": taxonomy.get("platform_title") or taxonomy["title"],
+        "active_disciplines": active_disciplines,
         "active_eras": active_eras,
         "taxonomy": taxonomy,
         "stats": {
@@ -144,33 +174,36 @@ def build() -> dict:
             "edge_count": len(all_edges),
             "kind_counts": dict(kind_counts),
             "impact_counts": dict(impact_counts),
+            "discipline_counts": dict(primary_disc_counts),
         },
         "nodes": all_nodes_meta,
         "edges": all_edges,
     }
 
-    (SITE_DIR / "data" / "index.js").write_text(
-        "window.PHYHIST_INDEX = "
+    index_text = (
+        "window.SCIHIST_INDEX = "
         + json.dumps(index_payload, ensure_ascii=False, separators=(",", ":"))
-        + ";\n",
-        encoding="utf-8",
+        + ";\nwindow.PHYHIST_INDEX = window.SCIHIST_INDEX;\n"
     )
+    (SITE_DIR / "data" / "index.js").write_text(index_text, encoding="utf-8")
 
     era_script_tags: list[str] = []
-    for era_id in active_eras:
-        slug = era_slug(era_id)
+    shard_rel_paths: list[str] = []
+    for disc_id, era_id in sorted(docs_by_shard.keys()):
+        slug = era_slug(f"{disc_id}_{era_id}")
         doc_rel = f"data/docs/docs_{slug}.js"
         ft_rel = f"data/ft/ft_{slug}.js"
+        shard_rel_paths.extend([doc_rel, ft_rel])
 
         (SITE_DIR / doc_rel).write_text(
             f'window.PHYHIST_REGISTER_DOCS({json.dumps(era_id)}, '
-            + json.dumps(docs_by_era[era_id], ensure_ascii=False, separators=(",", ":"))
+            + json.dumps(docs_by_shard[(disc_id, era_id)], ensure_ascii=False, separators=(",", ":"))
             + ");\n",
             encoding="utf-8",
         )
         (SITE_DIR / ft_rel).write_text(
             f'window.PHYHIST_REGISTER_FT({json.dumps(era_id)}, '
-            + json.dumps(ft_by_era[era_id], ensure_ascii=False, separators=(",", ":"))
+            + json.dumps(ft_by_shard[(disc_id, era_id)], ensure_ascii=False, separators=(",", ":"))
             + ");\n",
             encoding="utf-8",
         )
@@ -187,10 +220,26 @@ def build() -> dict:
     rendered_html = template_html.replace(marker, "\n".join(era_script_tags))
     (SITE_DIR / "index.html").write_text(rendered_html, encoding="utf-8")
 
-    # Sync PWA assets, local media/diagrams, and .nojekyll
+    # Sync PWA assets with auto-generated SW cache name and asset list
     pwa_dir = PROTOTYPE_DIR / "pwa"
-    for fname in ("manifest.webmanifest", "sw.js", "icon.svg"):
+    for fname in ("manifest.webmanifest", "icon.svg"):
         shutil.copy2(pwa_dir / fname, SITE_DIR / fname)
+
+    core_assets = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./data/index.js"] + [
+        f"./{rel}" for rel in shard_rel_paths
+    ]
+    digest = hashlib.sha256((rendered_html + index_text + ",".join(core_assets)).encode("utf-8")).hexdigest()[:8]
+    sw_cache_name = f"science-history-pwa-{digest}"
+    sw_src = (pwa_dir / "sw.js").read_text(encoding="utf-8")
+    sw_rendered = sw_src.replace(
+        '/* PHYHIST_SW_CACHE_NAME */ "science-history-pwa-dev"',
+        json.dumps(sw_cache_name),
+    ).replace(
+        '/* PHYHIST_SW_CORE_ASSETS */ [\n  "./",\n  "./index.html",\n  "./manifest.webmanifest",\n  "./icon.svg",\n  "./data/index.js"\n]',
+        json.dumps(core_assets, ensure_ascii=False, indent=2),
+    )
+    (SITE_DIR / "sw.js").write_text(sw_rendered, encoding="utf-8")
+
     assets_src = PROTOTYPE_DIR / "assets"
     if assets_src.exists():
         shutil.copytree(assets_src, SITE_DIR / "assets", dirs_exist_ok=True)
@@ -199,6 +248,7 @@ def build() -> dict:
     return {
         "nodes": len(all_nodes_meta),
         "edges": len(all_edges),
+        "active_disciplines": active_disciplines,
         "active_eras": active_eras,
     }
 
@@ -207,5 +257,6 @@ if __name__ == "__main__":
     summary = build()
     print(
         f"构建完成: {summary['nodes']} 节点, {summary['edges']} 关联边, "
+        f"激活学科 {', '.join(summary['active_disciplines'])}, "
         f"激活时代 {', '.join(summary['active_eras'])}"
     )

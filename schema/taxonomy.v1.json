@@ -1,15 +1,101 @@
 {
-  "version": "1.0.0",
-  "project": "physics-history",
-  "title": "物理学发展史 · 脉络与跨领域影响工作台",
+  "version": "2.0.0",
+  "project": "science-history",
+  "title": "科学发展史 · 脉络与跨领域影响工作台",
+  "platform_title": "科学发展史 · 脉络与跨领域影响工作台",
+  "disciplines": [
+    {
+      "id": "physics",
+      "order": 1,
+      "label": "物理学",
+      "workbench_title": "物理学发展史工作台",
+      "icon": "⚛️",
+      "color": "#1d4ed8",
+      "bg": "#dbeafe",
+      "data_dir": "data/physics",
+      "status": "active",
+      "description": "从自然哲学与经典力学到电磁场、相对论、量子力学与当代基础物理前沿。"
+    },
+    {
+      "id": "chemistry",
+      "order": 2,
+      "label": "化学",
+      "workbench_title": "化学发展史工作台",
+      "icon": "🧪",
+      "color": "#0d9488",
+      "bg": "#ccfbf1",
+      "data_dir": "data/chemistry",
+      "status": "planned",
+      "description": "从炼金术与燃素之争到拉瓦锡定量化学、元素周期律、化学键与现代合成及材料化学。"
+    },
+    {
+      "id": "life_sciences",
+      "order": 3,
+      "label": "生命科学",
+      "workbench_title": "生命科学发展史工作台",
+      "icon": "🧬",
+      "color": "#16a34a",
+      "bg": "#dcfce7",
+      "data_dir": "data/life_sciences",
+      "status": "planned",
+      "description": "从解剖学与细胞学说到进化论、遗传规律、DNA 双螺旋、分子生物学与基因编辑。"
+    },
+    {
+      "id": "mathematics",
+      "order": 4,
+      "label": "数学",
+      "workbench_title": "数学发展史工作台",
+      "icon": "∑",
+      "color": "#7c3aed",
+      "bg": "#ede9fe",
+      "data_dir": "data/mathematics",
+      "status": "planned",
+      "description": "从欧氏几何与代数演化到解析几何、微积分、非欧几何、群论、数理逻辑与计算理论。"
+    },
+    {
+      "id": "astronomy_earth",
+      "order": 5,
+      "label": "天文与地球科学",
+      "workbench_title": "天文与地学发展史工作台",
+      "icon": "🔭",
+      "color": "#4f46e5",
+      "bg": "#e0e7ff",
+      "data_dir": "data/astronomy_earth",
+      "status": "planned",
+      "description": "从日心体系与板块构造到河外星系、演化宇宙学与地球系统科学。"
+    },
+    {
+      "id": "computing_engineering",
+      "order": 6,
+      "label": "信息与工程技术",
+      "workbench_title": "信息与工程技术史工作台",
+      "icon": "⚙️",
+      "color": "#0284c7",
+      "bg": "#e0f2fe",
+      "data_dir": "data/computing_engineering",
+      "status": "planned",
+      "description": "从精密钟表、热机与电力工程到图灵机、信息论、晶体管、互联网与现代计算架构。"
+    }
+  ],
   "eras": [
     {
       "id": "era-01",
       "order": 1,
       "title": "古代与中世纪",
+      "global_title": "古代与中世纪",
+      "discipline_titles": {
+        "physics": "古代与中世纪",
+        "chemistry": "古代实用化学与炼金术",
+        "life_sciences": "古典博物学与医学",
+        "mathematics": "古典几何、算术与代数学"
+      },
       "range_label": "远古–1542",
       "start_year": -600,
       "end_year": 1542,
+      "major_years": {
+        "default": [-250, 1021],
+        "physics": [-250, 1021]
+      },
       "boundary_note": "截至 1543 年哥白尼《天体运行论》出版前，涵盖古希腊自然哲学、亚历山大里亚力学与光学、中国墨家与宋元观测仪器、伊斯兰光学与代数几何传统。",
       "status": "planned"
     },
@@ -17,9 +103,20 @@
       "id": "era-02",
       "order": 2,
       "title": "科学革命",
+      "global_title": "科学革命",
+      "discipline_titles": {
+        "physics": "科学革命",
+        "chemistry": "从炼金术到微粒定量化学",
+        "life_sciences": "血液循环与显微生命开启",
+        "mathematics": "解析几何、对数与微积分诞生"
+      },
       "range_label": "1543–1687",
       "start_year": 1543,
       "end_year": 1687,
+      "major_years": {
+        "default": [1543, 1687],
+        "physics": [1543, 1687]
+      },
       "boundary_note": "自 1543 年《天体运行论》出版至 1687 年牛顿《自然哲学的数学原理》初版，确立数学化描述、可重复实验与天地面统一力学范式。",
       "status": "active"
     },
@@ -27,9 +124,20 @@
       "id": "era-03",
       "order": 3,
       "title": "牛顿范式与经典力学",
+      "global_title": "启蒙与经典体系构建",
+      "discipline_titles": {
+        "physics": "牛顿范式与经典力学",
+        "chemistry": "拉瓦锡与定量化学革命",
+        "life_sciences": "林奈分类法与早期比较解剖学",
+        "mathematics": "欧拉分析、变分法与概率论"
+      },
       "range_label": "1688–1800",
       "start_year": 1688,
       "end_year": 1800,
+      "major_years": {
+        "default": [1788],
+        "physics": [1788]
+      },
       "boundary_note": "分析力学（欧拉、拉格朗日）展开、静电定量（库仑）与早期热质—蒸汽技术探索。",
       "status": "planned"
     },
@@ -37,9 +145,20 @@
       "id": "era-04",
       "order": 4,
       "title": "场论、热力学与能量守恒",
+      "global_title": "19 世纪学科分化与综合",
+      "discipline_titles": {
+        "physics": "场论、热力学与能量守恒",
+        "chemistry": "原子论、周期律与有机化学",
+        "life_sciences": "细胞学说、进化论与遗传定律",
+        "mathematics": "非欧几何、群论与严格分析"
+      },
       "range_label": "1801–1894",
       "start_year": 1801,
       "end_year": 1894,
+      "major_years": {
+        "default": [1831, 1865],
+        "physics": [1831, 1865]
+      },
       "boundary_note": "热力学定律与统计力学、法拉第—麦克斯韦电磁场论统一、光学波动说与光谱分析奠基。",
       "status": "planned"
     },
@@ -47,9 +166,20 @@
       "id": "era-05",
       "order": 5,
       "title": "相对论与量子革命",
+      "global_title": "世纪之交的范式革命",
+      "discipline_titles": {
+        "physics": "相对论与量子革命",
+        "chemistry": "量子化学与化学键理论奠基",
+        "life_sciences": "染色体遗传理论与现代综合",
+        "mathematics": "公理化运动、拓扑学与集合论危机"
+      },
       "range_label": "1895–1932",
       "start_year": 1895,
       "end_year": 1932,
+      "major_years": {
+        "default": [1905, 1927],
+        "physics": [1905, 1927]
+      },
       "boundary_note": "自 X 射线、电子与放射性发现至狭义/广义相对论、量子力学矩阵与波动力学体系定型及中子发现。",
       "status": "planned"
     },
@@ -57,9 +187,20 @@
       "id": "era-06",
       "order": 6,
       "title": "核物理与粒子物理奠基",
+      "global_title": "大科学与微观分子奠基",
+      "discipline_titles": {
+        "physics": "核物理与粒子物理奠基",
+        "chemistry": "高分子合成、结构测定与量子计算化学",
+        "life_sciences": "DNA 双螺旋与分子生物学中心法则",
+        "mathematics": "不完备定理、可计算性与现代代数几何"
+      },
       "range_label": "1933–1969",
       "start_year": 1933,
       "end_year": 1969,
+      "major_years": {
+        "default": [1938, 1947],
+        "physics": [1938, 1947]
+      },
       "boundary_note": "核裂变与核能时代、量子电动力学重整化、晶体管与激光诞生、夸克模型与宇称不守恒。",
       "status": "planned"
     },
@@ -67,9 +208,20 @@
       "id": "era-07",
       "order": 7,
       "title": "标准模型与现代宇宙学",
+      "global_title": "现代综合与信息跃迁",
+      "discipline_titles": {
+        "physics": "标准模型与现代宇宙学",
+        "chemistry": "超分子化学与交叉催化材料",
+        "life_sciences": "重组 DNA、基因组计划与神经生物学",
+        "mathematics": "庞加莱前奏、费马大定理与计算复杂性"
+      },
       "range_label": "1970–1999",
       "start_year": 1970,
       "end_year": 1999,
+      "major_years": {
+        "default": [1973],
+        "physics": [1973]
+      },
       "boundary_note": "电弱统一与量子色动力学综合为粒子物理标准模型，大爆炸核合成、微波背景与加速膨胀观测推进。",
       "status": "planned"
     },
@@ -77,9 +229,20 @@
       "id": "era-08",
       "order": 8,
       "title": "当代物理前沿",
+      "global_title": "21 世纪科学前沿",
+      "discipline_titles": {
+        "physics": "当代物理前沿",
+        "chemistry": "人工智能驱动材料设计与绿色催化",
+        "life_sciences": "基因编辑、合成生物学与蛋白质结构预测",
+        "mathematics": "几何朗兰兹、形式化证明与高维统计"
+      },
       "range_label": "2000–至今",
       "start_year": 2000,
       "end_year": 2026,
+      "major_years": {
+        "default": [2012, 2015],
+        "physics": [2012, 2015]
+      },
       "boundary_note": "希格斯玻色子发现、引力波直接探测、黑洞成像、量子信息与凝聚态拓扑物态前沿。",
       "status": "planned"
     }
@@ -113,7 +276,7 @@
       "icon": "💡",
       "color": "#6d28d9",
       "bg": "#ede9fe",
-      "description": "经由研究凝练出的核心物理图景、原理与方法论范式。"
+      "description": "经由研究凝练出的核心科学图景、基本原理与方法论范式。"
     },
     {
       "id": "milestone",
@@ -133,7 +296,7 @@
       "icon": "🌐",
       "color": "#be123c",
       "bg": "#ffe4e6",
-      "description": "物理学突破向其他学科、军事地缘、工程技术与哲学世界观的重大辐射。"
+      "description": "科学突破向其他学科、军事地缘、工程技术与哲学世界观的重大辐射。"
     }
   ],
   "impact_domains": [
@@ -141,37 +304,57 @@
       "id": "chemistry_materials",
       "label": "化学与材料",
       "color": "#0d9488",
+      "core_coverage": true,
       "description": "元素观、定量实验、物质微粒结构、材料力学与合成化学。"
     },
     {
       "id": "life_medicine",
       "label": "生命与医学",
       "color": "#16a34a",
+      "core_coverage": true,
       "description": "显微成像、细胞学说、机械生理学、成像诊断与分子生物学工具。"
     },
     {
       "id": "astronomy_cosmology",
       "label": "天文与宇宙",
       "color": "#4f46e5",
+      "core_coverage": true,
       "description": "天体力学、太阳系结构、天体物理观测、宇宙尺度与历法精度。"
     },
     {
       "id": "engineering_info",
       "label": "工程与信息",
       "color": "#0284c7",
+      "core_coverage": true,
       "description": "精密计时、真空与动力机械、光学仪器、通信与计量体系。"
     },
     {
       "id": "military_geopolitics",
       "label": "军事与地缘",
       "color": "#dc2626",
+      "core_coverage": true,
       "description": "外弹道学、远洋航海与经度竞争、制图、雷达及核威慑技术底座。"
     },
     {
       "id": "philosophy_worldview",
       "label": "哲学与世界观",
       "color": "#9333ea",
+      "core_coverage": true,
       "description": "自然观、因果决定论、认识论革命、科学共同体见证机制与启蒙思潮。"
+    },
+    {
+      "id": "physics_fundamental",
+      "label": "物理学与基础理论",
+      "color": "#1d4ed8",
+      "core_coverage": false,
+      "description": "其他学科的实验发现、数学工具或仪器反向推动物理学基础理论突破。"
+    },
+    {
+      "id": "mathematics_logic",
+      "label": "数学与逻辑方法",
+      "color": "#7c3aed",
+      "core_coverage": false,
+      "description": "自然科学问题催生新数学分支、统计方法与形式化公理体系。"
     }
   ],
   "regions": [
@@ -204,31 +387,73 @@
   "branches": [
     {
       "id": "mechanics",
+      "discipline": "physics",
       "label": "力学与运动学"
     },
     {
       "id": "astronomy_celestial",
+      "discipline": "physics",
       "label": "天文学与天体力学"
     },
     {
       "id": "optics",
+      "discipline": "physics",
       "label": "光学"
     },
     {
       "id": "thermodynamics_pneumatics",
+      "discipline": "physics",
       "label": "气压与热学前史"
     },
     {
       "id": "magnetism_electricity",
+      "discipline": "physics",
       "label": "磁学与电学前史"
     },
     {
       "id": "measurement_instruments",
+      "discipline": "physics",
       "label": "测量与科学仪器"
     },
     {
       "id": "methodology_institution",
+      "discipline": "physics",
       "label": "方法论与科学建制"
+    },
+    {
+      "id": "electromagnetism",
+      "discipline": "physics",
+      "label": "电磁学与场论"
+    },
+    {
+      "id": "relativity",
+      "discipline": "physics",
+      "label": "相对论与引力"
+    },
+    {
+      "id": "quantum_physics",
+      "discipline": "physics",
+      "label": "量子力学与量子场论"
+    },
+    {
+      "id": "nuclear_particle",
+      "discipline": "physics",
+      "label": "原子核与粒子物理"
+    },
+    {
+      "id": "condensed_matter",
+      "discipline": "physics",
+      "label": "凝聚态与统计物理"
+    },
+    {
+      "id": "astrophysics_cosmology",
+      "discipline": "physics",
+      "label": "天体物理与现代宇宙学"
+    },
+    {
+      "id": "quantum_information",
+      "discipline": "physics",
+      "label": "量子信息与前沿物理"
     }
   ],
   "relation_types": [
@@ -354,6 +579,50 @@
     "Kepler's Laws": ["开普勒行星运动三定律"],
     "Universal Gravitation": ["万有引力与天地面力学统一", "《自然哲学的数学原理》初版"],
     "Inertia": ["惯性与伽利略相对性原理"],
-    "Magdeburg": ["水银气压计、多姆山实验与马德堡半球"]
+    "Magdeburg": ["水银气压计、多姆山实验与马德堡半球"],
+    "阿基米德": ["阿基米德", "浮力与杠杆静力学"],
+    "Archimedes": ["阿基米德", "浮力与杠杆静力学"],
+    "Aristotle": ["亚里士多德", "亚里士多德自然哲学体系"],
+    "Ptolemy": ["克劳狄乌斯·托勒密", "《天文学大成》地心模型"],
+    "Alhazen": ["伊本·海赛姆", "《光学书》与受控光学实验"],
+    "伊本·海赛姆": ["伊本·海赛姆", "《光学书》与受控光学实验"],
+    "墨经": ["墨子与《墨经》光学力学", "中国古典光学与力学先声"],
+    "Euler": ["莱昂哈德·欧拉", "分析力学与流体动力学"],
+    "Lagrange": ["约瑟夫·拉格朗日", "《分析力学》与拉格朗日方程"],
+    "Laplace": ["皮埃尔-西蒙·拉普拉斯", "拉普拉斯决定论与天体力学"],
+    "Coulomb": ["夏尔·库仑", "库仑扭秤与静电平方反比律"],
+    "Cavendish": ["亨利·卡文迪许", "卡文迪许扭秤与地球密度测定"],
+    "Faraday": ["迈克尔·法拉第", "电磁感应与场线图景"],
+    "Maxwell": ["詹姆斯·克拉克·麦克斯韦", "麦克斯韦方程组与电磁光统一"],
+    "Entropy": ["热力学第二定律与统计熵", "路德维希·玻尔兹曼"],
+    "Carnot": ["萨迪·卡诺", "卡诺热机与热力学第二定律"],
+    "Boltzmann": ["路德维希·玻尔兹曼", "热力学第二定律与统计熵"],
+    "Hertz": ["海因里希·赫兹", "电磁波实验证实与无线电开启"],
+    "Einstein": ["阿尔伯特·爱因斯坦", "狭义相对论与质能等价", "广义相对论与时空弯曲"],
+    "Relativity": ["狭义相对论与质能等价", "广义相对论与时空弯曲"],
+    "Planck": ["马克斯·普朗克", "黑体辐射与能量量子假说"],
+    "Quantum": ["量子力学矩阵与波动力学体系", "黑体辐射与能量量子假说"],
+    "Bohr": ["尼尔斯·玻尔", "玻尔原子模型与哥本哈根诠释"],
+    "Schrödinger": ["埃尔温·薛定谔", "量子力学矩阵与波动力学体系"],
+    "Heisenberg": ["维尔纳·海森堡", "不确定性原理与矩阵力学"],
+    "Curie": ["玛丽·居里", "放射性发现与原子可分性"],
+    "Rutherford": ["欧内斯特·卢瑟福", "核式原子模型与人工核反应"],
+    "Solvay": ["第五届索尔维会议与玻尔—爱因斯坦论战"],
+    "Fission": ["核裂变发现与链式反应", "莉泽·迈特纳", "恩里科·费米"],
+    "Transistor": ["晶体管发明与半导体能带物理", "约翰·巴丁"],
+    "Laser": ["激光原理与受激辐射实现"],
+    "Parity": ["杨振宁", "吴健雄", "宇称不守恒发现与实验验证"],
+    "杨振宁": ["杨振宁", "宇称不守恒发现与规范场论"],
+    "吴健雄": ["吴健雄", "宇称不守恒发现与实验验证"],
+    "Quark": ["默里·盖尔曼", "夸克模型与量子色动力学"],
+    "Standard Model": ["粒子物理标准模型综合", "史蒂文·温伯格"],
+    "Hawking": ["斯蒂芬·霍金", "黑洞热力学与霍金辐射"],
+    "Dark Matter": ["薇拉·鲁宾", "星系旋转曲线与暗物质证据"],
+    "Higgs": ["彼得·希格斯", "希格斯玻色子发现与质量起源"],
+    "LIGO": ["基普·索恩", "LIGO 首次直接探测引力波"],
+    "Graphene": ["石墨烯与二维拓扑物态前沿"],
+    "EHT": ["事件视界望远镜首张黑洞成像"],
+    "Quantum Computing": ["量子纠错、墨子号与量子计算前沿"],
+    "WWW": ["CERN 万维网发明与大科学数据协同"]
   }
 }

@@ -1,0 +1,701 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "physics",
+  "era_id": "era-07",
+  "title": "标准模型与现代宇宙学（1970–1999）",
+  "description": "电弱统一与量子色动力学综合为粒子物理标准模型；天体物理步入精准宇宙学时代，黑洞热力学、暗物质旋转曲线及宇宙加速膨胀相继颠覆人类对宇宙质能组成的认知，而 CERN 诞生的万维网彻底改变了人类信息文明。",
+  "nodes": [
+    {
+      "id": "sci-weinberg",
+      "title": "史蒂文·温伯格",
+      "english_title": "Steven Weinberg",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "year": 1973,
+      "end_year": 2021,
+      "year_display": "1933–2021（电弱统一 1967/1973，1979 诺奖）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "astrophysics_cosmology"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "astronomy_cosmology"
+      ],
+      "summary": "美国理论物理学家，与格拉肖、萨拉姆共同完成电磁力与弱核力的电弱统一理论，是粒子物理标准模型与现代早期宇宙学的重要架构师。",
+      "popular_layer": {
+        "background": "截至 1960 年代末，电磁力已由 QED 完美描述，负责放射性 β 衰变的弱核力却极短程且计算发散，看似与电磁力毫无关系。",
+        "core_insight": "温伯格（Steven Weinberg）与萨拉姆（Abdus Salam）在格拉肖（Sheldon Glashow）对称群基础上引入希格斯（Peter Higgs）自发对称破缺机制，证明在极高能量（如大爆炸初期）下电磁力与弱力本来是同一种统一力，只是在低温现代宇宙中破缺为无质量光子与极重的 W±、Z⁰ 玻色子。",
+        "evolution_chain": "特胡夫特（Gerard 't Hooft）证明该理论可重整化后，CERN 分别在 1973 年发现中性流、1983 年直接捕获 W 和 Z 玻色子，电弱统一大获全胜。",
+        "external_impact": "他还著有《最初三分钟》将高能粒子物理与大爆炸核合成连接起来，极大普及了现代定量宇宙学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（1979）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-915",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1979 (Steven Weinberg, Abdus Salam, Sheldon Glashow). nobelprize.org.",
+            "level": "A"
+          },
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型",
+        "大统一",
+        "诺贝尔奖",
+        "人物"
+      ],
+      "keywords": [
+        "温伯格",
+        "电弱统一",
+        "W玻色子",
+        "标准模型"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-weinberg.jpg",
+          "caption": "史蒂文·温伯格公开照片（电弱统一理论奠基人之一）",
+          "credit": "史蒂文·温伯格公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-hawking",
+      "title": "斯蒂芬·霍金",
+      "english_title": "Stephen Hawking",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "year": 1974,
+      "end_year": 2018,
+      "year_display": "1942–2018（霍金辐射 1974）",
+      "region": "western",
+      "branches": [
+        "relativity",
+        "astrophysics_cosmology",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "astronomy_cosmology",
+        "philosophy_worldview"
+      ],
+      "summary": "英国理论物理学家，与彭罗斯（Roger Penrose）证明广义相对论奇点定理，1974 年结合量子场论与黑洞视界提出震惊学界的“霍金辐射”，并著《时间简史》影响全球科普。",
+      "popular_layer": {
+        "background": "经典广义相对论预言黑洞是一个“只进不出”的绝对死寂天体，任何物质和光越过事件视界后永远无法逃逸，这与热力学熵概念产生冲突。",
+        "core_insight": "霍金（Stephen Hawking）在黑洞视界边缘计算量子真空涨落时震惊发现：成对虚粒子在视界边分裂时，一颗掉进黑洞、另一颗逃向远方，使黑洞仿佛拥有温度并缓慢向外辐射粒子蒸发（霍金辐射）。",
+        "evolution_chain": "这把相对论（G）、量子力学（h）和热力学（k）三大物理学分支史无前例地拧进同一个黑洞熵公式里，引爆至今未决的“黑洞信息悖论”与量子引力探求。",
+        "external_impact": "其著作《时间简史》（A Brief History of Time）以数千万册销量成为全球现代科学科普文化的象征。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1974 年《Nature》黑洞蒸发论文及现代理论物理文献综述。",
+        "controversies": [
+          {
+            "topic": "黑洞信息悖论：落入黑洞的量子信息是否彻底销毁",
+            "positions": [
+              "霍金（Stephen Hawking）早期主张黑洞彻底蒸发后信息将不可逆丢失，挑战量子力学幺正性。",
+              "萨斯坎德（Leonard Susskind）与全息原理学者坚持信息通过视界全息编码及辐射关联守恒；霍金本人在 2004 年也承认信息应当以某种隐秘方式守恒。"
+            ],
+            "takeaway": "黑洞信息悖论至今仍是连接广义相对论与量子引力理论的最锋利试金石。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型",
+        "宇宙学",
+        "黑洞",
+        "人物"
+      ],
+      "keywords": [
+        "霍金",
+        "霍金辐射",
+        "信息悖论",
+        "时间简史"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-hawking.jpg",
+          "caption": "斯蒂芬·霍金在 NASA 公开活动照片",
+          "credit": "斯蒂芬·霍金照片（NASA），公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-rubin",
+      "title": "薇拉·鲁宾",
+      "english_title": "Vera Rubin",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "year": 1978,
+      "end_year": 2016,
+      "year_display": "1928–2016（星系旋转曲线 1970s）",
+      "region": "western",
+      "branches": [
+        "astrophysics_cosmology",
+        "astronomy_celestial"
+      ],
+      "impact_domains": [
+        "astronomy_cosmology",
+        "philosophy_worldview"
+      ],
+      "summary": "美国观测天体物理学家，通过精密测量旋涡星系外围恒星和气体旋转速度，发现外缘星体转速并未按可见物质引力衰减，提供暗物质存在的决定性观测证据。",
+      "popular_layer": {
+        "background": "按开普勒（Johannes Kepler）与牛顿（Isaac Newton）引力规律，就像海王星比水星公转慢得多一样，远离星系亮核外缘的恒星应当转得越来越慢才对。",
+        "core_insight": "鲁宾（Vera Rubin）与福特（Kent Ford）借助高灵敏度光谱仪测出几十个星系外围旋转曲线全部呈现“平坦”不下降——说明星系被包裹在一团不发光、却贡献了绝大部分引力的巨大不可见物质晕（暗物质）中，否则星系早就被甩散了。",
+        "evolution_chain": "承接 1933 年兹威基（Fritz Zwicky）星系团异常质量猜想，鲁宾的精确观测把“暗物质”推上现代宇宙学核心议程。",
+        "external_impact": "迫使人类承认肉眼和望远镜直接看到的璀璨星辰只是宇宙质量极小一部分，从而引发全球地下深处暗物质直接探测竞赛。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1970–1980 年代天体物理观测论文及天文学史权威综述。",
+        "controversies": [
+          {
+            "topic": "暗物质粒子实体与修改引力（MOND）之争",
+            "positions": [
+              "主流宇宙学通过宇宙微波背景各向异性与引力透镜联合验证冷暗物质（CDM）模型。",
+              "少数理论学家探讨极弱加速度下修正牛顿动力学（MOND）能否解释部分星系旋转曲线，但难独自解释子弹星系团引力透镜分离现象。"
+            ],
+            "takeaway": "暗物质在宇宙大尺度上已获多路交叉实证，但其微观粒子本质仍待探测。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "PHY-BIB-121",
+            "citation": "中国大百科全书·物理学. 北京: 中国大百科全书出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型",
+        "观测天体物理",
+        "暗物质",
+        "人物"
+      ],
+      "keywords": [
+        "薇拉鲁宾",
+        "暗物质",
+        "星系旋转曲线",
+        "引力透镜"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-rubin.jpg",
+          "caption": "薇拉·鲁宾公开照片（美国国家科学奖章得主）",
+          "credit": "薇拉·鲁宾公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "brk-electroweak-qcd",
+      "title": "电弱统一、量子色动力学（QCD）与标准模型综合",
+      "english_title": "Electroweak Unification, QCD & Particle Standard Model (1970–1983)",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "year": 1973,
+      "end_year": 1983,
+      "year_display": "1970–1983",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_info"
+      ],
+      "summary": "电弱规范统一、夸克胶子量子色动力学（渐近自由）与三代夸克—轻子框架在 1970 年代完成理论合流，并由 1983 年 W/Z 玻色子与 1995 年顶夸克发现全面检验。",
+      "popular_layer": {
+        "background": "物理学家拥有了 QED、弱力和夸克想法，但不知为什么单独一颗夸克永远抓不出来、强核力在极近距离又反而变弱。",
+        "core_insight": "格罗斯（David Gross）、波利策（David Politzer）与维尔切克（Frank Wilczek）在 1973 年发现非阿贝尔胶子场的“渐近自由”性质——夸克靠得越近力越小（自由碰撞），拉得越远胶子强力绳索越紧从而把夸克永久禁闭在质子中子内；这与温伯格（Steven Weinberg）电弱理论共同合龙为粒子物理标准模型。",
+        "evolution_chain": "此后三十年，高能物理实验先后找齐了 W/Z 玻色子、胶子、底夸克、顶夸克，只剩最后一块拼图——赋予质量起源的希格斯玻色子。",
+        "external_impact": "把构成人类日常一切普通物质的物理规律浓缩为单一可精密计算的量子规范模型。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（1979, 1999, 2004）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-915",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1979. nobelprize.org.",
+            "level": "A"
+          },
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型",
+        "理论提出",
+        "实验观测",
+        "大综合"
+      ],
+      "keywords": [
+        "电弱统一",
+        "QCD",
+        "渐近自由",
+        "胶子",
+        "顶夸克"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era07-standard-model-cosmos.svg",
+          "caption": "粒子物理标准模型基本费米子与规范玻色子体系",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-hawking-radiation",
+      "title": "黑洞热力学与霍金辐射预言",
+      "english_title": "Black Hole Thermodynamics & Hawking Radiation (1974)",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "year": 1974,
+      "end_year": 1975,
+      "year_display": "1974",
+      "region": "western",
+      "branches": [
+        "relativity",
+        "quantum_physics",
+        "thermodynamics_pneumatics"
+      ],
+      "impact_domains": [
+        "astronomy_cosmology",
+        "philosophy_worldview"
+      ],
+      "summary": "贝肯斯坦（Jacob Bekenstein）提出黑洞视界面积正比于熵，霍金随即将量子场论引入弯曲视界证明黑洞具有真实热辐射温度。",
+      "popular_layer": {
+        "background": "如果把一杯热茶扔进黑洞，宇宙的宏观热力学熵似乎平白无故减少了，似乎威胁了热力学第二定律。",
+        "core_insight": "黑洞事件视界面积随吞噬物质只增不减，正对应一种广义熵；霍金（Stephen Hawking）计算证明弯曲时空中的量子真空会持续向外产生热谱辐射，使黑洞具备确定温度并经历极漫长蒸发过程。",
+        "evolution_chain": "虽然太阳质量黑洞的霍金辐射微弱到当前难以直接望远镜拍到，但该理论已成为检验弦论、圈量子引力与全息对偶的理论基准。",
+        "external_impact": "把极端天体变成了连接热力学、信息论与量子引力的天然理论实验室。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 1974–1975 年黑洞辐射论文及理论物理学史综述（尚缺天文直接观测证实，属理论推导确立）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-121",
+            "citation": "中国大百科全书·物理学. 北京: 中国大百科全书出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型",
+        "理论提出",
+        "黑洞",
+        "量子引力"
+      ],
+      "keywords": [
+        "霍金辐射",
+        "黑洞熵",
+        "视界面积",
+        "贝肯斯坦"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era07-standard-model-cosmos.svg",
+          "caption": "量子理论与引力宇宙交叉下的现代理论框架",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-dark-matter-energy",
+      "title": "星系暗物质实证、哈勃深空与宇宙加速膨胀",
+      "english_title": "Dark Matter, Hubble Deep Field & Accelerating Universe (1978–1998)",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "year": 1998,
+      "end_year": 1999,
+      "year_display": "1978–1998",
+      "region": "global",
+      "branches": [
+        "astrophysics_cosmology",
+        "relativity",
+        "measurement_instruments"
+      ],
+      "impact_domains": [
+        "astronomy_cosmology",
+        "philosophy_worldview"
+      ],
+      "summary": "从鲁宾星系暗物质证据、1990 年哈勃空间望远镜升空，到 1998 年两个独立超新星团队震惊地测出宇宙不在引力刹车减速、而是在“暗能量”推动下加速膨胀。",
+      "popular_layer": {
+        "background": "人们原以为大爆炸之后宇宙内物质互相吸引，膨胀速度必然越来越慢，只关心最终会减速停住还是坍缩回去。",
+        "core_insight": "珀尔马特（Saul Perlmutter）、施密特（Brian Schmidt）与里斯（Adam Riess）利用 Ia 型超新星作为标准烛光测算遥远宇宙膨胀历史，1998 年双双意外发现遥远超新星比预期更暗——意味着几十亿年前宇宙不仅没减速，反而在某种排斥性真空暗能量支配下加速撕开空间。",
+        "evolution_chain": "与 COBE/WMAP 宇宙微波背景各向异性探测合流，建立起现代宇宙学标准模型（ΛCDM）：普通物质 ~5%、暗物质 ~27%、暗能量 ~68%。",
+        "external_impact": "让人类深刻意识到物理学的已知版图之外还存在占宇宙 95% 质能的未知疆域，推动韦布（JWST）、欧几里得等下一代太空望远镜升空。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（2006 COBE，2011 加速膨胀，2019 皮布尔斯宇宙学）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-916",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 2011 (Perlmutter, Schmidt, Riess). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型",
+        "实验观测",
+        "宇宙学",
+        "诺贝尔奖"
+      ],
+      "keywords": [
+        "暗物质",
+        "暗能量",
+        "加速膨胀",
+        "哈勃望远镜",
+        "ΛCDM"
+      ],
+      "media": [
+        {
+          "type": "plate",
+          "src": "assets/media/brk-hubble-udf.jpg",
+          "caption": "1990 年发射的哈勃空间望远镜彻底打开深空宇宙观测窗口",
+          "credit": "哈勃空间望远镜（NASA），公有领域（Wikimedia Commons）",
+          "aspect": "landscape"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era07-standard-model-cosmos.svg",
+          "caption": "现代宇宙 ΛCDM 质能构成（普通物质 5%、暗物质 27%、暗能量 68%）",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-standard-model",
+      "title": "粒子物理标准模型全景图景",
+      "english_title": "Standard Model of Particle Physics",
+      "node_kind": "concept",
+      "era_id": "era-07",
+      "year": 1979,
+      "end_year": 1999,
+      "year_display": "1973–1999",
+      "region": "global",
+      "branches": [
+        "nuclear_particle",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "用仅 12 种基本费米子（三代夸克和轻子）与 4 种规范传力玻色子加 1 个希格斯标量场，成功统一描述强力、弱力与电磁力三种微观基本相互作用。",
+      "popular_layer": {
+        "background": "百年前发现的质子、中子以及后来撞出的几百种不稳定强子急需底层极简秩序。",
+        "core_insight": "在标准模型中，日常原子核只用到第一代上/下夸克和电子，由胶子传递强力锁住核子、光子传递电磁力束缚原子、W/Z 玻色子传递弱力驱动太阳氢聚变第一环；第二、三代重粒子则在高能宇宙线与加速器中现身。",
+        "evolution_chain": "尽管精度极高，但标准模型尚未纳入万有引力，也无法解释暗物质与中微子微小质量，预示更高能量标度必有新物理。",
+        "external_impact": "构成人类对物质微观结构认识的最高抽象成果，成为现代核天体物理与高能大装置建设的共同语言。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据粒子物理学史与 CERN 公开标准教材综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型",
+        "科学概念",
+        "粒子物理"
+      ],
+      "keywords": [
+        "标准模型",
+        "三代粒子",
+        "夸克",
+        "轻子",
+        "规范玻色子"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era07-standard-model-cosmos.svg",
+          "caption": "粒子物理标准模型核心粒子与相互作用全景图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-precision-cosmology",
+      "title": "大爆炸精密宇宙学与暗宇宙范式",
+      "english_title": "Precision Big Bang Cosmology & Dark Universe",
+      "node_kind": "concept",
+      "era_id": "era-07",
+      "year": 1998,
+      "end_year": 1999,
+      "year_display": "1978–1999",
+      "region": "global",
+      "branches": [
+        "astrophysics_cosmology",
+        "relativity"
+      ],
+      "impact_domains": [
+        "astronomy_cosmology",
+        "philosophy_worldview"
+      ],
+      "summary": "宇宙学从思辨猜想转变为可高精度定量检验的实证科学：早期暴胀与量子涨落印刻在微波背景中，通过暗物质骨架演化出今天由暗能量主导的加速膨胀宇宙。",
+      "popular_layer": {
+        "background": "直到 20 世纪中叶，稳恒态宇宙模型与大爆炸理论仍争执不下，核心宇宙年龄和密度参数误差动辄差出一倍。",
+        "core_insight": "微波背景温度涟漪测量、大尺度星系巡天与遥远超新星测距三路交叉锁定了宇宙 138 亿年年龄与平坦几何，揭示了“普通原子仅占 5%、暗物质与暗能量主宰宇宙演化”的震撼图像。",
+        "evolution_chain": "不仅把微观量子涨落与宏观百亿光年星系分布联系在一起，更为当代黑洞与引力波多信使天文学提供背景舞台。",
+        "external_impact": "重新定位了人类及地球化学元素在 138 亿年宇宙历史演化中的位置。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖档案（2006, 2011, 2019）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-916",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 2011. nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型",
+        "科学概念",
+        "宇宙学"
+      ],
+      "keywords": [
+        "大爆炸",
+        "暴胀",
+        "微波背景",
+        "暗宇宙"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era07-standard-model-cosmos.svg",
+          "caption": "大爆炸精密宇宙学物质能量构成比例示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-cern-www",
+      "title": "CERN 万维网（WWW）发明与全球互联网基础设施",
+      "english_title": "Invention of the World Wide Web at CERN (1989)",
+      "node_kind": "impact",
+      "era_id": "era-07",
+      "year": 1989,
+      "end_year": 1995,
+      "year_display": "1989–1994",
+      "region": "global",
+      "branches": [
+        "methodology_institution",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "engineering_info",
+        "philosophy_worldview"
+      ],
+      "summary": "CERN 物理实验室为解决数千名跨国高能物理学家共享实验文档与数据的协同难题，由伯纳斯-李（Tim Berners-Lee）于 1989 年发明万维网（HTTP/HTML/URL）并免费向全球开放。",
+      "popular_layer": {
+        "background": "1980 年代末来自几十个国家的上千名学者在 CERN 联合运转大型对撞机，不同高校计算机格式互不兼容，查阅实验资料极其痛苦。",
+        "core_insight": "计算机科学家伯纳斯-李（Tim Berners-Lee）在 CERN 提出把超文本链接嫁接到互联网上，设计了 HTTP 协议、HTML 网页语言与 URL 地址标准；1993 年 CERN 正式宣布放弃专利费将万维网核心技术公有领域开放。",
+        "evolution_chain": "不仅瞬间解决了全球高能物理（如 arXiv 预印本与 LHC 海量数据）实时分发协作难题，更引爆整个人类数字媒体、搜索引擎与在线知识时代。",
+        "external_impact": "大科学物理实验的副产品在十年内重塑了全球商业、教育、传媒与日常社交方式。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 CERN 官方 1989 提案与 1993 年公有领域开放声明档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-917",
+            "citation": "CERN. The Birth of the Web (1989–1993). home.cern.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型",
+        "跨领域影响",
+        "信息时代",
+        "CERN"
+      ],
+      "keywords": [
+        "万维网",
+        "WWW",
+        "伯纳斯李",
+        "HTTP",
+        "arXiv"
+      ],
+      "media": [
+        {
+          "type": "plate",
+          "src": "assets/media/brk-lhc-atlas.jpg",
+          "caption": "CERN 大科学国际协作环境催生了万维网（WWW）",
+          "credit": "CERN 大型强子对撞机环境照片，开放许可（Wikimedia Commons）",
+          "aspect": "landscape"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e07-001",
+      "source": "brk-qed-feynman",
+      "target": "brk-electroweak-qcd",
+      "relation_type": "built_on",
+      "label": "规范场与重整化综合",
+      "note": "在 QED 重整化与杨—米尔斯理论基础上统一电磁力与弱力。"
+    },
+    {
+      "id": "e07-002",
+      "source": "con-gauge-symmetry-breaking",
+      "target": "brk-electroweak-qcd",
+      "relation_type": "built_on",
+      "label": "对称破缺赋予 W/Z 质量",
+      "note": "希格斯机制解决弱力短程传播玻色子的质量难题。"
+    },
+    {
+      "id": "e07-003",
+      "source": "brk-parity-violation",
+      "target": "brk-electroweak-qcd",
+      "relation_type": "built_on",
+      "label": "弱力手性结构与夸克拼图",
+      "note": "将弱力手性偏好与三代夸克渐近自由纳入统一规范框架。"
+    },
+    {
+      "id": "e07-004",
+      "source": "sci-weinberg",
+      "target": "brk-electroweak-qcd",
+      "relation_type": "authored_or_led",
+      "label": "建立电弱统一标准框架",
+      "note": "温伯格（Steven Weinberg）等完成电磁力与弱核力理论统一并获实验证实。"
+    },
+    {
+      "id": "e07-005",
+      "source": "brk-electroweak-qcd",
+      "target": "con-standard-model",
+      "relation_type": "authored_or_led",
+      "label": "定型粒子物理标准模型",
+      "note": "形成涵盖三代费米子与三种规范力的微观基础标准体系。"
+    },
+    {
+      "id": "e07-006",
+      "source": "brk-general-relativity",
+      "target": "brk-hawking-radiation",
+      "relation_type": "built_on",
+      "label": "视界几何与奇点定理前提",
+      "note": "广义相对论预言的黑洞视界成为半经典量子场论检验舞台。"
+    },
+    {
+      "id": "e07-007",
+      "source": "con-entropy-statistical",
+      "target": "brk-hawking-radiation",
+      "relation_type": "built_on",
+      "label": "热力学熵跨越进黑洞物理",
+      "note": "贝肯斯坦—霍金公式把黑洞视界面积与热力学熵统一起来。"
+    },
+    {
+      "id": "e07-008",
+      "source": "sci-hawking",
+      "target": "brk-hawking-radiation",
+      "relation_type": "authored_or_led",
+      "label": "算出视界量子热辐射",
+      "note": "霍金（Stephen Hawking）发现弯曲时空真空涨落引发黑洞蒸发辐射。"
+    },
+    {
+      "id": "e07-009",
+      "source": "sci-rubin",
+      "target": "brk-dark-matter-energy",
+      "relation_type": "authored_or_led",
+      "label": "星系旋转曲线证实暗物质",
+      "note": "薇拉·鲁宾（Vera Rubin）以平坦旋转曲线给出暗物质决定性天文实证。"
+    },
+    {
+      "id": "e07-010",
+      "source": "con-relativity-spacetime",
+      "target": "brk-dark-matter-energy",
+      "relation_type": "verified_or_enabled",
+      "label": "膨胀时空与宇宙学常数重现",
+      "note": "超新星加速膨胀测距重新激活广义相对论宇宙学常数作为暗能量。"
+    },
+    {
+      "id": "e07-011",
+      "source": "brk-dark-matter-energy",
+      "target": "con-precision-cosmology",
+      "relation_type": "authored_or_led",
+      "label": "确立 ΛCDM 暗宇宙图景",
+      "note": "微波背景、旋转曲线与超新星三路交叉确定宇宙 95% 为暗物质与暗能量。"
+    },
+    {
+      "id": "e07-012",
+      "source": "brk-hawking-radiation",
+      "target": "con-precision-cosmology",
+      "relation_type": "built_on",
+      "label": "连接极早量子涨落与黑洞",
+      "note": "半经典引力方法同样解释大爆炸暴胀期的原初量子密度种子。"
+    },
+    {
+      "id": "e07-013",
+      "source": "mil-manhattan-cern",
+      "target": "imp-cern-www",
+      "relation_type": "catalyzed",
+      "label": "跨国数据协作催生万维网",
+      "note": "CERN 数千名高能物理学者共享资料需求促成伯纳斯-李发明 WWW 并免费开放。"
+    },
+    {
+      "id": "e07-014",
+      "source": "mil-manhattan-cern",
+      "target": "brk-electroweak-qcd",
+      "relation_type": "verified_or_enabled",
+      "label": "CERN 加速器发现中性流与 W/Z",
+      "note": "欧洲核子研究中心接连实证电弱理论预言的全部关键信号。"
+    },
+    {
+      "id": "e07-015",
+      "source": "con-standard-model",
+      "target": "con-precision-cosmology",
+      "relation_type": "parallel_with",
+      "label": "极微观与极宏观相互锁扣",
+      "note": "标准模型粒子过程支配早期宇宙核合成，而暗物质揭露超越标准模型新需求。"
+    }
+  ]
+}

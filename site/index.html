@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#1e3a8a" />
-  <title>物理学发展史 · 脉络与跨领域影响工作台</title>
+  <title>科学发展史 · 脉络与跨领域影响工作台</title>
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <style>
@@ -263,6 +263,56 @@
       border-color: var(--primary);
       color: var(--primary);
       font-weight: 600;
+    }
+
+    /* Discipline Ribbon */
+    .discipline-ribbon {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 5px 16px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      flex-shrink: 0;
+    }
+
+    .disc-chip {
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      color: var(--text-muted);
+      transition: all 0.15s;
+    }
+
+    .disc-chip:hover {
+      border-color: var(--primary);
+      color: var(--text);
+    }
+
+    .disc-chip.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: var(--surface);
+      font-weight: 600;
+    }
+
+    .disc-chip.planned {
+      opacity: 0.7;
+      border-style: dashed;
+      background: transparent;
+    }
+
+    .disc-chip.planned:hover {
+      opacity: 1;
+      border-color: var(--primary);
     }
 
     /* Era Ribbon */
@@ -574,6 +624,57 @@
 
     .lane-band.tier-supplementary {
       background: rgba(128, 128, 128, 0.055);
+    }
+
+    .era-pano-band {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-right: 1px dashed var(--border-strong);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .era-pano-band.alt {
+      background: rgba(15, 23, 42, 0.024);
+    }
+
+    html[data-theme="dark"] .era-pano-band.alt {
+      background: rgba(255, 255, 255, 0.022);
+    }
+
+    .axis-era-band {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-right: 1px solid var(--border-strong);
+      padding: 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      background: var(--surface);
+      cursor: pointer;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .axis-era-band.alt {
+      background: var(--surface-subtle);
+    }
+
+    .axis-era-band:hover {
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .axis-era-range {
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--text-faint);
     }
 
     .tl-sep-band {
@@ -1371,7 +1472,7 @@
       <div class="brand">
         <span class="brand-mark">Φ</span>
         <div>
-          <span class="brand-title">物理学发展史工作台</span>
+          <span class="brand-title" id="brandTitle">科学发展史工作台</span>
           <span class="brand-sub" id="brandStats">加载中…</span>
         </div>
       </div>
@@ -1402,8 +1503,11 @@
       </div>
     </header>
 
+    <!-- Discipline Ribbon (Multi-Discipline Extension) -->
+    <div class="discipline-ribbon" id="disciplineRibbon" aria-label="科学史学科板块切换"></div>
+
     <!-- 8-Era All-History Ribbon -->
-    <div class="era-ribbon" id="eraRibbon" aria-label="物理学全史八大时代分册"></div>
+    <div class="era-ribbon" id="eraRibbon" aria-label="科学发展史八大时代分册"></div>
 
     <!-- Filter Strip -->
     <div class="filter-bar" id="filterBar">
@@ -1501,15 +1605,31 @@
       window.PHYHIST_REGISTER_FT = function (eraId, map) {
         Object.assign(FT, map);
       };
+      window.SCIHIST_REGISTER_DOCS = window.PHYHIST_REGISTER_DOCS;
+      window.SCIHIST_REGISTER_FT = window.PHYHIST_REGISTER_FT;
       window.__PHYHIST_STORES__ = { DOCS, FT };
     })();
   </script>
   <script src="data/index.js"></script>
-  <script src="data/docs/docs_era_02.js"></script>
-  <script src="data/ft/ft_era_02.js"></script>
+  <script src="data/docs/docs_physics_era_01.js"></script>
+  <script src="data/ft/ft_physics_era_01.js"></script>
+  <script src="data/docs/docs_physics_era_02.js"></script>
+  <script src="data/ft/ft_physics_era_02.js"></script>
+  <script src="data/docs/docs_physics_era_03.js"></script>
+  <script src="data/ft/ft_physics_era_03.js"></script>
+  <script src="data/docs/docs_physics_era_04.js"></script>
+  <script src="data/ft/ft_physics_era_04.js"></script>
+  <script src="data/docs/docs_physics_era_05.js"></script>
+  <script src="data/ft/ft_physics_era_05.js"></script>
+  <script src="data/docs/docs_physics_era_06.js"></script>
+  <script src="data/ft/ft_physics_era_06.js"></script>
+  <script src="data/docs/docs_physics_era_07.js"></script>
+  <script src="data/ft/ft_physics_era_07.js"></script>
+  <script src="data/docs/docs_physics_era_08.js"></script>
+  <script src="data/ft/ft_physics_era_08.js"></script>
   <script>
     (function () {
-      const IDX = window.PHYHIST_INDEX;
+      const IDX = window.SCIHIST_INDEX || window.PHYHIST_INDEX;
       const { DOCS, FT } = window.__PHYHIST_STORES__;
       if (!IDX) {
         document.getElementById("drawerBody").innerHTML =
@@ -1519,6 +1639,8 @@
 
       const TAX = IDX.taxonomy;
       const NODE_MAP = new Map(IDX.nodes.map((n) => [n.id, n]));
+      const DISC_MAP = new Map((TAX.disciplines || []).map((d) => [d.id, d]));
+      const ACTIVE_DISCIPLINES = (TAX.disciplines || []).filter((d) => d.status === "active");
       const KIND_MAP = new Map(TAX.node_kinds.map((k) => [k.id, k]));
       const IMPACT_MAP = new Map(TAX.impact_domains.map((d) => [d.id, d]));
       const REGION_MAP = new Map(TAX.regions.map((r) => [r.id, r]));
@@ -1527,10 +1649,11 @@
       const ERA_MAP = new Map(TAX.eras.map((e) => [e.id, e]));
 
       const state = {
-        eraId: "era-02",
+        disciplineId: ACTIVE_DISCIPLINES.length >= 2 ? "all" : (ACTIVE_DISCIPLINES[0]?.id || "physics"),
+        eraId: "all",
         mainView: "timeline", // timeline | graph | directory
         graphSubView: "focus", // focus | force
-        timelineGroup: "kind", // kind | impact
+        timelineGroup: "kind", // kind | impact | discipline
         showSupplementaryLanes: true,
         timelineZoom: 1,
         timelineShowLines: true,
@@ -1576,9 +1699,26 @@
           .replace(/"/g, "&quot;");
       }
 
+      function nodeInDiscipline(n, discId) {
+        if (!discId || discId === "all") return true;
+        const list = n.disciplines && n.disciplines.length ? n.disciplines : [n.primary_discipline || "physics"];
+        return list.includes(discId);
+      }
+
+      function getDisciplineNodes() {
+        return IDX.nodes.filter((n) => nodeInDiscipline(n, state.disciplineId));
+      }
+
+      function getEraTitleForDisc(era, discId) {
+        if (!era) return "";
+        if (!discId || discId === "all") return era.global_title || era.title;
+        return (era.discipline_titles && era.discipline_titles[discId]) || era.global_title || era.title;
+      }
+
       function getFilteredNodes() {
         return IDX.nodes.filter((n) => {
-          if (n.era_id !== state.eraId) return false;
+          if (!nodeInDiscipline(n, state.disciplineId)) return false;
+          if (state.eraId !== "all" && n.era_id !== state.eraId) return false;
           if (!state.activeKinds.has(n.node_kind)) return false;
           if (state.activeImpact !== "all" && !n.impact_domains.includes(state.activeImpact)) return false;
           if (state.activeRegion !== "all" && n.region !== state.activeRegion) return false;
@@ -1604,6 +1744,7 @@
                 : "focus"
               : state.mainView;
           params.set("view", viewParam);
+          params.set("discipline", state.disciplineId);
           params.set("era", state.eraId);
           if (state.selectedId) params.set("node", state.selectedId);
           const next = window.location.pathname + "?" + params.toString();
@@ -1625,6 +1766,18 @@
           } else if (v === "directory") {
             state.mainView = "directory";
           }
+          const d = params.get("discipline");
+          if (d === "all" && ACTIVE_DISCIPLINES.length >= 2) {
+            state.disciplineId = "all";
+          } else if (d && DISC_MAP.has(d) && DISC_MAP.get(d).status === "active") {
+            state.disciplineId = d;
+          }
+          const e = params.get("era");
+          if (e === "all") {
+            state.eraId = "all";
+          } else if (e && ERA_MAP.has(e) && ERA_MAP.get(e).status === "active") {
+            state.eraId = e;
+          }
           const nid = params.get("node");
           if (nid && NODE_MAP.has(nid)) {
             state.selectedId = nid;
@@ -1635,6 +1788,24 @@
 
       function selectNode(id, opts = {}) {
         if (!id || !NODE_MAP.has(id)) return;
+        const targetNode = NODE_MAP.get(id);
+        let scopeChanged = false;
+        if (state.disciplineId !== "all" && !nodeInDiscipline(targetNode, state.disciplineId)) {
+          state.disciplineId = targetNode.primary_discipline || "physics";
+          scopeChanged = true;
+        }
+        if (state.eraId !== "all" && targetNode.era_id !== state.eraId) {
+          state.eraId = targetNode.era_id;
+          scopeChanged = true;
+        }
+        if (scopeChanged) {
+          const host = document.getElementById("canvasHost");
+          if (host) host.scrollLeft = 0;
+          renderHeaderStats();
+          renderDisciplineRibbon();
+          renderEraRibbon();
+          renderFilters();
+        }
         if (state.selectedId && state.selectedId !== id && !opts.skipHistory) {
           state.historyStack.push(state.selectedId);
           if (state.historyStack.length > 40) state.historyStack.shift();
@@ -1657,47 +1828,141 @@
       }
 
       function renderHeaderStats() {
+        const disc = DISC_MAP.get(state.disciplineId);
+        const discNodes = getDisciplineNodes();
+        const brandTitle = TAX.platform_title || "科学发展史工作台";
+        const shortBrand = "科学发展史工作台";
+        const titleEl = document.getElementById("brandTitle");
+        if (titleEl) titleEl.textContent = shortBrand;
+        document.title =
+          state.disciplineId === "all"
+            ? brandTitle
+            : `${shortBrand} · ${disc?.label || ""}`;
+
+        const discPrefix =
+          state.disciplineId === "all"
+            ? `全科学史（${ACTIVE_DISCIPLINES.length} 学科）`
+            : `${disc?.icon || "📚"} ${disc?.label || state.disciplineId}`;
+
+        if (state.eraId === "all") {
+          const activeEraCount = TAX.eras.filter((e) => e.status === "active").length;
+          const spanLabel = state.disciplineId === "all" ? "" : ` · 全史 ${activeEraCount} 时代`;
+          document.getElementById("brandStats").textContent =
+            `${discPrefix}${spanLabel} · ${discNodes.length} 实体 / ${IDX.stats.edge_count} 关联`;
+          return;
+        }
         const era = ERA_MAP.get(state.eraId);
+        const eraTitle = getEraTitleForDisc(era, state.disciplineId);
+        const eraCnt = discNodes.filter((n) => n.era_id === state.eraId).length;
         document.getElementById("brandStats").textContent =
-          `${era ? era.title + " " + era.range_label : ""} · ${IDX.stats.node_count} 实体 / ${IDX.stats.edge_count} 关联`;
+          `${discPrefix} · ${eraTitle} ${era?.range_label || ""} · ${eraCnt} 实体 / 全库 ${IDX.stats.edge_count} 关联`;
       }
 
-      function renderEraRibbon() {
-        const el = document.getElementById("eraRibbon");
-        el.innerHTML = TAX.eras
-          .map((e) => {
-            const active = e.id === state.eraId;
-            const isPlanned = e.status !== "active";
-            const badgeText = isPlanned ? "规划中" : `${e.node_count || IDX.stats.node_count} 实体`;
-            return `<button class="era-chip ${active ? "active" : ""} ${isPlanned ? "planned" : ""}" data-era="${e.id}" title="${escapeHtml(e.boundary_note)}">
-              <span>${escapeHtml(e.title)}</span>
-              <span style="opacity:0.8">${escapeHtml(e.range_label)}</span>
+      function renderDisciplineRibbon() {
+        const el = document.getElementById("disciplineRibbon");
+        if (!el) return;
+        const labelPrefix = '<span style="font-size:11.5px;font-weight:700;color:var(--text-faint);margin-right:2px;white-space:nowrap;">学科板块：</span>';
+        const allBtn =
+          ACTIVE_DISCIPLINES.length >= 2
+            ? `<button class="disc-chip ${state.disciplineId === "all" ? "active" : ""}" data-disc="all" title="串联全部已上线学科与跨学科演化网络">
+                <span>🌐 全科学史</span>
+                <span class="era-badge">${IDX.stats.node_count}</span>
+              </button>`
+            : "";
+
+        const discBtns = (TAX.disciplines || [])
+          .map((d) => {
+            const active = d.id === state.disciplineId;
+            const isPlanned = d.status !== "active";
+            const badgeText = isPlanned ? "规划中" : `${d.node_count || 0} 实体`;
+            return `<button class="disc-chip ${active ? "active" : ""} ${isPlanned ? "planned" : ""}" data-disc="${d.id}" title="${escapeHtml(d.description)}">
+              <span>${escapeHtml(d.icon || "📚")} ${escapeHtml(d.label)}</span>
               <span class="era-badge">${badgeText}</span>
             </button>`;
           })
           .join("");
 
+        el.innerHTML = labelPrefix + allBtn + discBtns;
+        el.querySelectorAll(".disc-chip").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const did = btn.dataset.disc;
+            if (did !== "all") {
+              const disc = DISC_MAP.get(did);
+              if (!disc) return;
+              if (disc.status !== "active") {
+                showToast(`「${disc.label}」板块已预留数据与图谱架构接口：在 ${disc.data_dir}/ 放入分册 JSON 并构建即可上线。`);
+                return;
+              }
+            }
+            state.disciplineId = did;
+            if (state.timelineGroup === "discipline" && did !== "all") {
+              state.timelineGroup = "kind";
+            }
+            const host = document.getElementById("canvasHost");
+            if (host) host.scrollLeft = 0;
+            renderHeaderStats();
+            renderDisciplineRibbon();
+            renderEraRibbon();
+            renderFilters();
+            renderMain();
+            syncUrl();
+          });
+        });
+      }
+
+      function renderEraRibbon() {
+        const el = document.getElementById("eraRibbon");
+        const discNodes = getDisciplineNodes();
+        const activeCount = TAX.eras.filter((e) => e.status === "active").length;
+        const allChip = `<button class="era-chip ${state.eraId === "all" ? "active" : ""}" data-era="all" title="串联全部 ${activeCount} 个时代并展现跨时代演化脉络">
+          <span>🌍 全史全景</span>
+          <span style="opacity:0.8">前 6 世纪–2025</span>
+          <span class="era-badge">${discNodes.length} 实体</span>
+        </button>`;
+        const eraChips = TAX.eras
+          .map((e) => {
+            const active = e.id === state.eraId;
+            const isPlanned = e.status !== "active";
+            const cnt = discNodes.filter((n) => n.era_id === e.id).length;
+            const badgeText = isPlanned ? "规划中" : `${cnt} 实体`;
+            const eraTitle = getEraTitleForDisc(e, state.disciplineId);
+            return `<button class="era-chip ${active ? "active" : ""} ${isPlanned ? "planned" : ""}" data-era="${e.id}" title="${escapeHtml(e.boundary_note)}">
+              <span>${escapeHtml(eraTitle)}</span>
+              <span style="opacity:0.8">${escapeHtml(e.range_label)}</span>
+              <span class="era-badge">${badgeText}</span>
+            </button>`;
+          })
+          .join("");
+        el.innerHTML = allChip + eraChips;
+
         el.querySelectorAll(".era-chip").forEach((btn) => {
           btn.addEventListener("click", () => {
             const eid = btn.dataset.era;
-            const era = ERA_MAP.get(eid);
-            if (!era) return;
-            if (era.status !== "active") {
-              showToast(`「${era.title}（${era.range_label}）」已纳入路线图规划，待后续扩充数据包。`);
-              return;
+            if (eid !== "all") {
+              const era = ERA_MAP.get(eid);
+              if (!era) return;
+              if (era.status !== "active") {
+                showToast(`「${era.title}（${era.range_label}）」已纳入路线图规划，待后续扩充数据包。`);
+                return;
+              }
             }
             state.eraId = eid;
+            const host = document.getElementById("canvasHost");
+            if (host) host.scrollLeft = 0;
+            renderHeaderStats();
             renderEraRibbon();
             renderMain();
+            syncUrl();
           });
         });
       }
 
       function renderFilters() {
+        const discNodes = getDisciplineNodes();
         const kindGroup = document.getElementById("kindFilterGroup");
         kindGroup.innerHTML = '<span class="filter-label">实体类型</span>';
         TAX.node_kinds.forEach((k) => {
-          const cnt = IDX.stats.kind_counts[k.id] || 0;
+          const cnt = discNodes.filter((n) => n.node_kind === k.id).length;
           const on = state.activeKinds.has(k.id);
           const btn = document.createElement("button");
           btn.className = "pill" + (on ? " on" : "");
@@ -1733,6 +1998,8 @@
         impGroup.appendChild(allBtn);
 
         TAX.impact_domains.forEach((d) => {
+          const hasData = discNodes.some((n) => n.impact_domains.includes(d.id));
+          if (d.core_coverage === false && !hasData) return;
           const on = state.activeImpact === d.id;
           const btn = document.createElement("button");
           btn.className = "pill" + (on ? " on" : "");
@@ -1786,10 +2053,15 @@
           .join("");
 
         if (state.mainView === "timeline") {
+          const discGroupBtn =
+            ACTIVE_DISCIPLINES.length >= 2
+              ? `<button class="btn ${state.timelineGroup === "discipline" ? "active-pill" : ""}" data-tl-group="discipline">按学科板块</button>`
+              : "";
           tb.innerHTML = `
             <span>泳道结构：</span>
             <button class="btn ${state.timelineGroup === "kind" ? "active-pill" : ""}" data-tl-group="kind">主干三层 + 补充</button>
             <button class="btn ${state.timelineGroup === "impact" ? "active-pill" : ""}" data-tl-group="impact">按影响域</button>
+            ${discGroupBtn}
             <button class="btn ${state.showSupplementaryLanes ? "active-pill" : ""}" id="tlToggleSupp" title="显示或收起关键事件与跨领域影响补充泳道">补充信息：${state.showSupplementaryLanes ? "已展开" : "已收起"}</button>
             <span style="margin-left:6px;">缩放：</span>
             <button class="btn" id="tlZoomOut">－</button>
@@ -1814,7 +2086,7 @@
             renderMain();
           });
           document.getElementById("tlZoomOut").addEventListener("click", () => {
-            state.timelineZoom = Math.max(0.65, +(state.timelineZoom - 0.15).toFixed(2));
+            state.timelineZoom = Math.max(0.4, +(state.timelineZoom - 0.15).toFixed(2));
             renderMain();
           });
           document.getElementById("tlZoomIn").addEventListener("click", () => {
@@ -1824,7 +2096,7 @@
           document.getElementById("tlZoomFit").addEventListener("click", () => {
             const host = document.getElementById("canvasHost");
             const avail = Math.max(960, host.clientWidth - 165);
-            state.timelineZoom = Math.max(0.55, +(avail / 1820).toFixed(2));
+            state.timelineZoom = Math.max(0.4, Math.min(1.6, +(avail / Math.max(1150, lastTimelineBaseW)).toFixed(2)));
             renderMain();
           });
           document.getElementById("tlLinesChk").addEventListener("change", (ev) => {
@@ -1889,6 +2161,7 @@
       }
 
       // ------------------- Mode 1: Timeline Evolution View -------------------
+      let lastTimelineBaseW = 1820;
       function renderTimeline(nodes, edges) {
         const host = document.getElementById("canvasHost");
         if (!nodes.length) {
@@ -1896,10 +2169,45 @@
           return;
         }
 
-        const MIN_Y = 1535;
-        const MAX_Y = 1695;
-        const SPAN = MAX_Y - MIN_Y;
-        const canvasW = Math.max(960, Math.round(1820 * state.timelineZoom));
+        const isPanorama = state.eraId === "all";
+        const activeEras = TAX.eras.filter((e) => e.status === "active").sort((a, b) => a.order - b.order);
+        const segList = [];
+        let totalBaseW = 0;
+
+        if (isPanorama) {
+          activeEras.forEach((era, idx) => {
+            const cnt = nodes.filter((n) => n.era_id === era.id).length;
+            const baseW = cnt === 0 ? 220 : Math.max(460, Math.min(2500, 260 + cnt * 44));
+            segList.push({ era, idx, cnt, baseW, x: 0, w: baseW });
+            totalBaseW += baseW;
+          });
+        } else {
+          totalBaseW = Math.max(1150, Math.min(2000, 820 + nodes.length * 18));
+        }
+
+        lastTimelineBaseW = totalBaseW;
+        const canvasW = Math.max(960, Math.round(totalBaseW * state.timelineZoom));
+        const segMap = new Map();
+        if (isPanorama) {
+          let curX = 0;
+          segList.forEach((seg, i) => {
+            const w =
+              i === segList.length - 1
+                ? Math.max(180, canvasW - curX)
+                : Math.round((seg.baseW / Math.max(1, totalBaseW)) * canvasW);
+            seg.x = curX;
+            seg.w = w;
+            curX += w;
+            segMap.set(seg.era.id, seg);
+          });
+        }
+
+        const curEra = !isPanorama ? ERA_MAP.get(state.eraId) : null;
+        const spanRaw = curEra ? Math.max(20, curEra.end_year - curEra.start_year) : 160;
+        const pad = Math.max(4, Math.round(spanRaw * 0.04));
+        const MIN_Y = curEra ? curEra.start_year - pad : 1535;
+        const MAX_Y = curEra ? curEra.end_year + pad : 1695;
+        const SPAN = Math.max(10, MAX_Y - MIN_Y);
         const ROW_GAP = 10;
         const LANE_PAD = 12;
 
@@ -1911,10 +2219,24 @@
         }
 
         function yearToX(year, cardW) {
-          const ratio = (year - MIN_Y) / SPAN;
+          const ratio = Math.max(0, Math.min(1, (year - MIN_Y) / SPAN));
           const raw = 24 + ratio * (canvasW - 48 - cardW);
           return Math.max(14, Math.min(canvasW - cardW - 14, Math.round(raw)));
         }
+
+        function nodeToX(node, cardW) {
+          if (!isPanorama) return yearToX(node.year, cardW);
+          const seg = segMap.get(node.era_id);
+          if (!seg) return 14;
+          const sSpan = Math.max(1, seg.era.end_year - seg.era.start_year);
+          const ratio = Math.max(0, Math.min(1, (node.year - seg.era.start_year) / sSpan));
+          const innerW = Math.max(4, seg.w - cardW - 28);
+          const raw = seg.x + 14 + ratio * innerW;
+          return Math.max(seg.x + 6, Math.min(canvasW - cardW - 14, Math.round(raw)));
+        }
+
+        const byChrono = (a, b) =>
+          ((ERA_MAP.get(a.era_id)?.order || 0) - (ERA_MAP.get(b.era_id)?.order || 0)) || a.year - b.year;
 
         function renderThumbHtml(node) {
           if (!node.thumb) return "";
@@ -1934,7 +2256,7 @@
           const suppKinds = TAX.node_kinds.filter((k) => k.tier === "supplementary");
 
           primaryKinds.forEach((k) => {
-            const items = nodes.filter((n) => n.node_kind === k.id).sort((a, b) => a.year - b.year);
+            const items = nodes.filter((n) => n.node_kind === k.id).sort(byChrono);
             if (items.length) {
               lanes.push({
                 id: k.id,
@@ -1950,7 +2272,7 @@
 
           const suppLanes = [];
           suppKinds.forEach((k) => {
-            const items = nodes.filter((n) => n.node_kind === k.id).sort((a, b) => a.year - b.year);
+            const items = nodes.filter((n) => n.node_kind === k.id).sort(byChrono);
             if (items.length) {
               suppCountHidden += items.length;
               suppLanes.push({
@@ -1976,9 +2298,26 @@
               lanes.push(...suppLanes);
             }
           }
+        } else if (state.timelineGroup === "discipline") {
+          (TAX.disciplines || []).forEach((d) => {
+            const items = nodes
+              .filter((n) => (n.primary_discipline || "physics") === d.id)
+              .sort(byChrono);
+            if (items.length) {
+              lanes.push({
+                id: d.id,
+                title: `${d.icon || "📚"} ${d.label}`,
+                sub: "所属科学板块",
+                tier: "primary",
+                color: d.color,
+                items,
+                metrics: { w: 214, h: 68 },
+              });
+            }
+          });
         } else {
           TAX.impact_domains.forEach((d) => {
-            const items = nodes.filter((n) => (n.impact_domains[0] || "") === d.id).sort((a, b) => a.year - b.year);
+            const items = nodes.filter((n) => (n.impact_domains[0] || "") === d.id).sort(byChrono);
             if (items.length) {
               lanes.push({
                 id: d.id,
@@ -1991,11 +2330,11 @@
               });
             }
           });
-          const internalItems = nodes.filter((n) => !n.impact_domains.length).sort((a, b) => a.year - b.year);
+          const internalItems = nodes.filter((n) => !n.impact_domains.length).sort(byChrono);
           if (internalItems.length) {
             lanes.push({
               id: "_internal",
-              title: "物理学内部基础",
+              title: "学科内部基础",
               sub: "核心人物与基础脉络",
               tier: "primary",
               color: "#475569",
@@ -2017,7 +2356,7 @@
           const rowEnds = [];
           lane.placements = [];
           lane.items.forEach((n) => {
-            const x = yearToX(n.year, cw);
+            const x = nodeToX(n, cw);
             let rowIdx = rowEnds.findIndex((endX) => endX + 12 <= x);
             if (rowIdx === -1) {
               rowIdx = rowEnds.length;
@@ -2037,21 +2376,40 @@
 
         const totalH = Math.max(curTop, 360);
 
-        // Build year ticks without overlapping major milestone labels
-        const REF_CARD_W = 210;
-        const majorYears = [1543, 1687];
-        const majorXs = majorYears.map((my) => yearToX(my, REF_CARD_W) + REF_CARD_W / 2);
-        const step = canvasW < 1150 ? 20 : 10;
-        const ticks = [];
-        for (let y = 1540; y <= 1690; y += step) {
-          const x = yearToX(y, REF_CARD_W) + REF_CARD_W / 2;
-          const nearMajor = majorXs.some((mx) => Math.abs(mx - x) < 68);
-          ticks.push(`<div class="axis-tick" style="left:${x}px">${nearMajor ? "" : y}</div>`);
+        const fmtYearTick = (yr) => (yr < 0 ? `前 ${Math.abs(yr)}` : String(yr));
+
+        let ticks = [];
+        let eraBandsHtml = "";
+        if (isPanorama) {
+          ticks = segList.map(
+            (seg, i) => {
+              const segTitle = getEraTitleForDisc(seg.era, state.disciplineId);
+              return `<div class="axis-era-band ${i % 2 === 1 ? "alt" : ""}" data-jump-era="${seg.era.id}" style="left:${seg.x}px;width:${seg.w}px;" title="点击精读「${escapeHtml(segTitle)}（${escapeHtml(seg.era.range_label)}）」">
+              <span>${escapeHtml(segTitle)}</span>
+              <span class="axis-era-range">${escapeHtml(seg.era.range_label)}</span>
+            </div>`;
+            }
+          );
+          eraBandsHtml = segList
+            .map((seg, i) => `<div class="era-pano-band ${i % 2 === 1 ? "alt" : ""}" style="left:${seg.x}px;width:${seg.w}px;"></div>`)
+            .join("");
+        } else {
+          const REF_CARD_W = 210;
+          const majorYears =
+            (curEra?.major_years && (curEra.major_years[state.disciplineId] || curEra.major_years.default)) || [];
+          const majorXs = majorYears.map((my) => yearToX(my, REF_CARD_W) + REF_CARD_W / 2);
+          const step = SPAN > 900 ? (canvasW < 1250 ? 400 : 200) : SPAN > 120 ? (canvasW < 1150 ? 20 : 10) : SPAN > 40 ? 5 : 2;
+          const firstTick = Math.ceil(MIN_Y / step) * step;
+          for (let y = firstTick; y <= MAX_Y; y += step) {
+            const x = yearToX(y, REF_CARD_W) + REF_CARD_W / 2;
+            const nearMajor = majorXs.some((mx) => Math.abs(mx - x) < 68);
+            ticks.push(`<div class="axis-tick" style="left:${x}px">${nearMajor ? "" : fmtYearTick(y)}</div>`);
+          }
+          majorYears.forEach((my, idx) => {
+            const x = majorXs[idx];
+            ticks.push(`<div class="axis-tick major" style="left:${x}px;background:var(--surface);z-index:2;padding-right:4px;">${fmtYearTick(my)} 界标</div>`);
+          });
         }
-        majorYears.forEach((my, idx) => {
-          const x = majorXs[idx];
-          ticks.push(`<div class="axis-tick major" style="left:${x}px;background:var(--surface);z-index:2;padding-right:4px;">${my} 界标</div>`);
-        });
 
         const laneLabelsHtml = lanes
           .map((l) => {
@@ -2119,6 +2477,7 @@
             <div class="timeline-body">
               <div class="timeline-lane-labels">${laneLabelsHtml}</div>
               <div class="timeline-canvas" style="width:${canvasW}px;height:${totalH}px;">
+                ${eraBandsHtml}
                 ${laneBandsHtml}
                 <svg class="timeline-svg" id="timelineSvg" width="${canvasW}" height="${totalH}"></svg>
                 ${cardsHtml}
@@ -2126,6 +2485,17 @@
             </div>
           </div>
         `;
+
+        host.querySelectorAll("[data-jump-era]").forEach((el) => {
+          el.addEventListener("click", () => {
+            state.eraId = el.dataset.jumpEra;
+            host.scrollLeft = 0;
+            renderHeaderStats();
+            renderEraRibbon();
+            renderMain();
+            syncUrl();
+          });
+        });
 
         host.querySelectorAll("[data-toggle-supp]").forEach((el) => {
           el.addEventListener("click", () => {
@@ -2418,13 +2788,27 @@
         }
         resizeCanvas();
 
+        function nodeTargetX(meta) {
+          const era = ERA_MAP.get(meta.era_id);
+          if (!era) return 0;
+          const sSpan = Math.max(1, era.end_year - era.start_year);
+          const localRatio = Math.max(0, Math.min(1, (meta.year - era.start_year) / sSpan));
+          if (state.eraId === "all") {
+            const totalOrders = Math.max(1, TAX.eras.length - 1);
+            const eraPos = ((era.order - 1) + localRatio * 0.85) / (totalOrders + 0.85);
+            return (eraPos - 0.5) * 920;
+          }
+          return (localRatio - 0.5) * 440;
+        }
+
         const simNodes = nodes.map((n, idx) => {
           const angle = (idx / Math.max(1, nodes.length)) * Math.PI * 2;
-          const yrOffset = ((n.year - 1615) / 80) * 180;
+          const baseTx = nodeTargetX(n);
           return {
             id: n.id,
             meta: n,
-            x: yrOffset + Math.cos(angle) * 140,
+            targetX: baseTx,
+            x: baseTx + Math.cos(angle) * 110,
             y: Math.sin(angle) * 180,
             vx: 0,
             vy: 0,
@@ -2438,12 +2822,14 @@
 
         let panX = canvas.clientWidth / 2;
         let panY = canvas.clientHeight / 2;
-        let zoom = 0.92;
+        let zoom = state.eraId === "all" ? 0.72 : 0.92;
         let dragNode = null;
         let isPanning = false;
         let lastMouse = { x: 0, y: 0 };
         let hoverNode = null;
         let movedDist = 0;
+        let simSteps = 0;
+        let maxVel = 1;
 
         function screenToWorld(sx, sy) {
           return { x: (sx - panX) / zoom, y: (sy - panY) / zoom };
@@ -2487,10 +2873,10 @@
             t.vy -= fy;
           }
 
+          let frameMaxV = 0;
           for (const n of simNodes) {
-            // Subtle horizontal gravity toward chronological order + center pull
-            const targetX = ((n.meta.year - 1615) / 80) * 260;
-            n.vx += (targetX - n.x) * 0.004;
+            // Subtle horizontal gravity toward chronological era order + center pull
+            n.vx += (n.targetX - n.x) * 0.004;
             n.vy += -n.y * 0.008;
 
             if (n !== dragNode) {
@@ -2498,13 +2884,15 @@
               n.vy *= 0.84;
               n.x += Math.max(-18, Math.min(18, n.vx));
               n.y += Math.max(-18, Math.min(18, n.vy));
+              frameMaxV = Math.max(frameMaxV, Math.abs(n.vx), Math.abs(n.vy));
             }
           }
+          maxVel = frameMaxV;
+          simSteps += 1;
         }
 
-        function drawFrame() {
-          if (state.mainView !== "graph" || state.graphSubView !== "force") return;
-          tickSimulation();
+        function renderScene() {
+          if (state.mainView !== "graph" || state.graphSubView !== "force" || !canvas.isConnected) return;
 
           const w = canvas.clientWidth;
           const h = canvas.clientHeight;
@@ -2575,7 +2963,30 @@
 
           ctx.restore();
           ctx.globalAlpha = 1;
+        }
+
+        function drawFrame() {
+          if (state.mainView !== "graph" || state.graphSubView !== "force" || !canvas.isConnected) {
+            forceAnimId = null;
+            return;
+          }
+          tickSimulation();
+          renderScene();
+          if (simSteps >= 60 && maxVel <= 0.06 && !dragNode && !isPanning) {
+            forceAnimId = null;
+            return;
+          }
           forceAnimId = requestAnimationFrame(drawFrame);
+        }
+
+        function wakeForce(reheat) {
+          if (reheat) {
+            simSteps = 0;
+            maxVel = 1;
+          }
+          if (!forceAnimId) {
+            forceAnimId = requestAnimationFrame(drawFrame);
+          }
         }
 
         function findHit(sx, sy) {
@@ -2598,14 +3009,16 @@
           const hit = findHit(sx, sy);
           if (hit) {
             dragNode = hit;
+            wakeForce(true);
           } else {
             isPanning = true;
             canvas.classList.add("dragging");
+            wakeForce(false);
           }
         });
 
         window.addEventListener("mousemove", (ev) => {
-          if (state.mainView !== "graph" || state.graphSubView !== "force") return;
+          if (state.mainView !== "graph" || state.graphSubView !== "force" || !canvas.isConnected) return;
           const rect = canvas.getBoundingClientRect();
           const sx = ev.clientX - rect.left;
           const sy = ev.clientY - rect.top;
@@ -2620,11 +3033,14 @@
             dragNode.y = wp.y;
             dragNode.vx = 0;
             dragNode.vy = 0;
+            wakeForce(false);
           } else if (isPanning) {
             panX += dx;
             panY += dy;
+            renderScene();
           } else {
             const hit = findHit(sx, sy);
+            const prevHoverId = hoverNode?.id || null;
             hoverNode = hit;
             if (hit) {
               const kind = KIND_MAP.get(hit.meta.node_kind);
@@ -2640,10 +3056,14 @@
               tooltip.style.display = "none";
               canvas.style.cursor = "grab";
             }
+            if ((hit?.id || null) !== prevHoverId && !forceAnimId) {
+              renderScene();
+            }
           }
         });
 
         window.addEventListener("mouseup", () => {
+          if (!canvas.isConnected) return;
           if (dragNode && movedDist < 6) {
             selectNode(dragNode.id);
           }
@@ -2664,6 +3084,7 @@
             panX = mx - ((mx - panX) / zoom) * nextZoom;
             panY = my - ((my - panY) / zoom) * nextZoom;
             zoom = nextZoom;
+            if (!forceAnimId) renderScene();
           },
           { passive: false }
         );
@@ -2673,11 +3094,13 @@
         if (repSlider) {
           repSlider.addEventListener("input", () => {
             state.forceRepulsion = Number(repSlider.value);
+            wakeForce(true);
           });
         }
         if (distSlider) {
           distSlider.addEventListener("input", () => {
             state.forceDistance = Number(distSlider.value);
+            wakeForce(true);
           });
         }
         const fitBtn = document.getElementById("btnForceFit");
@@ -2685,7 +3108,8 @@
           fitBtn.addEventListener("click", () => {
             panX = canvas.clientWidth / 2;
             panY = canvas.clientHeight / 2;
-            zoom = 0.92;
+            zoom = state.eraId === "all" ? 0.72 : 0.92;
+            if (!forceAnimId) renderScene();
           });
         }
         const resetBtn = document.getElementById("btnForceReset");
@@ -2893,8 +3317,18 @@
             </div>`
           : "";
 
+        const discChips = (n.disciplines && n.disciplines.length ? n.disciplines : [n.primary_discipline || "physics"])
+          .map((did) => {
+            const d = DISC_MAP.get(did);
+            if (!d) return "";
+            const roleTip = n.discipline_roles && n.discipline_roles[did] ? ` title="${escapeHtml(n.discipline_roles[did])}"` : "";
+            return `<span class="meta-chip" style="border-color:${d.color};color:${d.color};"${roleTip}>${escapeHtml(d.icon || "📚")} ${escapeHtml(d.label)}</span>`;
+          })
+          .join("");
+
         body.innerHTML = `
           <div>
+            ${discChips}
             <span class="kind-badge" style="background:${kind.bg};color:${kind.color};">${kind.icon} ${escapeHtml(kind.label)}</span>
             <span class="meta-chip">${escapeHtml(n.year_display)}</span>
             <span class="meta-chip">${escapeHtml(region?.label || n.region)}</span>
@@ -3200,26 +3634,42 @@
         const erasHtml = TAX.eras
           .map(
             (e) => `<tr>
-              <td><strong>${escapeHtml(e.title)}</strong></td>
+              <td><strong>${escapeHtml(getEraTitleForDisc(e, state.disciplineId))}</strong></td>
               <td style="white-space:nowrap;">${escapeHtml(e.range_label)}</td>
               <td>${e.status === "active" ? '<span class="conf-badge conf-A">已上线</span>' : '<span class="conf-badge conf-C">规划中</span>'}</td>
               <td style="font-size:12px;color:var(--text-muted);">${escapeHtml(e.boundary_note)}</td>
             </tr>`
           )
           .join("");
+        const discsHtml = (TAX.disciplines || [])
+          .map(
+            (d) => `<tr>
+              <td><strong>${escapeHtml(d.icon || "📚")} ${escapeHtml(d.label)}</strong></td>
+              <td><code>${escapeHtml(d.data_dir)}/</code></td>
+              <td>${d.status === "active" ? `<span class="conf-badge conf-A">已上线 (${d.node_count || 0})</span>` : '<span class="conf-badge conf-C">已预留</span>'}</td>
+              <td style="font-size:12px;color:var(--text-muted);">${escapeHtml(d.description)}</td>
+            </tr>`
+          )
+          .join("");
         body.innerHTML = `
           <div class="summary-callout">
-            本工作台面向具备高中至大学通识理科背景的深度科普读者：重点讲清物理问题背景、实验逻辑与思想跃迁，省略公式繁琐推导，显式串联物理学向化学、生命科学、天文、工程、军事与哲学的辐射链路。
+            本工作台面向具备高中至大学通识理科背景的深度科普读者，现已贯通物理学八大历史时代，并完成向「全科学史（History of Science）」的多学科分目录与桥接架构升级：重点讲清问题背景、实验逻辑与思想跃迁，省略繁琐公式推导，显式串联跨学科演化网络。
           </div>
           <h4>一、分层数据口径（B 类分层）</h4>
           <ul>
-            <li><strong>科普主线层（默认展开）</strong>：依托权威科学史专著、诺贝尔奖开放数据、斯坦福哲学百科全书（SEP）与美国物理联合会（AIP）等公开权威出处撰写，保证脉络连贯可读。</li>
-            <li><strong>学术考据与争议层（默认折叠）</strong>：保留 A（一手文献与档案）/ B（权威学术专著与同行评议论文）/ C（百科与通俗线索）三级置信度，显式呈现如“比萨斜塔实验史实性”“牛顿—胡克平方反比优先权”等史学争议。</li>
+            <li><strong>科普主线层（默认展开）</strong>：依托权威科学史专著、诺贝尔奖开放数据、斯坦福哲学百科全书（SEP）与学会档案等公开权威出处撰写，支持全史跨时代路径查找与双语检索。</li>
+            <li><strong>学术考据与争议层（默认折叠）</strong>：保留 A（一手文献与档案）/ B（权威学术专著与同行评议论文）/ C（百科与通俗线索）三级置信度，显式呈现关键史学争议。</li>
           </ul>
-          <h4>二、全史八大时代分册规划（含多地域扩展接口）</h4>
+          <h4>二、全史八大时代分册全景（8 时代已全部上线）</h4>
           <table class="dir-table" style="margin-top:8px;">
             <thead><tr><th>时代</th><th>时间区间</th><th>状态</th><th>分界标志与核心内容</th></tr></thead>
             <tbody>${erasHtml}</tbody>
+          </table>
+          <h4 style="margin-top:16px;">三、科学史多学科扩展架构（预留板块与接入规范）</h4>
+          <p style="font-size:12.5px;color:var(--text-muted);margin:4px 0 8px;">新学科只需在 <code>schema/taxonomy.v1.json</code> 注册学科元数据，并在对应 <code>data/&lt;discipline&gt;/</code> 目录添加时代分册 JSON（跨学科连边放入 <code>data/cross-discipline/</code>，多学科通才共用同一规范节点 ID），构建器即自动分片激活，无需手改前端引擎。</p>
+          <table class="dir-table" style="margin-top:6px;">
+            <thead><tr><th>学科板块</th><th>数据目录</th><th>状态</th><th>规划范围</th></tr></thead>
+            <tbody>${discsHtml}</tbody>
           </table>
         `;
       }
@@ -3378,6 +3828,7 @@
       // Initialize
       loadFromUrl();
       renderHeaderStats();
+      renderDisciplineRibbon();
       renderEraRibbon();
       renderFilters();
       renderTabs();

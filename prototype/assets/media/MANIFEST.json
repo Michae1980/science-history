@@ -1,158 +1,510 @@
 [
   {
     "filename": "sci-copernicus.jpg",
-    "commons_file": "Nikolaus Kopernikus.jpg",
+    "source": "Nikolaus Kopernikus.jpg",
     "credit": "托伦市政厅藏肖像（约 1580），公有领域（Wikimedia Commons）",
     "bytes": 52463,
     "status": "cached"
   },
   {
     "filename": "sci-tycho.jpg",
-    "commons_file": "Tycho Brahe.JPG",
+    "source": "Tycho Brahe.JPG",
     "credit": "Eduard Ender 绘第谷肖像，公有领域（Wikimedia Commons）",
     "bytes": 132711,
     "status": "cached"
   },
   {
     "filename": "sci-gilbert.jpg",
-    "commons_file": "William Gilbert.jpg",
+    "source": "William Gilbert.jpg",
     "credit": "威廉·吉尔伯特历史肖像，公有领域（Wikimedia Commons）",
     "bytes": 328768,
     "status": "cached"
   },
   {
     "filename": "sci-kepler.jpg",
-    "commons_file": "Johannes Kepler Uffizien.jpg",
+    "source": "Johannes Kepler Uffizien.jpg",
     "credit": "约翰内斯·开普勒历史肖像，公有领域（Wikimedia Commons）",
     "bytes": 113806,
     "status": "cached"
   },
   {
     "filename": "sci-galileo.jpg",
-    "commons_file": "Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+    "source": "Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
     "credit": "Justus Sustermans 绘伽利略肖像（1636），公有领域（Wikimedia Commons）",
     "bytes": 92470,
     "status": "cached"
   },
   {
     "filename": "sci-torricelli.jpg",
-    "commons_file": "Evangelista Torricelli by Lorenzo Lippi (circa 1647, Galleria Silvano Lodi & Due).jpg",
+    "source": "Evangelista Torricelli by Lorenzo Lippi (circa 1647, Galleria Silvano Lodi & Due).jpg",
     "credit": "Lorenzo Lippi 绘托里拆利肖像（约 1647），公有领域（Wikimedia Commons）",
     "bytes": 84050,
     "status": "cached"
   },
   {
     "filename": "sci-pascal.jpg",
-    "commons_file": "Blaise Pascal Versailles.JPG",
+    "source": "Blaise Pascal Versailles.JPG",
     "credit": "布莱兹·帕斯卡历史肖像，公有领域（Wikimedia Commons）",
     "bytes": 61510,
     "status": "cached"
   },
   {
     "filename": "sci-huygens.jpg",
-    "commons_file": "Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg",
+    "source": "Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg",
     "credit": "Caspar Netscher 绘惠更斯肖像（1671），公有领域（Wikimedia Commons）",
     "bytes": 100338,
     "status": "cached"
   },
   {
     "filename": "sci-boyle.jpg",
-    "commons_file": "Robert Boyle by Johann Kerseboom.jpg",
+    "source": "Robert Boyle by Johann Kerseboom.jpg",
     "credit": "Johann Kerseboom 绘罗伯特·波义耳肖像，公有领域（Wikimedia Commons）",
     "bytes": 38281,
     "status": "cached"
   },
   {
     "filename": "sci-newton.jpg",
-    "commons_file": "GodfreyKneller-IsaacNewton-1689.jpg",
+    "source": "GodfreyKneller-IsaacNewton-1689.jpg",
     "credit": "Godfrey Kneller 绘牛顿肖像（1689），公有领域（Wikimedia Commons）",
     "bytes": 106067,
     "status": "cached"
   },
   {
     "filename": "brk-de-revolutionibus.jpg",
-    "commons_file": "De revolutionibus orbium coelestium (Nuremberg Johann Petreius 1543) title page.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/De_revolutionibus_orbium_coelestium_%28Nuremberg_Johann_Petreius_1543%29_title_page.jpg/500px-De_revolutionibus_orbium_coelestium_%28Nuremberg_Johann_Petreius_1543%29_title_page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "《天体运行论》1543 年纽伦堡初版扉页，公有领域（Wikimedia Commons）",
+    "source": "De revolutionibus orbium coelestium (Nuremberg Johann Petreius 1543) title page.jpg",
+    "credit": "《天体运行论》1543 年初版扉页，公有领域（Wikimedia Commons）",
     "bytes": 91708,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-tycho-quadrant.jpg",
-    "commons_file": "Tycho-Brahe-Mural-Quadrant.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tycho-Brahe-Mural-Quadrant.jpg/500px-Tycho-Brahe-Mural-Quadrant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "Tycho-Brahe-Mural-Quadrant.jpg",
     "credit": "第谷《新天文学仪器》墙象限仪历史版画，公有领域（Wikimedia Commons）",
     "bytes": 202109,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-de-magnete.jpg",
-    "commons_file": "Gilbert De Magnete Illo103.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Gilbert_De_Magnete_Illo103.jpg/500px-Gilbert_De_Magnete_Illo103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "Gilbert De Magnete Illo103.jpg",
     "credit": "吉尔伯特《论磁石》（1600）原著插图，公有领域（Wikimedia Commons）",
     "bytes": 42128,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-astronomia-nova.jpg",
-    "commons_file": "Astronomia Nova Title Page.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Astronomia_Nova_Title_Page.jpg/500px-Astronomia_Nova_Title_Page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "Astronomia Nova Title Page.jpg",
     "credit": "开普勒《新天文学》（1609）初版扉页，公有领域（Wikimedia Commons）",
     "bytes": 30829,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-sidereus-nuncius.jpg",
-    "commons_file": "Sidereus Nuncius 1610.Galileo.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sidereus_Nuncius_1610.Galileo.jpg/500px-Sidereus_Nuncius_1610.Galileo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "Sidereus Nuncius 1610.Galileo.jpg",
     "credit": "伽利略《星际信使》（1610）初版扉页，公有领域（Wikimedia Commons）",
     "bytes": 129741,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-two-new-sciences.jpg",
-    "commons_file": "Galileo Galilei, Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Galileo_Galilei%2C_Discorsi_e_Dimostrazioni_Matematiche_Intorno_a_Due_Nuove_Scienze.jpg/500px-Galileo_Galilei%2C_Discorsi_e_Dimostrazioni_Matematiche_Intorno_a_Due_Nuove_Scienze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "伽利略《关于两门新科学的谈话》（1638）原版插图/扉页，公有领域（Wikimedia Commons）",
+    "source": "Galileo Galilei, Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze.jpg",
+    "credit": "伽利略《两门新科学》（1638）原版扉页，公有领域（Wikimedia Commons）",
     "bytes": 117031,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-magdeburg.jpg",
-    "commons_file": "Magdeburg.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Magdeburg.jpg/500px-Magdeburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "盖里克马德堡半球真空实验历史铜版画，公有领域（Wikimedia Commons）",
+    "source": "Magdeburg.jpg",
+    "credit": "盖里克马德堡半球实验历史铜版画，公有领域（Wikimedia Commons）",
     "bytes": 96404,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-huygens-clock.jpg",
-    "commons_file": "Huygens horologium.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Huygens_horologium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credit": "惠更斯《摆钟论》（1673）摆钟机械结构版画，公有领域（Wikimedia Commons）",
+    "source": "Huygens horologium.jpg",
+    "credit": "惠更斯《摆钟论》（1673）摆钟版画，公有领域（Wikimedia Commons）",
     "bytes": 26369,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-sceptical-chymist.jpg",
-    "commons_file": "Sceptical chymist 1661 Boyle Title page AQ18 (3).jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sceptical_chymist_1661_Boyle_Title_page_AQ18_%283%29.jpg/500px-Sceptical_chymist_1661_Boyle_Title_page_AQ18_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "Sceptical chymist 1661 Boyle Title page AQ18 (3).jpg",
     "credit": "波义耳《怀疑的化学家》（1661）初版扉页，公有领域（Wikimedia Commons）",
     "bytes": 98717,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-micrographia-cork.png",
-    "commons_file": "Cork Micrographia Hooke.png",
-    "credit": "胡克《显微图谱》（1665）软木细胞铜版画，公有领域（Wikimedia Commons）",
+    "source": "Cork Micrographia Hooke.png",
+    "credit": "胡克《显微图谱》（1665）原版铜版画，公有领域（Wikimedia Commons）",
     "bytes": 116487,
     "status": "cached"
   },
   {
     "filename": "brk-principia-title.png",
-    "commons_file": "Newton's Principia title page.png",
-    "credit": "牛顿《自然哲学的数学原理》（1687）初版扉页，公有领域（Wikimedia Commons）",
+    "source": "Newton's Principia title page.png",
+    "credit": "牛顿《原理》（1687）初版扉页，公有领域（Wikimedia Commons）",
     "bytes": 559767,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-aristotle.jpg",
+    "source": "Aristotle",
+    "credit": "亚里士多德大理石胸像（Lysippos 摹本），公有领域（Wikimedia Commons）",
+    "bytes": 41058,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-archimedes.jpg",
+    "source": "Archimedes",
+    "credit": "阿基米德历史肖像（Fetti 绘），公有领域（Wikimedia Commons）",
+    "bytes": 61332,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-ptolemy.jpg",
+    "source": "Ptolemy",
+    "credit": "托勒密历史版画肖像，公有领域（Wikimedia Commons）",
+    "bytes": 59457,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-alhazen.jpg",
+    "source": "Ibn al-Haytham",
+    "credit": "伊本·海赛姆历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 81149,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-shenkuo.jpg",
+    "source": "Shen Kuo",
+    "credit": "沈括历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 29182,
+    "status": "cached"
+  },
+  {
+    "filename": "brk-almagest.jpg",
+    "source": "Almagest",
+    "credit": "托勒密《天文学大成》拉丁译本页图，公有领域（Wikimedia Commons）",
+    "bytes": 35026,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-euler.jpg",
+    "source": "Leonhard Euler",
+    "credit": "莱昂哈德·欧拉肖像（Handmann 绘，1753），公有领域（Wikimedia Commons）",
+    "bytes": 33013,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-lagrange.jpg",
+    "source": "Joseph-Louis Lagrange",
+    "credit": "拉格朗日历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 41835,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-laplace.jpg",
+    "source": "Pierre-Simon Laplace",
+    "credit": "拉普拉斯肖像（Guérin 绘），公有领域（Wikimedia Commons）",
+    "bytes": 14035,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-franklin.jpg",
+    "source": "Benjamin Franklin",
+    "credit": "本杰明·富兰克林肖像（Duplessis 绘），公有领域（Wikimedia Commons）",
+    "bytes": 25032,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-coulomb.jpg",
+    "source": "Charles-Augustin de Coulomb",
+    "credit": "夏尔·库仑历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 170480,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-cavendish.jpg",
+    "source": "wiki:Henry Cavendish",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cavendish_Henry_signature.jpg/330px-Cavendish_Henry_signature.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "亨利·卡文迪许水彩肖像，公有领域（Wikimedia Commons）",
+    "bytes": 21923,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-coulomb-balance.jpg",
+    "source": "Torsion spring",
+    "credit": "库仑扭秤历史装置图，公有领域（Wikimedia Commons）",
+    "bytes": 14519,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-young.jpg",
+    "source": "wiki:Thomas Young (scientist)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Thomas_Young_by_Briggs_cropped.jpg/330px-Thomas_Young_by_Briggs_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "托马斯·杨肖像（Briggs 绘），公有领域（Wikimedia Commons）",
+    "bytes": 25241,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-carnot.jpg",
+    "source": "wiki:Nicolas Léonard Sadi Carnot",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sadi_Carnot.jpeg/330px-Sadi_Carnot.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "萨迪·卡诺历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 47206,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-faraday.jpg",
+    "source": "wiki:Michael Faraday",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Michael_Faraday_sitting_crop.jpg/330px-Michael_Faraday_sitting_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "迈克尔·法拉第肖像（Phillips 绘），公有领域（Wikimedia Commons）",
+    "bytes": 30508,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-joule.jpg",
+    "source": "wiki:James Prescott Joule",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Joule_James_sitting.jpg/330px-Joule_James_sitting.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "詹姆斯·焦耳历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 38779,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-maxwell.jpg",
+    "source": "James Clerk Maxwell",
+    "credit": "詹姆斯·克拉克·麦克斯韦肖像，公有领域（Wikimedia Commons）",
+    "bytes": 24929,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-boltzmann.jpg",
+    "source": "wiki:Ludwig Boltzmann",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Boltzmann2.jpg/330px-Boltzmann2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "路德维希·玻尔兹曼历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 29444,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-hertz.jpg",
+    "source": "wiki:Heinrich Hertz",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/HEINRICH_HERTZ.JPG/330px-HEINRICH_HERTZ.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "海因里希·赫兹历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 27023,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-roentgen.jpg",
+    "source": "wiki:Wilhelm Röntgen",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg/330px-Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "威廉·伦琴历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 26590,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-curie.jpg",
+    "source": "wiki:Marie Curie",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c._1920s.jpg/330px-Marie_Curie_c._1920s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "玛丽·居里历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 24832,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-planck.jpg",
+    "source": "wiki:Max Planck",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Max_Planck_%281858-1947%29.jpg/330px-Max_Planck_%281858-1947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "马克斯·普朗克历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 18272,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-einstein.jpg",
+    "source": "wiki:Albert Einstein",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/330px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "阿尔伯特·爱因斯坦肖像照片（1921），公有领域（Wikimedia Commons）",
+    "bytes": 38674,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-rutherford.jpg",
+    "source": "wiki:Ernest Rutherford",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg/330px-Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "欧内斯特·卢瑟福历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 34301,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-bohr.jpg",
+    "source": "wiki:Niels Bohr",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Niels_Bohr.jpg/330px-Niels_Bohr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "尼尔斯·玻尔历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 36822,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-schrodinger.jpg",
+    "source": "wiki:Erwin Schrödinger",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg/330px-Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "埃尔温·薛定谔历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 42016,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-heisenberg.jpg",
+    "source": "wiki:Werner Heisenberg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/330px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "维尔纳·海森堡历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 38956,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-xray-hand.jpg",
+    "source": "commons:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/500px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "伦琴 1895 年首批 X 射线透视片，公有领域（Wikimedia Commons）",
+    "bytes": 101142,
+    "status": "downloaded"
+  },
+  {
+    "filename": "mil-solvay-1927.jpg",
+    "source": "commons:Solvay conference 1927.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Solvay_conference_1927.jpg/500px-Solvay_conference_1927.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "1927 年第五届索尔维会议物理学群英合影，公有领域（Wikimedia Commons）",
+    "bytes": 63457,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-meitner.jpg",
+    "source": "wiki:Lise Meitner",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lise_Meitner_NatGeo.jpg/330px-Lise_Meitner_NatGeo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "莉泽·迈特纳历史照片，公有领域/CC（Wikimedia Commons）",
+    "bytes": 24000,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-fermi.jpg",
+    "source": "wiki:Enrico Fermi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Enrico_Fermi_1943-49.jpg/330px-Enrico_Fermi_1943-49.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "恩里科·费米历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 40173,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-feynman.jpg",
+    "source": "wiki:Richard Feynman",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Richard_Feynman_Nobel.jpg/330px-Richard_Feynman_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "理查德·费曼历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 36843,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-bardeen.jpg",
+    "source": "wiki:John Bardeen",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bardeen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "约翰·巴丁历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 63544,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-yang.jpg",
+    "source": "wiki:C. N. Yang",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HD.3F.010_%2811086446676%29%28Chen_Ning_Yang%29.jpg/330px-HD.3F.010_%2811086446676%29%28Chen_Ning_Yang%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "杨振宁历史照片，公开百科档案（Wikimedia Commons）",
+    "bytes": 44378,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-wu.jpg",
+    "source": "wiki:Chien-Shiung Wu",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chien-shiung_Wu_%281912-1997%29_C.jpg/330px-Chien-shiung_Wu_%281912-1997%29_C.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "吴健雄历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 47572,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-gellmann.jpg",
+    "source": "wiki:Murray Gell-Mann",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_%28cropped%29.jpg/330px-Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "默里·盖尔曼历史照片，开放许可（Wikimedia Commons）",
+    "bytes": 23951,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-first-transistor.jpg",
+    "source": "commons:Replica-of-first-transistor.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Replica-of-first-transistor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "贝尔实验室首枚点接触晶体管复制品，开放许可（Wikimedia Commons）",
+    "bytes": 39892,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-weinberg.jpg",
+    "source": "Steven Weinberg",
+    "credit": "史蒂文·温伯格公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 52311,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-hawking.jpg",
+    "source": "Stephen Hawking",
+    "credit": "斯蒂芬·霍金公开照片（NASA），公有领域（Wikimedia Commons）",
+    "bytes": 79183,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-rubin.jpg",
+    "source": "Vera Rubin",
+    "credit": "薇拉·鲁宾公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 38856,
+    "status": "cached"
+  },
+  {
+    "filename": "brk-hubble-udf.jpg",
+    "source": "Hubble Space Telescope",
+    "credit": "哈勃空间望远镜（NASA），公有领域（Wikimedia Commons）",
+    "bytes": 14957,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-higgs.jpg",
+    "source": "Peter Higgs",
+    "credit": "彼得·希格斯公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 33310,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-thorne.jpg",
+    "source": "Kip Thorne",
+    "credit": "基普·索恩公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 33385,
+    "status": "cached"
+  },
+  {
+    "filename": "brk-lhc-atlas.jpg",
+    "source": "Large Hadron Collider",
+    "credit": "欧洲核子研究中心大型强子对撞机（CERN），开放许可（Wikimedia Commons）",
+    "bytes": 15090,
+    "status": "cached"
+  },
+  {
+    "filename": "brk-ligo-hanford.jpg",
+    "source": "LIGO",
+    "credit": "LIGO 引力波探测激光干涉站（LIGO/Caltech），开放许可（Wikimedia Commons）",
+    "bytes": 21297,
+    "status": "cached"
+  },
+  {
+    "filename": "brk-eht-m87.jpg",
+    "source": "Event Horizon Telescope",
+    "credit": "事件视界望远镜首张黑洞阴影成像（EHT Collaboration），CC BY 4.0",
+    "bytes": 9211,
+    "status": "cached"
+  },
+  {
+    "filename": "brk-graphene.jpg",
+    "source": "Graphene",
+    "credit": "石墨烯二维蜂窝晶格结构，开放许可（Wikimedia Commons）",
+    "bytes": 37647,
     "status": "cached"
   }
 ]

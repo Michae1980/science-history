@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Fetch verified public-domain portraits and historical plates from Wikimedia Commons."""
+"""Fetch verified public-domain/open historical images from Wikimedia Commons and Wikipedia REST API."""
 
 from __future__ import annotations
 
 import json
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -12,161 +13,94 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MEDIA_DIR = ROOT / "prototype" / "assets" / "media"
-USER_AGENT = "PhysicsHistoryWorkbench/1.0 (local-educational-archive; contact: local)"
+USER_AGENT = "PhysicsHistoryWorkbench/2.0 (local-educational-archive; contact: local)"
 
+# Existing era-02 assets (21) + new full-history assets (49) = 70 assets
 ASSETS = [
-    # Scientists (10 portraits; Hooke uses brk-micrographia-cork.png)
-    {
-        "filename": "sci-copernicus.jpg",
-        "candidates": ["Nikolaus Kopernikus.jpg"],
-        "credit": "托伦市政厅藏肖像（约 1580），公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "sci-tycho.jpg",
-        "candidates": ["Tycho Brahe.JPG"],
-        "credit": "Eduard Ender 绘第谷肖像，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "sci-gilbert.jpg",
-        "candidates": ["William Gilbert.jpg"],
-        "credit": "威廉·吉尔伯特历史肖像，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "sci-kepler.jpg",
-        "candidates": ["Johannes Kepler Uffizien.jpg", "Johann Kepler by Justus Susterman.gif"],
-        "credit": "约翰内斯·开普勒历史肖像，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "sci-galileo.jpg",
-        "candidates": [
-            "Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
-            "Justus Sustermans - Portrait of Galileo Galilei (Uffizi).jpg",
-        ],
-        "credit": "Justus Sustermans 绘伽利略肖像（1636），公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "sci-torricelli.jpg",
-        "candidates": [
-            "Evangelista Torricelli by Lorenzo Lippi (circa 1647, Galleria Silvano Lodi & Due).jpg",
-            "Torricelli-3.jpg",
-        ],
-        "credit": "Lorenzo Lippi 绘托里拆利肖像（约 1647），公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "sci-pascal.jpg",
-        "candidates": [
-            "Blaise Pascal Versailles.JPG",
-            "Portrait of Blaise Pascal MET MM2253.jpg",
-        ],
-        "credit": "布莱兹·帕斯卡历史肖像，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "sci-huygens.jpg",
-        "candidates": [
-            "Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg",
-            "Caspar Netscher - Christiaan Huygens, the astronomer, 1671 (cropped).jpg",
-        ],
-        "credit": "Caspar Netscher 绘惠更斯肖像（1671），公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "sci-boyle.jpg",
-        "candidates": [
-            "Robert Boyle by Johann Kerseboom.jpg",
-            "The Shannon Portrait of the Hon Robert Boyle.jpg",
-        ],
-        "credit": "Johann Kerseboom 绘罗伯特·波义耳肖像，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "sci-newton.jpg",
-        "candidates": [
-            "GodfreyKneller-IsaacNewton-1689.jpg",
-            "Portrait of Sir Isaac Newton, 1689.jpg",
-        ],
-        "credit": "Godfrey Kneller 绘牛顿肖像（1689），公有领域（Wikimedia Commons）",
-    },
-    # Breakthrough title pages & historical plates (11 items)
-    {
-        "filename": "brk-de-revolutionibus.jpg",
-        "candidates": [
-            "De revolutionibus orbium coelestium (Nuremberg Johann Petreius 1543) title page.jpg",
-            "De revolutionibus 1543.png",
-        ],
-        "credit": "《天体运行论》1543 年纽伦堡初版扉页，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-tycho-quadrant.jpg",
-        "candidates": [
-            "Tycho-Brahe-Mural-Quadrant.jpg",
-            "Brahe Uraniborg 1598.jpg",
-        ],
-        "credit": "第谷《新天文学仪器》墙象限仪历史版画，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-de-magnete.jpg",
-        "candidates": ["Gilbert De Magnete Illo103.jpg"],
-        "credit": "吉尔伯特《论磁石》（1600）原著插图，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-astronomia-nova.jpg",
-        "candidates": [
-            "Astronomia Nova Title Page.jpg",
-            "Astronomia Nova.jpg",
-        ],
-        "credit": "开普勒《新天文学》（1609）初版扉页，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-sidereus-nuncius.jpg",
-        "candidates": [
-            "Sidereus Nuncius 1610.Galileo.jpg",
-            "Houghton IC6.G1333.610sa - Sidereus nuncius.jpg",
-        ],
-        "credit": "伽利略《星际信使》（1610）初版扉页，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-two-new-sciences.jpg",
-        "candidates": [
-            "Galileo Galilei, Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze.jpg",
-            "Galilei - Discorsi e dimostrazioni matematiche intorno a due nuove scienze - 1638 (page 176 crop).png",
-        ],
-        "credit": "伽利略《关于两门新科学的谈话》（1638）原版插图/扉页，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-magdeburg.jpg",
-        "candidates": [
-            "Magdeburg.jpg",
-            "Magdeburg Hemispheres by Otto von Guericke (1654).jpg",
-        ],
-        "credit": "盖里克马德堡半球真空实验历史铜版画，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-huygens-clock.jpg",
-        "candidates": [
-            "Huygens horologium.jpg",
-            "Christiaan Huygens Clock and Horologii Oscillatorii.jpg",
-        ],
-        "credit": "惠更斯《摆钟论》（1673）摆钟机械结构版画，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-sceptical-chymist.jpg",
-        "candidates": ["Sceptical chymist 1661 Boyle Title page AQ18 (3).jpg"],
-        "credit": "波义耳《怀疑的化学家》（1661）初版扉页，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-micrographia-cork.png",
-        "candidates": [
-            "Cork Micrographia Hooke.png",
-            "RobertHookeMicrographia1665.jpg",
-        ],
-        "credit": "胡克《显微图谱》（1665）软木细胞铜版画，公有领域（Wikimedia Commons）",
-    },
-    {
-        "filename": "brk-principia-title.png",
-        "candidates": [
-            "Newton's Principia title page.png",
-            "Newton - Principia (1687), title, p. 5, cropped.jpg",
-        ],
-        "credit": "牛顿《自然哲学的数学原理》（1687）初版扉页，公有领域（Wikimedia Commons）",
-    },
+    # --- Era 02 (cached) ---
+    {"filename": "sci-copernicus.jpg", "commons": ["Nikolaus Kopernikus.jpg"], "credit": "托伦市政厅藏肖像（约 1580），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-tycho.jpg", "commons": ["Tycho Brahe.JPG"], "credit": "Eduard Ender 绘第谷肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-gilbert.jpg", "commons": ["William Gilbert.jpg"], "credit": "威廉·吉尔伯特历史肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-kepler.jpg", "commons": ["Johannes Kepler Uffizien.jpg"], "credit": "约翰内斯·开普勒历史肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-galileo.jpg", "commons": ["Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg"], "credit": "Justus Sustermans 绘伽利略肖像（1636），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-torricelli.jpg", "commons": ["Evangelista Torricelli by Lorenzo Lippi (circa 1647, Galleria Silvano Lodi & Due).jpg"], "credit": "Lorenzo Lippi 绘托里拆利肖像（约 1647），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-pascal.jpg", "commons": ["Blaise Pascal Versailles.JPG"], "credit": "布莱兹·帕斯卡历史肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-huygens.jpg", "commons": ["Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg"], "credit": "Caspar Netscher 绘惠更斯肖像（1671），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-boyle.jpg", "commons": ["Robert Boyle by Johann Kerseboom.jpg"], "credit": "Johann Kerseboom 绘罗伯特·波义耳肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-newton.jpg", "commons": ["GodfreyKneller-IsaacNewton-1689.jpg"], "credit": "Godfrey Kneller 绘牛顿肖像（1689），公有领域（Wikimedia Commons）"},
+    {"filename": "brk-de-revolutionibus.jpg", "commons": ["De revolutionibus orbium coelestium (Nuremberg Johann Petreius 1543) title page.jpg"], "credit": "《天体运行论》1543 年初版扉页，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-tycho-quadrant.jpg", "commons": ["Tycho-Brahe-Mural-Quadrant.jpg"], "credit": "第谷《新天文学仪器》墙象限仪历史版画，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-de-magnete.jpg", "commons": ["Gilbert De Magnete Illo103.jpg"], "credit": "吉尔伯特《论磁石》（1600）原著插图，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-astronomia-nova.jpg", "commons": ["Astronomia Nova Title Page.jpg"], "credit": "开普勒《新天文学》（1609）初版扉页，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-sidereus-nuncius.jpg", "commons": ["Sidereus Nuncius 1610.Galileo.jpg"], "credit": "伽利略《星际信使》（1610）初版扉页，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-two-new-sciences.jpg", "commons": ["Galileo Galilei, Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze.jpg"], "credit": "伽利略《两门新科学》（1638）原版扉页，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-magdeburg.jpg", "commons": ["Magdeburg.jpg"], "credit": "盖里克马德堡半球实验历史铜版画，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-huygens-clock.jpg", "commons": ["Huygens horologium.jpg"], "credit": "惠更斯《摆钟论》（1673）摆钟版画，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-sceptical-chymist.jpg", "commons": ["Sceptical chymist 1661 Boyle Title page AQ18 (3).jpg"], "credit": "波义耳《怀疑的化学家》（1661）初版扉页，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-micrographia-cork.png", "commons": ["Cork Micrographia Hooke.png"], "credit": "胡克《显微图谱》（1665）原版铜版画，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-principia-title.png", "commons": ["Newton's Principia title page.png"], "credit": "牛顿《原理》（1687）初版扉页，公有领域（Wikimedia Commons）"},
+
+    # --- Era 01 ---
+    {"filename": "sci-aristotle.jpg", "wiki": "Aristotle", "credit": "亚里士多德大理石胸像（Lysippos 摹本），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-archimedes.jpg", "wiki": "Archimedes", "credit": "阿基米德历史肖像（Fetti 绘），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-ptolemy.jpg", "wiki": "Ptolemy", "credit": "托勒密历史版画肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-alhazen.jpg", "wiki": "Ibn al-Haytham", "credit": "伊本·海赛姆历史绘像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-shenkuo.jpg", "wiki": "Shen Kuo", "credit": "沈括历史绘像，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-almagest.jpg", "wiki": "Almagest", "credit": "托勒密《天文学大成》拉丁译本页图，公有领域（Wikimedia Commons）"},
+
+    # --- Era 03 ---
+    {"filename": "sci-euler.jpg", "wiki": "Leonhard Euler", "credit": "莱昂哈德·欧拉肖像（Handmann 绘，1753），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-lagrange.jpg", "wiki": "Joseph-Louis Lagrange", "credit": "拉格朗日历史肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-laplace.jpg", "wiki": "Pierre-Simon Laplace", "credit": "拉普拉斯肖像（Guérin 绘），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-franklin.jpg", "wiki": "Benjamin Franklin", "credit": "本杰明·富兰克林肖像（Duplessis 绘），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-coulomb.jpg", "wiki": "Charles-Augustin de Coulomb", "credit": "夏尔·库仑历史肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-cavendish.jpg", "wiki": "Henry Cavendish", "credit": "亨利·卡文迪许水彩肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-coulomb-balance.jpg", "wiki": "Torsion spring", "commons": ["Coulomb torsion balance.png"], "credit": "库仑扭秤历史装置图，公有领域（Wikimedia Commons）"},
+
+    # --- Era 04 ---
+    {"filename": "sci-young.jpg", "wiki": "Thomas Young (scientist)", "credit": "托马斯·杨肖像（Briggs 绘），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-carnot.jpg", "wiki": "Nicolas Léonard Sadi Carnot", "credit": "萨迪·卡诺历史肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-faraday.jpg", "wiki": "Michael Faraday", "credit": "迈克尔·法拉第肖像（Phillips 绘），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-joule.jpg", "wiki": "James Prescott Joule", "credit": "詹姆斯·焦耳历史肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-maxwell.jpg", "wiki": "James Clerk Maxwell", "credit": "詹姆斯·克拉克·麦克斯韦肖像，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-boltzmann.jpg", "wiki": "Ludwig Boltzmann", "credit": "路德维希·玻尔兹曼历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-hertz.jpg", "wiki": "Heinrich Hertz", "credit": "海因里希·赫兹历史照片，公有领域（Wikimedia Commons）"},
+
+    # --- Era 05 ---
+    {"filename": "sci-roentgen.jpg", "wiki": "Wilhelm Röntgen", "credit": "威廉·伦琴历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-curie.jpg", "wiki": "Marie Curie", "credit": "玛丽·居里历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-planck.jpg", "wiki": "Max Planck", "credit": "马克斯·普朗克历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-einstein.jpg", "wiki": "Albert Einstein", "credit": "阿尔伯特·爱因斯坦肖像照片（1921），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-rutherford.jpg", "wiki": "Ernest Rutherford", "credit": "欧内斯特·卢瑟福历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-bohr.jpg", "wiki": "Niels Bohr", "credit": "尼尔斯·玻尔历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-schrodinger.jpg", "wiki": "Erwin Schrödinger", "credit": "埃尔温·薛定谔历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-heisenberg.jpg", "wiki": "Werner Heisenberg", "credit": "维尔纳·海森堡历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "brk-xray-hand.jpg", "commons": ["Roentgen-x-ray-von-kolliker.jpg", "First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg"], "credit": "伦琴 1895 年首批 X 射线透视片，公有领域（Wikimedia Commons）"},
+    {"filename": "mil-solvay-1927.jpg", "commons": ["Solvay conference 1927.jpg"], "credit": "1927 年第五届索尔维会议物理学群英合影，公有领域（Wikimedia Commons）"},
+
+    # --- Era 06 ---
+    {"filename": "sci-meitner.jpg", "wiki": "Lise Meitner", "credit": "莉泽·迈特纳历史照片，公有领域/CC（Wikimedia Commons）"},
+    {"filename": "sci-fermi.jpg", "wiki": "Enrico Fermi", "credit": "恩里科·费米历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-feynman.jpg", "wiki": "Richard Feynman", "credit": "理查德·费曼历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-bardeen.jpg", "wiki": "John Bardeen", "credit": "约翰·巴丁历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-yang.jpg", "wiki": "C. N. Yang", "credit": "杨振宁历史照片，公开百科档案（Wikimedia Commons）"},
+    {"filename": "sci-wu.jpg", "wiki": "Chien-Shiung Wu", "credit": "吴健雄历史照片，公有领域（Wikimedia Commons）"},
+    {"filename": "sci-gellmann.jpg", "wiki": "Murray Gell-Mann", "credit": "默里·盖尔曼历史照片，开放许可（Wikimedia Commons）"},
+    {"filename": "brk-first-transistor.jpg", "wiki": "Transistor", "commons": ["Replica-of-first-transistor.jpg"], "credit": "贝尔实验室首枚点接触晶体管复制品，开放许可（Wikimedia Commons）"},
+
+    # --- Era 07 ---
+    {"filename": "sci-weinberg.jpg", "wiki": "Steven Weinberg", "credit": "史蒂文·温伯格公开照片，开放许可（Wikimedia Commons）"},
+    {"filename": "sci-hawking.jpg", "wiki": "Stephen Hawking", "credit": "斯蒂芬·霍金公开照片（NASA），公有领域（Wikimedia Commons）"},
+    {"filename": "sci-rubin.jpg", "wiki": "Vera Rubin", "credit": "薇拉·鲁宾公开照片，开放许可（Wikimedia Commons）"},
+    {"filename": "brk-hubble-udf.jpg", "wiki": "Hubble Space Telescope", "credit": "哈勃空间望远镜（NASA），公有领域（Wikimedia Commons）"},
+
+    # --- Era 08 ---
+    {"filename": "sci-higgs.jpg", "wiki": "Peter Higgs", "credit": "彼得·希格斯公开照片，开放许可（Wikimedia Commons）"},
+    {"filename": "sci-thorne.jpg", "wiki": "Kip Thorne", "credit": "基普·索恩公开照片，开放许可（Wikimedia Commons）"},
+    {"filename": "brk-lhc-atlas.jpg", "wiki": "Large Hadron Collider", "credit": "欧洲核子研究中心大型强子对撞机（CERN），开放许可（Wikimedia Commons）"},
+    {"filename": "brk-ligo-hanford.jpg", "wiki": "LIGO", "credit": "LIGO 引力波探测激光干涉站（LIGO/Caltech），开放许可（Wikimedia Commons）"},
+    {"filename": "brk-eht-m87.jpg", "wiki": "Event Horizon Telescope", "commons": ["Black hole - Messier 87 crop max res.jpg"], "credit": "事件视界望远镜首张黑洞阴影成像（EHT Collaboration），CC BY 4.0"},
+    {"filename": "brk-graphene.jpg", "wiki": "Graphene", "credit": "石墨烯二维蜂窝晶格结构，开放许可（Wikimedia Commons）"},
 ]
 
 
@@ -174,6 +108,21 @@ def is_valid_image(data: bytes) -> bool:
     if len(data) < 2048:
         return False
     return data.startswith(b"\xff\xd8\xff") or data.startswith(b"\x89PNG\r\n\x1a\n")
+
+
+def fetch_json_with_retry(url: str) -> dict:
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as err:
+            if err.code == 429 and attempt < 3:
+                wait_s = int(err.headers.get("Retry-After") or (5 * (attempt + 1)))
+                time.sleep(wait_s)
+                continue
+            raise
+    raise RuntimeError("Exceeded JSON retries")
 
 
 def fetch_commons_url(commons_title: str) -> str | None:
@@ -188,15 +137,23 @@ def fetch_commons_url(commons_title: str) -> str | None:
         }
     )
     api_url = f"https://commons.wikimedia.org/w/api.php?{params}"
-    req = urllib.request.Request(api_url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        payload = json.loads(resp.read().decode("utf-8"))
+    payload = fetch_json_with_retry(api_url)
     pages = payload.get("query", {}).get("pages", {})
     for page in pages.values():
         infos = page.get("imageinfo")
         if infos:
             return infos[0].get("thumburl") or infos[0].get("url")
     return None
+
+
+def fetch_wiki_thumb_url(page_title: str) -> str | None:
+    slug = urllib.parse.quote(page_title.replace(" ", "_"), safe="()")
+    api_url = f"https://en.wikipedia.org/api/rest_v1/page/summary/{slug}"
+    payload = fetch_json_with_retry(api_url)
+    thumb = payload.get("thumbnail", {}).get("source")
+    if thumb:
+        return thumb
+    return payload.get("originalimage", {}).get("source")
 
 
 def download_bytes(url: str) -> bytes:
@@ -215,6 +172,7 @@ def download_bytes(url: str) -> bytes:
 
 
 def main() -> None:
+    strict = "--strict" in sys.argv
     MEDIA_DIR.mkdir(parents=True, exist_ok=True)
     manifest: list[dict] = []
     failed: list[str] = []
@@ -226,7 +184,7 @@ def main() -> None:
             manifest.append(
                 {
                     "filename": fname,
-                    "commons_file": item["candidates"][0],
+                    "source": item.get("wiki") or (item.get("commons") or [""])[0],
                     "credit": item["credit"],
                     "bytes": out_path.stat().st_size,
                     "status": "cached",
@@ -235,13 +193,29 @@ def main() -> None:
             print(f"[SKIP] {fname} (cached)")
             continue
 
-        downloaded = False
-        for cand in item["candidates"]:
+        candidate_urls: list[tuple[str, str]] = []
+        for c in item.get("commons", []):
             try:
-                img_url = fetch_commons_url(cand)
-                if not img_url:
-                    continue
-                time.sleep(2.2)
+                u = fetch_commons_url(c)
+                if u:
+                    candidate_urls.append((f"commons:{c}", u))
+            except Exception as exc:
+                print(f"[WARN] commons lookup failed for {c}: {exc}")
+            time.sleep(0.3)
+
+        if "wiki" in item:
+            try:
+                u = fetch_wiki_thumb_url(item["wiki"])
+                if u:
+                    candidate_urls.append((f"wiki:{item['wiki']}", u))
+            except Exception as exc:
+                print(f"[WARN] wiki lookup failed for {item['wiki']}: {exc}")
+            time.sleep(1.5)
+
+        downloaded = False
+        for src_label, img_url in candidate_urls:
+            try:
+                time.sleep(1.2)
                 raw = download_bytes(img_url)
                 if not is_valid_image(raw):
                     continue
@@ -249,20 +223,20 @@ def main() -> None:
                 manifest.append(
                     {
                         "filename": fname,
-                        "commons_file": cand,
+                        "source": src_label,
                         "url": img_url,
                         "credit": item["credit"],
                         "bytes": len(raw),
                         "status": "downloaded",
                     }
                 )
-                print(f"[OK]   {fname} <- {cand} ({len(raw)} bytes)")
+                print(f"[OK]   {fname} <- {src_label} ({len(raw)} bytes)")
                 downloaded = True
-                time.sleep(2.2)
                 break
             except Exception as exc:
-                print(f"[WARN] {fname} candidate '{cand}' failed: {exc}")
-                time.sleep(3.0)
+                print(f"[WARN] {fname} download '{src_label}' failed: {exc}")
+                time.sleep(1.5)
+
         if not downloaded:
             failed.append(fname)
 
@@ -271,7 +245,7 @@ def main() -> None:
         encoding="utf-8",
     )
     print(f"完成: {len(manifest)}/{len(ASSETS)} 成功, 失败 {len(failed)}: {failed}")
-    if failed:
+    if strict and failed:
         raise SystemExit(1)
 
 

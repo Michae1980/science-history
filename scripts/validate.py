@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency quality, connectivity, privacy, and artifact gate for Physics History Workbench."""
+"""Zero-dependency quality, connectivity, privacy, and artifact gate for Science History Workbench."""
 
 from __future__ import annotations
 
@@ -46,16 +46,18 @@ def validate() -> tuple[list[str], list[str]]:
     warnings: list[str] = []
 
     taxonomy = load_json(SCHEMA_DIR / "taxonomy.v1.json")
-    _schema = load_json(SCHEMA_DIR / "physics-history.v1.schema.json")
+    _schema = load_json(SCHEMA_DIR / "science-history.v2.schema.json")
 
     valid_eras = {e["id"] for e in taxonomy["eras"]}
+    valid_disciplines = {d["id"] for d in taxonomy.get("disciplines", [])}
     valid_kinds = {k["id"] for k in taxonomy["node_kinds"]}
     valid_impacts = {d["id"] for d in taxonomy["impact_domains"]}
+    core_impacts = {d["id"] for d in taxonomy["impact_domains"] if d.get("core_coverage", True)}
     valid_regions = {r["id"] for r in taxonomy["regions"]}
     valid_branches = {b["id"] for b in taxonomy["branches"]}
     valid_relations = {r["id"] for r in taxonomy["relation_types"]}
 
-    data_files = sorted(DATA_DIR.glob("*.json"))
+    data_files = sorted(DATA_DIR.rglob("*.json"))
     if not data_files:
         errors.append("data/ 目录下没有任何数据包")
         return errors, warnings
@@ -65,12 +67,23 @@ def validate() -> tuple[list[str], list[str]]:
     adj: dict[str, set[str]] = {}
     kind_counter: Counter[str] = Counter()
     impact_counter: Counter[str] = Counter()
+    active_eras: set[str] = set()
 
     for df in data_files:
         pack = load_json(df)
-        pack_era = pack.get("era_id")
-        if pack_era not in valid_eras:
-            errors.append(f"{df.name}: 非法 era_id '{pack_era}'")
+        pack_kind = pack.get("pack_kind", "discipline_era")
+        pack_disc = pack.get("discipline") or (df.parent.name if df.parent != DATA_DIR else "physics")
+
+        if pack_kind != "cross_links":
+            if valid_disciplines and pack_disc not in valid_disciplines:
+                errors.append(f"{df.relative_to(ROOT)}: 非法 discipline '{pack_disc}'")
+            pack_era = pack.get("era_id")
+            if pack_era not in valid_eras:
+                errors.append(f"{df.relative_to(ROOT)}: 非法 era_id '{pack_era}'")
+            else:
+                active_eras.add(pack_era)
+        else:
+            pack_era = None
 
         for n in pack.get("nodes", []):
             nid = n.get("id", "")
@@ -81,7 +94,14 @@ def validate() -> tuple[list[str], list[str]]:
             node_map[nid] = n
             adj.setdefault(nid, set())
 
-            if n.get("era_id") != pack_era:
+            node_disc = n.get("primary_discipline") or pack_disc
+            if valid_disciplines and node_disc not in valid_disciplines:
+                errors.append(f"节点 {nid}: 非法 primary_discipline '{node_disc}'")
+            for extra_d in n.get("disciplines", []):
+                if valid_disciplines and extra_d not in valid_disciplines:
+                    errors.append(f"节点 {nid}: 非法 disciplines 条目 '{extra_d}'")
+
+            if pack_era and n.get("era_id") != pack_era:
                 errors.append(f"节点 {nid}: era_id '{n.get('era_id')}' 与分册 '{pack_era}' 不一致")
             if n.get("node_kind") not in valid_kinds:
                 errors.append(f"节点 {nid}: 非法 node_kind '{n.get('node_kind')}'")
@@ -167,6 +187,12 @@ def validate() -> tuple[list[str], list[str]]:
             serialized_edge = json.dumps(e, ensure_ascii=False)
             if BAD_RHETORIC_RE.search(serialized_edge):
                 errors.append(f"边 {eid}: 检测到禁用修辞 '不是…而是…'")
+            if re.search(r"（[^）]*（", serialized_edge) or re.search(r"）[（(]", serialized_edge):
+                errors.append(f"边 {eid}: 检测到括号嵌套或双括号残留")
+
+    missing_eras = valid_eras - active_eras
+    if missing_eras:
+        errors.append(f"尚有未覆盖时代分册: {sorted(missing_eras)}")
 
     # Check dangling edges & connectivity
     for eid, e in edge_map.items():
@@ -206,9 +232,9 @@ def validate() -> tuple[list[str], list[str]]:
     missing_kinds = valid_kinds - set(kind_counter.keys())
     if missing_kinds:
         errors.append(f"未覆盖实体类型: {sorted(missing_kinds)}")
-    missing_impacts = valid_impacts - set(impact_counter.keys())
+    missing_impacts = core_impacts - set(impact_counter.keys())
     if missing_impacts:
-        errors.append(f"未覆盖影响域: {sorted(missing_impacts)}")
+        errors.append(f"未覆盖核心影响域: {sorted(missing_impacts)}")
 
     # Artifact checks
     required_site_files = [
@@ -222,6 +248,12 @@ def validate() -> tuple[list[str], list[str]]:
     for rf in required_site_files:
         if not rf.exists():
             errors.append(f"缺少构建产物: {rf.relative_to(ROOT)}")
+
+    sw_site = SITE_DIR / "sw.js"
+    if sw_site.exists():
+        sw_text = sw_site.read_text(encoding="utf-8")
+        if "PHYHIST_SW_CACHE_NAME" in sw_text or "PHYHIST_SW_CORE_ASSETS" in sw_text:
+            errors.append("site/sw.js 未替换缓存注入占位符")
 
     index_js = SITE_DIR / "data" / "index.js"
     if index_js.exists() and index_js.stat().st_size >= 1.5 * 1024 * 1024:
@@ -245,7 +277,7 @@ def validate() -> tuple[list[str], list[str]]:
     # Privacy & residual scan across public source and site dirs
     scan_targets = (
         list(SCHEMA_DIR.glob("*"))
-        + list(DATA_DIR.glob("*.json"))
+        + list(DATA_DIR.rglob("*.json"))
         + [PROTOTYPE_DIR / "template.html", ROOT / "README.md"]
         + list((PROTOTYPE_DIR / "pwa").glob("*"))
         + list(SITE_DIR.rglob("*"))

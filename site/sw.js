@@ -1,12 +1,26 @@
-const CACHE_NAME = "physics-history-pwa-v3";
+const CACHE_NAME = "science-history-pwa-bb8f0011";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icon.svg",
   "./data/index.js",
-  "./data/docs/docs_era_02.js",
-  "./data/ft/ft_era_02.js"
+  "./data/docs/docs_physics_era_01.js",
+  "./data/ft/ft_physics_era_01.js",
+  "./data/docs/docs_physics_era_02.js",
+  "./data/ft/ft_physics_era_02.js",
+  "./data/docs/docs_physics_era_03.js",
+  "./data/ft/ft_physics_era_03.js",
+  "./data/docs/docs_physics_era_04.js",
+  "./data/ft/ft_physics_era_04.js",
+  "./data/docs/docs_physics_era_05.js",
+  "./data/ft/ft_physics_era_05.js",
+  "./data/docs/docs_physics_era_06.js",
+  "./data/ft/ft_physics_era_06.js",
+  "./data/docs/docs_physics_era_07.js",
+  "./data/ft/ft_physics_era_07.js",
+  "./data/docs/docs_physics_era_08.js",
+  "./data/ft/ft_physics_era_08.js"
 ];
 
 self.addEventListener("install", (event) => {
@@ -25,12 +39,34 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+  const reqUrl = new URL(event.request.url);
+  const isNetworkFirst =
+    event.request.mode === "navigate" ||
+    reqUrl.pathname.endsWith("/") ||
+    reqUrl.pathname.endsWith(".html") ||
+    reqUrl.pathname.endsWith(".js");
+
+  if (isNetworkFirst) {
+    event.respondWith(
+      fetch(event.request)
+        .then((resp) => {
+          if (resp.ok && reqUrl.origin === self.location.origin) {
+            const copy = resp.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          }
+          return resp;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
       return fetch(event.request).then((resp) => {
         const copy = resp.clone();
-        if (resp.ok && event.request.url.startsWith(self.location.origin)) {
+        if (resp.ok && reqUrl.origin === self.location.origin) {
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
         }
         return resp;

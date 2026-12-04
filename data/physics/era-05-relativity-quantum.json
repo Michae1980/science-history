@@ -1,0 +1,1431 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "physics",
+  "era_id": "era-05",
+  "title": "相对论与量子革命（1895–1932）",
+  "description": "短短三十余年间，X 射线、放射性与电子发现揭开微观世界，爱因斯坦以相对论重塑时空与引力，普朗克、玻尔、海森堡与薛定谔创立量子力学，物理学完成自牛顿以来最剧烈的双范式颠覆。",
+  "nodes": [
+    {
+      "id": "sci-roentgen",
+      "title": "威廉·伦琴",
+      "english_title": "Wilhelm Conrad Röntgen",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "year": 1895,
+      "end_year": 1923,
+      "year_display": "1845–1923（X 射线 1895，1901 首届诺贝尔物理学奖）",
+      "region": "western",
+      "branches": [
+        "optics",
+        "nuclear_particle",
+        "measurement_instruments"
+      ],
+      "impact_domains": [
+        "life_medicine",
+        "chemistry_materials"
+      ],
+      "summary": "德国实验物理学家，1895 年在阴极射线实验中意外发现穿透性极强的 X 射线并拍出人类首张活体手骨透视片，获首届诺贝尔物理学奖。",
+      "popular_layer": {
+        "background": "1890 年代欧洲物理学家热衷研究真空放电管内的“阴极射线”，当时许多人以为经典物理已接近大功告成。",
+        "core_insight": "伦琴（Wilhelm Röntgen）用黑纸包紧放电管后，发现数米外涂有铂氰化钡的荧光屏依然明亮发光，且这种未知射线能穿透肌肉却被骨骼和金属阻挡，迅速记录在照相底片上。",
+        "evolution_chain": "这一发现瞬间引爆全欧对穿透辐射的追踪，短短几个月后贝克勒尔（Henri Becquerel）在追查荧光射线时意外发现铀盐天然放射性，开启核物理时代。",
+        "external_impact": "不到一年内 X 射线即全球应用于战伤弹片定位与临床骨折诊断，日后衍射技术更直接解析出晶体与 DNA 分子双螺旋结构。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1895 年原著报告与诺贝尔物理学奖官方档案（1901）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-902",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1901 (Wilhelm Conrad Röntgen). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "诺贝尔奖",
+        "实验观测",
+        "人物"
+      ],
+      "keywords": [
+        "伦琴",
+        "X射线",
+        "透视",
+        "首届诺贝尔奖"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-roentgen.jpg",
+          "caption": "威廉·伦琴历史照片（1901 年首届诺贝尔物理学奖得主）",
+          "credit": "威廉·伦琴历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-curie",
+      "title": "玛丽·居里",
+      "english_title": "Marie Skłodowska Curie",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "year": 1898,
+      "end_year": 1934,
+      "year_display": "1867–1934（钋与镭 1898，两度诺奖）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "measurement_instruments"
+      ],
+      "impact_domains": [
+        "chemistry_materials",
+        "life_medicine"
+      ],
+      "summary": "波兰—法国物理学家与化学家，创造“放射性（Radioactivity）”一词，从成吨沥青铀矿中提纯钋和镭，证明辐射源自原子内部而非化学反应。",
+      "popular_layer": {
+        "background": "贝克勒尔（Henri Becquerel）发现铀盐自发感光底片后，学界尚不知这是否是某种特殊化合物的化学发光。",
+        "core_insight": "玛丽·居里（Marie Curie）与皮埃尔·居里（Pierre Curie）用灵敏压电静电计定量测量不同化合物辐射强度，发现辐射只跟铀元素本身含量成正比、与化合状态或温度无关，进而苦战四年从矿渣中分离出放射性强出数百万倍的新元素钋与镭。",
+        "evolution_chain": "彻底打破“原子是不可分割、永恒不变最小实心球”的古代与道尔顿化学成见，直接引导卢瑟福（Ernest Rutherford）利用 α 粒子轰击探明原子核结构。",
+        "external_impact": "开创了放射化学、癌症放射治疗学（居里疗法）以及借助同位素衰变精确测算地球地质年龄的新纪元。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔物理学奖（1903）与化学奖（1911）官方档案及物理学史专著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-903",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1903 & Chemistry 1911 (Marie Curie). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "诺贝尔奖",
+        "放射性",
+        "人物"
+      ],
+      "keywords": [
+        "居里夫人",
+        "放射性",
+        "镭",
+        "钋"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-curie.jpg",
+          "caption": "玛丽·居里历史肖像照片",
+          "credit": "玛丽·居里历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-planck",
+      "title": "马克斯·普朗克",
+      "english_title": "Max Planck",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "year": 1900,
+      "end_year": 1947,
+      "year_display": "1858–1947（能量子 1900）",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "thermodynamics_pneumatics"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_info"
+      ],
+      "summary": "德国理论物理学家，为调和高温炉膛“黑体辐射”实验曲线，于 1900 年底被迫提出能量只能一份份不连续发射的量子假说，引入普朗克常数 h。",
+      "popular_layer": {
+        "background": "19 世纪末德国炼钢与电灯照明业急需精确测定高温黑体光谱，但经典能量均分定理预言高频紫外波段辐射能量会趋向无穷大（紫外灾难）。",
+        "core_insight": "普朗克（Max Planck）经过热力学拼凑和玻尔兹曼（Ludwig Boltzmann）统计计数发现，如果假设腔壁振子不能连续吸放任意小能量，只能以最小单元 hν 的整数倍跳跃交换能量，整条实验曲线便完美吻合。",
+        "evolution_chain": "最初普朗克本人试图把“量子”限制在器壁吸收发射技巧内以免推翻经典物理，直到五年后爱因斯坦（Albert Einstein）将能量子推广到光本身。",
+        "external_impact": "普朗克常数 h 成为量子世界的基本尺度标志，今日国际单位制“千克”也已基于普朗克常数重新定义。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1900 年德国物理学会报告及诺贝尔物理学奖档案（1918）。",
+        "controversies": [
+          {
+            "topic": "普朗克 1900 年是否自觉意识到了“光本身是量子化的”",
+            "positions": [
+              "简史常把 1900 年直接写成“量子力学横空出世”。",
+              "库恩（Thomas Kuhn）等科学史研究表明，普朗克（Max Planck）当时将离散性归于统计划分技巧或振子边界，真正提出物理世界本原量子化概念的是 1905–1907 年的爱因斯坦（Albert Einstein）。"
+            ],
+            "takeaway": "量子革命经历了普朗克数学破冰与爱因斯坦物理跃迁两步才正式启动。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-904",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1918 (Max Planck). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "量子力学",
+        "诺贝尔奖",
+        "人物"
+      ],
+      "keywords": [
+        "普朗克",
+        "黑体辐射",
+        "普朗克常数",
+        "紫外灾难"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-planck.jpg",
+          "caption": "马克斯·普朗克历史照片",
+          "credit": "马克斯·普朗克历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-einstein",
+      "title": "阿尔伯特·爱因斯坦",
+      "english_title": "Albert Einstein",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "year": 1905,
+      "end_year": 1955,
+      "year_display": "1879–1955（奇迹年 1905，广义相对论 1915）",
+      "region": "western",
+      "branches": [
+        "relativity",
+        "quantum_physics",
+        "condensed_matter"
+      ],
+      "impact_domains": [
+        "astronomy_cosmology",
+        "military_geopolitics",
+        "philosophy_worldview"
+      ],
+      "summary": "20 世纪最具颠覆性的理论物理学家：1905 年连发光量子、布朗运动与狭义相对论（含 E=mc²），1915 年完成广义相对论把引力改写为时空几何弯曲。",
+      "popular_layer": {
+        "background": "20 世纪初经典力学与麦克斯韦（James Clerk Maxwell）电磁学在运动参考系变换上产生根本冲突，同时黑体、光电效应与原子世界疑云重重。",
+        "core_insight": "爱因斯坦（Albert Einstein）在伯尔尼专利局工作期间以深刻思想实验重塑三块基石：用光量子解释光电效应，用布朗运动定量验证原子存在，用“光速不变”重建相对论时空观并导出质能等价；十年后再以“自由落体与引力等效”创立广义相对论。",
+        "evolution_chain": "他既点燃了相对论宇宙学与量子论两场革命，晚年又与玻尔（Niels Bohr）围绕量子实在性与纠缠展开世纪论战，迫使后代深入检验量子基础。",
+        "external_impact": "质能方程揭开核能与恒星聚变之谜；广义相对论奠基黑洞、大爆炸宇宙学、引力波探测及今日 GPS 卫星导航精校。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1905/1915 年原著论文、诺贝尔奖档案（1921）及物理学史专著。",
+        "controversies": [
+          {
+            "topic": "爱因斯坦晚年反对量子力学“上帝不掷骰子”的真正含义",
+            "positions": [
+              "常被简化为固执拒绝一切量子理论。",
+              "科学哲学研究（如 SEP 相关条目）指出，爱因斯坦（Albert Einstein）高度肯定量子力学预测威力并曾做出多项核心贡献，他质疑的是现有波函数是否已构成对物理实在的“完备描述”，由此提出著名的 EPR 纠缠佯谬。"
+            ],
+            "takeaway": "这场坚持看似保守，实际上直接启发了半个世纪后的贝尔不等式实验与量子信息科技。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-905",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1921 (Albert Einstein). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "相对论",
+        "量子力学",
+        "人物"
+      ],
+      "keywords": [
+        "爱因斯坦",
+        "1905奇迹年",
+        "广义相对论",
+        "质能方程"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-einstein.jpg",
+          "caption": "阿尔伯特·爱因斯坦肖像照片（1921 年获诺贝尔物理学奖时期）",
+          "credit": "爱因斯坦肖像照片（1921），公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-rutherford",
+      "title": "欧内斯特·卢瑟福",
+      "english_title": "Ernest Rutherford",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "year": 1911,
+      "end_year": 1937,
+      "year_display": "1871–1937（原子核模型 1911）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "measurement_instruments"
+      ],
+      "impact_domains": [
+        "chemistry_materials",
+        "military_geopolitics"
+      ],
+      "summary": "新西兰—英国实验物理巨匠，通过 α 粒子散射实验发现原子绝大部分空间空空如也、质量与正电荷集中在极微小的原子核内，并完成首个核蜕变反应。",
+      "popular_layer": {
+        "background": "汤姆逊（J. J. Thomson）发现电子后曾猜想原子像一颗均匀带正电、嵌着葡萄干似电子的实心布丁。",
+        "core_insight": "卢瑟福（Ernest Rutherford）指导盖革（Hans Geiger）和马斯登（Ernest Marsden）用高速 α 粒子轰击极薄金箔，震惊地发现约八千分之一粒子竟被弹回——他比喻如同“用十五英寸大炮轰击薄纸却被弹回来”，唯一解释是正电荷与质量缩在一个万分之一半径的极小硬核内。",
+        "evolution_chain": "他随后命名质子、预言中子并接任卡文迪许实验室主任；他的核式原子模型立即把难题交给了来访的丹麦青年玻尔（Niels Bohr）。",
+        "external_impact": "把放射性粒子当作“亚原子炮弹探针”的方法开启了整部原子核物理、粒子加速器及元素人工嬗变历史。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1911 年《哲学杂志》论文及诺贝尔化学奖档案（1908）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-906",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Chemistry 1908 (Ernest Rutherford). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "核物理",
+        "实验大师",
+        "人物"
+      ],
+      "keywords": [
+        "卢瑟福",
+        "原子核",
+        "金箔散射",
+        "质子"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-rutherford.jpg",
+          "caption": "欧内斯特·卢瑟福历史照片",
+          "credit": "卢瑟福历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-bohr",
+      "title": "尼尔斯·玻尔",
+      "english_title": "Niels Bohr",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "year": 1913,
+      "end_year": 1962,
+      "year_display": "1885–1962（氢原子模型 1913，哥本哈根学派）",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "chemistry_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "丹麦理论物理学家与哥本哈根学派精神领袖，1913 年将量子化引入卢瑟福原子模型解释氢原子分立光谱与元素周期表，并创立互补原理。",
+      "popular_layer": {
+        "background": "按经典电磁学，围绕原子核旋转的带电电子会不停辐射电磁波能量，在十亿分之一秒内螺旋坠入核内——原子根本不该稳定存在。",
+        "core_insight": "玻尔（Niels Bohr）大胆规定电子只能在特定分立定态轨道上运行不辐射，只有从一个能级“量子跃迁”到另一个能级时才吐出或吃进一颗对应频率的光子；后来他提出“互补原理”，认为粒子性与波动性在互斥实验装置下共同构成完整描述。",
+        "evolution_chain": "他创建的哥本哈根理论物理研究所成为 1920 年代海森堡（Werner Heisenberg）、泡利（Wolfgang Pauli）、狄拉克（Paul Dirac）的摇篮，培育出完整的新量子力学。",
+        "external_impact": "用电子壳层能级直接解释了门捷列夫化学元素周期律的物理机制，并深刻改变现代哲学对“主客体观测不可分割”的认识。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1913 年三部曲论文及诺贝尔物理学奖档案（1922）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-907",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1922 (Niels Bohr). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "量子力学",
+        "哥本哈根学派",
+        "人物"
+      ],
+      "keywords": [
+        "玻尔",
+        "能级跃迁",
+        "互补原理",
+        "哥本哈根诠释"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bohr.jpg",
+          "caption": "尼尔斯·玻尔历史照片",
+          "credit": "尼尔斯·玻尔历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-schrodinger",
+      "title": "埃尔温·薛定谔",
+      "english_title": "Erwin Schrödinger",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "year": 1926,
+      "end_year": 1961,
+      "year_display": "1887–1961（波动方程 1926）",
+      "region": "western",
+      "branches": [
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "chemistry_materials",
+        "life_medicine",
+        "philosophy_worldview"
+      ],
+      "summary": "奥地利物理学家，受德布罗意（Louis de Broglie）物质波启发建立波动力学与薛定谔方程，晚年撰写《生命是什么》直接启迪分子生物学。",
+      "popular_layer": {
+        "background": "玻尔（Niels Bohr）轨道规则虽算准了氢原子，对多电子原子与化学键却束手无策，且缺乏类似牛顿或麦克斯韦方程的基础演化方程。",
+        "core_insight": "薛定谔（Erwin Schrödinger）把微观粒子描写为随空间时间演化的连续“波函数 ψ”，原子定态自然表现为核周围的驻波模式，无需人为硬加轨道规则，并与海森堡（Werner Heisenberg）矩阵力学在数学上完全等价。",
+        "evolution_chain": "经玻恩（Max Born）给出波函数模平方代表概率密度的诠释后，薛定谔方程成为原子、分子、化学键与凝聚态能带计算的核心工作方程；他还设计“薛定谔的猫”佯谬反思宏观测量难题。",
+        "external_impact": "1944 年他从统计热力学与量子稳定态出发写就《生命是什么》，预言遗传信息储存在“非周期性晶体”中，直接感召物理学家转向攻克 DNA 双螺旋结构。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1926 年四篇波动力学论文及诺贝尔物理学奖档案（1933）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-908",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1933 (Erwin Schrödinger). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "量子力学",
+        "人物"
+      ],
+      "keywords": [
+        "薛定谔",
+        "波函数",
+        "波动力学",
+        "薛定谔的猫",
+        "生命是什么"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-schrodinger.jpg",
+          "caption": "埃尔温·薛定谔历史照片",
+          "credit": "薛定谔历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "sci-heisenberg",
+      "title": "维尔纳·海森堡",
+      "english_title": "Werner Heisenberg",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "year": 1925,
+      "end_year": 1976,
+      "year_display": "1901–1976（矩阵力学 1925，不确定性 1927）",
+      "region": "western",
+      "branches": [
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "chemistry_materials"
+      ],
+      "summary": "德国理论物理学家，1925 年放弃不可观测的“电子轨道”图像创立矩阵力学，1927 年提出根本性的量子不确定性原理。",
+      "popular_layer": {
+        "background": "原子内部电子到底走什么轨道永远无法被显微镜直接看见，早期量子论陷入了经典轨道与量子规则互相打架的泥潭。",
+        "core_insight": "海森堡（Werner Heisenberg）干脆抛弃电子位置轨道执念，只保留实验可测的谱线频率与跃迁强度排成矩阵表进行运算（矩阵力学）；1927 年他进一步揭示位置与动量满足不可消除的不确定关系——位置越精确锁定，动量分布就越发散。",
+        "evolution_chain": "海森堡（Werner Heisenberg）与玻恩（Max Born）、约尔当（Pascual Jordan）的矩阵力学跟薛定谔波动力学迅速统一为标准量子力学，而狄拉克（Paul Dirac）紧接着将其与狭义相对论结合预言出反物质正电子。",
+        "external_impact": "不确定性原理彻底终结了拉普拉斯（Pierre-Simon Laplace）古典绝对决定论，迫使 20 世纪哲学重新思考“自然界的内在偶然性”。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1925–1927 年原著及诺贝尔物理学奖档案（1932）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          },
+          {
+            "id": "PHY-BIB-909",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1932 (Werner Heisenberg). nobelprize.org.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "量子力学",
+        "人物"
+      ],
+      "keywords": [
+        "海森堡",
+        "矩阵力学",
+        "不确定性原理",
+        "狄拉克"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-heisenberg.jpg",
+          "caption": "维尔纳·海森堡历史照片",
+          "credit": "海森堡历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "brk-xray-radioactivity",
+      "title": "X 射线、电子与天然放射性三大发现",
+      "english_title": "Discovery of X-Rays, Electron & Radioactivity (1895–1898)",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "year": 1896,
+      "end_year": 1898,
+      "year_display": "1895–1898",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "measurement_instruments"
+      ],
+      "impact_domains": [
+        "life_medicine",
+        "chemistry_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "短短三年间，伦琴 X 射线（1895）、贝克勒尔/居里放射性（1896–1898）与汤姆逊电子（1897）连续破除“原子不可分割”铁律，揭开现代物理序幕。",
+      "popular_layer": {
+        "background": "直到 1894 年仍有学者感慨物理学基本定律已被发现殆尽，只剩小数点后几位的精密修补。",
+        "core_insight": "三大发现接连击穿了经典边界：X 射线能看穿人体骨骼，汤姆逊（J. J. Thomson）测出阴极射线是比最轻氢原子还轻近两千倍的带负电基本粒子（电子），居里夫妇证明原子核自身蕴含剧烈能量且可以自发蜕变。",
+        "evolution_chain": "直接催生了原子结构探寻潮与放射性射线应用，打开从原子内部到原子核研究的全部新物理通道。",
+        "external_impact": "立即催生现代放射医学影像诊断与放疗；X 射线晶体衍射更成为 20 世纪解析无机晶体与生命大分子（蛋白质、DNA）三维结构的眼睛。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据物理学史教材（PHY-BIB-119）及对应诺贝尔奖档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "实验观测",
+        "世纪转折"
+      ],
+      "keywords": [
+        "X射线",
+        "电子",
+        "汤姆逊",
+        "贝克勒尔",
+        "放射性"
+      ],
+      "media": [
+        {
+          "type": "plate",
+          "src": "assets/media/brk-xray-hand.jpg",
+          "caption": "伦琴 1895 年拍摄的首批 X 射线透视影像之一",
+          "credit": "伦琴 1895 年 X 射线手骨透视片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        }
+      ]
+    },
+    {
+      "id": "brk-planck-quantum",
+      "title": "黑体辐射定律与能量量子假说",
+      "english_title": "Black-Body Radiation & Planck's Energy Quantum (1900)",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "year": 1900,
+      "end_year": 1900,
+      "year_display": "1900-12-14",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "thermodynamics_pneumatics"
+      ],
+      "impact_domains": [
+        "engineering_info",
+        "astronomy_cosmology"
+      ],
+      "summary": "普朗克为拟合 PTR 精密黑体光谱打破“自然界没有跳跃”的连续性信条，宣告微观能量只能按最小颗粒 hν 分立交换。",
+      "popular_layer": {
+        "background": "无论多么精密的经典力学和麦克斯韦（James Clerk Maxwell）电磁学联合计算高温空腔发光强度，在高频区结果都荒谬地趋于无穷大。",
+        "core_insight": "普朗克（Max Planck）发现只要高频振子需要攒够一份非常高的最小入场能量 hν 才能被激发振动，高温热能就再也分不到无限高频段，完美消除了紫外灾难并给出精确拟合全波段的黑体公式。",
+        "evolution_chain": "这颗由热力学公式逼出来的“能量子”种子，先后经爱因斯坦（Albert Einstein）光电效应和玻尔（Niels Bohr）能级扩展，长成了宏伟的量子力学。",
+        "external_impact": "黑体辐射定律不仅指导高温光学测温与照明工程，后来更成为测定宇宙大爆炸微波背景辐射温度（2.725 K）的绝对物理标尺。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1900 年原著及物理学史教材（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "理论提出",
+        "量子起源"
+      ],
+      "keywords": [
+        "黑体辐射",
+        "能量子",
+        "紫外灾难",
+        "普朗克公式"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "能量量子化与玻尔能级跃迁发射光子示意图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-photoelectric-effect",
+      "title": "光电效应与光量子理论",
+      "english_title": "Photoelectric Effect & Light Quanta (1905)",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "year": 1905,
+      "end_year": 1916,
+      "year_display": "1905（密立根实验验证 1916）",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "optics"
+      ],
+      "impact_domains": [
+        "engineering_info",
+        "chemistry_materials"
+      ],
+      "summary": "爱因斯坦大胆推广能量子概念，提出电磁波自身在发射与吸收时也由一份份“光量子（光子）”组成，完满解释金属光电发射阈值现象。",
+      "popular_layer": {
+        "background": "勒纳德（Philipp Lenard）实验发现：红光照金属无论照多亮都打不出电子，而微弱的紫外光一照立刻打出高能量电子，经典波动理论完全无法解释。",
+        "core_insight": "爱因斯坦（Albert Einstein）提出光束其实是一颗颗能量正比于频率的“光量子”流：红光单颗光子能量太小撞不出电子，调高光强只是增加子弹数量却不增加单颗威力；紫外光子单发能量够高，一击即把电子打出表面。",
+        "evolution_chain": "密立根（Robert Millikan）耗时十年试图推翻爱因斯坦公式，结果于 1916 年以极高精度反过来证实了该定律并测出普朗克常数；加上 1923 年康普顿（Arthur Compton）X 射线散射实验，光子粒子性彻底确立。",
+        "external_impact": "直接催生光电管、太阳能光伏电池、数码相机 CMOS 感光芯片与现代光电子信息产业。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据爱因斯坦 1905 年论点及诺贝尔物理学奖档案（1921）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-905",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1921 (Albert Einstein). nobelprize.org.",
+            "level": "A"
+          },
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "理论提出",
+        "光学",
+        "量子"
+      ],
+      "keywords": [
+        "光电效应",
+        "光子",
+        "光量子",
+        "密立根",
+        "光伏"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "光量子跃迁与微观波粒二象性概念示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-special-relativity",
+      "title": "狭义相对论与质能等价（E = mc²）",
+      "english_title": "Special Relativity & Mass–Energy Equivalence (1905)",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "year": 1905,
+      "end_year": 1905,
+      "year_display": "1905",
+      "region": "western",
+      "branches": [
+        "relativity",
+        "electromagnetism"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "military_geopolitics",
+        "engineering_info"
+      ],
+      "summary": "基于相对性原理与真空光速不变两条公设，推翻绝对时间与绝对同时性，揭示时间膨胀、尺缩效应以及质量与能量之间的惊人等价转化关系。",
+      "popular_layer": {
+        "background": "经典伽利略相对性原理（Galilean Relativity）认为速度可以简单加减，但这与麦克斯韦（James Clerk Maxwell）方程算出恒定真空光速 c 发生不可调和的矛盾。",
+        "core_insight": "爱因斯坦（Albert Einstein）毅然放弃牛顿（Isaac Newton）的“绝对统一时间”，让光速在所有匀速参考系中保持恒定：结果发现高速运动物体的时钟走得更慢、沿运动方向长度变短，“同时发生”成为相对观察者的概念，且微小质量 m 蕴藏着 mc² 的巨大能量。",
+        "evolution_chain": "闵可夫斯基（Hermann Minkowski）随即将其几何化为四维时空，为广义相对论及后来保罗·狄拉克（Paul Dirac）相对论性量子电子方程铺平道路。",
+        "external_impact": "E=mc² 解答了太阳数十亿年发光能量来源并直接打开核裂变与核聚变技术门户；粒子加速器与卫星同步时钟也必须按狭义相对论设计。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1905 年《论动体的电动力学》及物理学史教材（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "理论提出",
+        "相对论"
+      ],
+      "keywords": [
+        "狭义相对论",
+        "光速不变",
+        "时间膨胀",
+        "质能方程"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-relativity.svg",
+          "caption": "狭义相对论光钟时间膨胀与四维时空概念示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-rutherford-nucleus",
+      "title": "原子核式结构模型与玻尔原子论",
+      "english_title": "Rutherford Nuclear Atom & Bohr Quantum Atom (1911–1913)",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "year": 1911,
+      "end_year": 1913,
+      "year_display": "1911–1913",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "chemistry_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "卢瑟福由 α 散射定出中心原子核，玻尔随即用量子化定态跃迁解释电子轨道稳定性与氢原子谱线，揭开原子内部物理规律。",
+      "popular_layer": {
+        "background": "电子发现后急需回答正负电荷在原子内如何排布、为何不同元素发射的光谱呈现严格固定频率。",
+        "core_insight": "金箔大角度反散射证明质量与正电荷集中在极小原子核中，外围空间几乎全空；玻尔（Niels Bohr）把分立能级跳变规则装入该结构，算出与里德伯光谱常数精确吻合到小数点后五位的氢谱线。",
+        "evolution_chain": "虽然半经典“小太阳系轨道”图像在十年后即被概率波电子云替代，但分立能级与量子跃迁概念成为量子物理永久支柱。",
+        "external_impact": "把化学元素的性质、化合价和周期表排布规律彻底归结到原子核电荷数（原子序数）与外层电子壳层结构。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据物理学史教材与诺贝尔奖档案（PHY-BIB-119, 906, 907）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "实验观测",
+        "理论提出",
+        "原子物理"
+      ],
+      "keywords": [
+        "核式模型",
+        "α散射",
+        "玻尔原子",
+        "氢光谱"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "卢瑟福核式中心与玻尔分立能级跃迁示意图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-general-relativity",
+      "title": "广义相对论与 1919 年日食星光偏折验证",
+      "english_title": "General Relativity & 1919 Solar Eclipse Confirmation",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "year": 1915,
+      "end_year": 1919,
+      "year_display": "1915–1919",
+      "region": "western",
+      "branches": [
+        "relativity",
+        "astronomy_celestial"
+      ],
+      "impact_domains": [
+        "astronomy_cosmology",
+        "engineering_info",
+        "philosophy_worldview"
+      ],
+      "summary": "爱因斯坦 1915 年完成引力场方程把引力几何化为四维时空弯曲，1919 年爱丁顿日全食远征观测证实遥远星光经过太阳边缘如期弯曲。",
+      "popular_layer": {
+        "background": "牛顿（Isaac Newton）引力需要瞬间超距传递，且无法解释水星近日点每世纪多出 43 角秒的进动异常。",
+        "core_insight": "爱因斯坦（Albert Einstein）从自由落体失重“等效原理”出发，借助黎曼弯曲几何提出：质量与能量让周围四维时空像重球压在弹性蹦床上一样凹陷，行星与光线只是沿着弯曲时空中的最短“测地线”顺滑前行。该理论立即算准了水星 43 角秒进动，并预言星光经过太阳时会发生双倍于牛顿计算的偏折。",
+        "evolution_chain": "1919 年爱丁顿（Arthur Eddington）日食照片震撼世界，由此催生弗里德曼（Alexander Friedmann）—勒梅特（Georges Lemaître）—哈勃（Edwin Hubble）膨胀宇宙模型、黑洞预言与引力波预言。",
+        "external_impact": "现代卫星导航系统（GPS/北斗）必须同时计入高速时间变慢与弱引力场时钟变快两项相对论修正，否则每天定位误差将累计超过十公里。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1915/1919 年论文综述及物理学史教材（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "理论提出",
+        "实验观测",
+        "相对论"
+      ],
+      "keywords": [
+        "广义相对论",
+        "爱丁顿",
+        "星光偏折",
+        "水星进动"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-relativity.svg",
+          "caption": "广义相对论太阳弯曲周围时空并偏折遥远星光",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-quantum-mechanics-1926",
+      "title": "量子力学体系定型与中子发现",
+      "english_title": "Quantum Mechanics Synthesis, Dirac Equation & Neutron (1925–1932)",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "year": 1926,
+      "end_year": 1932,
+      "year_display": "1925–1932",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "chemistry_materials",
+        "engineering_info",
+        "philosophy_worldview"
+      ],
+      "summary": "1925–1928 年矩阵力学、薛定谔方程、不确定性原理、狄拉克相对论方程合流定型完整量子力学框架；1932 年查德威克发现中子揭开原子核组成之谜。",
+      "popular_layer": {
+        "background": "早期旧量子论像东拼西凑的补丁，亟需自洽的基础数学公理，而原子核质量为何约是质子电荷数的两倍也长期成谜。",
+        "core_insight": "海森堡（Werner Heisenberg）、薛定谔（Erwin Schrödinger）、玻恩（Max Born）与狄拉克（Paul Dirac）构建出以线性算符、态矢量和概率幅为核心的全新微观动力学（同时从方程自然导出电子自旋与正电子）；1932 年查德威克（James Chadwick）发现不带电的中子，至此质子+中子+电子的完整物质结构拼图严丝合缝。",
+        "evolution_chain": "量子力学马上向固体晶格（能带论）、化学共价键（量子化学）和原子核裂变反应（不带电中子能毫无阻碍打进带正电重核！）全面爆发。",
+        "external_impact": "人类从此掌握了从微观能带和原子核层面理解材料导电性、磁性、化学反应与核能释放的总钥匙。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据物理学史教材与对应诺贝尔奖档案（1932, 1933, 1935）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "大综合",
+        "量子力学",
+        "核物理"
+      ],
+      "keywords": [
+        "量子力学",
+        "狄拉克方程",
+        "正电子",
+        "查德威克",
+        "中子"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "微观电子概率波干涉与矩阵/波动力学体系示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-relativity-spacetime",
+      "title": "相对论时空观与等效弯曲几何",
+      "english_title": "Relativistic Spacetime & Curved Geometry Paradigm",
+      "node_kind": "concept",
+      "era_id": "era-05",
+      "year": 1915,
+      "end_year": 1932,
+      "year_display": "1905–1932",
+      "region": "western",
+      "branches": [
+        "relativity",
+        "astrophysics_cosmology"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "astronomy_cosmology"
+      ],
+      "summary": "彻底告别独立流逝的“绝对时间”与空洞平坦的“绝对舞台空间”，把时空合为受物质能量分布塑造并参与动力学演化的活跃物理实体。",
+      "popular_layer": {
+        "background": "自伽利略（Galileo Galilei）和牛顿（Isaac Newton）以来，时间与空间被当作固定不变、对宇宙万物毫无反应的背景容器。",
+        "core_insight": "相对论表明：时间与空间交织为四维统一体，运动速度改变钟表与尺子的度规；在宇宙尺度上，时空自身会弯曲、膨胀并能像池塘水波一样传播引力涟漪。",
+        "evolution_chain": "确立了此后一切基础物理理论必须遵守的对称性底线——任何基本物理定律必须在洛伦兹变换或广义坐标变换下保持形式不变。",
+        "external_impact": "打破了哲学先验绝对空间时空观念，促成 20 世纪分析哲学与宇宙起源科学化。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据物理学史与科学哲学综合梳理（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "科学概念",
+        "时空观"
+      ],
+      "keywords": [
+        "四维时空",
+        "洛伦兹对称",
+        "时空弯曲",
+        "对称性原理"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-relativity.svg",
+          "caption": "狭义时间膨胀与广义时空几何弯曲双层图景",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-quantum-mechanics",
+      "title": "波粒二象性、概率幅与量子不确定性",
+      "english_title": "Wave–Particle Duality, Probability Amplitude & Uncertainty",
+      "node_kind": "concept",
+      "era_id": "era-05",
+      "year": 1927,
+      "end_year": 1932,
+      "year_display": "1924–1932",
+      "region": "western",
+      "branches": [
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "chemistry_materials",
+        "engineering_info"
+      ],
+      "summary": "微观实体不能简化为经典小弹球或经典水波，只能以概率波函数叠加与本征态跃迁刻画，观测精度存在由普朗克常数锁定的内在极限。",
+      "popular_layer": {
+        "background": "人们习惯追踪一颗弹珠的精确位置和速度，并假设哪怕不去看它，它也处于确定的位置和轨迹上。",
+        "core_insight": "电子既会在双缝后干涉（波动性），又总在探测器屏幕上打出一个个完整小点（粒子性）。量子态演化是平滑确定的波函数叠加，但一旦测量，结果只能按概率随机坍缩落定，位置与动量永远无法同时无限精准确定。",
+        "evolution_chain": "不仅颠覆了经典力学决定论，而且借助量子叠加与泡利不相容原理直接解释了整个固体导电性（金属/半导体/绝缘体）与元素化学性质。",
+        "external_impact": "触发了持续百年的量子力学诠释争论与实在论哲学重构，并在当代转化为量子计算与量子通信的信息资源。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据量子力学史及玻尔—爱因斯坦争论文献综述（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "科学概念",
+        "量子力学"
+      ],
+      "keywords": [
+        "波粒二象性",
+        "不确定性",
+        "量子叠加",
+        "泡利不相容"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "波粒二象性与双缝概率幅干涉概念示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-solvay-1927",
+      "title": "第五届索尔维会议与玻尔—爱因斯坦论战",
+      "english_title": "1927 Solvay Conference & Bohr–Einstein Debates",
+      "node_kind": "milestone",
+      "era_id": "era-05",
+      "year": 1927,
+      "end_year": 1935,
+      "year_display": "1927–1935",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "methodology_institution"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "1927 年布鲁塞尔第五届索尔维会议汇聚 29 位顶尖物理学家（17 位诺奖得主），爱因斯坦与玻尔围绕量子力学完备性展开科学史上最著名的思想交锋。",
+      "popular_layer": {
+        "background": "随着矩阵力学与波动力学刚刚合流，物理学界内部对于这套充满概率与不确定性的理论究竟是终极规律还是权宜过渡，爆发出深刻分裂。",
+        "core_insight": "每天早餐时爱因斯坦（Albert Einstein）都精心设计一个试图绕开不确定性原理的思想实验（如狭缝反冲或光子箱称重），玻尔（Niels Bohr）与合作者们则夜以继日分析，甚至用爱因斯坦自己的广义相对论引力红移成功化解反驳，捍卫了量子力学的自洽性。",
+        "evolution_chain": "论战在 1935 年演变为著名的 EPR 佯谬（质疑量子纠缠的“幽灵超距作用”），迫使贝尔（John Bell）在三十年后设计出可用实验判决的贝尔不等式。",
+        "external_impact": "成为国际大科学协作会议与“通过建设性学术交锋澄清根本哲学问题”的永恒典范。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1927 年索尔维会议档案记录及物理学史专著（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "学术论争",
+        "机构建制"
+      ],
+      "keywords": [
+        "索尔维会议",
+        "玻尔爱因斯坦论战",
+        "EPR佯谬",
+        "哥本哈根"
+      ],
+      "media": [
+        {
+          "type": "plate",
+          "src": "assets/media/mil-solvay-1927.jpg",
+          "caption": "1927 年第五届索尔维会议“电子与光子”群英合影",
+          "credit": "1927 年索尔维会议合影（Benjamin Couprie 摄），公有领域（Wikimedia Commons）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-medical-imaging-quantum-chem",
+      "title": "现代医学影像、量子化学与膨胀宇宙学诞生",
+      "english_title": "Medical Radiography, Quantum Chemistry & Expanding Cosmology",
+      "node_kind": "impact",
+      "era_id": "era-05",
+      "year": 1929,
+      "end_year": 1932,
+      "year_display": "1896–1932",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "relativity",
+        "optics"
+      ],
+      "impact_domains": [
+        "life_medicine",
+        "chemistry_materials",
+        "astronomy_cosmology"
+      ],
+      "summary": "X 射线与放射性重塑现代临床医学，薛定谔与泡利彻底从电子量子轨道推导出化学键本质，而广义相对论配合哈勃红移观测揭示宇宙正在膨胀。",
+      "popular_layer": {
+        "background": "在 20 世纪之前，医学看不见活体内脏骨骼，化学不知两个相同氢原子为何能手拉手形成稳定氢气分子，天文学则把银河系当作永恒静止的宇宙全部。",
+        "core_insight": "物理学的三大跨越各自引发跨界地震：X 光与放疗进入现代医院；海特勒（Walter Heitler）、伦敦（Fritz London）与鲍林（Linus Pauling）用量子波函数重叠交叠完美解释了化学共价键；1929 年哈勃（Edwin Hubble）发现河外星系退行红移，与爱因斯坦场方程预言吻合确立膨胀宇宙图景。",
+        "evolution_chain": "量子化学与 X 射线衍射的结合马上把战线推进到了生命大分子领域，促成战后分子生物学革命。",
+        "external_impact": "真正把“数理化天地生”五大基础学科打通为同一张量子与时空底层拼图。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据物理学史教材及交叉学科史综述（PHY-BIB-119）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "PHY-BIB-119",
+            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "相对论量子",
+        "跨领域影响",
+        "医学",
+        "化学",
+        "宇宙学"
+      ],
+      "keywords": [
+        "医学影像",
+        "量子化学",
+        "共价键",
+        "哈勃膨胀",
+        "红移"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e05-001",
+      "source": "sci-roentgen",
+      "target": "brk-xray-radioactivity",
+      "relation_type": "authored_or_led",
+      "label": "发现穿透 X 射线",
+      "note": "伦琴（Wilhelm Röntgen）1895 年发现 X 射线开启微观探测浪潮。"
+    },
+    {
+      "id": "e05-002",
+      "source": "sci-curie",
+      "target": "brk-xray-radioactivity",
+      "relation_type": "authored_or_led",
+      "label": "发现钋镭确立放射性",
+      "note": "玛丽·居里（Marie Curie）提纯强放射性新元素并证实其属原子内禀性质。"
+    },
+    {
+      "id": "e05-003",
+      "source": "brk-xray-radioactivity",
+      "target": "imp-medical-imaging-quantum-chem",
+      "relation_type": "impacted",
+      "label": "奠基医学放射透视与放疗",
+      "note": "X 射线影像与放射治疗迅速改变现代外科与肿瘤医学。"
+    },
+    {
+      "id": "e05-004",
+      "source": "brk-xray-radioactivity",
+      "target": "brk-rutherford-nucleus",
+      "relation_type": "verified_or_enabled",
+      "label": "提供原子内部探针 α 粒子",
+      "note": "卢瑟福（Ernest Rutherford）利用天然放射性射出的高能 α 粒子轰击金箔。"
+    },
+    {
+      "id": "e05-005",
+      "source": "con-entropy-statistical",
+      "target": "brk-planck-quantum",
+      "relation_type": "built_on",
+      "label": "借用统计熵推导辐射",
+      "note": "普朗克（Max Planck）运用玻尔兹曼（Ludwig Boltzmann）概率计数法处理黑体能量分配。"
+    },
+    {
+      "id": "e05-006",
+      "source": "mil-cavendish-lab-physikalisch",
+      "target": "brk-planck-quantum",
+      "relation_type": "catalyzed",
+      "label": "PTR 精密黑体光谱触发",
+      "note": "德国帝国物理技术研究所的高精度黑体实测曲线迫使普朗克（Max Planck）修正经典公式。"
+    },
+    {
+      "id": "e05-007",
+      "source": "sci-planck",
+      "target": "brk-planck-quantum",
+      "relation_type": "authored_or_led",
+      "label": "提出能量子假说",
+      "note": "普朗克（Max Planck）引入作用量子 h 消除黑体辐射紫外灾难。"
+    },
+    {
+      "id": "e05-008",
+      "source": "brk-planck-quantum",
+      "target": "brk-photoelectric-effect",
+      "relation_type": "built_on",
+      "label": "推广为光自身量子化",
+      "note": "爱因斯坦（Albert Einstein）将不连续能量子概念推广到传播中的电磁光波。"
+    },
+    {
+      "id": "e05-009",
+      "source": "brk-hertz-waves",
+      "target": "brk-photoelectric-effect",
+      "relation_type": "catalyzed",
+      "label": "意外发现紫外光电效应",
+      "note": "赫兹（Heinrich Hertz）与勒纳德（Philipp Lenard）观测到光照射金属逸出电子阈值反常。"
+    },
+    {
+      "id": "e05-010",
+      "source": "sci-einstein",
+      "target": "brk-photoelectric-effect",
+      "relation_type": "authored_or_led",
+      "label": "创立光量子理论",
+      "note": "爱因斯坦（Albert Einstein）以光量子碰撞解释电子最大动能只依赖频率。"
+    },
+    {
+      "id": "e05-011",
+      "source": "brk-maxwell-equations",
+      "target": "brk-special-relativity",
+      "relation_type": "built_on",
+      "label": "电磁不变性倒逼时空重构",
+      "note": "维护麦克斯韦（James Clerk Maxwell）方程在所有惯性系中的协变光速。"
+    },
+    {
+      "id": "e05-012",
+      "source": "brk-michelson-morley",
+      "target": "brk-special-relativity",
+      "relation_type": "catalyzed",
+      "label": "以太零结果否定绝对静止",
+      "note": "未测出以太漂移有力支撑真空光速与观察者运动无关。"
+    },
+    {
+      "id": "e05-013",
+      "source": "con-inertia-relativity",
+      "target": "brk-special-relativity",
+      "relation_type": "built_on",
+      "label": "相对性原理升华至电磁光",
+      "note": "爱因斯坦（Albert Einstein）将伽利略（Galileo Galilei）力学相对性推广为普适物理相对性。"
+    },
+    {
+      "id": "e05-014",
+      "source": "sci-einstein",
+      "target": "brk-special-relativity",
+      "relation_type": "authored_or_led",
+      "label": "确立狭义相对论与质能式",
+      "note": "发表 1905 年革命性论文改写时间、同时性与质量能量等价。"
+    },
+    {
+      "id": "e05-015",
+      "source": "sci-rutherford",
+      "target": "brk-rutherford-nucleus",
+      "relation_type": "authored_or_led",
+      "label": "金箔散射定出原子核",
+      "note": "卢瑟福（Ernest Rutherford）推翻实心布丁模型确立中心微小正电原子核。"
+    },
+    {
+      "id": "e05-016",
+      "source": "sci-bohr",
+      "target": "brk-rutherford-nucleus",
+      "relation_type": "authored_or_led",
+      "label": "引入量子定态稳住原子",
+      "note": "玻尔（Niels Bohr）将能量量子跃迁结合核式模型算准氢原子分立光谱。"
+    },
+    {
+      "id": "e05-017",
+      "source": "brk-photoelectric-effect",
+      "target": "brk-rutherford-nucleus",
+      "relation_type": "built_on",
+      "label": "光子跃迁公式直接援引",
+      "note": "玻尔（Niels Bohr）直接借用 hν 光子公式描述电子轨道跳变发光。"
+    },
+    {
+      "id": "e05-018",
+      "source": "brk-special-relativity",
+      "target": "brk-general-relativity",
+      "relation_type": "built_on",
+      "label": "从平直四维时空拓展至引力",
+      "note": "将相对论推广至加速参考系与引力场，完成等效原理几何化。"
+    },
+    {
+      "id": "e05-019",
+      "source": "sci-einstein",
+      "target": "brk-general-relativity",
+      "relation_type": "authored_or_led",
+      "label": "建立引力场方程",
+      "note": "爱因斯坦（Albert Einstein）完成广义相对论并由 1919 年日食星光偏折验证。"
+    },
+    {
+      "id": "e05-020",
+      "source": "brk-general-relativity",
+      "target": "con-relativity-spacetime",
+      "relation_type": "authored_or_led",
+      "label": "重塑弯曲活跃时空观",
+      "note": "时空不再是绝对静止舞台，转为与物质能量相互耦合的几何载体。"
+    },
+    {
+      "id": "e05-021",
+      "source": "con-universal-gravitation",
+      "target": "brk-general-relativity",
+      "relation_type": "challenged_or_overturned",
+      "label": "修正牛顿绝对超距引力",
+      "note": "在强引力场与高速边界用时空曲率取代瞬时平方反比超距力。"
+    },
+    {
+      "id": "e05-022",
+      "source": "con-relativity-spacetime",
+      "target": "imp-medical-imaging-quantum-chem",
+      "relation_type": "impacted",
+      "label": "支撑膨胀宇宙学与红移观测",
+      "note": "广义相对论演化方程与哈勃（Edwin Hubble）观测共同创立大爆炸现代宇宙学。"
+    },
+    {
+      "id": "e05-023",
+      "source": "sci-heisenberg",
+      "target": "brk-quantum-mechanics-1926",
+      "relation_type": "authored_or_led",
+      "label": "创立矩阵力学与不确定性",
+      "note": "海森堡（Werner Heisenberg）仅基于可观测量构建微观力学并揭示精度下限。"
+    },
+    {
+      "id": "e05-024",
+      "source": "sci-schrodinger",
+      "target": "brk-quantum-mechanics-1926",
+      "relation_type": "authored_or_led",
+      "label": "建立波动力学薛定谔方程",
+      "note": "薛定谔（Erwin Schrödinger）用连续波动方程统一描述原子定态与物质波。"
+    },
+    {
+      "id": "e05-025",
+      "source": "brk-rutherford-nucleus",
+      "target": "brk-quantum-mechanics-1926",
+      "relation_type": "built_on",
+      "label": "半经典量子论升级为完整体系",
+      "note": "解决多电子原子及光谱强度难题，形成完备微观力学并由中子完善核拼图。"
+    },
+    {
+      "id": "e05-026",
+      "source": "brk-quantum-mechanics-1926",
+      "target": "con-quantum-mechanics",
+      "relation_type": "authored_or_led",
+      "label": "确立微观概率与波粒二象性",
+      "note": "巩固叠加原理、玻恩（Max Born）概率诠释与不确定性哲学基准。"
+    },
+    {
+      "id": "e05-027",
+      "source": "sci-bohr",
+      "target": "mil-solvay-1927",
+      "relation_type": "debated_or_competed",
+      "label": "捍卫哥本哈根互补诠释",
+      "note": "玻尔（Niels Bohr）在索尔维会议上逐一回应爱因斯坦（Albert Einstein）思想实验挑战。"
+    },
+    {
+      "id": "e05-028",
+      "source": "sci-einstein",
+      "target": "mil-solvay-1927",
+      "relation_type": "debated_or_competed",
+      "label": "质疑量子完备性与概率",
+      "note": "爱因斯坦（Albert Einstein）以系列思想实验与 EPR 佯谬挑战微观非定域概率论。"
+    },
+    {
+      "id": "e05-029",
+      "source": "mil-solvay-1927",
+      "target": "con-quantum-mechanics",
+      "relation_type": "catalyzed",
+      "label": "在交锋中淬炼诠释共识",
+      "note": "玻尔—爱因斯坦大论战厘清了量子测量、互补与纠缠非定域本质。"
+    },
+    {
+      "id": "e05-030",
+      "source": "con-quantum-mechanics",
+      "target": "imp-medical-imaging-quantum-chem",
+      "relation_type": "impacted",
+      "label": "量子力学彻底阐明化学键",
+      "note": "海特勒—伦敦与鲍林（Linus Pauling）以电子波函数叠加解释分子成键与周期律。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">核裂变链式反应、晶体管能带与费曼图（Fission, Transistor &amp; QED）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">原子核释放百万倍于化学燃烧的能量，固体量子能带催生信息时代，量子电动力学实现极高精度计算</text>
+
+  <!-- Panel 1: Nuclear fission -->
+  <rect x="22" y="72" width="190" height="258" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="117" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">① 核裂变链式反应</text>
+  <circle cx="48" cy="176" r="6" fill="#334155"/>
+  <line x1="56" y1="176" x2="86" y2="176" stroke="#334155" stroke-width="2"/>
+  <circle cx="106" cy="176" r="18" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="106" y="180" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">U-235</text>
+  <circle cx="164" cy="142" r="11" fill="#fee2e2" stroke="#dc2626"/>
+  <circle cx="164" cy="210" r="11" fill="#fee2e2" stroke="#dc2626"/>
+  <line x1="124" y1="168" x2="152" y2="148" stroke="#dc2626" stroke-width="1.8"/>
+  <line x1="124" y1="184" x2="152" y2="204" stroke="#dc2626" stroke-width="1.8"/>
+  <circle cx="186" cy="166" r="4" fill="#334155"/>
+  <circle cx="186" cy="186" r="4" fill="#334155"/>
+  <text x="117" y="256" text-anchor="middle" font-size="11" fill="#1e293b">中子轰击重核分裂</text>
+  <text x="117" y="274" text-anchor="middle" font-size="11" fill="#475569">释放质量亏损能量并</text>
+  <text x="117" y="292" text-anchor="middle" font-size="11" fill="#475569">放出 2–3 个新中子</text>
+
+  <!-- Panel 2: Transistor / Band gap -->
+  <rect x="225" y="72" width="190" height="258" rx="10" fill="#ffffff" stroke="#047857" stroke-width="1.5"/>
+  <text x="320" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#047857">② 半导体能带与晶体管</text>
+  <rect x="255" y="128" width="130" height="32" rx="4" fill="#d1fae5" stroke="#047857"/>
+  <text x="320" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#065f46">导带（可自由导电）</text>
+  <text x="320" y="182" text-anchor="middle" font-size="10.5" fill="#b45309" font-weight="700">禁带宽度（掺杂调控）</text>
+  <rect x="255" y="196" width="130" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+  <text x="320" y="216" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a">价带（束缚电子）</text>
+  <text x="320" y="256" text-anchor="middle" font-size="11" fill="#1e293b">1947 贝尔实验室突破</text>
+  <text x="320" y="274" text-anchor="middle" font-size="11" fill="#475569">微弱栅压控制电流通断</text>
+  <text x="320" y="292" text-anchor="middle" font-size="11" fill="#475569">直接开启芯片与信息时代</text>
+
+  <!-- Panel 3: Feynman Diagram -->
+  <rect x="428" y="72" width="190" height="258" rx="10" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="523" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#6d28d9">③ 量子电动力学费曼图</text>
+  <line x1="454" y1="136" x2="494" y2="180" stroke="#1d4ed8" stroke-width="2.4"/>
+  <line x1="454" y1="224" x2="494" y2="180" stroke="#1d4ed8" stroke-width="2.4"/>
+  <!-- Photon wavy line -->
+  <path d="M 494 180 Q 504 168 514 180 T 534 180 T 554 180" fill="none" stroke="#f59e0b" stroke-width="2.6"/>
+  <line x1="554" y1="180" x2="594" y2="136" stroke="#1d4ed8" stroke-width="2.4"/>
+  <line x1="554" y1="180" x2="594" y2="224" stroke="#1d4ed8" stroke-width="2.4"/>
+  <circle cx="494" cy="180" r="4" fill="#be123c"/>
+  <circle cx="554" cy="180" r="4" fill="#be123c"/>
+  <text x="524" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">虚光子 γ</text>
+  <text x="523" y="256" text-anchor="middle" font-size="11" fill="#1e293b">粒子通过交换规范玻色子</text>
+  <text x="523" y="274" text-anchor="middle" font-size="11" fill="#475569">传递电磁/弱/强相互作用</text>
+  <text x="523" y="292" text-anchor="middle" font-size="11" fill="#475569">成为标准模型核心工具语言</text>
+</svg>

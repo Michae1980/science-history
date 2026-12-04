@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">粒子物理标准模型与现代宇宙构成（Standard Model &amp; Dark Universe）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">极微观下三代基本粒子与三种规范力高度统一；极宏观下人类熟知的普通物质仅占宇宙约 5%</text>
+
+  <!-- Left: Standard Model table -->
+  <rect x="24" y="72" width="322" height="258" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="185" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">① 粒子物理标准模型核心家族</text>
+  <!-- Quarks -->
+  <rect x="42" y="112" width="168" height="72" rx="8" fill="#ede9fe" stroke="#6d28d9"/>
+  <text x="126" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b21b6">三代夸克（强力束缚成质子/中子）</text>
+  <text x="126" y="152" text-anchor="middle" font-size="11" fill="#1e293b">上(u) 粲(c) 顶(t)</text>
+  <text x="126" y="170" text-anchor="middle" font-size="11" fill="#1e293b">下(d) 奇(s) 底(b)</text>
+  <!-- Leptons -->
+  <rect x="42" y="194" width="168" height="72" rx="8" fill="#d1fae5" stroke="#047857"/>
+  <text x="126" y="214" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">三代轻子（电子与中微子）</text>
+  <text x="126" y="234" text-anchor="middle" font-size="11" fill="#1e293b">电子(e) μ子 τ子</text>
+  <text x="126" y="252" text-anchor="middle" font-size="11" fill="#1e293b">对应三代电中性中微子</text>
+  <!-- Gauge Bosons + Higgs -->
+  <rect x="222" y="112" width="108" height="104" rx="8" fill="#ffe4e6" stroke="#be123c"/>
+  <text x="276" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9f1239">传力规范玻色子</text>
+  <text x="276" y="154" text-anchor="middle" font-size="11" fill="#1e293b">胶子 g（强力）</text>
+  <text x="276" y="174" text-anchor="middle" font-size="11" fill="#1e293b">光子 γ（电磁力）</text>
+  <text x="276" y="194" text-anchor="middle" font-size="11" fill="#1e293b">W± / Z⁰（弱力）</text>
+  <rect x="222" y="224" width="108" height="42" rx="8" fill="#fef3c7" stroke="#b45309"/>
+  <text x="276" y="243" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">希格斯玻色子 H</text>
+  <text x="276" y="258" text-anchor="middle" font-size="10" fill="#78350f">赋予基本粒子质量</text>
+  <text x="185" y="304" text-anchor="middle" font-size="11" fill="#475569">电弱统一与量子色动力学（QCD）完美协同</text>
+
+  <!-- Right: Cosmic energy budget -->
+  <rect x="362" y="72" width="254" height="258" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="489" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">② 现代宇宙质能构成（ΛCDM）</text>
+  <!-- Bar chart representation -->
+  <rect x="390" y="120" width="198" height="106" rx="8" fill="#0f172a"/>
+  <rect x="394" y="124" width="134" height="98" rx="5" fill="#4f46e5"/>
+  <text x="461" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">暗能量 ~68%</text>
+  <text x="461" y="186" text-anchor="middle" font-size="10" fill="#e0e7ff">驱动宇宙加速膨胀</text>
+  <rect x="531" y="124" width="42" height="98" rx="4" fill="#0d9488"/>
+  <text x="552" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">暗物质</text>
+  <text x="552" y="184" text-anchor="middle" font-size="10" fill="#ccfbf1">~27%</text>
+  <rect x="576" y="124" width="8" height="98" rx="2" fill="#f59e0b"/>
+  <text x="489" y="246" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b45309">橙色细条 ~5%：全部已知原子与星系</text>
+  <text x="489" y="274" text-anchor="middle" font-size="11" fill="#1e293b">鲁宾星系旋转曲线与 1998 超新星观测</text>
+  <text x="489" y="292" text-anchor="middle" font-size="11" fill="#475569">揭示标准模型之外仍有未知新物理疆域</text>
+</svg>

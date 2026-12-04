@@ -1,12 +1,10 @@
-const CACHE_NAME = "physics-history-pwa-v3";
-const CORE_ASSETS = [
+const CACHE_NAME = /* PHYHIST_SW_CACHE_NAME */ "science-history-pwa-dev";
+const CORE_ASSETS = /* PHYHIST_SW_CORE_ASSETS */ [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icon.svg",
-  "./data/index.js",
-  "./data/docs/docs_era_02.js",
-  "./data/ft/ft_era_02.js"
+  "./data/index.js"
 ];
 
 self.addEventListener("install", (event) => {
@@ -25,12 +23,34 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+  const reqUrl = new URL(event.request.url);
+  const isNetworkFirst =
+    event.request.mode === "navigate" ||
+    reqUrl.pathname.endsWith("/") ||
+    reqUrl.pathname.endsWith(".html") ||
+    reqUrl.pathname.endsWith(".js");
+
+  if (isNetworkFirst) {
+    event.respondWith(
+      fetch(event.request)
+        .then((resp) => {
+          if (resp.ok && reqUrl.origin === self.location.origin) {
+            const copy = resp.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          }
+          return resp;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
       return fetch(event.request).then((resp) => {
         const copy = resp.clone();
-        if (resp.ok && event.request.url.startsWith(self.location.origin)) {
+        if (resp.ok && reqUrl.origin === self.location.origin) {
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
         }
         return resp;

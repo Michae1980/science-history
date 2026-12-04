@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">精密扭秤测量与分析力学路径（Torsion Balance &amp; Principle of Least Action）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">18 世纪将力转化为极微弱扭角测量（库仑/卡文迪许），并用变分能量路径重构牛顿力学（欧拉/拉格朗日）</text>
+
+  <!-- Left: Torsion Balance -->
+  <rect x="24" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="167" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">① 库仑与卡文迪许精密扭秤</text>
+  <line x1="167" y1="112" x2="167" y2="210" stroke="#475569" stroke-width="2"/>
+  <circle cx="167" cy="112" r="6" fill="#334155"/>
+  <text x="180" y="132" font-size="10.5" fill="#475569">细金属悬丝</text>
+  <line x1="100" y1="210" x2="234" y2="210" stroke="#1e293b" stroke-width="3"/>
+  <circle cx="100" cy="210" r="10" fill="#f59e0b" stroke="#b45309"/>
+  <circle cx="234" cy="210" r="10" fill="#f59e0b" stroke="#b45309"/>
+  <!-- External attracting/repelling masses -->
+  <circle cx="82" cy="176" r="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="252" cy="244" r="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="82" y="180" text-anchor="middle" font-size="10" font-weight="700" fill="#1e3a8a">M / q</text>
+  <text x="252" y="248" text-anchor="middle" font-size="10" font-weight="700" fill="#1e3a8a">M / q</text>
+  <path d="M 96 196 Q 94 202 98 206" fill="none" stroke="#be123c" stroke-width="2"/>
+  <text x="167" y="286" text-anchor="middle" font-size="11.5" fill="#1e293b">1785 库仑测静电平方反比律</text>
+  <text x="167" y="304" text-anchor="middle" font-size="11.5" fill="#475569">1798 卡文迪许“称量地球”（测引力常数）</text>
+
+  <!-- Right: Principle of Least Action -->
+  <rect x="326" y="72" width="290" height="258" rx="10" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="471" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#6d28d9">② 分析力学：最小作用量与广义坐标</text>
+  <circle cx="366" cy="236" r="7" fill="#047857"/>
+  <text x="366" y="256" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">起点 A(t₁)</text>
+  <circle cx="576" cy="146" r="7" fill="#047857"/>
+  <text x="576" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">终点 B(t₂)</text>
+  <!-- Virtual paths -->
+  <path d="M 366 236 Q 420 120 576 146" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <path d="M 366 236 Q 510 264 576 146" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <!-- True stationary action path -->
+  <path d="M 366 236 Q 465 186 576 146" fill="none" stroke="#6d28d9" stroke-width="3"/>
+  <text x="462" y="180" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6d28d9">真实物理路径（作用量取极值）</text>
+  <text x="471" y="286" text-anchor="middle" font-size="11.5" fill="#1e293b">用标量“动能与势能差”替代繁琐受力矢量分解</text>
+  <text x="471" y="304" text-anchor="middle" font-size="11.5" fill="#475569">欧拉—拉格朗日体系直通 20 世纪量子场论</text>
+</svg>

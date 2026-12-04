@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">引力波探测与量子纠缠前沿（LIGO Gravitational Waves &amp; Quantum Information）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">激光干涉测量比质子还小万倍的时空涟漪；量子非定域纠缠成为量子通信与量子计算资源</text>
+
+  <!-- Left: LIGO L-arm interferometer -->
+  <rect x="24" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="167" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0284c7">① LIGO 4 公里双臂激光干涉仪</text>
+  <!-- Laser -->
+  <rect x="44" y="220" width="44" height="20" rx="4" fill="#fee2e2" stroke="#dc2626"/>
+  <text x="66" y="234" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">激光</text>
+  <!-- Beamsplitter -->
+  <line x1="122" y1="216" x2="146" y2="242" stroke="#0284c7" stroke-width="3"/>
+  <!-- Arms -->
+  <line x1="88" y1="230" x2="262" y2="230" stroke="#dc2626" stroke-width="2"/>
+  <line x1="134" y1="230" x2="134" y2="120" stroke="#dc2626" stroke-width="2"/>
+  <rect x="262" y="216" width="10" height="28" fill="#334155"/>
+  <rect x="120" y="114" width="28" height="10" fill="#334155"/>
+  <!-- Detector -->
+  <line x1="134" y1="230" x2="134" y2="270" stroke="#dc2626" stroke-width="2"/>
+  <rect x="108" y="270" width="52" height="18" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+  <text x="134" y="283" text-anchor="middle" font-size="10" font-weight="700" fill="#1e3a8a">探测器</text>
+  <!-- Ripples -->
+  <circle cx="222" cy="156" r="14" fill="none" stroke="#6d28d9" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <circle cx="222" cy="156" r="26" fill="none" stroke="#6d28d9" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="222" y="159" text-anchor="middle" font-size="10" font-weight="700" fill="#6d28d9">双黑洞并合</text>
+  <text x="167" y="308" text-anchor="middle" font-size="11.5" fill="#1e293b">一臂微伸另一臂微缩，干涉光强瞬间变化</text>
+
+  <!-- Right: Quantum Entanglement & Qubit -->
+  <rect x="326" y="72" width="290" height="258" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="471" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">② 量子纠缠与量子信息时代</text>
+  <circle cx="386" cy="176" r="24" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text x="386" y="180" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b21b6">粒子 A</text>
+  <circle cx="556" cy="176" r="24" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text x="556" y="180" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b21b6">粒子 B</text>
+  <path d="M 412 176 Q 471 146 530 176" fill="none" stroke="#be123c" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <path d="M 412 176 Q 471 206 530 176" fill="none" stroke="#047857" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <text x="471" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#be123c">贝尔不等式实验证伪定域隐变量</text>
+  <rect x="356" y="218" width="230" height="44" rx="8" fill="#d1fae5" stroke="#047857"/>
+  <text x="471" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">量子密钥分发（如墨子号卫星）</text>
+  <text x="471" y="254" text-anchor="middle" font-size="11" fill="#065f46">量子纠错与后量子加密推动安全革命</text>
+  <text x="471" y="294" text-anchor="middle" font-size="11.5" fill="#1e293b">量子力学从“解释物质”迈向“主动操控量子态”</text>
+</svg>

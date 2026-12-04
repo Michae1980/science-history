@@ -1,7 +1,7 @@
 {
-  "name": "物理学发展史 · 脉络与跨领域影响工作台",
-  "short_name": "物理学史工作台",
-  "description": "以时间演进为骨架、以实体关联为网络、兼具深度科普与跨领域影响视野的离线物理史静态工作台。",
+  "name": "科学发展史 · 脉络与跨领域影响工作台",
+  "short_name": "科学史工作台",
+  "description": "以时间演进为骨架、以实体关联为网络、兼具深度科普与跨领域影响视野的离线科学史静态工作台。",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f8f7f4",
