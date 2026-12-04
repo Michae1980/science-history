@@ -1,0 +1,192 @@
+{
+  "pack_kind": "cross_links",
+  "title": "物理学与化学跨学科演化关联包",
+  "description": "串联从古典四元素、微粒气体、伏打电堆、原子统计、放射性与量子化学键到 X 射线晶体学、碳纳米材料及 AI 科学计算的物理—化学双向演化脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xpc-01",
+      "source": "con-aristotelian-physics",
+      "target": "con-chem-four-elements-sulfur-mercury",
+      "relation_type": "parallel_with",
+      "label": "共享古典四元素自然哲学根基",
+      "note": "亚里士多德土水气火四元素与性质转化框架同时统治了古代物理学与中世纪炼金术。"
+    },
+    {
+      "id": "xpc-02",
+      "source": "mil-house-of-wisdom",
+      "target": "sci-chem-jabir",
+      "relation_type": "catalyzed",
+      "label": "巴格达学术翻译滋养阿拉伯实验化学",
+      "note": "阿拔斯王朝翻译与实验环境支撑了贾比尔与拉齐的蒸馏器具与试剂分类体系。"
+    },
+    {
+      "id": "xpc-03",
+      "source": "sci-boyle",
+      "target": "con-chem-corpuscular-matter",
+      "relation_type": "authored_or_led",
+      "label": "确立微粒论与元素操作定义",
+      "note": "波义耳在《怀疑的化学家》中以实验不可再分解判据与微粒重排观动摇古典元素说。"
+    },
+    {
+      "id": "xpc-04",
+      "source": "brk-boyle-chemistry-gas",
+      "target": "brk-chem-fixed-air-pneumatic",
+      "relation_type": "built_on",
+      "label": "定量气体规律开启气动化学",
+      "note": "波义耳气体压强体积定量实验直接启发 18 世纪布莱克与卡文迪许的气体分离称量研究。"
+    },
+    {
+      "id": "xpc-05",
+      "source": "brk-boyle-chemistry-gas",
+      "target": "brk-chem-phosphorus-discovery",
+      "relation_type": "catalyzed",
+      "label": "公开复现制磷推动单质研究",
+      "note": "波义耳实验室独立复现并公开白磷制备工艺，加速了近代化学元素发现进程。"
+    },
+    {
+      "id": "xpc-06",
+      "source": "sci-cavendish",
+      "target": "brk-chem-fixed-air-pneumatic",
+      "relation_type": "authored_or_led",
+      "label": "发现可燃空气并测定水组成",
+      "note": "卡文迪许于 1766 年分离氢气并证明氢气在氧中燃烧生成纯水，推翻“水为元素”古训。"
+    },
+    {
+      "id": "xpc-07",
+      "source": "sci-cavendish",
+      "target": "brk-chem-oxygen-discovery",
+      "relation_type": "verified_or_enabled",
+      "label": "水合成实验为氧化说补全关键证据",
+      "note": "拉瓦锡结合卡文迪许水合成数据阐明水的氢氧组成，彻底巩固氧化燃烧理论。"
+    },
+    {
+      "id": "xpc-08",
+      "source": "mil-metric-system",
+      "target": "sci-chem-lavoisier",
+      "relation_type": "catalyzed",
+      "label": "拉瓦锡参与奠基公制质量标准",
+      "note": "拉瓦锡的精密天平计量理念直接融入法国大革命公制千克与米制基准制定。"
+    },
+    {
+      "id": "xpc-09",
+      "source": "brk-galvani-volta-battery",
+      "target": "brk-faraday-induction",
+      "relation_type": "verified_or_enabled",
+      "label": "化学电池提供稳恒直流电源",
+      "note": "伏打电堆提供的持续电流不仅开启电化学电解，也使奥斯特与法拉第得以发现电流磁效应与电磁感应。"
+    },
+    {
+      "id": "xpc-10",
+      "source": "sci-faraday",
+      "target": "brk-chem-electrolysis-alkali",
+      "relation_type": "authored_or_led",
+      "label": "确立电解两大定量定律",
+      "note": "法拉第继承导师戴维衣钵，定量揭示析出物质质量与通过电量的普适比例关系。"
+    },
+    {
+      "id": "xpc-11",
+      "source": "sci-faraday",
+      "target": "brk-chem-benzene-structure",
+      "relation_type": "verified_or_enabled",
+      "label": "1825 首次分离发现苯分子",
+      "note": "法拉第从照明煤气冷凝液中率先分离出苯（C₆H₆），四十年后凯库勒解开其六元环结构。"
+    },
+    {
+      "id": "xpc-12",
+      "source": "brk-chem-dalton-atomic-theory",
+      "target": "sci-boltzmann",
+      "relation_type": "built_on",
+      "label": "化学原子论支撑统计热力学",
+      "note": "道尔顿与阿伏伽德罗确立的原子—分子图像成为麦克斯韦与玻尔兹曼气体动理论的物理前提。"
+    },
+    {
+      "id": "xpc-13",
+      "source": "brk-carnot-cycle",
+      "target": "con-chem-thermodynamics-kinetics",
+      "relation_type": "built_on",
+      "label": "热力学定律演化为化学自由能判据",
+      "note": "热力学第一、第二定律经吉布斯发展为自由能与化学平衡定量准则。"
+    },
+    {
+      "id": "xpc-14",
+      "source": "sci-curie",
+      "target": "brk-chem-periodic-table",
+      "relation_type": "verified_or_enabled",
+      "label": "分离钋与镭充实放射性元素位",
+      "note": "玛丽·居里以艰苦的放射化学分级结晶分离出钋与镭，验证并扩展了门捷列夫周期表重元素区。"
+    },
+    {
+      "id": "xpc-15",
+      "source": "sci-rutherford",
+      "target": "con-chem-quantum-bond",
+      "relation_type": "verified_or_enabled",
+      "label": "核式原子模型指明化学键电子来源",
+      "note": "卢瑟福核式原子与玻尔壳层模型揭示化学性质由核外价电子排布决定，莫塞莱据原子序数定型现代周期表。"
+    },
+    {
+      "id": "xpc-16",
+      "source": "brk-quantum-mechanics-1926",
+      "target": "brk-chem-heitler-london-h2",
+      "relation_type": "built_on",
+      "label": "薛定谔方程首次解出氢分子共价键",
+      "note": "波动力学定型仅一年后，海特勒与伦敦便将其直接用于计算氢分子键能与键长，催生量子化学。"
+    },
+    {
+      "id": "xpc-17",
+      "source": "brk-xray-radioactivity",
+      "target": "brk-chem-xray-biomolecules",
+      "relation_type": "verified_or_enabled",
+      "label": "X 射线衍射赋能大分子三维解析",
+      "note": "伦琴发现 X 射线与布拉格晶体衍射方程成为霍奇金解析青霉素、维生素 B12 与胰岛素的根本工具。"
+    },
+    {
+      "id": "xpc-18",
+      "source": "brk-chem-nature-chemical-bond",
+      "target": "imp-dna-molecular-biology",
+      "relation_type": "impacted",
+      "label": "氢键与螺旋构型直通 DNA 双螺旋",
+      "note": "鲍林的蛋白质 α 螺旋、键长参数与氢键互补配对原则直接启发沃森与克里克建构 DNA 双螺旋模型。"
+    },
+    {
+      "id": "xpc-19",
+      "source": "brk-chem-fullerene-c60",
+      "target": "brk-graphene-topological",
+      "relation_type": "built_on",
+      "label": "零维富勒烯到二维石墨烯的低维碳脉络",
+      "note": "C₆₀ 富勒烯、碳纳米管与石墨烯共同构建起跨越凝聚态物理与纳米化学的低维碳材料谱系。"
+    },
+    {
+      "id": "xpc-20",
+      "source": "brk-chem-alphafold-protein-design",
+      "target": "imp-quantum-security-ai-materials",
+      "relation_type": "impacted",
+      "label": "AI 科学计算双向驱动材料与物理前沿",
+      "note": "AlphaFold 与生成式分子设计成为物理、化学与计算机科学深度交叉的标志性范式。"
+    },
+    {
+      "id": "xpc-21",
+      "source": "imp-chemistry-elements",
+      "target": "brk-chem-traite-chimie",
+      "relation_type": "built_on",
+      "label": "微粒元素转向在拉瓦锡革命集大成",
+      "note": "17 世纪波义耳开启的定量元素转向在 1789 年《化学基础论》完成全面体系化。"
+    },
+    {
+      "id": "xpc-22",
+      "source": "imp-physical-chemistry-materials",
+      "target": "brk-chem-haber-bosch-ammonia",
+      "relation_type": "catalyzed",
+      "label": "物理化学成熟直接落地高压催化工业",
+      "note": "19 世纪末确立的热力学与动力学理论在 20 世纪初通过合成氨工艺转化为现代化学工程。"
+    },
+    {
+      "id": "xpc-23",
+      "source": "sci-chem-davy",
+      "target": "sci-faraday",
+      "relation_type": "catalyzed",
+      "label": "皇家研究院师徒传承",
+      "note": "戴维发掘并提拔装订工学徒法拉第进入伦敦皇家研究院，开启电磁与电化学双重传奇。"
+    }
+  ]
+}

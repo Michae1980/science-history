@@ -225,11 +225,10 @@
   },
   {
     "filename": "sci-cavendish.jpg",
-    "source": "wiki:Henry Cavendish",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cavendish_Henry_signature.jpg/330px-Cavendish_Henry_signature.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Henry Cavendish",
     "credit": "亨利·卡文迪许水彩肖像，公有领域（Wikimedia Commons）",
     "bytes": 21923,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-coulomb-balance.jpg",
@@ -240,35 +239,31 @@
   },
   {
     "filename": "sci-young.jpg",
-    "source": "wiki:Thomas Young (scientist)",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Thomas_Young_by_Briggs_cropped.jpg/330px-Thomas_Young_by_Briggs_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Thomas Young (scientist)",
     "credit": "托马斯·杨肖像（Briggs 绘），公有领域（Wikimedia Commons）",
     "bytes": 25241,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-carnot.jpg",
-    "source": "wiki:Nicolas Léonard Sadi Carnot",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sadi_Carnot.jpeg/330px-Sadi_Carnot.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Nicolas Léonard Sadi Carnot",
     "credit": "萨迪·卡诺历史肖像，公有领域（Wikimedia Commons）",
     "bytes": 47206,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-faraday.jpg",
-    "source": "wiki:Michael Faraday",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Michael_Faraday_sitting_crop.jpg/330px-Michael_Faraday_sitting_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Michael Faraday",
     "credit": "迈克尔·法拉第肖像（Phillips 绘），公有领域（Wikimedia Commons）",
     "bytes": 30508,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-joule.jpg",
-    "source": "wiki:James Prescott Joule",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Joule_James_sitting.jpg/330px-Joule_James_sitting.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "James Prescott Joule",
     "credit": "詹姆斯·焦耳历史肖像，公有领域（Wikimedia Commons）",
     "bytes": 38779,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-maxwell.jpg",
@@ -279,163 +274,143 @@
   },
   {
     "filename": "sci-boltzmann.jpg",
-    "source": "wiki:Ludwig Boltzmann",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Boltzmann2.jpg/330px-Boltzmann2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Ludwig Boltzmann",
     "credit": "路德维希·玻尔兹曼历史照片，公有领域（Wikimedia Commons）",
     "bytes": 29444,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-hertz.jpg",
-    "source": "wiki:Heinrich Hertz",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/HEINRICH_HERTZ.JPG/330px-HEINRICH_HERTZ.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Heinrich Hertz",
     "credit": "海因里希·赫兹历史照片，公有领域（Wikimedia Commons）",
     "bytes": 27023,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-roentgen.jpg",
-    "source": "wiki:Wilhelm Röntgen",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg/330px-Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Wilhelm Röntgen",
     "credit": "威廉·伦琴历史照片，公有领域（Wikimedia Commons）",
     "bytes": 26590,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-curie.jpg",
-    "source": "wiki:Marie Curie",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c._1920s.jpg/330px-Marie_Curie_c._1920s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Marie Curie",
     "credit": "玛丽·居里历史照片，公有领域（Wikimedia Commons）",
     "bytes": 24832,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-planck.jpg",
-    "source": "wiki:Max Planck",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Max_Planck_%281858-1947%29.jpg/330px-Max_Planck_%281858-1947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Max Planck",
     "credit": "马克斯·普朗克历史照片，公有领域（Wikimedia Commons）",
     "bytes": 18272,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-einstein.jpg",
-    "source": "wiki:Albert Einstein",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/330px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Albert Einstein",
     "credit": "阿尔伯特·爱因斯坦肖像照片（1921），公有领域（Wikimedia Commons）",
     "bytes": 38674,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-rutherford.jpg",
-    "source": "wiki:Ernest Rutherford",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg/330px-Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Ernest Rutherford",
     "credit": "欧内斯特·卢瑟福历史照片，公有领域（Wikimedia Commons）",
     "bytes": 34301,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-bohr.jpg",
-    "source": "wiki:Niels Bohr",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Niels_Bohr.jpg/330px-Niels_Bohr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Niels Bohr",
     "credit": "尼尔斯·玻尔历史照片，公有领域（Wikimedia Commons）",
     "bytes": 36822,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-schrodinger.jpg",
-    "source": "wiki:Erwin Schrödinger",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg/330px-Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Erwin Schrödinger",
     "credit": "埃尔温·薛定谔历史照片，公有领域（Wikimedia Commons）",
     "bytes": 42016,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-heisenberg.jpg",
-    "source": "wiki:Werner Heisenberg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/330px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Werner Heisenberg",
     "credit": "维尔纳·海森堡历史照片，公有领域（Wikimedia Commons）",
     "bytes": 38956,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-xray-hand.jpg",
-    "source": "commons:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/500px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "Roentgen-x-ray-von-kolliker.jpg",
     "credit": "伦琴 1895 年首批 X 射线透视片，公有领域（Wikimedia Commons）",
     "bytes": 101142,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "mil-solvay-1927.jpg",
-    "source": "commons:Solvay conference 1927.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Solvay_conference_1927.jpg/500px-Solvay_conference_1927.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "Solvay conference 1927.jpg",
     "credit": "1927 年第五届索尔维会议物理学群英合影，公有领域（Wikimedia Commons）",
     "bytes": 63457,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-meitner.jpg",
-    "source": "wiki:Lise Meitner",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lise_Meitner_NatGeo.jpg/330px-Lise_Meitner_NatGeo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Lise Meitner",
     "credit": "莉泽·迈特纳历史照片，公有领域/CC（Wikimedia Commons）",
     "bytes": 24000,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-fermi.jpg",
-    "source": "wiki:Enrico Fermi",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Enrico_Fermi_1943-49.jpg/330px-Enrico_Fermi_1943-49.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Enrico Fermi",
     "credit": "恩里科·费米历史照片，公有领域（Wikimedia Commons）",
     "bytes": 40173,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-feynman.jpg",
-    "source": "wiki:Richard Feynman",
-    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Richard_Feynman_Nobel.jpg/330px-Richard_Feynman_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Richard Feynman",
     "credit": "理查德·费曼历史照片，公有领域（Wikimedia Commons）",
     "bytes": 36843,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-bardeen.jpg",
-    "source": "wiki:John Bardeen",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bardeen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "John Bardeen",
     "credit": "约翰·巴丁历史照片，公有领域（Wikimedia Commons）",
     "bytes": 63544,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-yang.jpg",
-    "source": "wiki:C. N. Yang",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HD.3F.010_%2811086446676%29%28Chen_Ning_Yang%29.jpg/330px-HD.3F.010_%2811086446676%29%28Chen_Ning_Yang%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "C. N. Yang",
     "credit": "杨振宁历史照片，公开百科档案（Wikimedia Commons）",
     "bytes": 44378,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-wu.jpg",
-    "source": "wiki:Chien-Shiung Wu",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chien-shiung_Wu_%281912-1997%29_C.jpg/330px-Chien-shiung_Wu_%281912-1997%29_C.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Chien-Shiung Wu",
     "credit": "吴健雄历史照片，公有领域（Wikimedia Commons）",
     "bytes": 47572,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-gellmann.jpg",
-    "source": "wiki:Murray Gell-Mann",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_%28cropped%29.jpg/330px-Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "Murray Gell-Mann",
     "credit": "默里·盖尔曼历史照片，开放许可（Wikimedia Commons）",
     "bytes": 23951,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "brk-first-transistor.jpg",
-    "source": "commons:Replica-of-first-transistor.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Replica-of-first-transistor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "Transistor",
     "credit": "贝尔实验室首枚点接触晶体管复制品，开放许可（Wikimedia Commons）",
     "bytes": 39892,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-weinberg.jpg",
@@ -506,5 +481,317 @@
     "credit": "石墨烯二维蜂窝晶格结构，开放许可（Wikimedia Commons）",
     "bytes": 37647,
     "status": "cached"
+  },
+  {
+    "filename": "sci-chem-jabir.jpg",
+    "source": "wiki:Jabir ibn Hayyan",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Man_Florence%2C_Ashburnham_1166_fol_12r.jpg/330px-Man_Florence%2C_Ashburnham_1166_fol_12r.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "贾比尔·伊本·哈扬历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 73101,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-al-razi.jpg",
+    "source": "wiki:Abu Bakr al-Razi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%D8%B2%DA%A9%D8%B1%DB%8C%D8%A7%DB%8C_%D8%B1%D8%A7%D8%B2%DB%8C_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_%28cropped%29.jpg/330px-%D8%B2%DA%A9%D8%B1%DB%8C%D8%A7%DB%8C_%D8%B1%D8%A7%D8%B2%DB%8C_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "拉齐历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 51027,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-agricola.jpg",
+    "source": "wiki:Georgius Agricola",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Georgius_Agricola.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "阿格里科拉历史版画肖像，公有领域（Wikimedia Commons）",
+    "bytes": 31048,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-van-helmont.jpg",
+    "source": "wiki:Jan Baptist van Helmont",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Jan_Baptist_van_Helmont_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "范·海尔蒙特历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 10376,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-glauber.jpg",
+    "source": "wiki:Johann Rudolf Glauber",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bb/Johann_Rudolf_Glauber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "格劳伯历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 32132,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-stahl.jpg",
+    "source": "wiki:Georg Ernst Stahl",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Georg_Ernst_Stahl_crop.jpg/330px-Georg_Ernst_Stahl_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "施塔尔历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 61301,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-black.jpg",
+    "source": "wiki:Joseph Black",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Joseph_Black_b1728.jpg/330px-Joseph_Black_b1728.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "约瑟夫·布莱克历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 41762,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-scheele.jpg",
+    "source": "wiki:Carl Wilhelm Scheele",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Carl_Wilhelm_Scheele_by_Johann_Gottfried_Scheffner_%28cropped%29.png/330px-Carl_Wilhelm_Scheele_by_Johann_Gottfried_Scheffner_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "卡尔·威廉·舍勒历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 328161,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-priestley.jpg",
+    "source": "wiki:Joseph Priestley",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Joseph_Priestley_%28NPG%29.jpg/330px-Joseph_Priestley_%28NPG%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "约瑟夫·普里斯特利历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 22979,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-lavoisier.jpg",
+    "source": "wiki:Antoine Lavoisier",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/David_-_Portrait_of_Monsieur_Lavoisier_%28cropped%292.jpg/330px-David_-_Portrait_of_Monsieur_Lavoisier_%28cropped%292.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "大卫绘拉瓦锡夫妇肖像（1788），公有领域（Wikimedia Commons）",
+    "bytes": 26679,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-proust.jpg",
+    "source": "wiki:Joseph Proust",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Portrait_of_Louis_Proust._Wellcome_L0006972.jpg/330px-Portrait_of_Louis_Proust._Wellcome_L0006972.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "约瑟夫·普鲁斯特历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 68669,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-volta.jpg",
+    "source": "wiki:Alessandro Volta",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Alessandro_Volta.jpeg/330px-Alessandro_Volta.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "亚历山德罗·伏打历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 33094,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-davy.jpg",
+    "source": "wiki:Humphry Davy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sir_Humphry_Davy%2C_Bt_by_Thomas_Phillips.jpg/330px-Sir_Humphry_Davy%2C_Bt_by_Thomas_Phillips.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "汉弗莱·戴维历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 25734,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-dalton.jpg",
+    "source": "wiki:John Dalton",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/John_Dalton_by_Thomas_Phillips%2C_1835.jpg/330px-John_Dalton_by_Thomas_Phillips%2C_1835.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "约翰·道尔顿历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 23476,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-avogadro.jpg",
+    "source": "wiki:Amedeo Avogadro",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Amadeo_Avogadro.png/330px-Amadeo_Avogadro.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "阿伏伽德罗历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 83172,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-berzelius.jpg",
+    "source": "wiki:Jöns Jacob Berzelius",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/J%C3%B6ns_Jacob_Berzelius_1826.jpg/330px-J%C3%B6ns_Jacob_Berzelius_1826.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "贝采利乌斯历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 35966,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-wohler.jpg",
+    "source": "wiki:Friedrich Wöhler",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Friedrich_W%C3%B6hler_Litho.jpg/330px-Friedrich_W%C3%B6hler_Litho.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "弗里德里希·维勒历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 37716,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-pasteur.jpg",
+    "source": "wiki:Louis Pasteur",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg/330px-Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "路易·巴斯德历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 34598,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-kekule.jpg",
+    "source": "wiki:August Kekulé",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Friedrich_August_Kekul%C3%A9_von_Stradonitz_%281890er%29.jpg/330px-Friedrich_August_Kekul%C3%A9_von_Stradonitz_%281890er%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "奥古斯特·凯库勒历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 28569,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-mendeleev.jpg",
+    "source": "wiki:Dmitri Mendeleev",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dmitri_Mendeleev.jpg/330px-Dmitri_Mendeleev.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "德米特里·门捷列夫历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 36537,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-arrhenius.jpg",
+    "source": "wiki:Svante Arrhenius",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Arrhenius2.jpg/330px-Arrhenius2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "斯凡特·阿伦尼乌斯历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 45309,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-haber.jpg",
+    "source": "wiki:Fritz Haber",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Portret_van_Professor_Fritz_Haber%2C_een_chemicus_uit_Duitsland_%28foto_1918-_1934%29%2C_SFA002023057.jpg/330px-Portret_van_Professor_Fritz_Haber%2C_een_chemicus_uit_Duitsland_%28foto_1918-_1934%29%2C_SFA002023057.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "弗里茨·哈伯历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 27795,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-bosch.jpg",
+    "source": "wiki:Carl Bosch",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Carl_Bosch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "卡尔·博施历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 46017,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-lewis.jpg",
+    "source": "wiki:Gilbert N. Lewis",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gilbert_Newton_Lewis_photo_by_Johan_Hagemeyer.jpg/330px-Gilbert_Newton_Lewis_photo_by_Johan_Hagemeyer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "吉尔伯特·路易斯历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 23342,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-staudinger.jpg",
+    "source": "wiki:Hermann Staudinger",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hermann_Staudinger.jpg/330px-Hermann_Staudinger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "赫尔曼·施陶丁格历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 45593,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-hou-debang.jpg",
+    "source": "wiki:Hou Debang",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%E4%BE%AF%E5%BE%B7%E6%A6%9C%E9%99%A2%E5%A3%AB.jpg/330px-%E4%BE%AF%E5%BE%B7%E6%A6%9C%E9%99%A2%E5%A3%AB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "侯德榜历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 44319,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-carothers.jpg",
+    "source": "wiki:Wallace Carothers",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Wallace_Carothers%2C_in_the_lab.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "华莱士·卡罗瑟斯历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 66770,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-pauling.jpg",
+    "source": "wiki:Linus Pauling",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Linus_Pauling_in_the_1940s.jpg/330px-Linus_Pauling_in_the_1940s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "莱纳斯·鲍林历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 36433,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-hodgkin.jpg",
+    "source": "wiki:Dorothy Hodgkin",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3f/Dorothy_Hodgkin_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "多萝西·霍奇金历史照片，开放许可（Wikimedia Commons）",
+    "bytes": 58592,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-ziegler-natta.jpg",
+    "source": "wiki:Karl Ziegler",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Karl_Ziegler_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "卡尔·齐格勒历史照片，开放许可（Wikimedia Commons）",
+    "bytes": 57346,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-woodward.jpg",
+    "source": "wiki:Robert Burns Woodward",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Robert_Woodward_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "罗伯特·伍德沃德历史照片，开放许可（Wikimedia Commons）",
+    "bytes": 56939,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-tu-youyou.jpg",
+    "source": "wiki:Tu Youyou",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg/330px-D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "屠呦呦公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 57996,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-goodenough.jpg",
+    "source": "wiki:John B. Goodenough",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Nobel_9_Dec_2019_029_copy_%2849204051647%29_%28cropped%29.jpg/330px-Nobel_9_Dec_2019_029_copy_%2849204051647%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "约翰·古迪纳夫公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 31280,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-kroto-smalley.jpg",
+    "source": "wiki:Harold Kroto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Harry_Kroto_1c389_8471.jpg/330px-Harry_Kroto_1c389_8471.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "哈罗德·克罗托公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 40271,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-lehn.jpg",
+    "source": "wiki:Jean-Marie Lehn",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jean-Marie_Lehn_par_Claude_Truong-Ngoc_octobre_2018.jpg/330px-Jean-Marie_Lehn_par_Claude_Truong-Ngoc_octobre_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "让-马里·莱恩公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 15206,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-sharpless-bertozzi.jpg",
+    "source": "wiki:Carolyn Bertozzi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Carolyn_Bertozzi_by_Christopher_Michel_in_2022_4.jpg/330px-Carolyn_Bertozzi_by_Christopher_Michel_in_2022_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "卡罗琳·贝尔托齐公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 20992,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-yaghi.jpg",
+    "source": "wiki:Omar M. Yaghi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Omar_Yaghi_413953_by_Christopher_Michel_1-7-2025.jpg/330px-Omar_Yaghi_413953_by_Christopher_Michel_1-7-2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "奥马尔·亚吉公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 21849,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-doudna-charpentier.jpg",
+    "source": "wiki:Jennifer Doudna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg/330px-Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "珍妮弗·杜德纳公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 23133,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-chem-baker-jumper.jpg",
+    "source": "wiki:David Baker (biochemist)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/David_Baker_at_UW_in_2026_03.jpg/330px-David_Baker_at_UW_in_2026_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "戴维·贝克公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 40471,
+    "status": "downloaded"
   }
 ]

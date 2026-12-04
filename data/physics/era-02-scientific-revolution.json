@@ -1852,7 +1852,15 @@
           "aspect": "landscape"
         }
       ],
-      "primary_discipline": "physics"
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "chemistry"
+      ],
+      "discipline_roles": {
+        "physics": "以 J 形管实验确立恒温气体压强与体积反比定律",
+        "chemistry": "《怀疑的化学家》提出元素操作性定义并推动炼金术转向定量实验化学"
+      }
     },
     {
       "id": "brk-micrographia",

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">电子对共价键、量子化学与高压合成氨（Covalent Bond &amp; Haber-Bosch）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">化学键获得电子共享与量子波动解释，高压催化固氮把大气氮气转化为全球粮食底座</text>
+
+  <!-- Left: Lewis & Heitler-London -->
+  <rect x="24" y="72" width="292" height="258" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">① 路易斯电子对（1916）与量子共价键</text>
+  <!-- Overlapping orbitals -->
+  <circle cx="136" cy="176" r="46" fill="#dbeafe" fill-opacity="0.65" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="204" cy="176" r="46" fill="#ccfbf1" fill-opacity="0.65" stroke="#0d9488" stroke-width="2"/>
+  <circle cx="122" cy="176" r="8" fill="#1d4ed8"/>
+  <text x="122" y="180" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">H⁺</text>
+  <circle cx="218" cy="176" r="8" fill="#0d9488"/>
+  <text x="218" y="180" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">H⁺</text>
+  <circle cx="170" cy="166" r="5" fill="#be123c"/>
+  <circle cx="170" cy="186" r="5" fill="#be123c"/>
+  <text x="170" y="242" text-anchor="middle" font-size="11" font-weight="700" fill="#be123c">共享自旋反平行电子对（H : H）</text>
+  <text x="170" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">1927 海特勒—伦敦用薛定谔方程求解 H₂</text>
+  <text x="170" y="304" text-anchor="middle" font-size="11.5" fill="#475569">物理量子力学与化学价键理论实现底层的汇流</text>
+
+  <!-- Right: Haber-Bosch -->
+  <rect x="330" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#047857" stroke-width="1.5"/>
+  <text x="473" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#047857">② 哈伯—博施高压催化合成氨</text>
+  <rect x="358" y="120" width="90" height="44" rx="8" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="403" y="140" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">N₂ + 3H₂</text>
+  <text x="403" y="156" text-anchor="middle" font-size="9.5" fill="#0369a1">极稳定三键</text>
+  <rect x="462" y="120" width="128" height="44" rx="8" fill="#d1fae5" stroke="#047857"/>
+  <text x="526" y="140" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">2NH₃ + 热量</text>
+  <text x="526" y="156" text-anchor="middle" font-size="9.5" fill="#065f46">铁基催化 · 高温高压</text>
+  <rect x="364" y="184" width="218" height="54" rx="8" fill="#fef3c7" stroke="#b45309"/>
+  <text x="473" y="206" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">200 大气压 · 450 °C · 循环反应釜</text>
+  <text x="473" y="226" text-anchor="middle" font-size="10.5" fill="#92400e">同期施陶丁格提出大分子链假说（1920）</text>
+  <text x="473" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">突破氮肥瓶颈养活数十亿人口，亦伴生战争警示</text>
+  <text x="473" y="304" text-anchor="middle" font-size="11.5" fill="#475569">开创现代高压催化化工工程与纯碱制造新法</text>
+</svg>

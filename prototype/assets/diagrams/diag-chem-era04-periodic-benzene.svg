@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">原子论、元素周期律与有机结构（Periodic Table &amp; Benzene Ring）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">19 世纪确立原子—分子论与元素周期预言体系，人工尿素与苯环结构开启现代有机合成</text>
+
+  <!-- Left: Periodic Table & Predictions -->
+  <rect x="24" y="72" width="292" height="258" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">① 门捷列夫周期律与空位预言（1869）</text>
+  <!-- Mini periodic grid -->
+  <g font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">
+    <rect x="48" y="114" width="44" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8"/><text x="70" y="135" fill="#1e3a8a">Li</text>
+    <rect x="98" y="114" width="44" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8"/><text x="120" y="135" fill="#1e3a8a">Be</text>
+    <rect x="148" y="114" width="44" height="34" rx="4" fill="#d1fae5" stroke="#047857"/><text x="170" y="135" fill="#065f46">B</text>
+    <rect x="198" y="114" width="44" height="34" rx="4" fill="#d1fae5" stroke="#047857"/><text x="220" y="135" fill="#065f46">C</text>
+    <rect x="248" y="114" width="44" height="34" rx="4" fill="#ede9fe" stroke="#6d28d9"/><text x="270" y="135" fill="#5b21b6">N</text>
+
+    <rect x="48" y="154" width="44" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8"/><text x="70" y="175" fill="#1e3a8a">Na</text>
+    <rect x="98" y="154" width="44" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8"/><text x="120" y="175" fill="#1e3a8a">Mg</text>
+    <rect x="148" y="154" width="44" height="34" rx="4" fill="#d1fae5" stroke="#047857"/><text x="170" y="175" fill="#065f46">Al</text>
+    <rect x="198" y="154" width="44" height="34" rx="4" fill="#d1fae5" stroke="#047857"/><text x="220" y="175" fill="#065f46">Si</text>
+    <rect x="248" y="154" width="44" height="34" rx="4" fill="#ede9fe" stroke="#6d28d9"/><text x="270" y="175" fill="#5b21b6">P</text>
+
+    <rect x="48" y="194" width="44" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8"/><text x="70" y="215" fill="#1e3a8a">K</text>
+    <rect x="98" y="194" width="44" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8"/><text x="120" y="215" fill="#1e3a8a">Ca</text>
+    <rect x="148" y="194" width="44" height="34" rx="4" fill="#fef3c7" stroke="#d97706" stroke-dasharray="3 2"/><text x="170" y="215" fill="#92400e">? Ga</text>
+    <rect x="198" y="194" width="44" height="34" rx="4" fill="#fef3c7" stroke="#d97706" stroke-dasharray="3 2"/><text x="220" y="215" fill="#92400e">? Ge</text>
+    <rect x="248" y="194" width="44" height="34" rx="4" fill="#ede9fe" stroke="#6d28d9"/><text x="270" y="215" fill="#5b21b6">As</text>
+  </g>
+  <text x="170" y="256" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">精准预言“类铝（Ga）”“类硅（Ge）”性质</text>
+  <text x="170" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">道尔顿原子论 + 1860 卡尔斯鲁厄统一原子量</text>
+  <text x="170" y="304" text-anchor="middle" font-size="11.5" fill="#475569">把零散元素性质编织为可预测的周期规律</text>
+
+  <!-- Right: Benzene Ring & Chirality -->
+  <rect x="330" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="473" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#6d28d9">② 凯库勒苯环（1865）与分子手性</text>
+  <!-- Benzene hexagon -->
+  <polygon points="473,124 517,149 517,199 473,224 429,199 429,149" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2.6"/>
+  <circle cx="473" cy="174" r="24" fill="none" stroke="#0d9488" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="473" y="178" text-anchor="middle" font-size="12" font-weight="700" fill="#5b21b6">C₆H₆</text>
+  <text x="473" y="246" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">1828 维勒合成尿素 · 1848 巴斯德发现手性</text>
+  <text x="473" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">碳四价成链成环揭示有机化合物结构多样性</text>
+  <text x="473" y="304" text-anchor="middle" font-size="11.5" fill="#475569">直接催生合成染料、阿司匹林与精细化工</text>
+</svg>

@@ -712,7 +712,15 @@
           "aspect": "landscape"
         }
       ],
-      "primary_discipline": "physics"
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "chemistry"
+      ],
+      "discipline_roles": {
+        "physics": "首次提供持续稳定直流电源并开启稳恒电流与电磁研究",
+        "chemistry": "金属接触化学电池直接催生水的电解与戴维熔融盐电解制取新元素"
+      }
     },
     {
       "id": "con-least-action",
