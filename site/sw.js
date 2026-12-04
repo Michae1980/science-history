@@ -1,4 +1,4 @@
-const CACHE_NAME = "science-history-pwa-71ec7531";
+const CACHE_NAME = "science-history-pwa-de5f0410";
 const CORE_ASSETS = [
   "./",
   "./index.html",

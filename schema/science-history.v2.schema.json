@@ -69,6 +69,10 @@
             "type": "string",
             "pattern": "^era-[0-9]{2}$"
           },
+          "importance_tier": {
+            "type": "integer",
+            "enum": [1, 2, 3]
+          },
           "primary_discipline": {
             "type": "string",
             "pattern": "^[a-z0-9_]+$"

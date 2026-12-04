@@ -101,6 +101,14 @@ def build() -> dict:
             m0 = media_list[0]
             thumb = {"src": m0["src"], "type": m0["type"], "aspect": m0["aspect"]}
         disc_list = list(dict.fromkeys([primary_disc, *(node.get("disciplines") or [])]))
+        deg = degree_counter[nid]
+        score = (
+            deg * 3.0
+            + (len(disc_list) - 1) * 2.5
+            + (1.5 if node["node_kind"] == "concept" else 0.0)
+            + (1.0 if len(node["impact_domains"]) >= 3 else 0.0)
+            + (0.8 if scholarly["confidence"] == "A" else 0.0)
+        )
         all_nodes_meta.append(
             {
                 "id": nid,
@@ -123,11 +131,59 @@ def build() -> dict:
                 "confidence": scholarly["confidence"],
                 "controversy_count": len(scholarly.get("controversies", [])),
                 "source_count": len(scholarly.get("sources", [])),
-                "degree": degree_counter[nid],
+                "degree": deg,
                 "thumb": thumb,
                 "media_count": len(media_list),
+                "_manual_tier": node.get("importance_tier"),
+                "_score": score,
             }
         )
+
+    primary_kind_ids = {k["id"] for k in taxonomy.get("node_kinds", []) if k.get("tier") == "primary"}
+    buckets: dict[tuple[str, str], list[dict]] = {}
+    for meta in all_nodes_meta:
+        buckets.setdefault((meta["primary_discipline"], meta["era_id"]), []).append(meta)
+
+    for bucket in buckets.values():
+        prim = [m for m in bucket if m["node_kind"] in primary_kind_ids]
+        supp = [m for m in bucket if m["node_kind"] not in primary_kind_ids]
+        prim.sort(key=lambda m: (-m["_score"], -m["degree"], m["year"], m["id"]))
+        supp.sort(key=lambda m: (-m["_score"], -m["degree"], m["year"], m["id"]))
+
+        if prim:
+            k1 = min(len(prim), min(5, max(3, round(len(prim) * 0.28))))
+            l1_ids: set[str] = set()
+            for req_kind in ("scientist", "breakthrough"):
+                first_kind = next((m for m in prim if m["node_kind"] == req_kind), None)
+                if first_kind and len(l1_ids) < k1:
+                    l1_ids.add(first_kind["id"])
+            for m in prim:
+                if len(l1_ids) >= k1:
+                    break
+                l1_ids.add(m["id"])
+
+            k2 = min(len(prim), max(len(l1_ids) + 1, round(len(prim) * 0.65)))
+            l2_ids = set(l1_ids)
+            for m in prim:
+                if len(l2_ids) >= k2:
+                    break
+                l2_ids.add(m["id"])
+
+            for m in prim:
+                if m["id"] in l1_ids:
+                    tier = 1
+                elif m["id"] in l2_ids:
+                    tier = 2
+                else:
+                    tier = 3
+                manual = m.pop("_manual_tier", None)
+                m.pop("_score", None)
+                m["importance_tier"] = manual if manual in (1, 2, 3) else tier
+
+        for idx, m in enumerate(supp):
+            manual = m.pop("_manual_tier", None)
+            m.pop("_score", None)
+            m["importance_tier"] = manual if manual in (1, 2, 3) else (2 if idx == 0 else 3)
 
     all_nodes_meta.sort(key=lambda n: (n["year"], n["node_kind"], n["id"]))
     active_eras = sorted(active_era_set)
@@ -150,6 +206,7 @@ def build() -> dict:
             era["node_count"] = 0
 
     kind_counts = Counter(n["node_kind"] for n in all_nodes_meta)
+    tier_counts = Counter(str(n["importance_tier"]) for n in all_nodes_meta)
     impact_counts: Counter[str] = Counter()
     for n in all_nodes_meta:
         for dom in n["impact_domains"]:
@@ -173,6 +230,7 @@ def build() -> dict:
             "node_count": len(all_nodes_meta),
             "edge_count": len(all_edges),
             "kind_counts": dict(kind_counts),
+            "tier_counts": dict(tier_counts),
             "impact_counts": dict(impact_counts),
             "discipline_counts": dict(primary_disc_counts),
         },

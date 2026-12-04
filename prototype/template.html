@@ -884,6 +884,469 @@
       display: inline-block;
     }
 
+    /* Compact Card, L1 Badge, Cluster Pill, Hover Preview & Density Minimap */
+    .tl-card.compact {
+      padding: 4px 7px;
+      border-radius: 8px;
+      gap: 6px;
+    }
+    .tl-card.compact .tl-thumb-portrait {
+      width: 30px;
+      height: 30px;
+    }
+    .tl-card.compact .tl-thumb-cover {
+      width: 26px;
+      height: 34px;
+    }
+    .tl-card.compact .tl-thumb-diagram {
+      width: 34px;
+      height: 26px;
+    }
+    .tl-card.compact .tl-card-title {
+      font-size: 12px;
+      line-height: 1.2;
+    }
+    .tl-card.compact .tl-card-top {
+      font-size: 10px;
+    }
+    .tl-card.tier-l1 {
+      border-color: rgba(29, 78, 216, 0.28);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+    .tl-l1-mark {
+      color: var(--primary);
+      font-size: 9.5px;
+      margin-right: 2px;
+    }
+
+    .tl-cluster-pill {
+      position: absolute;
+      border: 1.5px dashed var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      border-radius: 17px;
+      padding: 0 10px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      z-index: 4;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: background 0.14s, border-color 0.14s, color 0.14s, transform 0.12s;
+    }
+    .tl-cluster-pill:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+      z-index: 8;
+    }
+
+    .density-group {
+      display: inline-flex;
+      align-items: center;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 1px;
+      gap: 1px;
+    }
+    .density-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      border-radius: 5px;
+      padding: 2px 7px;
+      font-size: 11px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.14s;
+    }
+    .density-btn:hover { color: var(--text); }
+    .density-btn.active {
+      background: var(--surface);
+      color: var(--primary);
+      font-weight: 600;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .timeline-minimap {
+      display: none;
+      flex-shrink: 0;
+      height: 46px;
+      background: var(--surface);
+      border-top: 1px solid var(--border-strong);
+      position: relative;
+      user-select: none;
+      cursor: pointer;
+      overflow: hidden;
+      z-index: 12;
+    }
+    .timeline-minimap.active {
+      display: block;
+    }
+    .minimap-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    .minimap-brush {
+      position: absolute;
+      top: 2px;
+      bottom: 2px;
+      background: rgba(29, 78, 216, 0.12);
+      border: 1.5px solid var(--primary);
+      border-radius: 4px;
+      cursor: grab;
+      min-width: 18px;
+      box-sizing: border-box;
+    }
+    .minimap-brush:active { cursor: grabbing; }
+    .minimap-handle-l,
+    .minimap-handle-r {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 8px;
+      cursor: ew-resize;
+    }
+    .minimap-handle-l { left: -4px; }
+    .minimap-handle-r { right: -4px; }
+
+    .tl-hover-card {
+      position: fixed;
+      pointer-events: none;
+      z-index: 140;
+      width: 296px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      box-shadow: var(--shadow-md);
+      padding: 10px 12px;
+      opacity: 0;
+      transition: opacity 0.12s;
+      font-size: 12px;
+      color: var(--text);
+    }
+    .tl-hover-card.open { opacity: 1; }
+    .tl-hover-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10.5px;
+      color: var(--text-faint);
+      margin-bottom: 3px;
+    }
+    .tl-hover-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .tl-hover-en {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+    .tl-hover-summary {
+      margin-top: 6px;
+      color: var(--text-muted);
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .mobile-era-expand {
+      margin-top: 6px;
+      align-self: flex-start;
+    }
+
+    /* 3D Starfield Time-Cylinder View ("3D 星空") */
+    .workspace.cosmos-immersive .resizer { display: none; }
+    .workspace.cosmos-immersive .drawer {
+      position: fixed;
+      top: 87px;
+      right: 0;
+      bottom: 0;
+      width: min(440px, 92vw);
+      transform: translateX(100%);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 110;
+      box-shadow: -10px 0 36px rgba(2, 6, 23, 0.48);
+    }
+    .workspace.cosmos-immersive .drawer.cosmos-open {
+      transform: translateX(0);
+    }
+    .workspace.cosmos-immersive #btnCloseMobileDrawer {
+      display: inline-flex !important;
+    }
+
+    .cosmos-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 44%, #0b1635 0%, #050a1b 55%, #020510 100%);
+      user-select: none;
+      touch-action: none;
+    }
+    .cosmos-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+    }
+    .cosmos-canvas.dragging { cursor: grabbing; }
+
+    .cosmos-hud {
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      background: rgba(8, 15, 36, 0.66);
+      border: 1px solid rgba(148, 197, 255, 0.22);
+      color: #e2e8f0;
+      box-shadow: 0 8px 28px rgba(2, 6, 23, 0.45);
+    }
+
+    .cosmos-hint {
+      position: absolute;
+      top: 12px;
+      left: 14px;
+      z-index: 10;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 11.5px;
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      max-width: calc(100% - 28px);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      pointer-events: none;
+      transition: opacity 0.18s;
+    }
+    .cosmos-hint strong { color: #7dd3fc; font-weight: 600; }
+    .cosmos-legend {
+      transition: opacity 0.18s;
+    }
+    @media (max-width: 1260px) {
+      .workspace.cosmos-immersive.has-cosmos-drawer .cosmos-hint,
+      .workspace.cosmos-immersive.has-cosmos-drawer .cosmos-legend {
+        opacity: 0;
+        pointer-events: none;
+      }
+    }
+
+    .cosmos-era-rail {
+      position: absolute;
+      left: 50%;
+      bottom: 12px;
+      transform: translateX(-50%);
+      z-index: 12;
+      border-radius: 999px;
+      padding: 4px 6px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 3px;
+      max-width: calc(100% - 28px);
+      overflow-x: auto;
+      scrollbar-width: none;
+      transition: left 0.28s cubic-bezier(0.22, 1, 0.36, 1), max-width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .cosmos-era-rail::-webkit-scrollbar { display: none; }
+    .workspace.cosmos-immersive.has-cosmos-drawer .cosmos-era-rail {
+      left: calc((100% - min(440px, 92vw)) / 2);
+      max-width: calc(100% - min(468px, 95vw));
+    }
+    .cosmos-era-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: #cbd5e1;
+      border-radius: 999px;
+      padding: 4px 9px;
+      font-size: 11px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.14s;
+    }
+    .cosmos-era-btn:hover {
+      background: rgba(56, 189, 248, 0.18);
+      color: #ffffff;
+    }
+    .cosmos-era-btn.active {
+      background: rgba(56, 189, 248, 0.28);
+      border-color: rgba(125, 211, 252, 0.55);
+      color: #e0f2fe;
+      font-weight: 600;
+    }
+    .cosmos-era-btn .yr {
+      font-size: 10px;
+      opacity: 0.72;
+    }
+
+    .cosmos-legend {
+      position: absolute;
+      left: 14px;
+      bottom: 56px;
+      z-index: 10;
+      border-radius: 10px;
+      padding: 5px 10px;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      pointer-events: none;
+      transition: opacity 0.18s;
+    }
+    .cosmos-leg-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #cbd5e1;
+    }
+    .cosmos-leg-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .cosmos-controls {
+      position: absolute;
+      right: 14px;
+      top: 10px;
+      z-index: 12;
+      border-radius: 10px;
+      padding: 4px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      transition: right 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .workspace.cosmos-immersive.has-cosmos-drawer .cosmos-controls {
+      right: min(454px, 95vw);
+    }
+    .cosmos-ctrl-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: #cbd5e1;
+      border-radius: 7px;
+      padding: 4px 9px;
+      font-size: 11.5px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.14s;
+    }
+    .cosmos-ctrl-btn:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+    }
+    .cosmos-ctrl-btn.active {
+      background: rgba(56, 189, 248, 0.22);
+      border-color: rgba(125, 211, 252, 0.42);
+      color: #7dd3fc;
+      font-weight: 600;
+    }
+
+    .cosmos-tooltip {
+      position: absolute;
+      z-index: 25;
+      pointer-events: none;
+      width: 304px;
+      border-radius: 12px;
+      padding: 11px 13px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: rgba(9, 17, 40, 0.88);
+      border: 1px solid rgba(125, 211, 252, 0.35);
+      box-shadow: 0 14px 38px rgba(2, 6, 23, 0.72);
+      color: #f1f5f9;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.12s, transform 0.12s;
+      font-size: 12px;
+    }
+    .cosmos-tooltip.open {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .cosmos-tt-head {
+      display: flex;
+      gap: 9px;
+      align-items: center;
+    }
+    .cosmos-tt-thumb {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 18%;
+      border: 1.5px solid rgba(125, 211, 252, 0.45);
+      flex-shrink: 0;
+      background: #0f172a;
+    }
+    .cosmos-tt-thumb.diag {
+      border-radius: 6px;
+      object-fit: contain;
+      background: #faf9f5;
+      padding: 1px;
+    }
+    .cosmos-tt-meta {
+      font-size: 10.5px;
+      color: #93c5fd;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .cosmos-tt-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.28;
+      margin-top: 2px;
+    }
+    .cosmos-tt-en {
+      font-size: 11px;
+      color: #94a3b8;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cosmos-tt-summary {
+      margin-top: 7px;
+      font-size: 11.5px;
+      line-height: 1.48;
+      color: #cbd5e1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .cosmos-tt-foot {
+      margin-top: 7px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(148, 163, 184, 0.18);
+      font-size: 10.5px;
+      color: #7dd3fc;
+      display: flex;
+      justify-content: space-between;
+    }
+
     /* Focus Graph View */
     .focus-wrap {
       position: relative;
@@ -1705,7 +2168,10 @@
         padding: 4px 10px;
         gap: 6px;
       }
-      .nav-tools .zoom-group { display: none; }
+      .nav-tools .zoom-group,
+      .nav-tools .density-group { display: none; }
+      .timeline-minimap,
+      .tl-hover-card { display: none !important; }
       .mobile-bottom-nav {
         display: flex;
         background: var(--surface);
@@ -1758,6 +2224,35 @@
         transform: translateY(100%);
       }
       .drawer.mobile-open { transform: translateY(0); }
+      .workspace.cosmos-immersive .drawer {
+        top: 6dvh;
+        width: 100% !important;
+        transform: translateY(100%);
+      }
+      .workspace.cosmos-immersive .drawer.cosmos-open { transform: translateY(0); }
+      .cosmos-hint,
+      .cosmos-legend { display: none; }
+      .cosmos-era-rail {
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+        transform: none;
+        max-width: calc(100% - 16px);
+        padding: 3px 5px;
+      }
+      .cosmos-era-btn {
+        font-size: 10.5px;
+        padding: 3px 7px;
+      }
+      .cosmos-era-btn .yr { display: none; }
+      .cosmos-controls {
+        right: 8px;
+        top: 8px;
+      }
+      .workspace.cosmos-immersive.has-cosmos-drawer .cosmos-era-rail,
+      .workspace.cosmos-immersive.has-cosmos-drawer .cosmos-controls {
+        right: 8px;
+      }
       .drawer-body {
         padding: 14px 14px calc(18px + env(safe-area-inset-bottom));
       }
@@ -1803,6 +2298,7 @@
 
       <div class="view-tabs" role="tablist" aria-label="核心视图切换">
         <button class="view-tab active" data-view="timeline" id="tabTimeline">时间脉络</button>
+        <button class="view-tab" data-view="cosmos" id="tabCosmos">3D 星空</button>
         <button class="view-tab" data-view="graph" id="tabGraph">关系图谱</button>
         <button class="view-tab" data-view="directory" id="tabDirectory">目录</button>
       </div>
@@ -1841,6 +2337,7 @@
     <div class="workspace">
       <main class="main-pane">
         <div class="canvas-host" id="canvasHost"></div>
+        <div class="timeline-minimap" id="timelineMinimap" aria-label="全史密度导航条"></div>
       </main>
 
       <div class="resizer" id="drawerResizer" title="拖拽调宽，双击还原"></div>
@@ -1866,7 +2363,8 @@
     <!-- Mobile Bottom Navigation -->
     <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="移动端主视图切换">
       <button class="mobile-tab active" data-view="timeline">时间脉络</button>
-      <button class="mobile-tab" data-view="graph">关系图谱</button>
+      <button class="mobile-tab" data-view="cosmos">3D 星空</button>
+      <button class="mobile-tab" data-view="graph">图谱</button>
       <button class="mobile-tab" data-view="directory">目录</button>
     </nav>
   </div>
@@ -1916,6 +2414,7 @@
     </div>
   </div>
 
+  <div class="tl-hover-card" id="tlHoverCard" aria-hidden="true"></div>
   <div class="toast" id="toast"></div>
 
   <script>
@@ -1965,6 +2464,14 @@
         showSupplementaryLanes: true,
         timelineZoom: 1,
         timelineShowLines: true,
+        timelineDensity: "auto", // auto | 1 | 2 | 3
+        timelineScaleMode: "elastic", // elastic | linear
+        expandedClusters: new Set(),
+        mobileExpandedEras: new Set(),
+        cosmosAutoRotate: true,
+        cosmosShowEdges: true,
+        cosmosLabelMode: "minimal", // minimal | core | off
+        cosmosDrawerOpen: false,
         selectedId: null,
         hoveredId: null,
         activeKinds: new Set(TAX.node_kinds.map((k) => k.id)),
@@ -2004,7 +2511,18 @@
 
       function closeMobileDrawer() {
         drawerEl.classList.remove("mobile-open");
+        drawerEl.classList.remove("cosmos-open");
+        state.cosmosDrawerOpen = false;
+        const ws = document.querySelector(".workspace");
+        if (ws) ws.classList.remove("has-cosmos-drawer");
         if (drawerBackdropEl) drawerBackdropEl.classList.remove("open");
+      }
+
+      function openCosmosDrawer() {
+        state.cosmosDrawerOpen = true;
+        drawerEl.classList.add("cosmos-open");
+        const ws = document.querySelector(".workspace");
+        if (ws) ws.classList.add("has-cosmos-drawer");
       }
 
       function openFilterPopover() {
@@ -2094,6 +2612,7 @@
           params.set("view", viewParam);
           params.set("discipline", state.disciplineId);
           params.set("era", state.eraId);
+          if (state.timelineDensity !== "auto") params.set("density", state.timelineDensity);
           if (state.selectedId) params.set("node", state.selectedId);
           const next = window.location.pathname + "?" + params.toString();
           window.history.replaceState(null, "", next);
@@ -2105,6 +2624,7 @@
           const params = new URLSearchParams(window.location.search);
           const v = params.get("view");
           if (v === "timeline") state.mainView = "timeline";
+          else if (v === "cosmos") state.mainView = "cosmos";
           else if (v === "focus") {
             state.mainView = "graph";
             state.graphSubView = "focus";
@@ -2126,12 +2646,44 @@
           } else if (e && ERA_MAP.has(e) && ERA_MAP.get(e).status === "active") {
             state.eraId = e;
           }
+          const dens = params.get("density");
+          if (dens && ["auto", "1", "2", "3"].includes(dens)) {
+            state.timelineDensity = dens;
+          }
           const nid = params.get("node");
           if (nid && NODE_MAP.has(nid)) {
             state.selectedId = nid;
             state.recentIds = [nid];
           }
         } catch (_) {}
+      }
+
+      let pendingTimelineScrollId = null;
+
+      function getEffectiveTier(nodes) {
+        if (state.timelineDensity !== "auto") return Number(state.timelineDensity);
+        const cnt = nodes.length;
+        if (state.eraId === "all") {
+          if (cnt > 100 && state.timelineZoom < 1.15) return 1;
+          if (cnt > 60 && state.timelineZoom < 1.55) return 2;
+          return 3;
+        }
+        if (cnt > 42 && state.timelineZoom < 0.95) return 2;
+        return 3;
+      }
+
+      function timelineBucketIdx(era, year, subBuckets) {
+        const s = era ? era.start_year : -1600;
+        const e = era ? era.end_year : 2026;
+        const sp = Math.max(1, e - s);
+        const r = Math.max(0, Math.min(0.9999, (year - s) / sp));
+        return Math.min(subBuckets - 1, Math.floor(r * subBuckets));
+      }
+
+      function getClusterKeyForNode(laneId, node, isPanorama) {
+        const era = ERA_MAP.get(node.era_id);
+        const subBuckets = isPanorama ? 1 : 2;
+        return `${laneId}::${node.era_id}::${timelineBucketIdx(era, node.year, subBuckets)}`;
       }
 
       function selectNode(id, opts = {}) {
@@ -2146,6 +2698,15 @@
           state.eraId = targetNode.era_id;
           scopeChanged = true;
         }
+        const isPano = state.eraId === "all";
+        state.expandedClusters.add(getClusterKeyForNode(targetNode.node_kind, targetNode, isPano));
+        state.expandedClusters.add(getClusterKeyForNode(targetNode.primary_discipline || "physics", targetNode, isPano));
+        state.expandedClusters.add(getClusterKeyForNode(targetNode.impact_domains[0] || "_internal", targetNode, isPano));
+        state.mobileExpandedEras.add(targetNode.era_id);
+        if (KIND_MAP.get(targetNode.node_kind)?.tier === "supplementary") {
+          state.showSupplementaryLanes = true;
+        }
+        pendingTimelineScrollId = id;
         if (scopeChanged) {
           const host = document.getElementById("canvasHost");
           if (host) host.scrollLeft = 0;
@@ -2160,7 +2721,11 @@
         }
         state.selectedId = id;
         state.recentIds = [id, ...state.recentIds.filter((x) => x !== id)].slice(0, 15);
-        if (window.innerWidth <= 1024 && !opts.keepClosedMobile) {
+        if (state.mainView === "cosmos") {
+          if (isMobileLayout() && !opts.keepClosedMobile) {
+            openMobileDrawer();
+          }
+        } else if (window.innerWidth <= 1024 && !opts.keepClosedMobile) {
           openMobileDrawer();
         }
         renderDrawer();
@@ -2171,7 +2736,16 @@
           state.mainView = "timeline";
         }
         renderTabs();
-        renderMain();
+        if (state.mainView === "cosmos") {
+          openCosmosDrawer();
+          if (scopeChanged || !window._cosmosFocusNode) {
+            renderMain();
+          } else {
+            window._cosmosFocusNode(id);
+          }
+        } else {
+          renderMain();
+        }
         syncUrl();
       }
 
@@ -2193,8 +2767,13 @@
         state.activeImpact = "all";
         state.activeRegion = "all";
         state.activeRelGroups = new Set(["lineage", "radiation", "parallel"]);
+        state.timelineDensity = "auto";
+        state.timelineScaleMode = "elastic";
+        state.expandedClusters.clear();
+        state.mobileExpandedEras.clear();
         renderFilters();
         renderMain();
+        syncUrl();
       }
 
       function renderHeaderStats() {
@@ -2414,9 +2993,17 @@
           </div>
           <div class="fp-section">
             <div class="fp-title">泳道与关联显示</div>
-            <label class="fp-field" style="margin-bottom:8px;">时间脉络泳道分组
-              <select id="fpGroupSelect" class="select-sm">${groupOpts}</select>
-            </label>
+            <div class="fp-row" style="margin-bottom:8px;">
+              <label class="fp-field">泳道分组
+                <select id="fpGroupSelect" class="select-sm">${groupOpts}</select>
+              </label>
+              <label class="fp-field">时间刻度
+                <select id="fpScaleSelect" class="select-sm">
+                  <option value="elastic" ${state.timelineScaleMode === "elastic" ? "selected" : ""}>弹性密度</option>
+                  <option value="linear" ${state.timelineScaleMode === "linear" ? "selected" : ""}>线性年代</option>
+                </select>
+              </label>
+            </div>
             <div class="fp-grid">
               <label class="fp-check"><input type="checkbox" id="fpSuppChk" ${state.showSupplementaryLanes ? "checked" : ""}><span>展开补充泳道</span></label>
               <label class="fp-check"><input type="checkbox" id="fpLinesChk" ${state.timelineShowLines ? "checked" : ""}><span>显示脉络连线</span></label>
@@ -2460,6 +3047,11 @@
         });
         document.getElementById("fpGroupSelect").addEventListener("change", (ev) => {
           state.timelineGroup = ev.target.value;
+          state.expandedClusters.clear();
+          renderMain();
+        });
+        document.getElementById("fpScaleSelect").addEventListener("change", (ev) => {
+          state.timelineScaleMode = ev.target.value;
           renderMain();
         });
         document.getElementById("fpSuppChk").addEventListener("change", (ev) => {
@@ -2523,9 +3115,18 @@
         const countTag = `<span class="nav-count">${visibleCount} 项</span>`;
 
         if (state.mainView === "timeline") {
+          const effTier = getEffectiveTier(getFilteredNodes());
+          const dLabelMap = { 1: "主干", 2: "核心", 3: "全部" };
+          const dBtns = [1, 2, 3]
+            .map(
+              (t) =>
+                `<button class="density-btn ${effTier === t ? "active" : ""}" data-density="${t}" title="切换信息密度：${dLabelMap[t]}">${dLabelMap[t]}</button>`
+            )
+            .join("");
           tb.innerHTML = `
             ${quickResetBtn}
-            ${countTag}
+            <span class="nav-count" id="navCountTag">${visibleCount} 项</span>
+            <div class="density-group" title="按重要度分级显示：主干(L1) / 核心(L2) / 全部(L3)">${dBtns}</div>
             <div class="zoom-group">
               <button class="btn btn-xs" id="tlZoomOut" title="缩小">−</button>
               <span id="tlZoomVal" style="font-size:11.5px;min-width:34px;text-align:center;">${Math.round(state.timelineZoom * 100)}%</span>
@@ -2533,20 +3134,34 @@
               <button class="btn btn-xs" id="tlZoomFit" title="适应视口宽度">适应</button>
             </div>
           `;
+          tb.querySelectorAll("[data-density]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              state.timelineDensity = btn.dataset.density;
+              state.expandedClusters.clear();
+              state.mobileExpandedEras.clear();
+              renderMain();
+              syncUrl();
+            });
+          });
           document.getElementById("tlZoomOut").addEventListener("click", () => {
-            state.timelineZoom = Math.max(0.4, +(state.timelineZoom - 0.15).toFixed(2));
+            state.timelineZoom = Math.max(0.35, +(state.timelineZoom - 0.15).toFixed(2));
             renderMain();
           });
           document.getElementById("tlZoomIn").addEventListener("click", () => {
-            state.timelineZoom = Math.min(2.2, +(state.timelineZoom + 0.15).toFixed(2));
+            state.timelineZoom = Math.min(2.6, +(state.timelineZoom + 0.15).toFixed(2));
             renderMain();
           });
           document.getElementById("tlZoomFit").addEventListener("click", () => {
             const host = document.getElementById("canvasHost");
-            const avail = Math.max(960, host.clientWidth - 138);
-            state.timelineZoom = Math.max(0.4, Math.min(1.6, +(avail / Math.max(1150, lastTimelineBaseW)).toFixed(2)));
+            const avail = Math.max(760, host.clientWidth - 126);
+            state.timelineZoom = Math.max(0.35, Math.min(2.2, +(avail / Math.max(400, lastTimelineBaseW)).toFixed(2)));
             renderMain();
           });
+        } else if (state.mainView === "cosmos") {
+          tb.innerHTML = `
+            ${quickResetBtn}
+            <span class="nav-count">${visibleCount} 颗星辰</span>
+          `;
         } else if (state.mainView === "graph") {
           const forceBtns =
             state.graphSubView === "force"
@@ -2592,78 +3207,241 @@
 
       // ------------------- Mode 1: Timeline Evolution View -------------------
       let lastTimelineBaseW = 1820;
+
+      function hideTlHoverCard() {
+        const card = document.getElementById("tlHoverCard");
+        if (card) card.classList.remove("open");
+      }
+
+      function showTlHoverCard(node, ev) {
+        if (isMobileLayout()) return;
+        const card = document.getElementById("tlHoverCard");
+        if (!card || !node) return;
+        const kind = KIND_MAP.get(node.node_kind);
+        const tierLabel = node.importance_tier === 1 ? "L1 主干" : node.importance_tier === 2 ? "L2 核心" : "L3 扩展";
+        card.innerHTML = `
+          <div class="tl-hover-meta">
+            <span>${escapeHtml(node.year_display.split("（")[0])} · ${escapeHtml(kind?.label || node.node_kind)}</span>
+            <span style="color:var(--primary);font-weight:600;">${tierLabel} · ${node.degree} 关联</span>
+          </div>
+          <div class="tl-hover-title">${escapeHtml(node.title)}</div>
+          <div class="tl-hover-en">${escapeHtml(node.english_title)}</div>
+          <div class="tl-hover-summary">${escapeHtml(node.summary)}</div>
+        `;
+        positionTlHoverCard(ev);
+        card.classList.add("open");
+      }
+
+      function positionTlHoverCard(ev) {
+        const card = document.getElementById("tlHoverCard");
+        if (!card || !ev) return;
+        const pad = 14;
+        const w = 296;
+        const h = 156;
+        let x = ev.clientX + 16;
+        let y = ev.clientY + 14;
+        if (x + w + pad > window.innerWidth) x = Math.max(pad, ev.clientX - w - 16);
+        if (y + h + pad > window.innerHeight) y = Math.max(pad, ev.clientY - h - 12);
+        card.style.left = x + "px";
+        card.style.top = y + "px";
+      }
+
+      function syncMinimapBrush() {
+        const mm = document.getElementById("timelineMinimap");
+        const host = document.getElementById("canvasHost");
+        const brush = mm?.querySelector(".minimap-brush");
+        if (!mm || !host || !brush || mm._dragging) return;
+        const mmW = mm.clientWidth || 1;
+        const sw = Math.max(host.clientWidth, host.scrollWidth || 1);
+        const cw = Math.max(1, host.clientWidth || 1);
+        const leftPx = (host.scrollLeft / sw) * mmW;
+        const widthPx = Math.max(18, Math.min(mmW, (cw / sw) * mmW));
+        brush.style.left = Math.min(mmW - widthPx, Math.max(0, leftPx)) + "px";
+        brush.style.width = widthPx + "px";
+      }
+
+      function wireMinimapHostScroll() {
+        const host = document.getElementById("canvasHost");
+        if (!host || host._mmScrollWired) return;
+        host._mmScrollWired = true;
+        let raf = null;
+        host.addEventListener("scroll", () => {
+          hideTlHoverCard();
+          if (raf) return;
+          raf = requestAnimationFrame(() => {
+            raf = null;
+            syncMinimapBrush();
+          });
+        });
+      }
+
+      function renderTimelineMinimap(allFilteredNodes, isPanorama, segList, yearToGlobalRatio) {
+        const mm = document.getElementById("timelineMinimap");
+        const host = document.getElementById("canvasHost");
+        if (!mm || !host) return;
+        if (state.mainView !== "timeline" || isMobileLayout() || !allFilteredNodes.length) {
+          mm.classList.remove("active");
+          mm.innerHTML = "";
+          return;
+        }
+        mm.classList.add("active");
+        wireMinimapHostScroll();
+
+        const bins = 72;
+        const counts = new Array(bins).fill(0);
+        const physCounts = new Array(bins).fill(0);
+        const chemCounts = new Array(bins).fill(0);
+        allFilteredNodes.forEach((n) => {
+          const r = Math.max(0, Math.min(0.9999, yearToGlobalRatio(n.era_id, n.year)));
+          const b = Math.min(bins - 1, Math.floor(r * bins));
+          counts[b] += 1;
+          if (n.primary_discipline === "chemistry") chemCounts[b] += 1;
+          else physCounts[b] += 1;
+        });
+        const maxC = Math.max(1, ...counts);
+
+        const barW = 100 / bins;
+        const barsSvg = counts
+          .map((c, idx) => {
+            if (!c) return "";
+            const totalPct = Math.max(10, Math.round((c / maxC) * 78));
+            const chemPct = Math.round((chemCounts[idx] / c) * totalPct);
+            const physPct = totalPct - chemPct;
+            const x = (idx * barW + barW * 0.14).toFixed(2);
+            const bw = (barW * 0.72).toFixed(2);
+            const pY = 100 - totalPct;
+            const cY = 100 - chemPct;
+            return (
+              (physPct > 0
+                ? `<rect x="${x}%" y="${pY}%" width="${bw}%" height="${physPct}%" fill="#1d4ed8" opacity="0.28" rx="1"/>`
+                : "") +
+              (chemPct > 0
+                ? `<rect x="${x}%" y="${cY}%" width="${bw}%" height="${chemPct}%" fill="#0d9488" opacity="0.34" rx="1"/>`
+                : "")
+            );
+          })
+          .join("");
+
+        let eraLinesSvg = "";
+        if (isPanorama && segList.length > 1) {
+          const totalW = segList.reduce((acc, s) => acc + s.w, 0) || 1;
+          eraLinesSvg = segList
+            .map((s) => {
+              const xPct = ((s.x / totalW) * 100).toFixed(2);
+              const lbl = escapeHtml(shortEraLabel(s.era, state.disciplineId));
+              return (
+                (s.x > 0 ? `<line x1="${xPct}%" y1="0" x2="${xPct}%" y2="100%" stroke="currentColor" stroke-opacity="0.16" stroke-width="1"/>` : "") +
+                `<text x="${(Number(xPct) + 0.6).toFixed(2)}%" y="12" font-size="9" fill="currentColor" opacity="0.55">${lbl}</text>`
+              );
+            })
+            .join("");
+        }
+
+        mm.innerHTML = `
+          <svg class="minimap-svg" preserveAspectRatio="none">${eraLinesSvg}${barsSvg}</svg>
+          <div class="minimap-brush" title="拖拽平移视角 · 拖拽左右边缘调整时间轴缩放 · 双击适应视口">
+            <div class="minimap-handle-l"></div>
+            <div class="minimap-handle-r"></div>
+          </div>
+        `;
+        syncMinimapBrush();
+
+        if (!mm._wired) {
+          mm._wired = true;
+          mm.addEventListener("dblclick", () => {
+            const avail = Math.max(760, host.clientWidth - 126);
+            state.timelineZoom = Math.max(0.35, Math.min(2.2, +(avail / Math.max(400, lastTimelineBaseW)).toFixed(2)));
+            renderMain();
+          });
+
+          mm.addEventListener("pointerdown", (ev) => {
+            const brush = mm.querySelector(".minimap-brush");
+            if (!brush) return;
+            const rect = mm.getBoundingClientRect();
+            const mmW = Math.max(1, rect.width);
+            const sw = Math.max(host.clientWidth, host.scrollWidth || 1);
+            const bLeft = brush.offsetLeft;
+            const bWidth = brush.offsetWidth;
+            const isLeftHandle = ev.target.classList.contains("minimap-handle-l");
+            const isRightHandle = ev.target.classList.contains("minimap-handle-r");
+            const isBrush = ev.target === brush || isLeftHandle || isRightHandle;
+
+            if (!isBrush) {
+              const clickX = ev.clientX - rect.left;
+              const targetLeftPx = Math.max(0, Math.min(mmW - bWidth, clickX - bWidth / 2));
+              host.scrollLeft = (targetLeftPx / mmW) * sw;
+              syncMinimapBrush();
+              return;
+            }
+
+            ev.preventDefault();
+            mm._dragging = true;
+            const startX = ev.clientX;
+            const startLeft = bLeft;
+            const startWidth = bWidth;
+            const mode = isLeftHandle ? "left" : isRightHandle ? "right" : "move";
+            const oldViewFrac = Math.max(0.05, Math.min(1, host.clientWidth / sw));
+
+            function onMove(mv) {
+              const dx = mv.clientX - startX;
+              if (mode === "move") {
+                const nl = Math.max(0, Math.min(mmW - startWidth, startLeft + dx));
+                brush.style.left = nl + "px";
+                host.scrollLeft = (nl / mmW) * sw;
+              } else if (mode === "left") {
+                const maxLeft = startLeft + startWidth - 18;
+                const nl = Math.max(0, Math.min(maxLeft, startLeft + dx));
+                const nw = startWidth + (startLeft - nl);
+                brush.style.left = nl + "px";
+                brush.style.width = nw + "px";
+              } else {
+                const nw = Math.max(18, Math.min(mmW - startLeft, startWidth + dx));
+                brush.style.width = nw + "px";
+              }
+            }
+
+            function onUp() {
+              window.removeEventListener("pointermove", onMove);
+              window.removeEventListener("pointerup", onUp);
+              mm._dragging = false;
+              if (mode === "left" || mode === "right") {
+                const finalLeft = brush.offsetLeft;
+                const finalW = Math.max(18, brush.offsetWidth);
+                const newFrac = Math.max(0.04, Math.min(1, finalW / mmW));
+                const ratio = oldViewFrac / newFrac;
+                if (Number.isFinite(ratio) && ratio > 0) {
+                  const targetZoom = Math.max(0.35, Math.min(2.6, +(state.timelineZoom * ratio).toFixed(2)));
+                  const targetLeftFrac = Math.max(0, Math.min(1, finalLeft / mmW));
+                  state.timelineZoom = targetZoom;
+                  renderMain();
+                  const newSw = Math.max(host.clientWidth, host.scrollWidth || 1);
+                  host.scrollLeft = targetLeftFrac * newSw;
+                  syncMinimapBrush();
+                }
+              } else {
+                syncMinimapBrush();
+              }
+            }
+
+            window.addEventListener("pointermove", onMove);
+            window.addEventListener("pointerup", onUp);
+          });
+        }
+      }
+
       function renderTimeline(nodes, edges) {
         const host = document.getElementById("canvasHost");
+        hideTlHoverCard();
         if (!nodes.length) {
           host.innerHTML = '<div class="empty-state">当前筛选条件下没有匹配的实体，请放宽筛选条件。</div>';
+          renderTimelineMinimap([], false, [], () => 0);
           return;
         }
 
         const isPanorama = state.eraId === "all";
         const activeEras = TAX.eras.filter((e) => e.status === "active").sort((a, b) => a.order - b.order);
-        const segList = [];
-        let totalBaseW = 0;
-
-        if (isPanorama) {
-          activeEras.forEach((era, idx) => {
-            const cnt = nodes.filter((n) => n.era_id === era.id).length;
-            const baseW = cnt === 0 ? 220 : Math.max(460, Math.min(2500, 260 + cnt * 44));
-            segList.push({ era, idx, cnt, baseW, x: 0, w: baseW });
-            totalBaseW += baseW;
-          });
-        } else {
-          totalBaseW = Math.max(1150, Math.min(2000, 820 + nodes.length * 18));
-        }
-
-        lastTimelineBaseW = totalBaseW;
-        const canvasW = Math.max(960, Math.round(totalBaseW * state.timelineZoom));
-        const segMap = new Map();
-        if (isPanorama) {
-          let curX = 0;
-          segList.forEach((seg, i) => {
-            const w =
-              i === segList.length - 1
-                ? Math.max(180, canvasW - curX)
-                : Math.round((seg.baseW / Math.max(1, totalBaseW)) * canvasW);
-            seg.x = curX;
-            seg.w = w;
-            curX += w;
-            segMap.set(seg.era.id, seg);
-          });
-        }
-
-        const curEra = !isPanorama ? ERA_MAP.get(state.eraId) : null;
-        const spanRaw = curEra ? Math.max(20, curEra.end_year - curEra.start_year) : 160;
-        const pad = Math.max(4, Math.round(spanRaw * 0.04));
-        const MIN_Y = curEra ? curEra.start_year - pad : 1535;
-        const MAX_Y = curEra ? curEra.end_year + pad : 1695;
-        const SPAN = Math.max(10, MAX_Y - MIN_Y);
-        const ROW_GAP = 10;
-        const LANE_PAD = 12;
-
-        function cardMetrics(kindId) {
-          if (kindId === "scientist") return { w: 218, h: 72 };
-          if (kindId === "breakthrough") return { w: 214, h: 68 };
-          if (kindId === "concept") return { w: 204, h: 64 };
-          return { w: 178, h: 52 };
-        }
-
-        function yearToX(year, cardW) {
-          const ratio = Math.max(0, Math.min(1, (year - MIN_Y) / SPAN));
-          const raw = 24 + ratio * (canvasW - 48 - cardW);
-          return Math.max(14, Math.min(canvasW - cardW - 14, Math.round(raw)));
-        }
-
-        function nodeToX(node, cardW) {
-          if (!isPanorama) return yearToX(node.year, cardW);
-          const seg = segMap.get(node.era_id);
-          if (!seg) return 14;
-          const sSpan = Math.max(1, seg.era.end_year - seg.era.start_year);
-          const ratio = Math.max(0, Math.min(1, (node.year - seg.era.start_year) / sSpan));
-          const innerW = Math.max(4, seg.w - cardW - 28);
-          const raw = seg.x + 14 + ratio * innerW;
-          return Math.max(seg.x + 6, Math.min(canvasW - cardW - 14, Math.round(raw)));
-        }
+        const effTier = getEffectiveTier(nodes);
+        const isCompact = !(effTier === 3 && state.timelineZoom >= 1.25);
 
         const byChrono = (a, b) =>
           ((ERA_MAP.get(a.era_id)?.order || 0) - (ERA_MAP.get(b.era_id)?.order || 0)) || a.year - b.year;
@@ -2680,32 +3458,55 @@
         }
 
         if (isMobileLayout()) {
+          renderTimelineMinimap([], false, [], () => 0);
           const allChrono = [...nodes].sort(byChrono);
           const primaryCount = allChrono.filter((n) => KIND_MAP.get(n.node_kind)?.tier === "primary").length;
           const suppCount = allChrono.length - primaryCount;
-          const mobileItems = state.showSupplementaryLanes
+          const mobilePool = state.showSupplementaryLanes
             ? allChrono
             : allChrono.filter((n) => KIND_MAP.get(n.node_kind)?.tier === "primary");
 
           const groups = new Map();
-          mobileItems.forEach((n) => {
+          const foldedByEra = new Map();
+          mobilePool.forEach((n) => {
             if (!groups.has(n.era_id)) groups.set(n.era_id, []);
-            groups.get(n.era_id).push(n);
+            const showIt =
+              (n.importance_tier || 3) <= effTier ||
+              n.id === state.selectedId ||
+              state.mobileExpandedEras.has(n.era_id);
+            if (showIt) {
+              groups.get(n.era_id).push(n);
+            } else {
+              foldedByEra.set(n.era_id, (foldedByEra.get(n.era_id) || 0) + 1);
+            }
           });
 
-          const suppToggleHtml = suppCount > 0
-            ? `<div class="mobile-tl-toprow">
-                <span style="font-size:12px;color:var(--text-muted);">纵向阅读模式 · 点击卡片查详情</span>
-                <button class="btn btn-xs ${state.showSupplementaryLanes ? "active-pill" : ""}" id="mobileToggleSupp">
-                  ${state.showSupplementaryLanes ? `收起补充 (${suppCount})` : `展开事件与影响 (+${suppCount})`}
-                </button>
-              </div>`
-            : "";
+          const dLabelMap = { 1: "主干", 2: "核心", 3: "全部" };
+          const dBtns = [1, 2, 3]
+            .map(
+              (t) =>
+                `<button class="density-btn ${effTier === t ? "active" : ""}" data-mob-density="${t}">${dLabelMap[t]}</button>`
+            )
+            .join("");
 
+          const suppToggleHtml = `<div class="mobile-tl-toprow">
+            <div class="density-group">${dBtns}</div>
+            ${
+              suppCount > 0
+                ? `<button class="btn btn-xs ${state.showSupplementaryLanes ? "active-pill" : ""}" id="mobileToggleSupp">
+                    ${state.showSupplementaryLanes ? `收起补充 (${suppCount})` : `展开事件与影响 (+${suppCount})`}
+                  </button>`
+                : ""
+            }
+          </div>`;
+
+          let mobShown = 0;
           const feedGroupsHtml = activeEras
-            .filter((era) => groups.has(era.id))
+            .filter((era) => groups.has(era.id) || foldedByEra.has(era.id))
             .map((era) => {
-              const list = groups.get(era.id);
+              const list = groups.get(era.id) || [];
+              mobShown += list.length;
+              const folded = foldedByEra.get(era.id) || 0;
               const eraTitle = getEraTitleForDisc(era, state.disciplineId);
               const cards = list
                 .map((node) => {
@@ -2733,17 +3534,39 @@
                   </article>`;
                 })
                 .join("");
+              const expandBtn = folded > 0
+                ? `<button class="btn btn-xs mobile-era-expand" data-expand-era="${era.id}">+ 展开本时代其余 ${folded} 项</button>`
+                : "";
               return `<section>
                 <div class="mobile-era-header">
                   <span>${escapeHtml(eraTitle)}</span>
-                  <span class="mobile-era-range">${escapeHtml(era.range_label)} · ${list.length} 项</span>
+                  <span class="mobile-era-range">${escapeHtml(era.range_label)} · ${list.length}${folded ? "/" + (list.length + folded) : ""} 项</span>
                 </div>
-                <div class="mobile-tl-spine">${cards}</div>
+                <div class="mobile-tl-spine">${cards}${expandBtn}</div>
               </section>`;
             })
             .join("");
 
+          const countEl = document.getElementById("navCountTag");
+          if (countEl) {
+            countEl.textContent = mobShown < nodes.length ? `${mobShown} / ${nodes.length} 项` : `${nodes.length} 项`;
+          }
+
           host.innerHTML = `<div class="mobile-tl-feed">${suppToggleHtml}${feedGroupsHtml || '<div class="empty-state">当前筛选下无可展示实体，可尝试展开补充信息或放宽筛选。</div>'}</div>`;
+          host.querySelectorAll("[data-mob-density]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              state.timelineDensity = btn.dataset.mobDensity;
+              state.mobileExpandedEras.clear();
+              renderMain();
+              syncUrl();
+            });
+          });
+          host.querySelectorAll("[data-expand-era]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              state.mobileExpandedEras.add(btn.dataset.expandEra);
+              renderMain();
+            });
+          });
           document.getElementById("mobileToggleSupp")?.addEventListener("click", () => {
             state.showSupplementaryLanes = !state.showSupplementaryLanes;
             renderFilters();
@@ -2754,6 +3577,17 @@
           });
           return;
         }
+
+        // Desktop: 1) Build lanes & LOD cluster partitions
+        function cardMetrics(tier) {
+          if (tier === "supplementary") {
+            return isCompact ? { w: 148, h: 36 } : { w: 168, h: 44 };
+          }
+          return isCompact ? { w: 168, h: 46 } : { w: 204, h: 62 };
+        }
+        const CLUSTER_METRICS = { w: 108, h: 34 };
+        const ROW_GAP = isCompact ? 7 : 9;
+        const LANE_PAD = isCompact ? 8 : 10;
 
         let lanes = [];
         let suppCountHidden = 0;
@@ -2767,11 +3601,10 @@
               lanes.push({
                 id: k.id,
                 title: `${k.icon} ${k.label}`,
-                sub: k.id === "scientist" ? "人物主轴" : k.id === "breakthrough" ? "代表成果" : "概念跃迁",
                 tier: "primary",
                 color: k.color,
                 items,
-                metrics: cardMetrics(k.id),
+                metrics: cardMetrics("primary"),
               });
             }
           });
@@ -2784,11 +3617,10 @@
               suppLanes.push({
                 id: k.id,
                 title: `${k.icon} ${k.label}`,
-                sub: "补充语境",
                 tier: "supplementary",
                 color: k.color,
                 items,
-                metrics: cardMetrics(k.id),
+                metrics: cardMetrics("supplementary"),
               });
             }
           });
@@ -2798,7 +3630,7 @@
               id: "_divider",
               isDivider: true,
               count: suppCountHidden,
-              height: 34,
+              height: 32,
             });
             if (state.showSupplementaryLanes) {
               lanes.push(...suppLanes);
@@ -2813,11 +3645,10 @@
               lanes.push({
                 id: d.id,
                 title: `${d.icon || "📚"} ${d.label}`,
-                sub: "所属科学板块",
                 tier: "primary",
                 color: d.color,
                 items,
-                metrics: { w: 214, h: 68 },
+                metrics: cardMetrics("primary"),
               });
             }
           });
@@ -2828,11 +3659,10 @@
               lanes.push({
                 id: d.id,
                 title: d.label,
-                sub: "跨领域影响归属",
                 tier: "primary",
                 color: d.color,
                 items,
-                metrics: { w: 210, h: 66 },
+                metrics: cardMetrics("primary"),
               });
             }
           });
@@ -2841,15 +3671,211 @@
             lanes.push({
               id: "_internal",
               title: "学科内部基础",
-              sub: "核心人物与基础脉络",
               tier: "primary",
               color: "#475569",
               items: internalItems,
-              metrics: { w: 210, h: 66 },
+              metrics: cardMetrics("primary"),
             });
           }
         }
 
+        let visibleCardsTotal = 0;
+        let visibleClustersTotal = 0;
+        lanes.forEach((lane) => {
+          if (lane.isDivider) return;
+          const visible = [];
+          const clusterMap = new Map();
+          lane.items.forEach((n) => {
+            const ckey = getClusterKeyForNode(lane.id, n, isPanorama);
+            const show =
+              (n.importance_tier || 3) <= effTier ||
+              n.id === state.selectedId ||
+              state.expandedClusters.has(ckey);
+            if (show) {
+              visible.push({ isCluster: false, node: n, year: n.year, era_id: n.era_id });
+              visibleCardsTotal += 1;
+            } else {
+              if (!clusterMap.has(ckey)) clusterMap.set(ckey, []);
+              clusterMap.get(ckey).push(n);
+            }
+          });
+
+          const clusters = [];
+          clusterMap.forEach((cItems, ckey) => {
+            if (cItems.length === 1) {
+              // Avoid replacing a single item with a pill
+              visible.push({ isCluster: false, node: cItems[0], year: cItems[0].year, era_id: cItems[0].era_id });
+              visibleCardsTotal += 1;
+              return;
+            }
+            cItems.sort((a, b) => a.year - b.year);
+            const midYear = cItems[Math.floor(cItems.length / 2)].year;
+            clusters.push({
+              isCluster: true,
+              clusterKey: ckey,
+              laneId: lane.id,
+              era_id: cItems[0].era_id,
+              year: midYear,
+              items: cItems,
+              count: cItems.length,
+            });
+            visibleClustersTotal += 1;
+          });
+
+          lane.renderItems = visible.concat(clusters).sort((a, b) => {
+            const eo = (ERA_MAP.get(a.era_id)?.order || 0) - (ERA_MAP.get(b.era_id)?.order || 0);
+            return eo || a.year - b.year || (a.isCluster ? 1 : -1);
+          });
+        });
+
+        const countEl = document.getElementById("navCountTag");
+        if (countEl) {
+          countEl.textContent =
+            visibleCardsTotal < nodes.length
+              ? `${visibleCardsTotal} / ${nodes.length} 项`
+              : `${nodes.length} 项`;
+        }
+
+        // 2) Compute elastic width & rank-blended mapping per era
+        const renderedLanes = lanes.filter((l) => !l.isDivider);
+        const eraRenderMap = new Map();
+        activeEras.forEach((era) => {
+          const eraItems = [];
+          let maxInAnyLane = 0;
+          renderedLanes.forEach((lane) => {
+            const sub = lane.renderItems.filter((it) => it.era_id === era.id);
+            if (sub.length > maxInAnyLane) maxInAnyLane = sub.length;
+            eraItems.push(...sub);
+          });
+          eraRenderMap.set(era.id, { era, eraItems, maxInAnyLane });
+        });
+
+        const segList = [];
+        let totalBaseW = 0;
+        if (isPanorama) {
+          activeEras.forEach((era, idx) => {
+            const info = eraRenderMap.get(era.id);
+            const cnt = info ? info.maxInAnyLane : 0;
+            const hasAny = info && info.eraItems.length > 0;
+            const baseW = !hasAny ? 120 : Math.max(185, Math.min(1850, Math.round(64 + cnt * 74)));
+            segList.push({ era, idx, cnt, baseW, x: 0, w: baseW });
+            totalBaseW += baseW;
+          });
+        } else {
+          const info = eraRenderMap.get(state.eraId);
+          const maxVis = info ? info.maxInAnyLane : Math.min(30, nodes.length);
+          totalBaseW = Math.max(880, Math.min(2100, Math.round(280 + maxVis * 72)));
+        }
+
+        lastTimelineBaseW = totalBaseW;
+        const canvasW = Math.max(900, Math.round(totalBaseW * state.timelineZoom));
+        const segMap = new Map();
+        if (isPanorama) {
+          let curX = 0;
+          segList.forEach((seg, i) => {
+            const w =
+              i === segList.length - 1
+                ? Math.max(140, canvasW - curX)
+                : Math.round((seg.baseW / Math.max(1, totalBaseW)) * canvasW);
+            seg.x = curX;
+            seg.w = w;
+            curX += w;
+            segMap.set(seg.era.id, seg);
+          });
+        }
+
+        const curEra = !isPanorama ? ERA_MAP.get(state.eraId) : null;
+        const spanRaw = curEra ? Math.max(20, curEra.end_year - curEra.start_year) : 160;
+        const pad = Math.max(4, Math.round(spanRaw * 0.04));
+        const MIN_Y = curEra ? curEra.start_year - pad : -1600;
+        const MAX_Y = curEra ? curEra.end_year + pad : 2026;
+        const SPAN = Math.max(10, MAX_Y - MIN_Y);
+
+        function buildEraControlPoints(era, eraItems, minY, maxY) {
+          const startY = minY !== undefined ? minY : era.start_year;
+          const endY = maxY !== undefined ? maxY : era.end_year;
+          const span = Math.max(1, endY - startY);
+          const rawYears = Array.from(
+            new Set(
+              eraItems
+                .map((it) => Math.max(startY, Math.min(endY, it.year)))
+                .filter((y) => y > startY && y < endY)
+            )
+          ).sort((a, b) => a - b);
+
+          const pts = [{ y: startY, r: 0 }];
+          const n = rawYears.length;
+          for (let i = 0; i < n; i++) {
+            const y = rawYears[i];
+            const rankR = (i + 0.5) / n;
+            const linR = (y - startY) / span;
+            let blended = 0.7 * rankR + 0.3 * linR;
+            const prevR = pts[pts.length - 1].r;
+            blended = Math.max(prevR + 0.002, Math.min(0.996 - (n - 1 - i) * 0.002, blended));
+            pts.push({ y, r: blended });
+          }
+          pts.push({ y: endY, r: 1 });
+          return pts;
+        }
+
+        const eraCtrlPoints = new Map();
+        if (isPanorama) {
+          activeEras.forEach((era) => {
+            const info = eraRenderMap.get(era.id);
+            eraCtrlPoints.set(era.id, buildEraControlPoints(era, info ? info.eraItems : []));
+          });
+        } else if (curEra) {
+          const info = eraRenderMap.get(curEra.id);
+          eraCtrlPoints.set(curEra.id, buildEraControlPoints(curEra, info ? info.eraItems : [], MIN_Y, MAX_Y));
+        }
+
+        function eraYearRatio(eraId, year) {
+          const era = ERA_MAP.get(eraId);
+          const startY = !isPanorama && eraId === state.eraId ? MIN_Y : (era ? era.start_year : MIN_Y);
+          const endY = !isPanorama && eraId === state.eraId ? MAX_Y : (era ? era.end_year : MAX_Y);
+          const span = Math.max(1, endY - startY);
+          const clamped = Math.max(startY, Math.min(endY, year));
+          if (state.timelineScaleMode === "linear") {
+            return (clamped - startY) / span;
+          }
+          const pts = eraCtrlPoints.get(eraId);
+          if (!pts || pts.length < 2) return (clamped - startY) / span;
+          for (let i = 0; i < pts.length - 1; i++) {
+            const a = pts[i];
+            const b = pts[i + 1];
+            if (clamped <= b.y) {
+              const t = (clamped - a.y) / Math.max(1e-6, b.y - a.y);
+              return a.r + t * (b.r - a.r);
+            }
+          }
+          return 1;
+        }
+
+        function yearToX(year, cardW) {
+          const ratio = eraYearRatio(state.eraId, year);
+          const raw = 20 + ratio * (canvasW - 40 - cardW);
+          return Math.max(12, Math.min(canvasW - cardW - 12, Math.round(raw)));
+        }
+
+        function itemToX(item, cardW) {
+          if (!isPanorama) return yearToX(item.year, cardW);
+          const seg = segMap.get(item.era_id);
+          if (!seg) return 12;
+          const ratio = eraYearRatio(item.era_id, item.year);
+          const innerW = Math.max(4, seg.w - cardW - 20);
+          const raw = seg.x + 10 + ratio * innerW;
+          return Math.max(seg.x + 6, Math.min(canvasW - cardW - 12, Math.round(raw)));
+        }
+
+        function yearToGlobalRatio(eraId, year) {
+          if (!isPanorama) return eraYearRatio(state.eraId, year);
+          const seg = segMap.get(eraId);
+          if (!seg) return 0;
+          const r = eraYearRatio(eraId, year);
+          return (seg.x + r * seg.w) / Math.max(1, canvasW);
+        }
+
+        // 3) Pack visible cards and cluster pills greedily per lane
         const cardCoords = new Map();
         let curTop = 0;
         lanes.forEach((lane) => {
@@ -2858,58 +3884,63 @@
             curTop += lane.height;
             return;
           }
-          const { w: cw, h: ch } = lane.metrics;
           const rowEnds = [];
           lane.placements = [];
-          lane.items.forEach((n) => {
-            const x = nodeToX(n, cw);
-            let rowIdx = rowEnds.findIndex((endX) => endX + 12 <= x);
+          lane.renderItems.forEach((it) => {
+            const cw = it.isCluster ? CLUSTER_METRICS.w : lane.metrics.w;
+            const ch = it.isCluster ? CLUSTER_METRICS.h : lane.metrics.h;
+            const x = itemToX(it, cw);
+            let rowIdx = rowEnds.findIndex((endX) => endX + 10 <= x);
             if (rowIdx === -1) {
               rowIdx = rowEnds.length;
               rowEnds.push(x + cw);
             } else {
               rowEnds[rowIdx] = x + cw;
             }
-            const y = curTop + LANE_PAD + rowIdx * (ch + ROW_GAP);
-            lane.placements.push({ node: n, x, y, w: cw, h: ch });
-            cardCoords.set(n.id, { x, y, w: cw, h: ch, cx: x + cw / 2, cy: y + ch / 2 });
+            const rowTop = curTop + LANE_PAD + rowIdx * (lane.metrics.h + ROW_GAP);
+            const y = it.isCluster ? rowTop + Math.max(0, Math.round((lane.metrics.h - ch) / 2)) : rowTop;
+            lane.placements.push({ item: it, x, y, w: cw, h: ch });
+            if (!it.isCluster) {
+              cardCoords.set(it.node.id, { x, y, w: cw, h: ch, cx: x + cw / 2, cy: y + ch / 2 });
+            }
           });
           const rowsCount = Math.max(1, rowEnds.length);
           lane.top = curTop;
-          lane.height = LANE_PAD * 2 + rowsCount * ch + (rowsCount - 1) * ROW_GAP;
+          lane.height = LANE_PAD * 2 + rowsCount * lane.metrics.h + (rowsCount - 1) * ROW_GAP;
           curTop += lane.height;
         });
 
-        const totalH = Math.max(curTop, 360);
-
+        const totalH = Math.max(curTop, 320);
         const fmtYearTick = (yr) => (yr < 0 ? `前 ${Math.abs(yr)}` : String(yr));
 
         let ticks = [];
         let eraBandsHtml = "";
         if (isPanorama) {
-          ticks = segList.map(
-            (seg, i) => {
-              const segTitle = getEraTitleForDisc(seg.era, state.disciplineId);
-              return `<div class="axis-era-band ${i % 2 === 1 ? "alt" : ""}" data-jump-era="${seg.era.id}" style="left:${seg.x}px;width:${seg.w}px;" title="点击精读「${escapeHtml(segTitle)}（${escapeHtml(seg.era.range_label)}）」">
+          ticks = segList.map((seg, i) => {
+            const segTitle = getEraTitleForDisc(seg.era, state.disciplineId);
+            return `<div class="axis-era-band ${i % 2 === 1 ? "alt" : ""}" data-jump-era="${seg.era.id}" style="left:${seg.x}px;width:${seg.w}px;" title="点击精读「${escapeHtml(segTitle)}（${escapeHtml(seg.era.range_label)}）」">
               <span>${escapeHtml(segTitle)}</span>
               <span class="axis-era-range">${escapeHtml(seg.era.range_label)}</span>
             </div>`;
-            }
-          );
+          });
           eraBandsHtml = segList
             .map((seg, i) => `<div class="era-pano-band ${i % 2 === 1 ? "alt" : ""}" style="left:${seg.x}px;width:${seg.w}px;"></div>`)
             .join("");
         } else {
-          const REF_CARD_W = 210;
+          const REF_CARD_W = isCompact ? 168 : 204;
           const majorYears =
             (curEra?.major_years && (curEra.major_years[state.disciplineId] || curEra.major_years.default)) || [];
           const majorXs = majorYears.map((my) => yearToX(my, REF_CARD_W) + REF_CARD_W / 2);
           const step = SPAN > 900 ? (canvasW < 1250 ? 400 : 200) : SPAN > 120 ? (canvasW < 1150 ? 20 : 10) : SPAN > 40 ? 5 : 2;
           const firstTick = Math.ceil(MIN_Y / step) * step;
+          let lastTickX = -999;
           for (let y = firstTick; y <= MAX_Y; y += step) {
             const x = yearToX(y, REF_CARD_W) + REF_CARD_W / 2;
-            const nearMajor = majorXs.some((mx) => Math.abs(mx - x) < 68);
-            ticks.push(`<div class="axis-tick" style="left:${x}px">${nearMajor ? "" : fmtYearTick(y)}</div>`);
+            const nearMajor = majorXs.some((mx) => Math.abs(mx - x) < 64);
+            if (!nearMajor && x - lastTickX >= 56) {
+              ticks.push(`<div class="axis-tick" style="left:${x}px">${fmtYearTick(y)}</div>`);
+              lastTickX = x;
+            }
           }
           majorYears.forEach((my, idx) => {
             const x = majorXs[idx];
@@ -2925,9 +3956,11 @@
               </div>`;
             }
             const cleanTitle = l.title.replace(/^[^\u4e00-\u9fffA-Za-z0-9]+/, "").trim();
+            const visCnt = l.renderItems.reduce((acc, it) => acc + (it.isCluster ? 0 : 1), 0);
+            const subLabel = visCnt < l.items.length ? `${visCnt}/${l.items.length} 项` : `${l.items.length} 项`;
             return `<div class="lane-label-box tier-${l.tier}" style="height:${l.height}px;">
               <div class="lane-label-title" style="color:${l.color}">${escapeHtml(cleanTitle)}</div>
-              <div class="lane-label-sub">${l.items.length} 项</div>
+              <div class="lane-label-sub">${subLabel}</div>
             </div>`;
           })
           .join("");
@@ -2946,27 +3979,38 @@
         const cardsHtml = lanes
           .filter((l) => !l.isDivider)
           .flatMap((l) =>
-            l.placements.map(({ node, x, y, w, h }) => {
+            l.placements.map(({ item, x, y, w, h }) => {
+              if (item.isCluster) {
+                const topSample = item.items[0]?.title || "";
+                const pillTip = `点击原地展开该时段聚合的 ${item.count} 个实体（含 ${topSample} 等）`;
+                return `<button class="tl-cluster-pill" data-cluster-key="${escapeHtml(item.clusterKey)}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;" title="${escapeHtml(pillTip)}">
+                  <span>+${item.count} 项展开</span>
+                </button>`;
+              }
+              const node = item.node;
               const kind = KIND_MAP.get(node.node_kind);
               const tierCls = l.tier === "supplementary" ? "tier-supplementary" : "tier-primary";
+              const l1Cls = node.importance_tier === 1 && l.tier === "primary" ? "tier-l1" : "";
+              const compactCls = isCompact ? "compact" : "";
               const thumbHtml = l.tier === "primary" ? renderThumbHtml(node) : "";
               const impactDots =
                 l.tier === "primary" && node.impact_domains.length
                   ? `<span class="tl-impact-dots">${node.impact_domains
-                      .slice(0, 4)
+                      .slice(0, 3)
                       .map((did) => `<span class="tl-impact-dot" style="background:${IMPACT_MAP.get(did)?.color || "#64748b"}" title="辐射：${escapeHtml(IMPACT_MAP.get(did)?.label || did)}"></span>`)
                       .join("")}</span>`
                   : "";
-              const regionTag = node.region !== "western" ? ` · ${REGION_MAP.get(node.region)?.label || node.region}` : "";
-              return `<div class="tl-card ${tierCls}" data-nid="${node.id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-left-color:${kind.color};">
+              const regionTag = !isCompact && node.region !== "western" ? ` · ${REGION_MAP.get(node.region)?.label || node.region}` : "";
+              const l1Mark = l1Cls ? `<span class="tl-l1-mark" title="L1 主干锚点">★</span>` : "";
+              return `<div class="tl-card ${tierCls} ${compactCls} ${l1Cls}" data-nid="${node.id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-left-color:${kind.color};">
                 ${thumbHtml}
                 <div class="tl-card-main">
                   <div class="tl-card-top">
-                    <span>${escapeHtml(node.year_display.split("（")[0])}${escapeHtml(regionTag)}</span>
+                    <span>${l1Mark}${escapeHtml(node.year_display.split("（")[0])}${escapeHtml(regionTag)}</span>
                     ${impactDots}
                   </div>
                   <div class="tl-card-title" title="${escapeHtml(node.title)}">${escapeHtml(node.title)}</div>
-                  ${l.tier === "primary" ? `<div class="tl-card-en" title="${escapeHtml(node.english_title)}">${escapeHtml(node.english_title)}</div>` : ""}
+                  ${!isCompact && l.tier === "primary" ? `<div class="tl-card-en" title="${escapeHtml(node.english_title)}">${escapeHtml(node.english_title)}</div>` : ""}
                 </div>
               </div>`;
             })
@@ -3005,6 +4049,15 @@
         host.querySelectorAll("[data-toggle-supp]").forEach((el) => {
           el.addEventListener("click", () => {
             state.showSupplementaryLanes = !state.showSupplementaryLanes;
+            renderFilters();
+            renderMain();
+          });
+        });
+
+        host.querySelectorAll("[data-cluster-key]").forEach((el) => {
+          el.addEventListener("click", (ev) => {
+            ev.stopPropagation();
+            state.expandedClusters.add(el.dataset.clusterKey);
             renderMain();
           });
         });
@@ -3051,10 +4104,15 @@
               if (!p1 || !p2) return "";
               const rel = REL_MAP.get(e.relation_type);
               const isAct = activeEdges.has(e.id);
-              const opacity = focusId ? (isAct ? 0.92 : 0.06) : 0.25;
-              const sw = isAct ? 2.2 : 1.2;
+              if (!focusId && visibleCardsTotal > 90) {
+                const n1 = NODE_MAP.get(e.source);
+                const n2 = NODE_MAP.get(e.target);
+                if (!n1 || !n2 || n1.importance_tier > 2 || n2.importance_tier > 2) return "";
+              }
+              const opacity = focusId ? (isAct ? 0.92 : 0.05) : (visibleCardsTotal > 90 ? 0.16 : 0.24);
+              const sw = isAct ? 2.2 : 1.15;
               const dx = p2.cx - p1.cx;
-              const bend = Math.max(40, Math.abs(dx) * 0.35);
+              const bend = Math.max(36, Math.abs(dx) * 0.35);
               const c1x = p1.cx + (dx >= 0 ? bend : -bend);
               const c2x = p2.cx - (dx >= 0 ? bend : -bend);
               const dash = rel.dashed ? 'stroke-dasharray="5 4"' : "";
@@ -3069,21 +4127,34 @@
 
         host.querySelectorAll(".tl-card").forEach((card) => {
           const nid = card.dataset.nid;
-          card.addEventListener("mouseenter", () => {
+          card.addEventListener("mouseenter", (ev) => {
             state.hoveredId = nid;
             updateTimelineHighlights();
+            if (isCompact) showTlHoverCard(NODE_MAP.get(nid), ev);
+          });
+          card.addEventListener("mousemove", (ev) => {
+            if (isCompact) positionTlHoverCard(ev);
           });
           card.addEventListener("mouseleave", () => {
             state.hoveredId = null;
             updateTimelineHighlights();
+            hideTlHoverCard();
           });
           card.addEventListener("click", (ev) => {
             ev.stopPropagation();
+            hideTlHoverCard();
             selectNode(nid);
           });
         });
 
         updateTimelineHighlights();
+        renderTimelineMinimap(nodes, isPanorama, segList, yearToGlobalRatio);
+
+        if (pendingTimelineScrollId && cardCoords.has(pendingTimelineScrollId)) {
+          const c = cardCoords.get(pendingTimelineScrollId);
+          pendingTimelineScrollId = null;
+          host.scrollLeft = Math.max(0, c.x + 118 - host.clientWidth / 2);
+        }
       }
 
       // ------------------- Mode 2A: Focus Graph View -------------------
@@ -3257,6 +4328,938 @@
             }
           });
         }
+      }
+
+      // ------------------- Mode 1.5: Horizontal 3D Milky-Way Time-Cylinder View -------------------
+      let cosmosAnimId = null;
+      function renderCosmos(nodes, edges) {
+        if (cosmosAnimId) {
+          cancelAnimationFrame(cosmosAnimId);
+          cosmosAnimId = null;
+        }
+        window._cosmosFocusNode = null;
+        const host = document.getElementById("canvasHost");
+        if (!nodes.length) {
+          host.innerHTML = '<div class="cosmos-stage"><div class="empty-state" style="color:#cbd5e1;">当前筛选条件下没有可展示的星辰实体，请放宽筛选条件。</div></div>';
+          return;
+        }
+
+        const activeEras = TAX.eras.filter((e) => e.status === "active").sort((a, b) => a.order - b.order);
+        const presentEras = activeEras.filter((e) => nodes.some((n) => n.era_id === e.id));
+        const erasUse = presentEras.length ? presentEras : activeEras;
+
+        const kindLegend = TAX.node_kinds
+          .map((k) => {
+            const cMap = {
+              scientist: "#e0f2fe",
+              breakthrough: "#34d399",
+              concept: "#c084fc",
+              milestone: "#fbbf24",
+              impact: "#fb7185",
+            };
+            const isSci = k.id === "scientist";
+            return `<span class="cosmos-leg-item" style="${isSci ? "color:#ffffff;font-weight:700;" : ""}"><span class="cosmos-leg-dot" style="background:${cMap[k.id] || k.color};box-shadow:0 0 ${isSci ? 9 : 5}px ${cMap[k.id] || k.color};${isSci ? "width:10px;height:10px;" : ""}"></span>${escapeHtml(k.label)}${isSci ? " ★" : ""}</span>`;
+          })
+          .join("");
+
+        const eraRailBtns = erasUse
+          .map((e) => {
+            const lbl = shortEraLabel(e, state.disciplineId);
+            return `<button class="cosmos-era-btn" data-cosmos-era="${e.id}" title="${escapeHtml(getEraTitleForDisc(e, state.disciplineId))} (${escapeHtml(e.range_label)})">
+              <span>${escapeHtml(lbl)}</span>
+              <span class="yr">${escapeHtml(e.range_label.split("–")[0])}</span>
+            </button>`;
+          })
+          .join("");
+
+        host.innerHTML = `
+          <div class="cosmos-stage" id="cosmosStage">
+            <canvas class="cosmos-canvas" id="cosmosCanvas"></canvas>
+            <div class="cosmos-hud cosmos-hint">
+              <span>✨ <strong>3D 银河时间星柱</strong></span>
+              <span>左古代 → 右现代 · 同环即同时代 · 上下翻滚星柱 · 左右调斜角 · 悬停预览</span>
+            </div>
+            <div class="cosmos-hud cosmos-era-rail" id="cosmosEraRail">${eraRailBtns}</div>
+            <div class="cosmos-hud cosmos-legend">${kindLegend}</div>
+            <div class="cosmos-hud cosmos-controls">
+              <button class="cosmos-ctrl-btn ${state.cosmosAutoRotate ? "active" : ""}" id="btnCosmosOrbit" title="开启或暂停星柱自转巡航">巡航</button>
+              <button class="cosmos-ctrl-btn ${state.cosmosShowEdges ? "active" : ""}" id="btnCosmosEdges" title="显示或隐藏星座演进连线">星轨</button>
+              <button class="cosmos-ctrl-btn active" id="btnCosmosLabels" title="切换星辰名称显示密度">标签: 精简</button>
+              <button class="cosmos-ctrl-btn" id="btnCosmosReset" title="重置默认斜向全景视角">复位</button>
+            </div>
+            <div class="cosmos-tooltip" id="cosmosTooltip"></div>
+          </div>
+        `;
+
+        const stage = document.getElementById("cosmosStage");
+        const canvas = document.getElementById("cosmosCanvas");
+        const tooltip = document.getElementById("cosmosTooltip");
+        const ctx = canvas.getContext("2d");
+
+        if (!window._cosmosMilkyBgImg) {
+          const img = new Image();
+          img.src = "assets/media/cosmos-milkyway-bg.jpg";
+          window._cosmosMilkyBgImg = img;
+        }
+        const milkyImg = window._cosmosMilkyBgImg;
+
+        const STAR_COLORS = {
+          scientist: "#93c5fd",
+          breakthrough: "#34d399",
+          concept: "#c084fc",
+          milestone: "#fbbf24",
+          impact: "#fb7185",
+        };
+        const PHI = 2.399963229728653;
+        const CYL_R = 232;
+        const CYL_L = 1140;
+
+        // Horizontal era bands along X: antiquity at -L/2 (left) -> 21c at +L/2 (right)
+        const eraWeights = erasUse.map((e) => Math.sqrt(nodes.filter((n) => n.era_id === e.id).length + 3));
+        const totalW = eraWeights.reduce((a, b) => a + b, 0) || 1;
+        const eraBands = new Map();
+        let curLeft = -CYL_L / 2;
+        erasUse.forEach((era, idx) => {
+          const spanW = (eraWeights[idx] / totalW) * CYL_L;
+          const leftX = curLeft;
+          const rightX = curLeft + spanW;
+          curLeft = rightX;
+          const eraNodes = nodes.filter((n) => n.era_id === era.id);
+          const uniqYears = Array.from(new Set(eraNodes.map((n) => n.year))).sort((a, b) => a - b);
+          eraBands.set(era.id, {
+            era,
+            leftX,
+            rightX,
+            midX: (leftX + rightX) / 2,
+            spanW,
+            uniqYears,
+          });
+        });
+
+        function starXForNode(n) {
+          const band = eraBands.get(n.era_id);
+          if (!band) return 0;
+          const startY = band.era.start_year;
+          const endY = band.era.end_year;
+          const span = Math.max(1, endY - startY);
+          const lin = Math.max(0, Math.min(1, (n.year - startY) / span));
+          const ys = band.uniqYears;
+          let r = lin;
+          if (ys.length > 1) {
+            const idx = ys.indexOf(n.year);
+            const rank = idx >= 0 ? (idx + 0.5) / ys.length : lin;
+            r = 0.55 * rank + 0.45 * lin;
+          } else if (ys.length === 1) {
+            r = 0.5;
+          }
+          const pad = Math.min(16, band.spanW * 0.14);
+          return band.leftX + pad + r * Math.max(10, band.spanW - pad * 2);
+        }
+
+        // Circumference angle around horizontal cylinder
+        const sortedNodes = [...nodes].sort((a, b) => a.year - b.year || a.id.localeCompare(b.id));
+        const kindSector = { scientist: 0, breakthrough: 1.3, concept: 2.6, milestone: 3.9, impact: 5.1 };
+        const discAllMode = state.disciplineId === "all" && ACTIVE_DISCIPLINES.length >= 2;
+        const stars = [];
+        const starById = new Map();
+        const yearBucketSeen = new Map();
+
+        sortedNodes.forEach((n, idx) => {
+          const x = starXForNode(n);
+          const xKey = `${n.era_id}:${Math.round(x / 16)}`;
+          const slot = yearBucketSeen.get(xKey) || 0;
+          yearBucketSeen.set(xKey, slot + 1);
+
+          let theta;
+          const isPoly = (n.disciplines && n.disciplines.length > 1) || false;
+          if (discAllMode) {
+            if (isPoly) {
+              const side = slot % 2 === 0 ? 1 : -1;
+              theta = side * (Math.PI * 0.48) + ((slot * 0.37 + idx * 0.11) % 0.28) - 0.14;
+            } else if (n.primary_discipline === "chemistry") {
+              theta = Math.PI + (((idx * PHI + slot * 0.95) % (Math.PI * 0.84)) - Math.PI * 0.42);
+            } else {
+              theta = ((idx * PHI + slot * 0.95) % (Math.PI * 0.84)) - Math.PI * 0.42;
+            }
+          } else {
+            const baseSec = kindSector[n.node_kind] || 0;
+            theta = baseSec + ((slot * 0.64 + idx * PHI * 0.38) % 1.15);
+          }
+
+          const tier = n.importance_tier || 3;
+          const isSci = n.node_kind === "scientist";
+          const isAux = n.node_kind === "milestone" || n.node_kind === "impact";
+          const radOffset = isSci ? 6 : tier === 1 ? 2 : -4;
+          const R = CYL_R + radOffset;
+          const color = STAR_COLORS[n.node_kind] || "#93c5fd";
+          const baseRadius = isSci
+            ? (tier === 1 ? 8.6 : tier === 2 ? 6.1 : 4.4)
+            : isAux
+              ? (tier <= 2 ? 3.2 : 2.1)
+              : (tier === 1 ? 4.8 : tier === 2 ? 3.5 : 2.5);
+
+          const star = {
+            node: n,
+            x,
+            theta,
+            R,
+            color,
+            tier,
+            isSci,
+            isAux,
+            isPoly,
+            baseRadius,
+            wx: x,
+            wy: 0,
+            wz: 0,
+            sx: 0,
+            sy: 0,
+            zDepth: 9999,
+            sr: 3,
+            visible: false,
+            twinklePhase: (idx * 1.37) % (Math.PI * 2),
+          };
+          stars.push(star);
+          starById.set(n.id, star);
+        });
+
+        const starEdges = edges
+          .map((e) => ({
+            edge: e,
+            a: starById.get(e.source),
+            b: starById.get(e.target),
+            rel: REL_MAP.get(e.relation_type),
+          }))
+          .filter((item) => item.a && item.b && item.rel)
+          .map((item) => ({
+            ...item,
+            isCross: item.a.node.primary_discipline !== item.b.node.primary_discipline,
+          }));
+
+        // Foreground fine dust sparkles for depth parallax over Milky Way image
+        const bgDust = Array.from({ length: 180 }, (_, i) => {
+          const hx = (Math.sin((i + 1) * 12.9898) * 43758.5453) % 1;
+          const hy = (Math.sin((i + 1) * 78.233 + 19.19) * 24634.6345) % 1;
+          const hz = (Math.sin((i + 1) * 39.425 + 7.13) * 19283.4712) % 1;
+          return {
+            x: ((hx - Math.floor(hx)) - 0.5) * 2600,
+            y: ((hy - Math.floor(hy)) - 0.5) * 1400,
+            z: ((hz - Math.floor(hz)) - 0.5) * 800,
+            size: i % 9 === 0 ? 1.5 : 0.9,
+            alpha: 0.28 + ((i * 7) % 10) * 0.05,
+            phase: i * 0.43,
+            tint: i % 5 === 0 ? "#bae6fd" : i % 7 === 0 ? "#fef08a" : "#ffffff",
+          };
+        });
+
+        // Default oblique horizontal perspective (left ancient -> right 21c, angled for 3D depth)
+        const defaultDist = isMobileLayout() ? 1340 : 1040;
+        let cylSpin = 0.25;
+        let camYaw = -0.26;
+        let camPitch = 0.20;
+        let camDist = defaultDist;
+        let camTargetX = 0;
+        let velSpin = 0;
+        let velYaw = 0;
+        let flyTarget = null;
+
+        let hoveredStar = null;
+        let dragging = false;
+        let dragMoved = 0;
+        let lastPx = 0;
+        let lastPy = 0;
+        let pinchDist = 0;
+
+        let width = 900;
+        let height = 600;
+        function resize() {
+          const rect = stage.getBoundingClientRect();
+          width = Math.max(320, rect.width || window.innerWidth);
+          height = Math.max(320, rect.height || 560);
+          const dpr = Math.min(2, window.devicePixelRatio || 1);
+          canvas.width = Math.round(width * dpr);
+          canvas.height = Math.round(height * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        resize();
+
+        function projectPoint(px, py, pz, cosY, sinY, cosP, sinP, fov, cx, cy, targetX) {
+          const wx = px - targetX;
+          const x1 = wx * cosY - pz * sinY;
+          const z1 = wx * sinY + pz * cosY;
+          const y2 = py * cosP - z1 * sinP;
+          const z2 = py * sinP + z1 * cosP;
+          const depth = camDist + z2;
+          if (depth < 80) return null;
+          const sc = fov / depth;
+          return { x: cx + x1 * sc, y: cy + y2 * sc, z2, depth, sc };
+        }
+
+        function drawCrossSectionRing3D(xPos, radius, cosY, sinY, cosP, sinP, fov, cx, cy, frontStyle, backStyle, frontLW, backLW) {
+          const segs = 44;
+          for (let i = 0; i < segs; i++) {
+            const a0 = (i / segs) * Math.PI * 2;
+            const a1 = ((i + 1) / segs) * Math.PI * 2;
+            const p0 = projectPoint(xPos, radius * Math.sin(a0), radius * Math.cos(a0), cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            const p1 = projectPoint(xPos, radius * Math.sin(a1), radius * Math.cos(a1), cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            if (!p0 || !p1) continue;
+            const isFront = (p0.z2 + p1.z2) * 0.5 < 15;
+            ctx.beginPath();
+            ctx.moveTo(p0.x, p0.y);
+            ctx.lineTo(p1.x, p1.y);
+            ctx.strokeStyle = isFront ? frontStyle : backStyle;
+            ctx.lineWidth = isFront ? frontLW : backLW;
+            ctx.stroke();
+          }
+        }
+
+        function updateTooltipForStar(star, clientX, clientY) {
+          if (!star || dragging) {
+            tooltip.classList.remove("open");
+            return;
+          }
+          const n = star.node;
+          const k = KIND_MAP.get(n.node_kind);
+          const disc = DISC_MAP.get(n.primary_discipline);
+          const thumbHtml = n.thumb
+            ? `<img class="cosmos-tt-thumb ${n.thumb.type === "diagram" ? "diag" : ""}" src="${escapeHtml(n.thumb.src)}" alt="${escapeHtml(n.title)}" />`
+            : "";
+          tooltip.innerHTML = `
+            <div class="cosmos-tt-head">
+              ${thumbHtml}
+              <div style="min-width:0;flex:1;">
+                <div class="cosmos-tt-meta">
+                  <span>${escapeHtml(n.year_display.split("（")[0])}</span>
+                  <span>·</span>
+                  <span>${escapeHtml(disc?.label || "")}</span>
+                  <span>·</span>
+                  <span style="color:${star.isSci ? "#fef08a" : star.color};font-weight:700;">${escapeHtml(k?.label || "")}</span>
+                </div>
+                <div class="cosmos-tt-title">${escapeHtml(n.title)}</div>
+                <div class="cosmos-tt-en">${escapeHtml(n.english_title)}</div>
+              </div>
+            </div>
+            <div class="cosmos-tt-summary">${escapeHtml(n.summary)}</div>
+            <div class="cosmos-tt-foot">
+              <span>${n.degree} 条知识关联</span>
+              <span>点击打开详细侧边栏 →</span>
+            </div>
+          `;
+          const rect = stage.getBoundingClientRect();
+          const tw = 304;
+          const th = 166;
+          const maxRight = state.cosmosDrawerOpen && !isMobileLayout()
+            ? Math.max(tw + 24, width - (drawerEl.offsetWidth || 440) - 14)
+            : width - 12;
+          let tx = (clientX ? clientX - rect.left : star.sx) + 18;
+          let ty = (clientY ? clientY - rect.top : star.sy) - 24;
+          if (tx + tw > maxRight) tx = Math.max(12, (clientX ? clientX - rect.left : star.sx) - tw - 18);
+          if (tx + tw > maxRight) tx = Math.max(12, maxRight - tw);
+          if (ty + th + 12 > height) ty = Math.max(12, height - th - 14);
+          if (ty < 48) ty = 48;
+          tooltip.style.left = tx + "px";
+          tooltip.style.top = ty + "px";
+          tooltip.classList.add("open");
+        }
+
+        function flyToStar(star, openDist) {
+          if (!star) return;
+          let desiredSpin = Math.PI - star.theta;
+          while (desiredSpin - cylSpin > Math.PI) desiredSpin -= Math.PI * 2;
+          while (desiredSpin - cylSpin < -Math.PI) desiredSpin += Math.PI * 2;
+          flyTarget = {
+            spin: desiredSpin,
+            yaw: -0.20,
+            pitch: 0.16,
+            targetX: star.x * 0.85,
+            dist: openDist || (isMobileLayout() ? 1040 : 760),
+          };
+          velSpin = 0;
+          velYaw = 0;
+        }
+
+        window._cosmosFocusNode = (nid) => {
+          const st = starById.get(nid);
+          if (st) flyToStar(st);
+        };
+
+        const eraRailEls = Array.from(document.querySelectorAll("[data-cosmos-era]"));
+        function syncActiveEraRail() {
+          let bestId = null;
+          let bestDiff = Infinity;
+          eraBands.forEach((b, id) => {
+            const d = Math.abs(b.midX - camTargetX);
+            if (d < bestDiff) {
+              bestDiff = d;
+              bestId = id;
+            }
+          });
+          eraRailEls.forEach((el) => el.classList.toggle("active", el.dataset.cosmosEra === bestId));
+        }
+
+        const btnOrbit = document.getElementById("btnCosmosOrbit");
+        const btnEdges = document.getElementById("btnCosmosEdges");
+        const btnLabels = document.getElementById("btnCosmosLabels");
+        const btnReset = document.getElementById("btnCosmosReset");
+
+        const labelModeTexts = { minimal: "标签: 精简", core: "标签: 核心", off: "标签: 关" };
+        btnLabels.textContent = labelModeTexts[state.cosmosLabelMode] || "标签: 精简";
+
+        btnOrbit.addEventListener("click", () => {
+          state.cosmosAutoRotate = !state.cosmosAutoRotate;
+          btnOrbit.classList.toggle("active", state.cosmosAutoRotate);
+        });
+        btnEdges.addEventListener("click", () => {
+          state.cosmosShowEdges = !state.cosmosShowEdges;
+          btnEdges.classList.toggle("active", state.cosmosShowEdges);
+        });
+        btnLabels.addEventListener("click", () => {
+          const order = ["minimal", "core", "off"];
+          state.cosmosLabelMode = order[(order.indexOf(state.cosmosLabelMode) + 1) % order.length];
+          btnLabels.textContent = labelModeTexts[state.cosmosLabelMode];
+        });
+        btnReset.addEventListener("click", () => {
+          flyTarget = { spin: 0.25, yaw: -0.26, pitch: 0.20, targetX: 0, dist: defaultDist };
+        });
+
+        eraRailEls.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const band = eraBands.get(btn.dataset.cosmosEra);
+            if (!band) return;
+            flyTarget = {
+              spin: cylSpin,
+              yaw: -0.18,
+              pitch: 0.16,
+              targetX: band.midX,
+              dist: isMobileLayout() ? 1080 : 800,
+            };
+          });
+        });
+
+        function hitTestStar(mx, my) {
+          let best = null;
+          let bestScore = Infinity;
+          for (let i = stars.length - 1; i >= 0; i--) {
+            const s = stars[i];
+            if (!s.visible) continue;
+            const d = Math.hypot(s.sx - mx, s.sy - my);
+            const hitR = Math.max(15, s.sr * 2.5);
+            if (d <= hitR && d < bestScore) {
+              best = s;
+              bestScore = d;
+              if (d < 8) break;
+            }
+          }
+          return best;
+        }
+
+        // Pointer & Touch gestures: vertical rolls the barrel, horizontal shifts oblique angle (Shift pans X)
+        canvas.addEventListener("pointerdown", (ev) => {
+          if (ev.button !== 0 && ev.pointerType === "mouse") return;
+          dragging = true;
+          dragMoved = 0;
+          lastPx = ev.clientX;
+          lastPy = ev.clientY;
+          flyTarget = null;
+          velSpin = 0;
+          velYaw = 0;
+          canvas.classList.add("dragging");
+          tooltip.classList.remove("open");
+          try { canvas.setPointerCapture(ev.pointerId); } catch (_) {}
+        });
+
+        canvas.addEventListener("pointermove", (ev) => {
+          const rect = canvas.getBoundingClientRect();
+          const mx = ev.clientX - rect.left;
+          const my = ev.clientY - rect.top;
+          if (dragging) {
+            const dx = ev.clientX - lastPx;
+            const dy = ev.clientY - lastPy;
+            lastPx = ev.clientX;
+            lastPy = ev.clientY;
+            dragMoved += Math.hypot(dx, dy);
+            if (ev.shiftKey) {
+              camTargetX = Math.max(-CYL_L * 0.45, Math.min(CYL_L * 0.45, camTargetX - dx * 0.9));
+            } else {
+              const dSpin = dy * 0.0062;
+              const dYaw = dx * 0.0046;
+              cylSpin += dSpin;
+              camYaw = Math.max(-0.92, Math.min(0.92, camYaw + dYaw));
+              velSpin = dSpin;
+              velYaw = dYaw;
+            }
+            return;
+          }
+          const hit = hitTestStar(mx, my);
+          hoveredStar = hit;
+          canvas.style.cursor = hit ? "pointer" : "grab";
+          updateTooltipForStar(hit, ev.clientX, ev.clientY);
+        });
+
+        canvas.addEventListener("pointerup", (ev) => {
+          if (!dragging) return;
+          dragging = false;
+          canvas.classList.remove("dragging");
+          try { canvas.releasePointerCapture(ev.pointerId); } catch (_) {}
+          if (dragMoved < 6) {
+            const rect = canvas.getBoundingClientRect();
+            const hit = hitTestStar(ev.clientX - rect.left, ev.clientY - rect.top);
+            if (hit) {
+              tooltip.classList.remove("open");
+              selectNode(hit.node.id);
+              flyToStar(hit);
+            } else if (state.cosmosDrawerOpen) {
+              closeMobileDrawer();
+            }
+          }
+        });
+
+        canvas.addEventListener("pointerleave", () => {
+          hoveredStar = null;
+          tooltip.classList.remove("open");
+        });
+
+        canvas.addEventListener(
+          "wheel",
+          (ev) => {
+            ev.preventDefault();
+            flyTarget = null;
+            if (ev.shiftKey || Math.abs(ev.deltaX) > Math.abs(ev.deltaY)) {
+              const delta = Math.abs(ev.deltaX) > Math.abs(ev.deltaY) ? ev.deltaX : ev.deltaY;
+              camTargetX = Math.max(-CYL_L * 0.45, Math.min(CYL_L * 0.45, camTargetX + delta * 0.55));
+            } else {
+              camDist = Math.max(430, Math.min(1680, camDist + ev.deltaY * 0.72));
+            }
+          },
+          { passive: false }
+        );
+
+        canvas.addEventListener(
+          "touchstart",
+          (ev) => {
+            if (ev.touches.length === 2) {
+              pinchDist = Math.hypot(
+                ev.touches[0].clientX - ev.touches[1].clientX,
+                ev.touches[0].clientY - ev.touches[1].clientY
+              );
+              flyTarget = null;
+            }
+          },
+          { passive: true }
+        );
+        canvas.addEventListener(
+          "touchmove",
+          (ev) => {
+            if (ev.touches.length === 2) {
+              ev.preventDefault();
+              const d = Math.hypot(
+                ev.touches[0].clientX - ev.touches[1].clientX,
+                ev.touches[0].clientY - ev.touches[1].clientY
+              );
+              if (pinchDist > 0) {
+                camDist = Math.max(430, Math.min(1680, camDist - (d - pinchDist) * 1.4));
+              }
+              pinchDist = d;
+            }
+          },
+          { passive: false }
+        );
+
+        if (state.selectedId && starById.has(state.selectedId)) {
+          const st = starById.get(state.selectedId);
+          cylSpin = Math.PI - st.theta;
+          camTargetX = st.x * 0.75;
+        }
+
+        const startMs = performance.now();
+        function drawFrame(nowMs) {
+          if (state.mainView !== "cosmos" || !document.getElementById("cosmosCanvas")) {
+            cosmosAnimId = null;
+            return;
+          }
+
+          const t = (nowMs - startMs) * 0.001;
+
+          if (flyTarget) {
+            cylSpin += (flyTarget.spin - cylSpin) * 0.1;
+            camYaw += (flyTarget.yaw - camYaw) * 0.1;
+            camPitch += (flyTarget.pitch - camPitch) * 0.1;
+            camTargetX += (flyTarget.targetX - camTargetX) * 0.1;
+            camDist += (flyTarget.dist - camDist) * 0.1;
+            if (
+              Math.abs(flyTarget.spin - cylSpin) < 0.003 &&
+              Math.abs(flyTarget.targetX - camTargetX) < 1 &&
+              Math.abs(flyTarget.dist - camDist) < 2
+            ) {
+              flyTarget = null;
+            }
+          } else if (!dragging) {
+            if (Math.abs(velSpin) > 0.0001 || Math.abs(velYaw) > 0.0001) {
+              cylSpin += velSpin;
+              camYaw = Math.max(-0.92, Math.min(0.92, camYaw + velYaw));
+              velSpin *= 0.92;
+              velYaw *= 0.92;
+            } else if (state.cosmosAutoRotate && !hoveredStar) {
+              cylSpin += 0.0019;
+            }
+          }
+          syncActiveEraRail();
+
+          const cx = width * 0.5;
+          const cy = height * 0.5;
+          const fov = Math.min(width, height) * 0.96;
+          const cosY = Math.cos(camYaw);
+          const sinY = Math.sin(camYaw);
+          const cosP = Math.cos(camPitch);
+          const sinP = Math.sin(camPitch);
+
+          // 1) Photorealistic Milky Way Background Image + Contrast Vignette
+          ctx.fillStyle = "#020510";
+          ctx.fillRect(0, 0, width, height);
+          if (milkyImg && milkyImg.complete && milkyImg.naturalWidth > 0) {
+            const iw = milkyImg.naturalWidth;
+            const ih = milkyImg.naturalHeight;
+            const sc = Math.max(width / iw, height / ih) * 1.12;
+            const dw = iw * sc;
+            const dh = ih * sc;
+            const slackX = (dw - width) * 0.5;
+            const slackY = (dh - height) * 0.5;
+            const pxShift = Math.max(-slackX, Math.min(slackX, -camYaw * 48 - (camTargetX / CYL_L) * 44));
+            const pyShift = Math.max(-slackY, Math.min(slackY, (cylSpin % (Math.PI * 2)) * 4 + camPitch * 28));
+            const dx = (width - dw) * 0.5 + pxShift;
+            const dy = (height - dh) * 0.5 + pyShift;
+            ctx.drawImage(milkyImg, dx, dy, dw, dh);
+
+            const scrim = ctx.createRadialGradient(cx, cy, Math.min(width, height) * 0.15, cx, cy, Math.max(width, height) * 0.78);
+            scrim.addColorStop(0, "rgba(2, 6, 20, 0.22)");
+            scrim.addColorStop(1, "rgba(2, 5, 16, 0.58)");
+            ctx.fillStyle = scrim;
+            ctx.fillRect(0, 0, width, height);
+          }
+
+          // Subtle twinkling dust parallax
+          for (let i = 0; i < bgDust.length; i++) {
+            const d = bgDust[i];
+            const sx = cx + ((d.x - camTargetX * 0.15 - camYaw * 160) % (width * 1.4));
+            const sy = cy + ((d.y - Math.sin(cylSpin * 0.25) * 90) % (height * 1.2));
+            if (sx < 0 || sx > width || sy < 0 || sy > height) continue;
+            ctx.globalAlpha = d.alpha * (0.65 + 0.35 * Math.sin(t * 1.5 + d.phase));
+            ctx.fillStyle = d.tint;
+            ctx.beginPath();
+            ctx.arc(sx, sy, d.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.globalAlpha = 1;
+
+          // 2) Horizontal Cylinder Spine & Rotating Longitudinal Meridian Ribs
+          const leftC = projectPoint(-CYL_L / 2, 0, 0, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+          const rightC = projectPoint(CYL_L / 2, 0, 0, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+          if (leftC && rightC) {
+            ctx.beginPath();
+            ctx.moveTo(leftC.x, leftC.y);
+            ctx.lineTo(rightC.x, rightC.y);
+            ctx.strokeStyle = "rgba(125, 211, 252, 0.16)";
+            ctx.lineWidth = 1;
+            ctx.setLineDash([5, 6]);
+            ctx.stroke();
+            ctx.setLineDash([]);
+          }
+
+          for (let m = 0; m < 10; m++) {
+            const ang = (m / 10) * Math.PI * 2 + cylSpin;
+            const ry = CYL_R * Math.sin(ang);
+            const rz = CYL_R * Math.cos(ang);
+            const pL = projectPoint(-CYL_L / 2, ry, rz, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            const pR = projectPoint(CYL_L / 2, ry, rz, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            if (!pL || !pR) continue;
+            const isFront = (pL.z2 + pR.z2) * 0.5 < 10;
+            ctx.beginPath();
+            ctx.moveTo(pL.x, pL.y);
+            ctx.lineTo(pR.x, pR.y);
+            ctx.strokeStyle = isFront ? "rgba(148, 197, 255, 0.12)" : "rgba(148, 197, 255, 0.04)";
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+
+          // Vertical Era Cross-Section Rings + Top Crest Era Labels
+          const bandArr = Array.from(eraBands.values());
+          let lastEraLabelRight = -Infinity;
+          bandArr.forEach((b, idx) => {
+            drawCrossSectionRing3D(b.leftX, CYL_R, cosY, sinY, cosP, sinP, fov, cx, cy, "rgba(125, 211, 252, 0.28)", "rgba(125, 211, 252, 0.08)", 1.05, 0.75);
+            if (idx === bandArr.length - 1) {
+              drawCrossSectionRing3D(b.rightX, CYL_R, cosY, sinY, cosP, sinP, fov, cx, cy, "rgba(125, 211, 252, 0.34)", "rgba(125, 211, 252, 0.10)", 1.2, 0.8);
+            }
+            const topPos = projectPoint(b.midX, -(CYL_R + 18), -30, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            if (topPos && topPos.x > 16 && topPos.x < width - 16) {
+              const lblTxt = shortEraLabel(b.era, state.disciplineId);
+              ctx.font = "600 10.5px -apple-system, BlinkMacSystemFont, sans-serif";
+              const tw = ctx.measureText(lblTxt).width;
+              const lx = topPos.x - tw * 0.5;
+              if (lx >= 16 && topPos.x + tw * 0.5 <= width - 16 && lx >= lastEraLabelRight + 10) {
+                lastEraLabelRight = topPos.x + tw * 0.5;
+                ctx.fillStyle = "rgba(186, 230, 253, 0.74)";
+                ctx.textAlign = "center";
+                ctx.textBaseline = "bottom";
+                ctx.fillText(lblTxt, topPos.x, topPos.y);
+              }
+            }
+          });
+
+          // 3) Compute current 3D coords (with barrel spin) and project stars back-to-front
+          const projStars = [];
+          stars.forEach((s) => {
+            const ang = s.theta + cylSpin;
+            s.wy = s.R * Math.sin(ang);
+            s.wz = s.R * Math.cos(ang);
+            const p = projectPoint(s.wx, s.wy, s.wz, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            if (!p) {
+              s.visible = false;
+              return;
+            }
+            s.sx = p.x;
+            s.sy = p.y;
+            s.zDepth = p.z2;
+            s.sr = Math.max(1.8, (s.baseRadius || 3) * p.sc);
+            s.visible = Number.isFinite(p.x) && Number.isFinite(p.y) && Number.isFinite(s.sr) && p.x > -40 && p.x < width + 40 && p.y > -40 && p.y < height + 40;
+            projStars.push(s);
+          });
+          projStars.sort((a, b) => b.zDepth - a.zDepth);
+
+          const focusStar = hoveredStar || (state.selectedId && starById.get(state.selectedId)) || null;
+          const neighborIds = new Set();
+          if (focusStar) {
+            neighborIds.add(focusStar.node.id);
+            starEdges.forEach((item) => {
+              if (item.a === focusStar) neighborIds.add(item.b.node.id);
+              else if (item.b === focusStar) neighborIds.add(item.a.node.id);
+            });
+          }
+
+          // Highlight Active Vertical Cross-Section Time Ring ("同一圈算是一个时间点")
+          if (focusStar) {
+            drawCrossSectionRing3D(
+              focusStar.x,
+              CYL_R + 7,
+              cosY,
+              sinY,
+              cosP,
+              sinP,
+              fov,
+              cx,
+              cy,
+              "rgba(251, 191, 36, 0.88)",
+              "rgba(251, 191, 36, 0.26)",
+              2.0,
+              1.1
+            );
+            const crest = projectPoint(focusStar.x, -(CYL_R + 46), -20, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            if (crest) {
+              const yrTxt = `${focusStar.node.year_display.split("（")[0]} · 同年代星环`;
+              ctx.font = "600 10.5px -apple-system, BlinkMacSystemFont, sans-serif";
+              const tw = ctx.measureText(yrTxt).width + 14;
+              const bx = Math.max(10, Math.min(width - tw - 10, crest.x - tw / 2));
+              const by = Math.max(46, crest.y - 10);
+              ctx.fillStyle = "rgba(9, 17, 40, 0.88)";
+              ctx.strokeStyle = "rgba(251, 191, 36, 0.72)";
+              ctx.lineWidth = 1;
+              ctx.beginPath();
+              ctx.roundRect(bx, by, tw, 20, 6);
+              ctx.fill();
+              ctx.stroke();
+              ctx.fillStyle = "#fde68a";
+              ctx.textAlign = "left";
+              ctx.textBaseline = "middle";
+              ctx.fillText(yrTxt, bx + 7, by + 10);
+            }
+          }
+
+          // 4) Draw 3D Curved Constellation Filaments
+          if (state.cosmosShowEdges) {
+            starEdges.forEach((item) => {
+              const { a, b, rel, isCross } = item;
+              if (!a.visible && !b.visible) return;
+              const isFocusEdge = focusStar && (a === focusStar || b === focusStar);
+              if (!focusStar && !isCross && (a.tier > 1 || b.tier > 1)) return;
+              if (focusStar && !isFocusEdge && !isCross && (a.tier > 1 || b.tier > 1)) return;
+
+              const midAng = Math.atan2(a.wy + b.wy, a.wz + b.wz);
+              const midR = isCross ? CYL_R * 0.42 : CYL_R * 1.18;
+              const mx3 = (a.wx + b.wx) * 0.5;
+              const my3 = midR * Math.sin(midAng);
+              const mz3 = midR * Math.cos(midAng);
+              const mp = projectPoint(mx3, my3, mz3, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+              if (!mp) return;
+
+              ctx.save();
+              ctx.beginPath();
+              ctx.moveTo(a.sx, a.sy);
+              ctx.quadraticCurveTo(mp.x, mp.y, b.sx, b.sy);
+              const strokeCol = isCross ? "#fbbf24" : rel.color;
+              if (isFocusEdge) {
+                ctx.strokeStyle = strokeCol;
+                ctx.globalAlpha = 0.90;
+                ctx.lineWidth = 2.0;
+                ctx.setLineDash([7, 5]);
+                ctx.lineDashOffset = -t * 28;
+              } else {
+                ctx.strokeStyle = strokeCol;
+                ctx.globalAlpha = focusStar ? 0.08 : (isCross ? 0.30 : 0.17);
+                ctx.lineWidth = isCross ? 1.3 : 0.9;
+                if (rel.dashed) ctx.setLineDash([4, 4]);
+              }
+              ctx.stroke();
+              ctx.restore();
+            });
+          }
+
+          // 5) Draw Luminous Stars (Scientists maximally bright with optical diffraction starbursts)
+          const pendingLabels = [];
+          projStars.forEach((s) => {
+            if (!s.visible) return;
+            const isFocus = focusStar === s;
+            const isNeighbor = neighborIds.has(s.node.id);
+            const frontFactor = s.zDepth < 0 ? 1.0 : Math.max(0.30, 1 - s.zDepth / (CYL_R * 1.5));
+            const baseRoleAlpha = s.isSci ? 1.0 : s.isAux ? 0.64 : 0.86;
+            const focusAlpha = focusStar ? (isFocus || isNeighbor ? 1.0 : 0.22) : frontFactor * baseRoleAlpha;
+            const r = isFocus ? s.sr * 1.38 : s.sr;
+
+            ctx.save();
+            ctx.globalAlpha = focusAlpha;
+
+            // Volumetric multi-stop star bloom (stronger & warmer core for Scientists)
+            const haloMult = isFocus ? 4.8 : s.isSci ? (s.tier === 1 ? 5.2 : 4.2) : 2.9;
+            const haloR = r * haloMult;
+            if (!Number.isFinite(s.sx) || !Number.isFinite(s.sy) || !Number.isFinite(haloR) || haloR <= 0.25) {
+              ctx.restore();
+              return;
+            }
+            const g = ctx.createRadialGradient(s.sx, s.sy, 0.2, s.sx, s.sy, haloR);
+            if (s.isSci) {
+              g.addColorStop(0, "#ffffff");
+              g.addColorStop(0.24, "#e0f2fe");
+              g.addColorStop(0.55, "#60a5fa66");
+              g.addColorStop(1, "rgba(0,0,0,0)");
+            } else {
+              g.addColorStop(0, s.color);
+              g.addColorStop(0.38, s.color + "66");
+              g.addColorStop(1, "rgba(0,0,0,0)");
+            }
+            ctx.fillStyle = g;
+            ctx.beginPath();
+            ctx.arc(s.sx, s.sy, haloR, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Diffraction spikes: prominent starburst on L1/L2 Scientists and focused stars
+            if (s.isSci && s.tier <= 2 || isFocus) {
+              const pulse = 0.92 + 0.08 * Math.sin(t * 2.1 + s.twinklePhase);
+              const spikeLen = r * (isFocus ? 5.0 : s.tier === 1 ? 4.4 : 2.8) * pulse;
+              ctx.strokeStyle = s.isSci ? "#e0f2fe" : s.color;
+              ctx.lineWidth = isFocus ? 1.6 : (s.tier === 1 ? 1.35 : 0.9);
+              ctx.beginPath();
+              ctx.moveTo(s.sx - spikeLen, s.sy);
+              ctx.lineTo(s.sx + spikeLen, s.sy);
+              ctx.moveTo(s.sx, s.sy - spikeLen);
+              ctx.lineTo(s.sx, s.sy + spikeLen);
+              ctx.stroke();
+
+              // Diagonal secondary diffraction rays for L1 primary scientist beacons
+              if (s.isSci && (s.tier === 1 || isFocus)) {
+                const diag = spikeLen * 0.56;
+                ctx.globalAlpha = focusAlpha * 0.72;
+                ctx.lineWidth = 0.95;
+                ctx.beginPath();
+                ctx.moveTo(s.sx - diag, s.sy - diag);
+                ctx.lineTo(s.sx + diag, s.sy + diag);
+                ctx.moveTo(s.sx - diag, s.sy + diag);
+                ctx.lineTo(s.sx + diag, s.sy - diag);
+                ctx.stroke();
+                ctx.globalAlpha = focusAlpha;
+              }
+            }
+
+            // Polymath orbital ring
+            if (s.isPoly) {
+              ctx.strokeStyle = "#fde68a";
+              ctx.lineWidth = 1.15;
+              ctx.beginPath();
+              ctx.arc(s.sx, s.sy, r + 3.4, 0, Math.PI * 2);
+              ctx.stroke();
+            }
+
+            // Star core
+            ctx.fillStyle = s.isSci ? "#dbeafe" : s.color;
+            ctx.beginPath();
+            ctx.arc(s.sx, s.sy, r, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.fillStyle = s.isSci && s.tier === 1 ? "#fef9c3" : "#ffffff";
+            ctx.beginPath();
+            ctx.arc(s.sx, s.sy, Math.max(1.3, r * (s.isSci ? 0.62 : 0.45)), 0, Math.PI * 2);
+            ctx.fill();
+
+            // Target reticle for active focused/selected star
+            if (isFocus) {
+              const retR = r + 7 + Math.sin(t * 4) * 1.5;
+              ctx.strokeStyle = "#fde68a";
+              ctx.lineWidth = 1.7;
+              ctx.beginPath();
+              ctx.arc(s.sx, s.sy, retR, 0, Math.PI * 2);
+              ctx.stroke();
+            }
+
+            // Queue labels prioritizing focus -> neighbors -> L1 Scientists -> L1 others
+            let prio = 0;
+            if (isFocus) prio = 4;
+            else if (isNeighbor) prio = 3;
+            else if (state.cosmosLabelMode === "minimal" && s.tier === 1 && s.zDepth < 45) prio = s.isSci ? 2 : 1;
+            else if (state.cosmosLabelMode === "core" && s.tier <= 2 && s.zDepth < 25) prio = s.isSci ? 2 : 1;
+
+            if (prio > 0) {
+              pendingLabels.push({ s, r, prio, isFocus });
+            }
+            ctx.restore();
+          });
+
+          // Draw non-overlapping labels sorted by priority
+          pendingLabels.sort((a, b) => b.prio - a.prio || a.s.zDepth - b.s.zDepth);
+          const drawnLabelBoxes = [];
+          pendingLabels.forEach(({ s, r, isFocus }) => {
+            ctx.save();
+            ctx.font = isFocus
+              ? "700 12px -apple-system, BlinkMacSystemFont, sans-serif"
+              : s.isSci
+                ? "600 11px -apple-system, BlinkMacSystemFont, sans-serif"
+                : "500 10px -apple-system, BlinkMacSystemFont, sans-serif";
+            const labelTxt = s.node.title.length > 11 ? s.node.title.slice(0, 10) + "…" : s.node.title;
+            const tw = ctx.measureText(labelTxt).width;
+            const lx = s.sx + r + 6;
+            const ly = s.sy - 6;
+            const box = { x1: lx - 2, y1: ly - 2, x2: lx + tw + 4, y2: ly + 13 };
+            const collides = !isFocus && drawnLabelBoxes.some((b) => !(box.x2 < b.x1 || box.x1 > b.x2 || box.y2 < b.y1 || box.y1 > b.y2));
+            if (!collides) {
+              drawnLabelBoxes.push(box);
+              ctx.fillStyle = isFocus ? "#fef08a" : s.isSci ? "#ffffff" : "rgba(226, 232, 240, 0.88)";
+              ctx.textAlign = "left";
+              ctx.textBaseline = "top";
+              ctx.fillText(labelTxt, lx, ly);
+            }
+            ctx.restore();
+          });
+
+          cosmosAnimId = requestAnimationFrame(drawFrame);
+        }
+
+        window._cosmosResizeHandler = resize;
+        if (!window._cosmosResizeBound) {
+          window._cosmosResizeBound = true;
+          window.addEventListener("resize", () => {
+            if (state.mainView === "cosmos" && typeof window._cosmosResizeHandler === "function") {
+              window._cosmosResizeHandler();
+            }
+          });
+        }
+
+        cosmosAnimId = requestAnimationFrame(drawFrame);
       }
 
       // ------------------- Mode 2B: Global Force Graph View -------------------
@@ -4308,14 +6311,37 @@
             forceAnimId = null;
           }
         }
+        if (state.mainView !== "cosmos") {
+          if (cosmosAnimId) {
+            cancelAnimationFrame(cosmosAnimId);
+            cosmosAnimId = null;
+          }
+          window._cosmosFocusNode = null;
+        }
+
+        const wsEl = document.querySelector(".workspace");
+        if (wsEl) {
+          const isCosmos = state.mainView === "cosmos";
+          wsEl.classList.toggle("cosmos-immersive", isCosmos);
+          wsEl.classList.toggle("has-cosmos-drawer", isCosmos && state.cosmosDrawerOpen);
+          drawerEl.classList.toggle("cosmos-open", isCosmos && state.cosmosDrawerOpen);
+        }
 
         renderSubToolbar(nodes.length, edges.length);
         if (state.mainView === "timeline") {
           renderTimeline(nodes, edges);
+        } else if (state.mainView === "cosmos") {
+          hideTlHoverCard();
+          renderTimelineMinimap([], false, [], () => 0);
+          renderCosmos(nodes, edges);
         } else if (state.mainView === "graph") {
+          hideTlHoverCard();
+          renderTimelineMinimap([], false, [], () => 0);
           if (state.graphSubView === "focus") renderFocusGraph(nodes, edges);
           else renderForceGraph(nodes, edges);
         } else {
+          hideTlHoverCard();
+          renderTimelineMinimap([], false, [], () => 0);
           renderDirectory(nodes);
         }
       }
@@ -4458,7 +6484,7 @@
       let lastIsMobile = isMobileLayout();
       function syncMobileBtn() {
         mobileClose.style.display = window.innerWidth <= 1024 ? "inline-flex" : "none";
-        if (window.innerWidth > 1024) closeMobileDrawer();
+        if (window.innerWidth > 1024 && state.mainView !== "cosmos") closeMobileDrawer();
       }
       syncMobileBtn();
       let resizeTimer = null;
