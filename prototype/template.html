@@ -1,0 +1,3388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <title>物理学发展史 · 脉络与跨领域影响工作台</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --surface-subtle: #efede6;
+      --surface-hover: #eae6dc;
+      --border: #dcd8cc;
+      --border-strong: #c5bfb0;
+      --text: #1c2430;
+      --text-muted: #5a6475;
+      --text-faint: #848e9e;
+      --primary: #1e3a8a;
+      --primary-soft: #e0e7ff;
+      --accent-rose: #be123c;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.09);
+      --radius: 10px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+      --font-serif: "Songti SC", "Noto Serif SC", Georgia, serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-subtle: #162032;
+      --surface-hover: #273549;
+      --border: #334155;
+      --border-strong: #475569;
+      --text: #f1f5f9;
+      --text-muted: #cbd5e1;
+      --text-faint: #94a3b8;
+      --primary: #60a5fa;
+      --primary-soft: rgba(59, 130, 246, 0.18);
+      --accent-rose: #fb7185;
+      --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.55;
+      overflow: hidden;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    .app-shell {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      width: 100vw;
+      overflow: hidden;
+    }
+
+    /* Header */
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      z-index: 30;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 220px;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, #1e3a8a, #0f766e);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      display: block;
+      line-height: 1.2;
+    }
+
+    .view-tabs {
+      display: inline-flex;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .view-tab {
+      border: none;
+      background: transparent;
+      padding: 5px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--text-muted);
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+
+    .view-tab:hover { color: var(--text); }
+    .view-tab.active {
+      background: var(--surface);
+      color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Search box */
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+      max-width: 380px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 6px 30px 6px 32px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      color: var(--text);
+      outline: none;
+      font-size: 13px;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+      background: var(--surface);
+      box-shadow: 0 0 0 3px var(--primary-soft);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-faint);
+      pointer-events: none;
+      font-size: 13px;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      color: var(--text-faint);
+      display: none;
+      padding: 2px 4px;
+    }
+
+    .search-clear.visible { display: block; }
+
+    .search-dropdown {
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      box-shadow: var(--shadow-md);
+      z-index: 90;
+      max-height: 360px;
+      overflow-y: auto;
+      display: none;
+    }
+
+    .search-dropdown.open { display: block; }
+
+    .search-item {
+      padding: 8px 12px;
+      cursor: pointer;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .search-item:last-child { border-bottom: none; }
+    .search-item:hover, .search-item.active { background: var(--surface-hover); }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: auto;
+    }
+
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .btn:hover { background: var(--surface-hover); }
+    .btn.primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .btn.primary:hover { opacity: 0.92; }
+    .btn.active-pill {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* Era Ribbon */
+    .era-ribbon {
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border);
+      padding: 6px 16px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      flex-shrink: 0;
+    }
+
+    .era-chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      color: var(--text-muted);
+      transition: all 0.15s;
+    }
+
+    .era-chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .era-chip.planned {
+      opacity: 0.72;
+      border-style: dashed;
+    }
+
+    .era-chip.planned:hover {
+      opacity: 1;
+      border-color: var(--primary);
+    }
+
+    .era-badge {
+      font-size: 10.5px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .era-chip.planned .era-badge {
+      background: var(--surface-subtle);
+      color: var(--text-faint);
+    }
+
+    /* Filter strip */
+    .filter-bar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 6px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .filter-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-faint);
+      margin-right: 2px;
+    }
+
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.15s;
+      user-select: none;
+    }
+
+    .pill:hover { border-color: var(--border-strong); color: var(--text); }
+    .pill.on {
+      font-weight: 600;
+      color: var(--text);
+      background: var(--surface);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .select-sm {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 12px;
+    }
+
+    /* Workspace split */
+    .workspace {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .main-pane {
+      flex: 1;
+      min-width: 320px;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .sub-toolbar {
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border);
+      padding: 6px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+
+    .canvas-host {
+      flex: 1;
+      position: relative;
+      overflow: auto;
+      min-height: 0;
+    }
+
+    /* Timeline View */
+    .timeline-outer {
+      position: relative;
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .timeline-header-row {
+      position: sticky;
+      top: 0;
+      z-index: 15;
+      display: flex;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border-strong);
+      height: 36px;
+      flex-shrink: 0;
+    }
+
+    .timeline-corner {
+      position: sticky;
+      left: 0;
+      z-index: 16;
+      width: 142px;
+      min-width: 142px;
+      background: var(--surface);
+      border-right: 1px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      font-weight: 700;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .timeline-axis {
+      position: relative;
+      height: 36px;
+      flex-shrink: 0;
+    }
+
+    .axis-tick {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-left: 1px dashed var(--border);
+      padding-left: 5px;
+      font-size: 11px;
+      color: var(--text-faint);
+      display: flex;
+      align-items: center;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .axis-tick.major {
+      border-left: 1.5px solid var(--primary);
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .timeline-body {
+      position: relative;
+      display: flex;
+      flex: 1;
+    }
+
+    .timeline-lane-labels {
+      position: sticky;
+      left: 0;
+      z-index: 12;
+      width: 142px;
+      min-width: 142px;
+      background: var(--surface);
+      border-right: 1px solid var(--border-strong);
+      flex-shrink: 0;
+    }
+
+    .lane-label-box {
+      border-bottom: 1px solid var(--border);
+      padding: 10px 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 3px;
+    }
+
+    .lane-label-box.tier-supplementary {
+      background: var(--surface-subtle);
+      opacity: 0.9;
+    }
+
+    .lane-label-box.lane-divider {
+      background: var(--surface-hover);
+      padding: 0 10px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .lane-tier-tag {
+      font-size: 10px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-weight: 600;
+      width: fit-content;
+    }
+
+    .lane-tier-tag.primary {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .lane-tier-tag.supplementary {
+      background: var(--border);
+      color: var(--text-muted);
+    }
+
+    .lane-label-title {
+      font-weight: 700;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .lane-label-sub {
+      font-size: 11px;
+      color: var(--text-faint);
+    }
+
+    .timeline-canvas {
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .lane-band {
+      position: absolute;
+      left: 0;
+      right: 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lane-band.alt {
+      background: rgba(128, 128, 128, 0.03);
+    }
+
+    .lane-band.tier-supplementary {
+      background: rgba(128, 128, 128, 0.055);
+    }
+
+    .tl-sep-band {
+      position: absolute;
+      left: 0;
+      right: 0;
+      background: var(--surface-hover);
+      border-top: 1.5px dashed var(--border-strong);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      padding: 0 14px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      z-index: 4;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .tl-sep-band:hover { color: var(--primary); }
+
+    .timeline-svg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .tl-card {
+      position: absolute;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-left-width: 4px;
+      border-radius: 9px;
+      padding: 6px 8px;
+      cursor: pointer;
+      z-index: 5;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.12s, box-shadow 0.12s, opacity 0.15s, border-color 0.15s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow: hidden;
+    }
+
+    .tl-card.tier-supplementary {
+      background: var(--surface-subtle);
+      border-style: solid;
+      padding: 4px 8px;
+      border-radius: 7px;
+      opacity: 0.92;
+    }
+
+    .tl-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      z-index: 8;
+      opacity: 1;
+    }
+
+    .tl-card.selected {
+      box-shadow: 0 0 0 2.5px var(--primary), var(--shadow-md);
+      z-index: 9;
+      opacity: 1;
+    }
+
+    .tl-card.connected {
+      box-shadow: 0 0 0 1.5px var(--primary-soft), var(--shadow-md);
+      z-index: 7;
+      opacity: 1;
+    }
+
+    .tl-card.dimmed {
+      opacity: 0.28;
+    }
+
+    .tl-thumb-portrait {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 18%;
+      border: 1.5px solid var(--border-strong);
+      flex-shrink: 0;
+      background: var(--surface-subtle);
+    }
+
+    .tl-thumb-cover {
+      width: 40px;
+      height: 50px;
+      border-radius: 5px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      background: var(--surface-subtle);
+    }
+
+    .tl-thumb-diagram {
+      width: 48px;
+      height: 36px;
+      border-radius: 5px;
+      object-fit: contain;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      background: #faf9f5;
+      padding: 1px;
+    }
+
+    .tl-card-main {
+      min-width: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2px;
+    }
+
+    .tl-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      font-size: 10.5px;
+      color: var(--text-faint);
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .tl-card-top > span:first-child {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .tl-card-title {
+      font-weight: 700;
+      font-size: 12.5px;
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .tl-card-sub,
+    .tl-card-en {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .tl-impact-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .tl-impact-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* Focus Graph View */
+    .focus-wrap {
+      position: relative;
+      padding: 16px;
+      min-height: 100%;
+    }
+
+    .focus-svg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .focus-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: minmax(155px, 1fr) minmax(205px, 1.18fr) minmax(155px, 1fr);
+      gap: 18px;
+      align-items: flex-start;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .focus-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .focus-col-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 4px 8px;
+      background: var(--surface-subtle);
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .focus-node-card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-left-width: 4px;
+      border-radius: 9px;
+      padding: 10px 12px;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.12s, box-shadow 0.12s;
+    }
+
+    .focus-node-card:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .focus-center-card {
+      background: var(--surface);
+      border: 2px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .focus-parallel-zone {
+      position: relative;
+      z-index: 2;
+      max-width: 780px;
+      margin: 26px auto 0;
+      padding: 14px;
+      background: var(--surface-subtle);
+      border: 1px dashed var(--border-strong);
+      border-radius: 12px;
+    }
+
+    .focus-parallel-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .rel-badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+
+    /* Force Graph Canvas */
+    .force-wrap {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    #forceCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: grab;
+    }
+
+    #forceCanvas.dragging { cursor: grabbing; }
+
+    .force-tooltip {
+      position: absolute;
+      pointer-events: none;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 8px 10px;
+      box-shadow: var(--shadow-md);
+      max-width: 280px;
+      font-size: 12px;
+      z-index: 20;
+      display: none;
+    }
+
+    .force-legend {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 11.5px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-sm);
+      opacity: 0.94;
+    }
+
+    /* Directory View */
+    .dir-wrap {
+      padding: 16px;
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow-x: auto;
+    }
+
+    .dir-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dir-table th, .dir-table td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      font-size: 13px;
+    }
+
+    .dir-table .kind-badge,
+    .dir-table .meta-chip {
+      white-space: nowrap;
+    }
+
+    .dir-title-btn {
+      border: none;
+      background: transparent;
+      padding: 0;
+      margin: 0;
+      text-align: left;
+      font-weight: 700;
+      color: var(--primary);
+      cursor: pointer;
+    }
+    .dir-title-btn:hover { text-decoration: underline; }
+
+    .dir-table th {
+      background: var(--surface-subtle);
+      font-weight: 700;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .dir-table tr:hover td { background: var(--surface-hover); }
+
+    /* Resizer & Right Detail Drawer */
+    .resizer {
+      width: 6px;
+      background: var(--border);
+      cursor: col-resize;
+      transition: background 0.15s;
+      flex-shrink: 0;
+      z-index: 20;
+    }
+
+    .resizer:hover, .resizer.active { background: var(--primary); }
+
+    .drawer {
+      width: 430px;
+      min-width: 300px;
+      max-width: 680px;
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      z-index: 18;
+    }
+
+    .drawer-topbar {
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-subtle);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+    }
+
+    .kind-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin: 8px 0 12px;
+    }
+
+    .meta-chip {
+      font-size: 11.5px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    .drawer-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      margin: 6px 0 2px;
+      line-height: 1.3;
+    }
+
+    .drawer-subtitle {
+      font-size: 12.5px;
+      color: var(--text-faint);
+      margin-bottom: 10px;
+    }
+
+    .summary-callout {
+      background: var(--primary-soft);
+      border-left: 3px solid var(--primary);
+      padding: 10px 12px;
+      border-radius: 0 8px 8px 0;
+      font-size: 13.5px;
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    .layer-section {
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      background: var(--surface);
+    }
+
+    .layer-section h4 {
+      margin: 0 0 6px;
+      font-size: 13px;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .layer-section p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .neighbor-group {
+      margin-top: 10px;
+    }
+
+    .neighbor-group-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .neighbor-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .neighbor-chip {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      border-radius: 7px;
+      padding: 4px 8px;
+      font-size: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.12s, border-color 0.12s;
+    }
+
+    .neighbor-chip:hover {
+      background: var(--surface-hover);
+      border-color: var(--primary);
+    }
+
+    details.scholarly-details {
+      margin-top: 16px;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      background: var(--surface-subtle);
+      padding: 10px 12px;
+    }
+
+    details.scholarly-details > summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      list-style: none;
+    }
+
+    details.scholarly-details > summary::-webkit-details-marker { display: none; }
+
+    .conf-badge {
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .conf-A { background: #dcfce7; color: #166534; }
+    .conf-B { background: #dbeafe; color: #1e40af; }
+    .conf-C { background: #fef3c7; color: #92400e; }
+
+    .controversy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid #d97706;
+      border-radius: 8px;
+      padding: 10px;
+      margin-top: 10px;
+      font-size: 12.5px;
+    }
+
+    .controversy-card ul {
+      margin: 6px 0;
+      padding-left: 18px;
+    }
+
+    .source-list {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .source-list li { margin-bottom: 5px; }
+
+    /* Media Gallery & Lightbox */
+    .media-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface-subtle);
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .media-tabs {
+      display: flex;
+      gap: 6px;
+      padding: 8px 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .media-tab {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 11.5px;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+
+    .media-tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .media-img-wrap {
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 150px;
+      max-height: 260px;
+      cursor: zoom-in;
+      position: relative;
+    }
+
+    .media-img-wrap img {
+      max-width: 100%;
+      max-height: 238px;
+      border-radius: 6px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .media-img-wrap img.portrait {
+      object-fit: cover;
+      object-position: 50% 18%;
+    }
+
+    .media-img-wrap img.contain {
+      object-fit: contain;
+      background: #faf9f5;
+    }
+
+    .media-caption {
+      padding: 8px 12px 10px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .media-credit {
+      margin-top: 3px;
+      font-size: 11px;
+      color: var(--text-faint);
+    }
+
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.84);
+      z-index: 250;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox-backdrop.open { display: flex; }
+
+    .lightbox-inner {
+      max-width: min(92vw, 960px);
+      max-height: 90vh;
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 74vh;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #faf9f5;
+    }
+
+    .focus-thumb-mini {
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
+      object-fit: cover;
+      object-position: 50% 18%;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      background: #faf9f5;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      z-index: 120;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      box-shadow: var(--shadow-md);
+      width: 100%;
+      max-width: 680px;
+      max-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .modal-card.wide { max-width: 860px; }
+
+    .modal-header {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .modal-body {
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .path-step {
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+      background: var(--surface-subtle);
+      cursor: pointer;
+    }
+
+    .path-step:hover { border-color: var(--primary); }
+
+    .path-arrow {
+      padding: 6px 14px;
+      font-size: 12px;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .empty-state {
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1e293b;
+      color: #f8fafc;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      z-index: 200;
+      box-shadow: var(--shadow-md);
+      display: none;
+    }
+
+    .toast.show { display: block; }
+
+    @media (max-width: 980px) {
+      .focus-grid {
+        grid-template-columns: 1fr;
+      }
+      .resizer { display: none; }
+      .drawer {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: min(92vw, 430px);
+        transform: translateX(100%);
+        transition: transform 0.2s ease;
+        z-index: 100;
+        box-shadow: var(--shadow-md);
+      }
+      .drawer.mobile-open { transform: translateX(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">Φ</span>
+        <div>
+          <span class="brand-title">物理学发展史工作台</span>
+          <span class="brand-sub" id="brandStats">加载中…</span>
+        </div>
+      </div>
+
+      <div class="view-tabs" role="tablist" aria-label="核心视图切换">
+        <button class="view-tab active" data-view="timeline" id="tabTimeline">⏳ 时间脉络视图</button>
+        <button class="view-tab" data-view="graph" id="tabGraph">🕸 关系图谱视图</button>
+        <button class="view-tab" data-view="directory" id="tabDirectory">📋 实体目录</button>
+      </div>
+
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input
+          id="searchInput"
+          class="search-input"
+          type="text"
+          autocomplete="off"
+          placeholder="搜中英文人名/定律/著作（如 Newton、Principia、弹道）"
+        />
+        <button id="searchClear" class="search-clear" title="清空检索">✕</button>
+        <div id="searchDropdown" class="search-dropdown"></div>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn" id="btnPathFinder">🧭 脉络路径</button>
+        <button class="btn" id="btnGuide">ℹ️ 口径与路线图</button>
+        <button class="btn" id="btnTheme" title="切换明暗主题">🌓 主题</button>
+      </div>
+    </header>
+
+    <!-- 8-Era All-History Ribbon -->
+    <div class="era-ribbon" id="eraRibbon" aria-label="物理学全史八大时代分册"></div>
+
+    <!-- Filter Strip -->
+    <div class="filter-bar" id="filterBar">
+      <div class="filter-group" id="kindFilterGroup">
+        <span class="filter-label">实体类型</span>
+      </div>
+      <div class="filter-group" id="impactFilterGroup">
+        <span class="filter-label">跨领域影响</span>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label">地域</span>
+        <select id="regionSelect" class="select-sm"></select>
+        <button class="btn" id="btnResetFilters">重置筛选</button>
+      </div>
+    </div>
+
+    <!-- Main Split Workspace -->
+    <div class="workspace">
+      <main class="main-pane">
+        <div class="sub-toolbar" id="subToolbar"></div>
+        <div class="canvas-host" id="canvasHost"></div>
+      </main>
+
+      <div class="resizer" id="drawerResizer" title="拖拽调宽，双击还原"></div>
+
+      <aside class="drawer" id="detailDrawer">
+        <div class="drawer-topbar">
+          <button class="btn" id="btnBack" disabled>← 返回</button>
+          <select class="select-sm" id="recentSelect" style="max-width: 145px;">
+            <option value="">最近浏览</option>
+          </select>
+          <button class="btn" id="btnPathWithPrev" disabled title="查当前实体与上一浏览项的关联路径">⇄ 查与上项脉络</button>
+          <button class="btn" id="btnCopyCite" disabled>📋 复制出处</button>
+          <button class="btn" id="btnCloseMobileDrawer" style="margin-left:auto;display:none;">关闭</button>
+        </div>
+        <div class="drawer-body" id="drawerBody"></div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Path Finder Modal -->
+  <div class="modal-backdrop" id="pathModal">
+    <div class="modal-card wide">
+      <div class="modal-header">
+        <span>🧭 脉络路径追溯（知识演进与跨领域传导链）</span>
+        <button class="btn" data-close-modal="pathModal">关闭</button>
+      </div>
+      <div class="modal-body">
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px;">
+          <select id="pathFromSelect" class="select-sm" style="flex:1;min-width:180px;"></select>
+          <span>→</span>
+          <select id="pathToSelect" class="select-sm" style="flex:1;min-width:180px;"></select>
+          <label style="font-size:12px;display:inline-flex;align-items:center;gap:4px;cursor:pointer;">
+            <input type="checkbox" id="pathDirected" /> 仅按有向箭头
+          </label>
+          <button class="btn primary" id="btnRunPath">追踪路径</button>
+        </div>
+        <div id="pathResult"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Methodology & Roadmap Modal -->
+  <div class="modal-backdrop" id="guideModal">
+    <div class="modal-card wide">
+      <div class="modal-header">
+        <span>ℹ️ 编写口径、实体体系与全史路线图</span>
+        <button class="btn" data-close-modal="guideModal">关闭</button>
+      </div>
+      <div class="modal-body" id="guideModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-backdrop" id="lightboxModal">
+    <div class="lightbox-inner">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+        <strong id="lightboxTitle" style="font-size:14px;"></strong>
+        <button class="btn" id="btnCloseLightbox">关闭 (Esc)</button>
+      </div>
+      <img id="lightboxImg" src="" alt="" />
+      <div id="lightboxCredit" style="font-size:12px;color:var(--text-muted);"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      const DOCS = {};
+      const FT = {};
+      window.PHYHIST_REGISTER_DOCS = function (eraId, map) {
+        Object.assign(DOCS, map);
+      };
+      window.PHYHIST_REGISTER_FT = function (eraId, map) {
+        Object.assign(FT, map);
+      };
+      window.__PHYHIST_STORES__ = { DOCS, FT };
+    })();
+  </script>
+  <script src="data/index.js"></script>
+<!-- PHYHIST_ERA_SCRIPTS -->
+  <script>
+    (function () {
+      const IDX = window.PHYHIST_INDEX;
+      const { DOCS, FT } = window.__PHYHIST_STORES__;
+      if (!IDX) {
+        document.getElementById("drawerBody").innerHTML =
+          '<div class="empty-state">数据索引未能加载，请确认已运行构建脚本并保留 data/index.js。</div>';
+        return;
+      }
+
+      const TAX = IDX.taxonomy;
+      const NODE_MAP = new Map(IDX.nodes.map((n) => [n.id, n]));
+      const KIND_MAP = new Map(TAX.node_kinds.map((k) => [k.id, k]));
+      const IMPACT_MAP = new Map(TAX.impact_domains.map((d) => [d.id, d]));
+      const REGION_MAP = new Map(TAX.regions.map((r) => [r.id, r]));
+      const BRANCH_MAP = new Map(TAX.branches.map((b) => [b.id, b]));
+      const REL_MAP = new Map(TAX.relation_types.map((r) => [r.id, r]));
+      const ERA_MAP = new Map(TAX.eras.map((e) => [e.id, e]));
+
+      const state = {
+        eraId: "era-02",
+        mainView: "timeline", // timeline | graph | directory
+        graphSubView: "focus", // focus | force
+        timelineGroup: "kind", // kind | impact
+        showSupplementaryLanes: true,
+        timelineZoom: 1,
+        timelineShowLines: true,
+        selectedId: null,
+        hoveredId: null,
+        activeKinds: new Set(TAX.node_kinds.map((k) => k.id)),
+        activeImpact: "all",
+        activeRegion: "all",
+        activeRelGroups: new Set(["lineage", "radiation", "parallel"]),
+        dirSort: "year_asc",
+        historyStack: [],
+        recentIds: [],
+        forceRepulsion: 290,
+        forceDistance: 145,
+      };
+
+      // Theme persistence
+      const savedTheme = localStorage.getItem("phyhist_theme");
+      if (savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+
+      // Drawer width persistence
+      const drawerEl = document.getElementById("detailDrawer");
+      const savedWidth = Number(localStorage.getItem("phyhist_drawer_width"));
+      if (savedWidth >= 300 && savedWidth <= 680) {
+        drawerEl.style.width = savedWidth + "px";
+      }
+
+      function showToast(msg) {
+        const el = document.getElementById("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => el.classList.remove("show"), 2600);
+      }
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function getFilteredNodes() {
+        return IDX.nodes.filter((n) => {
+          if (n.era_id !== state.eraId) return false;
+          if (!state.activeKinds.has(n.node_kind)) return false;
+          if (state.activeImpact !== "all" && !n.impact_domains.includes(state.activeImpact)) return false;
+          if (state.activeRegion !== "all" && n.region !== state.activeRegion) return false;
+          return true;
+        });
+      }
+
+      function getVisibleEdges(nodeSet) {
+        return IDX.edges.filter((e) => {
+          const rel = REL_MAP.get(e.relation_type);
+          if (!rel || !state.activeRelGroups.has(rel.group)) return false;
+          return nodeSet.has(e.source) && nodeSet.has(e.target);
+        });
+      }
+
+      function syncUrl() {
+        try {
+          const params = new URLSearchParams();
+          const viewParam =
+            state.mainView === "graph"
+              ? state.graphSubView === "force"
+                ? "graph"
+                : "focus"
+              : state.mainView;
+          params.set("view", viewParam);
+          params.set("era", state.eraId);
+          if (state.selectedId) params.set("node", state.selectedId);
+          const next = window.location.pathname + "?" + params.toString();
+          window.history.replaceState(null, "", next);
+        } catch (_) {}
+      }
+
+      function loadFromUrl() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const v = params.get("view");
+          if (v === "timeline") state.mainView = "timeline";
+          else if (v === "focus") {
+            state.mainView = "graph";
+            state.graphSubView = "focus";
+          } else if (v === "graph") {
+            state.mainView = "graph";
+            state.graphSubView = "force";
+          } else if (v === "directory") {
+            state.mainView = "directory";
+          }
+          const nid = params.get("node");
+          if (nid && NODE_MAP.has(nid)) {
+            state.selectedId = nid;
+            state.recentIds = [nid];
+          }
+        } catch (_) {}
+      }
+
+      function selectNode(id, opts = {}) {
+        if (!id || !NODE_MAP.has(id)) return;
+        if (state.selectedId && state.selectedId !== id && !opts.skipHistory) {
+          state.historyStack.push(state.selectedId);
+          if (state.historyStack.length > 40) state.historyStack.shift();
+        }
+        state.selectedId = id;
+        state.recentIds = [id, ...state.recentIds.filter((x) => x !== id)].slice(0, 15);
+        if (window.innerWidth <= 980 && !opts.keepClosedMobile) {
+          drawerEl.classList.add("mobile-open");
+        }
+        renderDrawer();
+        if (opts.switchToFocus) {
+          state.mainView = "graph";
+          state.graphSubView = "focus";
+        } else if (opts.switchToTimeline) {
+          state.mainView = "timeline";
+        }
+        renderTabs();
+        renderMain();
+        syncUrl();
+      }
+
+      function renderHeaderStats() {
+        const era = ERA_MAP.get(state.eraId);
+        document.getElementById("brandStats").textContent =
+          `${era ? era.title + " " + era.range_label : ""} · ${IDX.stats.node_count} 实体 / ${IDX.stats.edge_count} 关联`;
+      }
+
+      function renderEraRibbon() {
+        const el = document.getElementById("eraRibbon");
+        el.innerHTML = TAX.eras
+          .map((e) => {
+            const active = e.id === state.eraId;
+            const isPlanned = e.status !== "active";
+            const badgeText = isPlanned ? "规划中" : `${e.node_count || IDX.stats.node_count} 实体`;
+            return `<button class="era-chip ${active ? "active" : ""} ${isPlanned ? "planned" : ""}" data-era="${e.id}" title="${escapeHtml(e.boundary_note)}">
+              <span>${escapeHtml(e.title)}</span>
+              <span style="opacity:0.8">${escapeHtml(e.range_label)}</span>
+              <span class="era-badge">${badgeText}</span>
+            </button>`;
+          })
+          .join("");
+
+        el.querySelectorAll(".era-chip").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const eid = btn.dataset.era;
+            const era = ERA_MAP.get(eid);
+            if (!era) return;
+            if (era.status !== "active") {
+              showToast(`「${era.title}（${era.range_label}）」已纳入路线图规划，待后续扩充数据包。`);
+              return;
+            }
+            state.eraId = eid;
+            renderEraRibbon();
+            renderMain();
+          });
+        });
+      }
+
+      function renderFilters() {
+        const kindGroup = document.getElementById("kindFilterGroup");
+        kindGroup.innerHTML = '<span class="filter-label">实体类型</span>';
+        TAX.node_kinds.forEach((k) => {
+          const cnt = IDX.stats.kind_counts[k.id] || 0;
+          const on = state.activeKinds.has(k.id);
+          const btn = document.createElement("button");
+          btn.className = "pill" + (on ? " on" : "");
+          btn.style.borderColor = on ? k.color : "";
+          btn.innerHTML = `<span class="pill-dot" style="background:${k.color}"></span>${escapeHtml(k.label)} (${cnt})`;
+          btn.addEventListener("click", () => {
+            if (state.activeKinds.has(k.id)) {
+              if (state.activeKinds.size === 1) {
+                // Restore all if last clicked again
+                state.activeKinds = new Set(TAX.node_kinds.map((x) => x.id));
+              } else {
+                state.activeKinds.delete(k.id);
+              }
+            } else {
+              state.activeKinds.add(k.id);
+            }
+            renderFilters();
+            renderMain();
+          });
+          kindGroup.appendChild(btn);
+        });
+
+        const impGroup = document.getElementById("impactFilterGroup");
+        impGroup.innerHTML = '<span class="filter-label">跨领域影响</span>';
+        const allBtn = document.createElement("button");
+        allBtn.className = "pill" + (state.activeImpact === "all" ? " on" : "");
+        allBtn.textContent = "全部";
+        allBtn.addEventListener("click", () => {
+          state.activeImpact = "all";
+          renderFilters();
+          renderMain();
+        });
+        impGroup.appendChild(allBtn);
+
+        TAX.impact_domains.forEach((d) => {
+          const on = state.activeImpact === d.id;
+          const btn = document.createElement("button");
+          btn.className = "pill" + (on ? " on" : "");
+          btn.style.borderColor = on ? d.color : "";
+          btn.innerHTML = `<span class="pill-dot" style="background:${d.color}"></span>${escapeHtml(d.label)}`;
+          btn.title = d.description;
+          btn.addEventListener("click", () => {
+            state.activeImpact = on ? "all" : d.id;
+            renderFilters();
+            renderMain();
+          });
+          impGroup.appendChild(btn);
+        });
+
+        const regSel = document.getElementById("regionSelect");
+        if (regSel.options.length === 0) {
+          regSel.innerHTML = '<option value="all">全部地域</option>';
+          TAX.regions.forEach((r) => {
+            const opt = document.createElement("option");
+            opt.value = r.id;
+            opt.textContent = r.label;
+            regSel.appendChild(opt);
+          });
+          regSel.addEventListener("change", () => {
+            state.activeRegion = regSel.value;
+            renderMain();
+          });
+        }
+        regSel.value = state.activeRegion;
+      }
+
+      function renderTabs() {
+        document.querySelectorAll(".view-tab").forEach((t) => {
+          t.classList.toggle("active", t.dataset.view === state.mainView);
+        });
+      }
+
+      function renderSubToolbar(visibleCount, edgeCount) {
+        const tb = document.getElementById("subToolbar");
+        const relToggles = [
+          { id: "lineage", label: "主脉络演化", color: "#1d4ed8" },
+          { id: "radiation", label: "跨领域辐射", color: "#be123c" },
+          { id: "parallel", label: "论争与平行", color: "#9333ea" },
+        ]
+          .map((g) => {
+            const on = state.activeRelGroups.has(g.id);
+            return `<button class="pill ${on ? "on" : ""}" data-rel-group="${g.id}" style="${on ? "border-color:" + g.color : ""}">
+              <span class="pill-dot" style="background:${g.color}"></span>${g.label}
+            </button>`;
+          })
+          .join("");
+
+        if (state.mainView === "timeline") {
+          tb.innerHTML = `
+            <span>泳道结构：</span>
+            <button class="btn ${state.timelineGroup === "kind" ? "active-pill" : ""}" data-tl-group="kind">主干三层 + 补充</button>
+            <button class="btn ${state.timelineGroup === "impact" ? "active-pill" : ""}" data-tl-group="impact">按影响域</button>
+            <button class="btn ${state.showSupplementaryLanes ? "active-pill" : ""}" id="tlToggleSupp" title="显示或收起关键事件与跨领域影响补充泳道">补充信息：${state.showSupplementaryLanes ? "已展开" : "已收起"}</button>
+            <span style="margin-left:6px;">缩放：</span>
+            <button class="btn" id="tlZoomOut">－</button>
+            <span id="tlZoomVal">${Math.round(state.timelineZoom * 100)}%</span>
+            <button class="btn" id="tlZoomIn">＋</button>
+            <button class="btn" id="tlZoomFit">适应</button>
+            <label style="display:inline-flex;align-items:center;gap:4px;cursor:pointer;margin-left:4px;">
+              <input type="checkbox" id="tlLinesChk" ${state.timelineShowLines ? "checked" : ""}/> 显示脉络连线
+            </label>
+            <span style="margin-left:6px;">关系开关：</span>${relToggles}
+            <span style="margin-left:auto;color:var(--text-faint);">显示 ${visibleCount} 实体 · ${edgeCount} 关联（悬停或点击高亮上下游）</span>
+          `;
+
+          tb.querySelectorAll("[data-tl-group]").forEach((b) =>
+            b.addEventListener("click", () => {
+              state.timelineGroup = b.dataset.tlGroup;
+              renderMain();
+            })
+          );
+          document.getElementById("tlToggleSupp").addEventListener("click", () => {
+            state.showSupplementaryLanes = !state.showSupplementaryLanes;
+            renderMain();
+          });
+          document.getElementById("tlZoomOut").addEventListener("click", () => {
+            state.timelineZoom = Math.max(0.65, +(state.timelineZoom - 0.15).toFixed(2));
+            renderMain();
+          });
+          document.getElementById("tlZoomIn").addEventListener("click", () => {
+            state.timelineZoom = Math.min(2.2, +(state.timelineZoom + 0.15).toFixed(2));
+            renderMain();
+          });
+          document.getElementById("tlZoomFit").addEventListener("click", () => {
+            const host = document.getElementById("canvasHost");
+            const avail = Math.max(960, host.clientWidth - 165);
+            state.timelineZoom = Math.max(0.55, +(avail / 1820).toFixed(2));
+            renderMain();
+          });
+          document.getElementById("tlLinesChk").addEventListener("change", (ev) => {
+            state.timelineShowLines = ev.target.checked;
+            renderMain();
+          });
+        } else if (state.mainView === "graph") {
+          const forceControls =
+            state.graphSubView === "force"
+              ? `
+                <span style="margin-left:8px;">斥力 <input type="range" id="repulsionSlider" min="90" max="420" value="${state.forceRepulsion}" style="width:76px;vertical-align:middle;"></span>
+                <span>距离 <input type="range" id="distanceSlider" min="60" max="220" value="${state.forceDistance}" style="width:76px;vertical-align:middle;"></span>
+                <button class="btn" id="btnForceFit">居中适应</button>
+                <button class="btn" id="btnForceReset">重新布局</button>
+              `
+              : `<span style="color:var(--text-faint);margin-left:6px;">左栏：前置渊源 → 中栏：当前焦点 → 右栏：后续衍生与跨领域辐射；下方：论争与平行</span>`;
+
+          tb.innerHTML = `
+            <span>图谱子视图：</span>
+            <button class="btn ${state.graphSubView === "focus" ? "active-pill" : ""}" data-gsub="focus">◎ 聚焦关联</button>
+            <button class="btn ${state.graphSubView === "force" ? "active-pill" : ""}" data-gsub="force">🌐 全局力导向</button>
+            <span style="margin-left:6px;">关系开关：</span>${relToggles}
+            ${forceControls}
+            <span style="margin-left:auto;color:var(--text-faint);">当前 ${visibleCount} 实体 / ${edgeCount} 边</span>
+          `;
+
+          tb.querySelectorAll("[data-gsub]").forEach((b) =>
+            b.addEventListener("click", () => {
+              state.graphSubView = b.dataset.gsub;
+              renderMain();
+              syncUrl();
+            })
+          );
+        } else {
+          tb.innerHTML = `
+            <span>排序方式：</span>
+            <select id="dirSortSelect" class="select-sm">
+              <option value="year_asc" ${state.dirSort === "year_asc" ? "selected" : ""}>按年代升序</option>
+              <option value="year_desc" ${state.dirSort === "year_desc" ? "selected" : ""}>按年代降序</option>
+              <option value="degree_desc" ${state.dirSort === "degree_desc" ? "selected" : ""}>按关联度降序</option>
+              <option value="kind" ${state.dirSort === "kind" ? "selected" : ""}>按实体类型分组</option>
+            </select>
+            <span style="margin-left:auto;color:var(--text-faint);">共 ${visibleCount} 条实体记录</span>
+          `;
+          document.getElementById("dirSortSelect").addEventListener("change", (ev) => {
+            state.dirSort = ev.target.value;
+            renderMain();
+          });
+        }
+
+        tb.querySelectorAll("[data-rel-group]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const g = btn.dataset.relGroup;
+            if (state.activeRelGroups.has(g)) {
+              if (state.activeRelGroups.size > 1) state.activeRelGroups.delete(g);
+            } else {
+              state.activeRelGroups.add(g);
+            }
+            renderMain();
+          });
+        });
+      }
+
+      // ------------------- Mode 1: Timeline Evolution View -------------------
+      function renderTimeline(nodes, edges) {
+        const host = document.getElementById("canvasHost");
+        if (!nodes.length) {
+          host.innerHTML = '<div class="empty-state">当前筛选条件下没有匹配的实体，请放宽筛选条件。</div>';
+          return;
+        }
+
+        const MIN_Y = 1535;
+        const MAX_Y = 1695;
+        const SPAN = MAX_Y - MIN_Y;
+        const canvasW = Math.max(960, Math.round(1820 * state.timelineZoom));
+        const ROW_GAP = 10;
+        const LANE_PAD = 12;
+
+        function cardMetrics(kindId) {
+          if (kindId === "scientist") return { w: 218, h: 72 };
+          if (kindId === "breakthrough") return { w: 214, h: 68 };
+          if (kindId === "concept") return { w: 204, h: 64 };
+          return { w: 178, h: 52 };
+        }
+
+        function yearToX(year, cardW) {
+          const ratio = (year - MIN_Y) / SPAN;
+          const raw = 24 + ratio * (canvasW - 48 - cardW);
+          return Math.max(14, Math.min(canvasW - cardW - 14, Math.round(raw)));
+        }
+
+        function renderThumbHtml(node) {
+          if (!node.thumb) return "";
+          if (node.node_kind === "scientist" && node.thumb.type === "portrait") {
+            return `<img class="tl-thumb-portrait" src="${escapeHtml(node.thumb.src)}" alt="${escapeHtml(node.title)}" loading="lazy" />`;
+          }
+          if (node.thumb.type === "diagram") {
+            return `<img class="tl-thumb-diagram" src="${escapeHtml(node.thumb.src)}" alt="${escapeHtml(node.title)}" loading="lazy" />`;
+          }
+          return `<img class="tl-thumb-cover" src="${escapeHtml(node.thumb.src)}" alt="${escapeHtml(node.title)}" loading="lazy" />`;
+        }
+
+        let lanes = [];
+        let suppCountHidden = 0;
+        if (state.timelineGroup === "kind") {
+          const primaryKinds = TAX.node_kinds.filter((k) => k.tier === "primary");
+          const suppKinds = TAX.node_kinds.filter((k) => k.tier === "supplementary");
+
+          primaryKinds.forEach((k) => {
+            const items = nodes.filter((n) => n.node_kind === k.id).sort((a, b) => a.year - b.year);
+            if (items.length) {
+              lanes.push({
+                id: k.id,
+                title: `${k.icon} ${k.label}`,
+                sub: k.id === "scientist" ? "人物主轴" : k.id === "breakthrough" ? "代表成果" : "概念跃迁",
+                tier: "primary",
+                color: k.color,
+                items,
+                metrics: cardMetrics(k.id),
+              });
+            }
+          });
+
+          const suppLanes = [];
+          suppKinds.forEach((k) => {
+            const items = nodes.filter((n) => n.node_kind === k.id).sort((a, b) => a.year - b.year);
+            if (items.length) {
+              suppCountHidden += items.length;
+              suppLanes.push({
+                id: k.id,
+                title: `${k.icon} ${k.label}`,
+                sub: "补充语境",
+                tier: "supplementary",
+                color: k.color,
+                items,
+                metrics: cardMetrics(k.id),
+              });
+            }
+          });
+
+          if (suppLanes.length) {
+            lanes.push({
+              id: "_divider",
+              isDivider: true,
+              count: suppCountHidden,
+              height: 34,
+            });
+            if (state.showSupplementaryLanes) {
+              lanes.push(...suppLanes);
+            }
+          }
+        } else {
+          TAX.impact_domains.forEach((d) => {
+            const items = nodes.filter((n) => (n.impact_domains[0] || "") === d.id).sort((a, b) => a.year - b.year);
+            if (items.length) {
+              lanes.push({
+                id: d.id,
+                title: d.label,
+                sub: "跨领域影响归属",
+                tier: "primary",
+                color: d.color,
+                items,
+                metrics: { w: 210, h: 66 },
+              });
+            }
+          });
+          const internalItems = nodes.filter((n) => !n.impact_domains.length).sort((a, b) => a.year - b.year);
+          if (internalItems.length) {
+            lanes.push({
+              id: "_internal",
+              title: "物理学内部基础",
+              sub: "核心人物与基础脉络",
+              tier: "primary",
+              color: "#475569",
+              items: internalItems,
+              metrics: { w: 210, h: 66 },
+            });
+          }
+        }
+
+        const cardCoords = new Map();
+        let curTop = 0;
+        lanes.forEach((lane) => {
+          if (lane.isDivider) {
+            lane.top = curTop;
+            curTop += lane.height;
+            return;
+          }
+          const { w: cw, h: ch } = lane.metrics;
+          const rowEnds = [];
+          lane.placements = [];
+          lane.items.forEach((n) => {
+            const x = yearToX(n.year, cw);
+            let rowIdx = rowEnds.findIndex((endX) => endX + 12 <= x);
+            if (rowIdx === -1) {
+              rowIdx = rowEnds.length;
+              rowEnds.push(x + cw);
+            } else {
+              rowEnds[rowIdx] = x + cw;
+            }
+            const y = curTop + LANE_PAD + rowIdx * (ch + ROW_GAP);
+            lane.placements.push({ node: n, x, y, w: cw, h: ch });
+            cardCoords.set(n.id, { x, y, w: cw, h: ch, cx: x + cw / 2, cy: y + ch / 2 });
+          });
+          const rowsCount = Math.max(1, rowEnds.length);
+          lane.top = curTop;
+          lane.height = LANE_PAD * 2 + rowsCount * ch + (rowsCount - 1) * ROW_GAP;
+          curTop += lane.height;
+        });
+
+        const totalH = Math.max(curTop, 360);
+
+        // Build year ticks without overlapping major milestone labels
+        const REF_CARD_W = 210;
+        const majorYears = [1543, 1687];
+        const majorXs = majorYears.map((my) => yearToX(my, REF_CARD_W) + REF_CARD_W / 2);
+        const step = canvasW < 1150 ? 20 : 10;
+        const ticks = [];
+        for (let y = 1540; y <= 1690; y += step) {
+          const x = yearToX(y, REF_CARD_W) + REF_CARD_W / 2;
+          const nearMajor = majorXs.some((mx) => Math.abs(mx - x) < 68);
+          ticks.push(`<div class="axis-tick" style="left:${x}px">${nearMajor ? "" : y}</div>`);
+        }
+        majorYears.forEach((my, idx) => {
+          const x = majorXs[idx];
+          ticks.push(`<div class="axis-tick major" style="left:${x}px;background:var(--surface);z-index:2;padding-right:4px;">${my} 界标</div>`);
+        });
+
+        const laneLabelsHtml = lanes
+          .map((l) => {
+            if (l.isDivider) {
+              return `<div class="lane-label-box lane-divider" data-toggle-supp="1" style="height:${l.height}px;" title="点击展开或收起补充泳道">
+                <span>${state.showSupplementaryLanes ? "▾ 补充信息区" : "▸ 补充信息区"}</span>
+              </div>`;
+            }
+            const tierLabel = l.tier === "primary" ? "主脉络" : "补充信息";
+            return `<div class="lane-label-box tier-${l.tier}" style="height:${l.height}px;">
+              <span class="lane-tier-tag ${l.tier}">${tierLabel}</span>
+              <div class="lane-label-title" style="color:${l.color}">${escapeHtml(l.title)}</div>
+              <div class="lane-label-sub">${l.items.length} 个节点 · ${escapeHtml(l.sub)}</div>
+            </div>`;
+          })
+          .join("");
+
+        const laneBandsHtml = lanes
+          .map((l, i) => {
+            if (l.isDivider) {
+              return `<div class="tl-sep-band" data-toggle-supp="1" style="top:${l.top}px;height:${l.height}px;">
+                <span>${state.showSupplementaryLanes ? "▾" : "▸"} 补充信息层：关键事件与跨领域辐射（${l.count} 项）— 点击${state.showSupplementaryLanes ? "收起以专注主脉络" : "展开查看全景影响"}</span>
+              </div>`;
+            }
+            return `<div class="lane-band tier-${l.tier} ${i % 2 === 1 ? "alt" : ""}" style="top:${l.top}px;height:${l.height}px;"></div>`;
+          })
+          .join("");
+
+        const cardsHtml = lanes
+          .filter((l) => !l.isDivider)
+          .flatMap((l) =>
+            l.placements.map(({ node, x, y, w, h }) => {
+              const kind = KIND_MAP.get(node.node_kind);
+              const tierCls = l.tier === "supplementary" ? "tier-supplementary" : "tier-primary";
+              const thumbHtml = l.tier === "primary" ? renderThumbHtml(node) : "";
+              const impactDots =
+                l.tier === "primary" && node.impact_domains.length
+                  ? `<span class="tl-impact-dots">${node.impact_domains
+                      .slice(0, 4)
+                      .map((did) => `<span class="tl-impact-dot" style="background:${IMPACT_MAP.get(did)?.color || "#64748b"}" title="辐射：${escapeHtml(IMPACT_MAP.get(did)?.label || did)}"></span>`)
+                      .join("")}</span>`
+                  : "";
+              const regionTag = node.region !== "western" ? ` · ${REGION_MAP.get(node.region)?.label || node.region}` : "";
+              return `<div class="tl-card ${tierCls}" data-nid="${node.id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-left-color:${kind.color};">
+                ${thumbHtml}
+                <div class="tl-card-main">
+                  <div class="tl-card-top">
+                    <span>${escapeHtml(node.year_display.split("（")[0])}${escapeHtml(regionTag)}</span>
+                    ${impactDots || `<span>度 ${node.degree}</span>`}
+                  </div>
+                  <div class="tl-card-title" title="${escapeHtml(node.title)}">${escapeHtml(node.title)}</div>
+                  ${l.tier === "primary" ? `<div class="tl-card-en" title="${escapeHtml(node.english_title)}">${escapeHtml(node.english_title)}</div>` : ""}
+                </div>
+              </div>`;
+            })
+          )
+          .join("");
+
+        host.innerHTML = `
+          <div class="timeline-outer" style="width:${canvasW + 142}px;">
+            <div class="timeline-header-row">
+              <div class="timeline-corner">主次泳道 / 年代</div>
+              <div class="timeline-axis" style="width:${canvasW}px;">${ticks.join("")}</div>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-lane-labels">${laneLabelsHtml}</div>
+              <div class="timeline-canvas" style="width:${canvasW}px;height:${totalH}px;">
+                ${laneBandsHtml}
+                <svg class="timeline-svg" id="timelineSvg" width="${canvasW}" height="${totalH}"></svg>
+                ${cardsHtml}
+              </div>
+            </div>
+          </div>
+        `;
+
+        host.querySelectorAll("[data-toggle-supp]").forEach((el) => {
+          el.addEventListener("click", () => {
+            state.showSupplementaryLanes = !state.showSupplementaryLanes;
+            renderMain();
+          });
+        });
+
+        function updateTimelineHighlights() {
+          const focusId = state.hoveredId || state.selectedId;
+          const connectedSet = new Set();
+          const activeEdges = new Set();
+          if (focusId && cardCoords.has(focusId)) {
+            connectedSet.add(focusId);
+            edges.forEach((e) => {
+              if (e.source === focusId || e.target === focusId) {
+                connectedSet.add(e.source);
+                connectedSet.add(e.target);
+                activeEdges.add(e.id);
+              }
+            });
+          }
+
+          host.querySelectorAll(".tl-card").forEach((card) => {
+            const nid = card.dataset.nid;
+            card.classList.toggle("selected", nid === state.selectedId);
+            card.classList.toggle("connected", Boolean(focusId && nid !== state.selectedId && connectedSet.has(nid)));
+            card.classList.toggle("dimmed", Boolean(focusId && !connectedSet.has(nid)));
+          });
+
+          const svg = document.getElementById("timelineSvg");
+          if (!svg) return;
+          if (!state.timelineShowLines) {
+            svg.innerHTML = "";
+            return;
+          }
+
+          const defs = `<defs>
+            <marker id="tlArrow" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L7,3 L0,6 Z" fill="context-stroke" />
+            </marker>
+          </defs>`;
+
+          const paths = edges
+            .map((e) => {
+              const p1 = cardCoords.get(e.source);
+              const p2 = cardCoords.get(e.target);
+              if (!p1 || !p2) return "";
+              const rel = REL_MAP.get(e.relation_type);
+              const isAct = activeEdges.has(e.id);
+              const opacity = focusId ? (isAct ? 0.92 : 0.06) : 0.25;
+              const sw = isAct ? 2.2 : 1.2;
+              const dx = p2.cx - p1.cx;
+              const bend = Math.max(40, Math.abs(dx) * 0.35);
+              const c1x = p1.cx + (dx >= 0 ? bend : -bend);
+              const c2x = p2.cx - (dx >= 0 ? bend : -bend);
+              const dash = rel.dashed ? 'stroke-dasharray="5 4"' : "";
+              const marker = rel.group === "parallel" ? "" : 'marker-end="url(#tlArrow)"';
+              return `<path d="M ${p1.cx} ${p1.cy} C ${c1x} ${p1.cy}, ${c2x} ${p2.cy}, ${p2.cx} ${p2.cy}"
+                fill="none" stroke="${rel.color}" stroke-width="${sw}" stroke-opacity="${opacity}" ${dash} ${marker} />`;
+            })
+            .join("");
+
+          svg.innerHTML = defs + paths;
+        }
+
+        host.querySelectorAll(".tl-card").forEach((card) => {
+          const nid = card.dataset.nid;
+          card.addEventListener("mouseenter", () => {
+            state.hoveredId = nid;
+            updateTimelineHighlights();
+          });
+          card.addEventListener("mouseleave", () => {
+            state.hoveredId = null;
+            updateTimelineHighlights();
+          });
+          card.addEventListener("click", (ev) => {
+            ev.stopPropagation();
+            selectNode(nid);
+          });
+        });
+
+        updateTimelineHighlights();
+      }
+
+      // ------------------- Mode 2A: Focus Graph View -------------------
+      function renderFocusGraph(nodes, edges) {
+        const host = document.getElementById("canvasHost");
+        const nodeSet = new Set(nodes.map((n) => n.id));
+        if (!state.selectedId || !nodeSet.has(state.selectedId)) {
+          state.selectedId = nodeSet.has("brk-principia") ? "brk-principia" : nodes[0]?.id || null;
+          renderDrawer();
+        }
+        if (!state.selectedId) {
+          host.innerHTML = '<div class="empty-state">当前筛选条件下无实体可聚焦，请调整筛选条件。</div>';
+          return;
+        }
+
+        const focusNode = NODE_MAP.get(state.selectedId);
+        const focusKind = KIND_MAP.get(focusNode.node_kind);
+
+        const upstream = [];
+        const downstream = [];
+        const parallels = [];
+
+        edges.forEach((e) => {
+          const rel = REL_MAP.get(e.relation_type);
+          if (rel.group === "parallel") {
+            if (e.source === focusNode.id) parallels.push({ edge: e, peer: NODE_MAP.get(e.target) });
+            else if (e.target === focusNode.id) parallels.push({ edge: e, peer: NODE_MAP.get(e.source) });
+          } else {
+            if (e.target === focusNode.id) upstream.push({ edge: e, peer: NODE_MAP.get(e.source) });
+            else if (e.source === focusNode.id) downstream.push({ edge: e, peer: NODE_MAP.get(e.target) });
+          }
+        });
+
+        function renderSideCard(item, side) {
+          const k = KIND_MAP.get(item.peer.node_kind);
+          const rel = REL_MAP.get(item.edge.relation_type);
+          const thumbHtml = item.peer.thumb
+            ? `<img class="focus-thumb-mini" src="${escapeHtml(item.peer.thumb.src)}" alt="${escapeHtml(item.peer.title)}" loading="lazy" />`
+            : "";
+          return `<div class="focus-node-card" data-focus-jump="${item.peer.id}" data-side="${side}" style="border-left-color:${k.color};">
+            <span class="rel-badge" style="background:${rel.color}18;color:${rel.color};">${escapeHtml(rel.label)} · ${escapeHtml(item.edge.label)}</span>
+            <div style="display:flex;align-items:center;gap:8px;margin-top:2px;">
+              ${thumbHtml}
+              <div style="min-width:0;flex:1;">
+                <div style="font-weight:700;font-size:13.5px;">${k.icon} ${escapeHtml(item.peer.title)}</div>
+                <div style="font-size:11px;color:var(--text-muted);">${escapeHtml(item.peer.english_title)}</div>
+                <div style="font-size:11px;color:var(--text-faint);">${escapeHtml(item.peer.year_display)}</div>
+              </div>
+            </div>
+            <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">${escapeHtml(item.edge.note)}</div>
+          </div>`;
+        }
+
+        const impactPills = focusNode.impact_domains
+          .map((did) => {
+            const d = IMPACT_MAP.get(did);
+            return `<span class="meta-chip" style="border-color:${d.color};color:${d.color};">${escapeHtml(d.label)}</span>`;
+          })
+          .join("");
+
+        const centerThumbHtml = focusNode.thumb
+          ? `<div style="margin:8px 0;text-align:center;background:var(--surface-subtle);border-radius:8px;padding:6px;">
+              <img src="${escapeHtml(focusNode.thumb.src)}" alt="${escapeHtml(focusNode.title)}" style="max-height:130px;max-width:100%;object-fit:contain;border-radius:6px;" />
+            </div>`
+          : "";
+
+        host.innerHTML = `
+          <div class="focus-wrap" id="focusWrap">
+            <svg class="focus-svg" id="focusSvg"></svg>
+            <div class="focus-grid">
+              <div class="focus-col">
+                <div class="focus-col-title"><span>⬅ 前置渊源与提出者</span><span>${upstream.length}</span></div>
+                ${upstream.length ? upstream.map((i) => renderSideCard(i, "left")).join("") : '<div class="meta-chip">当前筛选下无上游节点</div>'}
+              </div>
+
+              <div class="focus-col">
+                <div class="focus-col-title"><span>◎ 当前聚焦实体</span><span>${escapeHtml(focusKind.label)}</span></div>
+                <div class="focus-center-card" id="focusCenterCard">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                    <span class="kind-badge" style="background:${focusKind.bg};color:${focusKind.color};">${focusKind.icon} ${escapeHtml(focusKind.label)}</span>
+                    <span style="font-size:12px;color:var(--text-faint);">${escapeHtml(focusNode.year_display)}</span>
+                  </div>
+                  <h3 style="margin:8px 0 2px;font-family:var(--font-serif);font-size:18px;">${escapeHtml(focusNode.title)}</h3>
+                  <div style="font-size:12px;color:var(--text-faint);margin-bottom:6px;">${escapeHtml(focusNode.english_title)}</div>
+                  ${centerThumbHtml}
+                  <p style="margin:0 0 10px;font-size:13px;line-height:1.6;">${escapeHtml(focusNode.summary)}</p>
+                  <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;">${impactPills}</div>
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                    <button class="btn" id="btnLocateInTimeline">⏳ 在时间脉络中定位</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="focus-col">
+                <div class="focus-col-title"><span>➡ 后续衍生与跨领域辐射</span><span>${downstream.length}</span></div>
+                ${downstream.length ? downstream.map((i) => renderSideCard(i, "right")).join("") : '<div class="meta-chip">当前筛选下无下游节点</div>'}
+              </div>
+            </div>
+
+            ${
+              parallels.length
+                ? `<div class="focus-parallel-zone" id="focusParallelZone">
+                    <div style="font-weight:700;font-size:12.5px;color:#7e22ce;">⇄ 学术论争、优先权争议与同期平行呼应（${parallels.length}）</div>
+                    <div class="focus-parallel-grid">${parallels.map((i) => renderSideCard(i, "bottom")).join("")}</div>
+                  </div>`
+                : ""
+            }
+          </div>
+        `;
+
+        host.querySelectorAll("[data-focus-jump]").forEach((card) => {
+          card.addEventListener("click", () => selectNode(card.dataset.focusJump));
+        });
+        const locBtn = document.getElementById("btnLocateInTimeline");
+        if (locBtn) {
+          locBtn.addEventListener("click", () => {
+            state.mainView = "timeline";
+            renderTabs();
+            renderMain();
+            syncUrl();
+          });
+        }
+
+        function drawFocusConnectors() {
+          const wrap = document.getElementById("focusWrap");
+          const svg = document.getElementById("focusSvg");
+          const center = document.getElementById("focusCenterCard");
+          if (!wrap || !svg || !center) return;
+
+          const wr = wrap.getBoundingClientRect();
+          const cr = center.getBoundingClientRect();
+          svg.setAttribute("width", wrap.scrollWidth);
+          svg.setAttribute("height", wrap.scrollHeight);
+
+          const cxLeft = cr.left - wr.left;
+          const cxRight = cr.right - wr.left;
+          const cxMid = cxLeft + cr.width / 2;
+          const cyMid = cr.top - wr.top + cr.height / 2;
+          const cyBottom = cr.bottom - wr.top;
+
+          const paths = [];
+          wrap.querySelectorAll("[data-focus-jump]").forEach((card) => {
+            const side = card.dataset.side;
+            const r = card.getBoundingClientRect();
+            if (side === "left") {
+              const x1 = r.right - wr.left;
+              const y1 = r.top - wr.top + r.height / 2;
+              const c1 = x1 + (cxLeft - x1) * 0.5;
+              paths.push(`<path d="M ${x1} ${y1} C ${c1} ${y1}, ${c1} ${cyMid}, ${cxLeft} ${cyMid}" fill="none" stroke="#1d4ed8" stroke-opacity="0.42" stroke-width="1.8"/>`);
+            } else if (side === "right") {
+              const x2 = r.left - wr.left;
+              const y2 = r.top - wr.top + r.height / 2;
+              const c1 = cxRight + (x2 - cxRight) * 0.5;
+              paths.push(`<path d="M ${cxRight} ${cyMid} C ${c1} ${cyMid}, ${c1} ${y2}, ${x2} ${y2}" fill="none" stroke="#be123c" stroke-opacity="0.45" stroke-width="1.8"/>`);
+            } else if (side === "bottom") {
+              const x2 = r.left - wr.left + r.width / 2;
+              const y2 = r.top - wr.top;
+              const my = cyBottom + (y2 - cyBottom) * 0.5;
+              paths.push(`<path d="M ${cxMid} ${cyBottom} C ${cxMid} ${my}, ${x2} ${my}, ${x2} ${y2}" fill="none" stroke="#9333ea" stroke-opacity="0.55" stroke-width="1.8" stroke-dasharray="5 4"/>`);
+            }
+          });
+          svg.innerHTML = paths.join("");
+        }
+
+        requestAnimationFrame(drawFocusConnectors);
+        if (!window._phyhistFocusResizeBound) {
+          window._phyhistFocusResizeBound = true;
+          window.addEventListener("resize", () => {
+            if (state.mainView === "graph" && state.graphSubView === "focus") {
+              requestAnimationFrame(drawFocusConnectors);
+            }
+          });
+        }
+      }
+
+      // ------------------- Mode 2B: Global Force Graph View -------------------
+      let forceAnimId = null;
+      function renderForceGraph(nodes, edges) {
+        if (forceAnimId) cancelAnimationFrame(forceAnimId);
+        const host = document.getElementById("canvasHost");
+        if (!nodes.length) {
+          host.innerHTML = '<div class="empty-state">当前筛选条件下没有匹配节点。</div>';
+          return;
+        }
+
+        const legendHtml = TAX.node_kinds
+          .map((k) => `<span><span class="pill-dot" style="background:${k.color}"></span> ${escapeHtml(k.label)}</span>`)
+          .join("");
+
+        host.innerHTML = `
+          <div class="force-wrap">
+            <canvas id="forceCanvas"></canvas>
+            <div class="force-tooltip" id="forceTooltip"></div>
+            <div class="force-legend">${legendHtml}</div>
+          </div>
+        `;
+
+        const canvas = document.getElementById("forceCanvas");
+        const tooltip = document.getElementById("forceTooltip");
+        const ctx = canvas.getContext("2d");
+
+        function resizeCanvas() {
+          const dpr = window.devicePixelRatio || 1;
+          canvas.width = Math.max(300, canvas.clientWidth * dpr);
+          canvas.height = Math.max(240, canvas.clientHeight * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        resizeCanvas();
+
+        const simNodes = nodes.map((n, idx) => {
+          const angle = (idx / Math.max(1, nodes.length)) * Math.PI * 2;
+          const yrOffset = ((n.year - 1615) / 80) * 180;
+          return {
+            id: n.id,
+            meta: n,
+            x: yrOffset + Math.cos(angle) * 140,
+            y: Math.sin(angle) * 180,
+            vx: 0,
+            vy: 0,
+            radius: 10 + Math.min(10, n.degree * 1.15),
+          };
+        });
+        const simMap = new Map(simNodes.map((s) => [s.id, s]));
+        const simEdges = edges
+          .map((e) => ({ e, s: simMap.get(e.source), t: simMap.get(e.target) }))
+          .filter((x) => x.s && x.t);
+
+        let panX = canvas.clientWidth / 2;
+        let panY = canvas.clientHeight / 2;
+        let zoom = 0.92;
+        let dragNode = null;
+        let isPanning = false;
+        let lastMouse = { x: 0, y: 0 };
+        let hoverNode = null;
+        let movedDist = 0;
+
+        function screenToWorld(sx, sy) {
+          return { x: (sx - panX) / zoom, y: (sy - panY) / zoom };
+        }
+
+        function tickSimulation() {
+          const repulse = state.forceRepulsion * 38;
+          const linkDist = state.forceDistance;
+
+          for (let i = 0; i < simNodes.length; i++) {
+            const a = simNodes[i];
+            for (let j = i + 1; j < simNodes.length; j++) {
+              const b = simNodes[j];
+              let dx = b.x - a.x;
+              let dy = b.y - a.y;
+              let dist2 = dx * dx + dy * dy + 0.01;
+              if (dist2 < 160000) {
+                const dist = Math.sqrt(dist2);
+                const force = repulse / dist2;
+                const fx = (dx / dist) * force;
+                const fy = (dy / dist) * force;
+                a.vx -= fx;
+                a.vy -= fy;
+                b.vx += fx;
+                b.vy += fy;
+              }
+            }
+          }
+
+          for (const { s, t } of simEdges) {
+            const dx = t.x - s.x;
+            const dy = t.y - s.y;
+            const dist = Math.sqrt(dx * dx + dy * dy) || 1;
+            const k = 0.045;
+            const pull = (dist - linkDist) * k;
+            const fx = (dx / dist) * pull;
+            const fy = (dy / dist) * pull;
+            s.vx += fx;
+            s.vy += fy;
+            t.vx -= fx;
+            t.vy -= fy;
+          }
+
+          for (const n of simNodes) {
+            // Subtle horizontal gravity toward chronological order + center pull
+            const targetX = ((n.meta.year - 1615) / 80) * 260;
+            n.vx += (targetX - n.x) * 0.004;
+            n.vy += -n.y * 0.008;
+
+            if (n !== dragNode) {
+              n.vx *= 0.84;
+              n.vy *= 0.84;
+              n.x += Math.max(-18, Math.min(18, n.vx));
+              n.y += Math.max(-18, Math.min(18, n.vy));
+            }
+          }
+        }
+
+        function drawFrame() {
+          if (state.mainView !== "graph" || state.graphSubView !== "force") return;
+          tickSimulation();
+
+          const w = canvas.clientWidth;
+          const h = canvas.clientHeight;
+          ctx.clearRect(0, 0, w, h);
+          ctx.save();
+          ctx.translate(panX, panY);
+          ctx.scale(zoom, zoom);
+
+          const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+          const focusId = hoverNode?.id || state.selectedId;
+          const nbrSet = new Set();
+          if (focusId) {
+            nbrSet.add(focusId);
+            simEdges.forEach(({ s, t }) => {
+              if (s.id === focusId) nbrSet.add(t.id);
+              if (t.id === focusId) nbrSet.add(s.id);
+            });
+          }
+
+          // Edges
+          for (const { e, s, t } of simEdges) {
+            const rel = REL_MAP.get(e.relation_type);
+            const active = focusId && (s.id === focusId || t.id === focusId);
+            ctx.beginPath();
+            if (rel.dashed) ctx.setLineDash([5, 4]);
+            else ctx.setLineDash([]);
+            ctx.moveTo(s.x, s.y);
+            ctx.lineTo(t.x, t.y);
+            ctx.strokeStyle = rel.color;
+            ctx.globalAlpha = focusId ? (active ? 0.88 : 0.1) : 0.36;
+            ctx.lineWidth = active ? 2.2 : 1.15;
+            ctx.stroke();
+          }
+          ctx.setLineDash([]);
+
+          // Nodes
+          ctx.font = "600 11px -apple-system, PingFang SC, sans-serif";
+          ctx.textAlign = "center";
+          for (const sn of simNodes) {
+            const kind = KIND_MAP.get(sn.meta.node_kind);
+            const dimmed = focusId && !nbrSet.has(sn.id);
+            ctx.globalAlpha = dimmed ? 0.22 : 1;
+
+            ctx.beginPath();
+            ctx.arc(sn.x, sn.y, sn.radius, 0, Math.PI * 2);
+            ctx.fillStyle = kind.color;
+            ctx.fill();
+
+            if (sn.id === state.selectedId || sn.id === hoverNode?.id) {
+              ctx.lineWidth = 3;
+              ctx.strokeStyle = isDark ? "#f8fafc" : "#0f172a";
+              ctx.stroke();
+            } else {
+              ctx.lineWidth = 1.5;
+              ctx.strokeStyle = isDark ? "#0f172a" : "#ffffff";
+              ctx.stroke();
+            }
+
+            ctx.fillStyle = isDark ? "#e2e8f0" : "#1e293b";
+            const label = sn.meta.title;
+            const labelY = sn.y + sn.radius + 13;
+            const tw = ctx.measureText(label).width;
+            ctx.fillStyle = isDark ? "rgba(15, 23, 42, 0.78)" : "rgba(246, 245, 240, 0.84)";
+            ctx.fillRect(sn.x - tw / 2 - 4, labelY - 10, tw + 8, 14);
+            ctx.fillStyle = isDark ? "#e2e8f0" : "#1e293b";
+            ctx.fillText(label, sn.x, labelY);
+          }
+
+          ctx.restore();
+          ctx.globalAlpha = 1;
+          forceAnimId = requestAnimationFrame(drawFrame);
+        }
+
+        function findHit(sx, sy) {
+          const wp = screenToWorld(sx, sy);
+          for (let i = simNodes.length - 1; i >= 0; i--) {
+            const sn = simNodes[i];
+            const dx = wp.x - sn.x;
+            const dy = wp.y - sn.y;
+            if (dx * dx + dy * dy <= (sn.radius + 5) * (sn.radius + 5)) return sn;
+          }
+          return null;
+        }
+
+        canvas.addEventListener("mousedown", (ev) => {
+          const rect = canvas.getBoundingClientRect();
+          const sx = ev.clientX - rect.left;
+          const sy = ev.clientY - rect.top;
+          lastMouse = { x: ev.clientX, y: ev.clientY };
+          movedDist = 0;
+          const hit = findHit(sx, sy);
+          if (hit) {
+            dragNode = hit;
+          } else {
+            isPanning = true;
+            canvas.classList.add("dragging");
+          }
+        });
+
+        window.addEventListener("mousemove", (ev) => {
+          if (state.mainView !== "graph" || state.graphSubView !== "force") return;
+          const rect = canvas.getBoundingClientRect();
+          const sx = ev.clientX - rect.left;
+          const sy = ev.clientY - rect.top;
+          const dx = ev.clientX - lastMouse.x;
+          const dy = ev.clientY - lastMouse.y;
+          movedDist += Math.hypot(dx, dy);
+          lastMouse = { x: ev.clientX, y: ev.clientY };
+
+          if (dragNode) {
+            const wp = screenToWorld(sx, sy);
+            dragNode.x = wp.x;
+            dragNode.y = wp.y;
+            dragNode.vx = 0;
+            dragNode.vy = 0;
+          } else if (isPanning) {
+            panX += dx;
+            panY += dy;
+          } else {
+            const hit = findHit(sx, sy);
+            hoverNode = hit;
+            if (hit) {
+              const kind = KIND_MAP.get(hit.meta.node_kind);
+              tooltip.style.display = "block";
+              tooltip.style.left = Math.min(rect.width - 260, sx + 14) + "px";
+              tooltip.style.top = Math.min(rect.height - 90, sy + 14) + "px";
+              tooltip.innerHTML = `<div style="font-weight:700;color:${kind.color}">${kind.icon} ${escapeHtml(hit.meta.title)}</div>
+                <div style="font-size:11px;color:var(--text-muted);margin-top:1px;">${escapeHtml(hit.meta.english_title)}</div>
+                <div style="font-size:11px;color:var(--text-faint);margin:2px 0;">${escapeHtml(hit.meta.year_display)} · 关联度 ${hit.meta.degree}</div>
+                <div>${escapeHtml(hit.meta.summary)}</div>`;
+              canvas.style.cursor = "pointer";
+            } else {
+              tooltip.style.display = "none";
+              canvas.style.cursor = "grab";
+            }
+          }
+        });
+
+        window.addEventListener("mouseup", () => {
+          if (dragNode && movedDist < 6) {
+            selectNode(dragNode.id);
+          }
+          dragNode = null;
+          isPanning = false;
+          canvas.classList.remove("dragging");
+        });
+
+        canvas.addEventListener(
+          "wheel",
+          (ev) => {
+            ev.preventDefault();
+            const rect = canvas.getBoundingClientRect();
+            const mx = ev.clientX - rect.left;
+            const my = ev.clientY - rect.top;
+            const factor = ev.deltaY < 0 ? 1.1 : 0.9;
+            const nextZoom = Math.max(0.35, Math.min(2.6, zoom * factor));
+            panX = mx - ((mx - panX) / zoom) * nextZoom;
+            panY = my - ((my - panY) / zoom) * nextZoom;
+            zoom = nextZoom;
+          },
+          { passive: false }
+        );
+
+        const repSlider = document.getElementById("repulsionSlider");
+        const distSlider = document.getElementById("distanceSlider");
+        if (repSlider) {
+          repSlider.addEventListener("input", () => {
+            state.forceRepulsion = Number(repSlider.value);
+          });
+        }
+        if (distSlider) {
+          distSlider.addEventListener("input", () => {
+            state.forceDistance = Number(distSlider.value);
+          });
+        }
+        const fitBtn = document.getElementById("btnForceFit");
+        if (fitBtn) {
+          fitBtn.addEventListener("click", () => {
+            panX = canvas.clientWidth / 2;
+            panY = canvas.clientHeight / 2;
+            zoom = 0.92;
+          });
+        }
+        const resetBtn = document.getElementById("btnForceReset");
+        if (resetBtn) {
+          resetBtn.addEventListener("click", () => renderForceGraph(nodes, edges));
+        }
+
+        drawFrame();
+      }
+
+      // ------------------- Mode 3: Directory View -------------------
+      function renderDirectory(nodes) {
+        const host = document.getElementById("canvasHost");
+        if (!nodes.length) {
+          host.innerHTML = '<div class="empty-state">当前筛选条件下无实体记录。</div>';
+          return;
+        }
+        const sorted = [...nodes];
+        if (state.dirSort === "year_asc") sorted.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
+        else if (state.dirSort === "year_desc") sorted.sort((a, b) => b.year - a.year);
+        else if (state.dirSort === "degree_desc") sorted.sort((a, b) => b.degree - a.degree || a.year - b.year);
+        else if (state.dirSort === "kind") sorted.sort((a, b) => KIND_MAP.get(a.node_kind).order - KIND_MAP.get(b.node_kind).order || a.year - b.year);
+
+        const rows = sorted
+          .map((n) => {
+            const k = KIND_MAP.get(n.node_kind);
+            const imps = n.impact_domains
+              .map((did) => `<span class="meta-chip">${escapeHtml(IMPACT_MAP.get(did)?.label || did)}</span>`)
+              .join("");
+            return `<tr>
+              <td style="white-space:nowrap;">${escapeHtml(n.year_display)}</td>
+              <td><span class="kind-badge" style="background:${k.bg};color:${k.color};">${k.icon} ${escapeHtml(k.label)}</span></td>
+              <td>
+                <button type="button" class="dir-title-btn" data-dir-open="${n.id}">${escapeHtml(n.title)}</button>
+                <div style="font-size:11.5px;color:var(--text-faint);">${escapeHtml(n.english_title)}</div>
+                <div style="font-size:12px;color:var(--text-muted);margin-top:2px;">${escapeHtml(n.summary)}</div>
+              </td>
+              <td>${imps || '<span style="color:var(--text-faint);">—</span>'}</td>
+              <td style="white-space:nowrap;"><span class="conf-badge conf-${n.confidence}">${n.confidence} 级</span> · 度 ${n.degree}</td>
+              <td style="white-space:nowrap;">
+                <button class="btn" data-dir-tl="${n.id}">⏳ 脉络</button>
+                <button class="btn" data-dir-focus="${n.id}">◎ 聚焦</button>
+              </td>
+            </tr>`;
+          })
+          .join("");
+
+        host.innerHTML = `<div class="dir-wrap">
+          <table class="dir-table">
+            <thead>
+              <tr>
+                <th>时间</th>
+                <th>实体类型</th>
+                <th>名称与科普定位</th>
+                <th>辐射影响域</th>
+                <th>考据与连通度</th>
+                <th>直达视角</th>
+              </tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>`;
+
+        host.querySelectorAll("[data-dir-open]").forEach((a) =>
+          a.addEventListener("click", (ev) => {
+            ev.preventDefault();
+            selectNode(a.dataset.dirOpen);
+          })
+        );
+        host.querySelectorAll("[data-dir-tl]").forEach((b) =>
+          b.addEventListener("click", () => selectNode(b.dataset.dirTl, { switchToTimeline: true }))
+        );
+        host.querySelectorAll("[data-dir-focus]").forEach((b) =>
+          b.addEventListener("click", () => selectNode(b.dataset.dirFocus, { switchToFocus: true }))
+        );
+      }
+
+      // ------------------- Right Detail Drawer -------------------
+      function renderDrawer() {
+        const body = document.getElementById("drawerBody");
+        const btnBack = document.getElementById("btnBack");
+        const btnPathPrev = document.getElementById("btnPathWithPrev");
+        const btnCopy = document.getElementById("btnCopyCite");
+        const recentSel = document.getElementById("recentSelect");
+
+        btnBack.disabled = state.historyStack.length === 0;
+        btnPathPrev.disabled = state.recentIds.length < 2;
+        btnCopy.disabled = !state.selectedId;
+
+        recentSel.innerHTML = '<option value="">最近浏览 (' + state.recentIds.length + ")</option>";
+        state.recentIds.forEach((rid) => {
+          const rn = NODE_MAP.get(rid);
+          if (!rn) return;
+          const opt = document.createElement("option");
+          opt.value = rid;
+          opt.textContent = rn.title;
+          recentSel.appendChild(opt);
+        });
+
+        if (!state.selectedId) {
+          body.innerHTML = `
+            <div class="empty-state">
+              <div style="font-size:28px;margin-bottom:8px;">🔭</div>
+              <div style="font-weight:700;font-size:15px;color:var(--text);margin-bottom:6px;">点击左侧任意实体展开详细脉络</div>
+              <p style="font-size:13px;line-height:1.6;">这里将呈现双层结构内容：<br/>1）默认展开的<strong>科普主线层</strong>（背景、核心物理直觉、演进脉络、跨领域影响）；<br/>2）按需展开的<strong>学术考据与争议层</strong>（A/B/C 置信度、史学争议对照与参考文献）。</p>
+              <button class="btn primary" id="btnPickSeed">查看核心枢纽《自然哲学的数学原理》</button>
+            </div>`;
+          document.getElementById("btnPickSeed")?.addEventListener("click", () => selectNode("brk-principia"));
+          return;
+        }
+
+        const n = NODE_MAP.get(state.selectedId);
+        const doc = DOCS[n.id];
+        const kind = KIND_MAP.get(n.node_kind);
+        const region = REGION_MAP.get(n.region);
+        const pop = doc.popular_layer;
+        const sch = doc.scholarly_layer;
+
+        const branchChips = n.branches
+          .map((bid) => `<span class="meta-chip">${escapeHtml(BRANCH_MAP.get(bid)?.label || bid)}</span>`)
+          .join("");
+        const impactChips = n.impact_domains
+          .map((did) => {
+            const d = IMPACT_MAP.get(did);
+            return `<span class="meta-chip" style="border-color:${d.color};color:${d.color};">${escapeHtml(d.label)}</span>`;
+          })
+          .join("");
+
+        const upstream = [];
+        const downstream = [];
+        const radiation = [];
+        const parallel = [];
+        IDX.edges.forEach((e) => {
+          const rel = REL_MAP.get(e.relation_type);
+          if (rel.group === "parallel") {
+            if (e.source === n.id) parallel.push({ e, peer: NODE_MAP.get(e.target) });
+            else if (e.target === n.id) parallel.push({ e, peer: NODE_MAP.get(e.source) });
+          } else if (rel.group === "radiation") {
+            if (e.source === n.id) radiation.push({ e, peer: NODE_MAP.get(e.target) });
+            else if (e.target === n.id) upstream.push({ e, peer: NODE_MAP.get(e.source) });
+          } else {
+            if (e.target === n.id) upstream.push({ e, peer: NODE_MAP.get(e.source) });
+            else if (e.source === n.id) downstream.push({ e, peer: NODE_MAP.get(e.target) });
+          }
+        });
+
+        function chipBlock(title, list) {
+          if (!list.length) return "";
+          return `<div class="neighbor-group">
+            <div class="neighbor-group-title">${title}（${list.length}）</div>
+            <div class="neighbor-chips">
+              ${list
+                .map(({ e, peer }) => {
+                  const pk = KIND_MAP.get(peer.node_kind);
+                  return `<button class="neighbor-chip" data-jump="${peer.id}" title="${escapeHtml(e.note)}">
+                    <span>${pk.icon}</span>
+                    <span>${escapeHtml(peer.title)}</span>
+                    <span style="font-size:10.5px;color:var(--text-faint);">(${escapeHtml(e.label)})</span>
+                  </button>`;
+                })
+                .join("")}
+            </div>
+          </div>`;
+        }
+
+        const controversiesHtml = sch.controversies.length
+          ? sch.controversies
+              .map(
+                (c) => `<div class="controversy-card">
+                  <div style="font-weight:700;">⚖️ ${escapeHtml(c.topic)}</div>
+                  <ul>${c.positions.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>
+                  <div style="color:var(--primary);font-weight:600;">结论尺度：${escapeHtml(c.takeaway)}</div>
+                </div>`
+              )
+              .join("")
+          : '<div style="font-size:12px;color:var(--text-faint);margin-top:8px;">本条目主线事实学界共识度较高，暂无单列史学争议。</div>';
+
+        const sourcesHtml = sch.sources
+          .map(
+            (s) => `<li><span class="conf-badge conf-${s.level}">${s.level}</span> [${escapeHtml(s.id)}] ${escapeHtml(s.citation)}</li>`
+          )
+          .join("");
+
+        const mediaList = doc.media || [];
+        const mediaTypeLabels = { portrait: "人物肖像", cover: "原著扉页", plate: "历史版画", diagram: "实验概念图" };
+        const mediaHtml = mediaList.length
+          ? `<div class="media-card" id="drawerMediaCard">
+              ${
+                mediaList.length > 1
+                  ? `<div class="media-tabs">${mediaList
+                      .map(
+                        (m, idx) =>
+                          `<button class="media-tab ${idx === 0 ? "active" : ""}" data-media-idx="${idx}">${escapeHtml(mediaTypeLabels[m.type] || "图录")}</button>`
+                      )
+                      .join("")}</div>`
+                  : ""
+              }
+              <div class="media-img-wrap" id="drawerMediaWrap" title="点击查看大图">
+                <img id="drawerMediaImg" class="${mediaList[0].type === "portrait" ? "portrait" : "contain"}" src="${escapeHtml(mediaList[0].src)}" alt="${escapeHtml(mediaList[0].caption)}" />
+              </div>
+              <div class="media-caption">
+                <div id="drawerMediaCaption">${escapeHtml(mediaList[0].caption)}</div>
+                <div class="media-credit" id="drawerMediaCredit">出处：${escapeHtml(mediaList[0].credit)}（点击图片放大）</div>
+              </div>
+            </div>`
+          : "";
+
+        body.innerHTML = `
+          <div>
+            <span class="kind-badge" style="background:${kind.bg};color:${kind.color};">${kind.icon} ${escapeHtml(kind.label)}</span>
+            <span class="meta-chip">${escapeHtml(n.year_display)}</span>
+            <span class="meta-chip">${escapeHtml(region?.label || n.region)}</span>
+          </div>
+          <h2 class="drawer-title">${escapeHtml(n.title)}</h2>
+          <div class="drawer-subtitle">${escapeHtml(n.english_title)}</div>
+          <div class="meta-tags">${branchChips}${impactChips}</div>
+
+          <div class="summary-callout">${escapeHtml(n.summary)}</div>
+          ${mediaHtml}
+
+          <div class="layer-section">
+            <h4>🕰 历史背景与核心问题</h4>
+            <p>${escapeHtml(pop.background)}</p>
+          </div>
+          <div class="layer-section">
+            <h4>💡 核心突破与物理直觉</h4>
+            <p>${escapeHtml(pop.core_insight)}</p>
+          </div>
+          <div class="layer-section">
+            <h4>🔗 承前启后演进脉络</h4>
+            <p>${escapeHtml(pop.evolution_chain)}</p>
+          </div>
+          <div class="layer-section" style="border-left:3px solid var(--accent-rose);">
+            <h4 style="color:var(--accent-rose);">🌐 跨领域辐射与外部影响</h4>
+            <p>${escapeHtml(pop.external_impact)}</p>
+          </div>
+
+          <div class="layer-section">
+            <h4>🕸 关联网络直达</h4>
+            ${chipBlock("⬅ 前置渊源 / 提出者", upstream)}
+            ${chipBlock("➡ 后续演进 / 催生", downstream)}
+            ${chipBlock("🌐 跨领域辐射目标", radiation)}
+            ${chipBlock("⇄ 论争与同期平行", parallel)}
+          </div>
+
+          <details class="scholarly-details">
+            <summary>
+              <span>📚 学术考据、史学争议与参考文献（点击展开）</span>
+              <span class="conf-badge conf-${sch.confidence}">置信度 ${sch.confidence} · 争议 ${sch.controversies.length}</span>
+            </summary>
+            <div style="margin-top:10px;font-size:12.5px;color:var(--text-muted);">
+              <strong>口径说明：</strong>${escapeHtml(sch.confidence_note)}
+            </div>
+            ${controversiesHtml}
+            <div style="margin-top:12px;font-weight:700;font-size:12.5px;">参考文献与档案出处</div>
+            <ol class="source-list">${sourcesHtml}</ol>
+          </details>
+        `;
+
+        body.querySelectorAll("[data-jump]").forEach((btn) => {
+          btn.addEventListener("click", () => selectNode(btn.dataset.jump));
+        });
+
+        if (mediaList.length) {
+          let curMediaIdx = 0;
+          const imgEl = document.getElementById("drawerMediaImg");
+          const capEl = document.getElementById("drawerMediaCaption");
+          const credEl = document.getElementById("drawerMediaCredit");
+          body.querySelectorAll("[data-media-idx]").forEach((tab) => {
+            tab.addEventListener("click", () => {
+              curMediaIdx = Number(tab.dataset.mediaIdx);
+              const m = mediaList[curMediaIdx];
+              imgEl.src = m.src;
+              imgEl.alt = m.caption;
+              imgEl.className = m.type === "portrait" ? "portrait" : "contain";
+              capEl.textContent = m.caption;
+              credEl.textContent = `出处：${m.credit}（点击图片放大）`;
+              body.querySelectorAll("[data-media-idx]").forEach((t) => t.classList.toggle("active", t === tab));
+            });
+          });
+          document.getElementById("drawerMediaWrap").addEventListener("click", () => {
+            const m = mediaList[curMediaIdx];
+            openLightbox(m);
+          });
+        }
+      }
+
+      function openLightbox(mediaItem) {
+        const lb = document.getElementById("lightboxModal");
+        document.getElementById("lightboxTitle").textContent = mediaItem.caption;
+        const img = document.getElementById("lightboxImg");
+        img.src = mediaItem.src;
+        img.alt = mediaItem.caption;
+        document.getElementById("lightboxCredit").textContent = `来源与许可：${mediaItem.credit}`;
+        lb.classList.add("open");
+      }
+
+      // ------------------- Search & Alias Expansion -------------------
+      const searchInput = document.getElementById("searchInput");
+      const searchClear = document.getElementById("searchClear");
+      const searchDropdown = document.getElementById("searchDropdown");
+      let searchFocusIdx = -1;
+
+      function runSearch(query) {
+        const q = query.trim().toLowerCase();
+        if (!q) return [];
+        const tokens = q.split(/\s+/).filter(Boolean);
+        const expanded = new Set(tokens);
+        tokens.forEach((tok) => {
+          Object.entries(TAX.search_aliases || {}).forEach(([alias, targets]) => {
+            if (alias.toLowerCase().includes(tok) || tok.includes(alias.toLowerCase())) {
+              targets.forEach((t) => expanded.add(t.toLowerCase()));
+            }
+          });
+        });
+
+        const scored = [];
+        IDX.nodes.forEach((n) => {
+          const titleL = n.title.toLowerCase();
+          const enTitleL = (n.english_title || "").toLowerCase();
+          const ftL = (FT[n.id] || "").toLowerCase();
+          let score = 0;
+
+          // Must match either every original token OR at least one expanded alias target
+          const directMatch = tokens.every((t) => titleL.includes(t) || enTitleL.includes(t) || ftL.includes(t));
+          let aliasMatch = false;
+          expanded.forEach((ex) => {
+            if (titleL.includes(ex) || enTitleL.includes(ex)) {
+              aliasMatch = true;
+              score += 24;
+            } else if (ftL.includes(ex)) {
+              aliasMatch = true;
+              score += 5;
+            }
+          });
+
+          if (!directMatch && !aliasMatch) return;
+          if (titleL.includes(q) || enTitleL.includes(q)) score += 70;
+          if (directMatch) score += 30;
+          score += Math.min(10, n.degree);
+          scored.push({ node: n, score });
+        });
+
+        scored.sort((a, b) => b.score - a.score || a.node.year - b.node.year);
+        return scored.slice(0, 8).map((s) => s.node);
+      }
+
+      function renderSearchDropdown() {
+        const q = searchInput.value;
+        searchClear.classList.toggle("visible", q.length > 0);
+        if (!q.trim()) {
+          searchDropdown.classList.remove("open");
+          searchDropdown.innerHTML = "";
+          return;
+        }
+        const results = runSearch(q);
+        searchFocusIdx = -1;
+        if (!results.length) {
+          searchDropdown.innerHTML = '<div class="search-item" style="color:var(--text-faint);">未找到匹配实体</div>';
+          searchDropdown.classList.add("open");
+          return;
+        }
+        searchDropdown.innerHTML = results
+          .map((n, idx) => {
+            const k = KIND_MAP.get(n.node_kind);
+            return `<div class="search-item" data-sidx="${idx}" data-nid="${n.id}">
+              <span>${k.icon}</span>
+              <div style="min-width:0;flex:1;">
+                <div style="font-weight:700;font-size:13px;">${escapeHtml(n.title)} <span style="font-weight:400;color:var(--text-faint);font-size:11.5px;">${escapeHtml(n.year_display)}</span></div>
+                <div style="font-size:11px;color:var(--primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(n.english_title)}</div>
+                <div style="font-size:11.5px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(n.summary)}</div>
+              </div>
+            </div>`;
+          })
+          .join("");
+        searchDropdown.classList.add("open");
+        searchDropdown.querySelectorAll("[data-nid]").forEach((el) => {
+          el.addEventListener("click", () => {
+            selectNode(el.dataset.nid);
+            searchDropdown.classList.remove("open");
+          });
+        });
+      }
+
+      searchInput.addEventListener("input", renderSearchDropdown);
+      searchInput.addEventListener("keydown", (ev) => {
+        const items = searchDropdown.querySelectorAll("[data-nid]");
+        if (ev.key === "ArrowDown") {
+          ev.preventDefault();
+          if (items.length) {
+            searchFocusIdx = (searchFocusIdx + 1) % items.length;
+            items.forEach((it, i) => it.classList.toggle("active", i === searchFocusIdx));
+          }
+        } else if (ev.key === "ArrowUp") {
+          ev.preventDefault();
+          if (items.length) {
+            searchFocusIdx = (searchFocusIdx - 1 + items.length) % items.length;
+            items.forEach((it, i) => it.classList.toggle("active", i === searchFocusIdx));
+          }
+        } else if (ev.key === "Enter") {
+          if (searchFocusIdx >= 0 && items[searchFocusIdx]) {
+            selectNode(items[searchFocusIdx].dataset.nid);
+            searchDropdown.classList.remove("open");
+          } else if (items.length) {
+            selectNode(items[0].dataset.nid);
+            searchDropdown.classList.remove("open");
+          }
+        } else if (ev.key === "Escape") {
+          searchDropdown.classList.remove("open");
+        }
+      });
+      searchClear.addEventListener("click", () => {
+        searchInput.value = "";
+        renderSearchDropdown();
+        searchInput.focus();
+      });
+      document.addEventListener("click", (ev) => {
+        if (!ev.target.closest(".search-wrap")) searchDropdown.classList.remove("open");
+      });
+
+      // ------------------- Path Finder BFS -------------------
+      function findShortestPath(fromId, toId, directedOnly) {
+        if (fromId === toId) return [];
+        const queue = [[fromId]];
+        const visited = new Set([fromId]);
+        while (queue.length) {
+          const path = queue.shift();
+          const last = path[path.length - 1];
+          const cur = typeof last === "string" ? last : last.nodeId;
+          for (const e of IDX.edges) {
+            let next = null;
+            let reverse = false;
+            if (e.source === cur) next = e.target;
+            else if (!directedOnly && e.target === cur) {
+              next = e.source;
+              reverse = true;
+            }
+            if (!next || visited.has(next)) continue;
+            const nextPath = [...path, { edge: e, reverse, nodeId: next }];
+            if (next === toId) return nextPath;
+            visited.add(next);
+            queue.push(nextPath);
+          }
+        }
+        return null;
+      }
+
+      function openPathModal(fromDefault, toDefault) {
+        const fromSel = document.getElementById("pathFromSelect");
+        const toSel = document.getElementById("pathToSelect");
+        if (fromSel.options.length === 0) {
+          const opts = IDX.nodes
+            .map((n) => `<option value="${n.id}">${escapeHtml(n.title)} / ${escapeHtml(n.english_title)} (${escapeHtml(n.year_display.split("（")[0])})</option>`)
+            .join("");
+          fromSel.innerHTML = opts;
+          toSel.innerHTML = opts;
+        }
+        fromSel.value = fromDefault || (NODE_MAP.has("sci-copernicus") ? "sci-copernicus" : IDX.nodes[0].id);
+        toSel.value = toDefault || (NODE_MAP.has("imp-enlightenment-determinism") ? "imp-enlightenment-determinism" : IDX.nodes[IDX.nodes.length - 1].id);
+        document.getElementById("pathModal").classList.add("open");
+        executePathQuery();
+      }
+
+      function executePathQuery() {
+        const fromId = document.getElementById("pathFromSelect").value;
+        const toId = document.getElementById("pathToSelect").value;
+        const directed = document.getElementById("pathDirected").checked;
+        const out = document.getElementById("pathResult");
+        const res = findShortestPath(fromId, toId, directed);
+        if (res === null) {
+          out.innerHTML = '<div class="empty-state">在当前方向约束下未找到可达路径，请尝试取消“仅按有向箭头”进行双向关联追溯。</div>';
+          return;
+        }
+        if (res.length === 0) {
+          out.innerHTML = '<div class="empty-state">起点与终点为同一实体。</div>';
+          return;
+        }
+
+        const startNode = NODE_MAP.get(res[0]);
+        const sk = KIND_MAP.get(startNode.node_kind);
+        let html = `<div class="path-step" data-path-jump="${startNode.id}">
+          <strong>${sk.icon} ${escapeHtml(startNode.title)}</strong> <span style="color:var(--text-faint);font-size:12px;">${escapeHtml(startNode.english_title)} · ${escapeHtml(startNode.year_display)}</span>
+          <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(startNode.summary)}</div>
+        </div>`;
+
+        for (let i = 1; i < res.length; i++) {
+          const hop = res[i];
+          const targetNode = NODE_MAP.get(hop.nodeId);
+          const tk = KIND_MAP.get(targetNode.node_kind);
+          const rel = REL_MAP.get(hop.edge.relation_type);
+          const dirMark = hop.reverse ? "⬅（逆向关联）" : "➡";
+          html += `<div class="path-arrow">
+            <span>${dirMark} <strong>[${escapeHtml(rel.label)} · ${escapeHtml(hop.edge.label)}]</strong> ${escapeHtml(hop.edge.note)}</span>
+          </div>
+          <div class="path-step" data-path-jump="${targetNode.id}">
+            <strong>${tk.icon} ${escapeHtml(targetNode.title)}</strong> <span style="color:var(--text-faint);font-size:12px;">${escapeHtml(targetNode.english_title)} · ${escapeHtml(targetNode.year_display)}</span>
+            <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(targetNode.summary)}</div>
+          </div>`;
+        }
+        out.innerHTML = html;
+        out.querySelectorAll("[data-path-jump]").forEach((el) => {
+          el.addEventListener("click", () => {
+            document.getElementById("pathModal").classList.remove("open");
+            selectNode(el.dataset.pathJump);
+          });
+        });
+      }
+
+      // ------------------- Guide Modal -------------------
+      function renderGuideModal() {
+        const body = document.getElementById("guideModalBody");
+        const erasHtml = TAX.eras
+          .map(
+            (e) => `<tr>
+              <td><strong>${escapeHtml(e.title)}</strong></td>
+              <td style="white-space:nowrap;">${escapeHtml(e.range_label)}</td>
+              <td>${e.status === "active" ? '<span class="conf-badge conf-A">已上线</span>' : '<span class="conf-badge conf-C">规划中</span>'}</td>
+              <td style="font-size:12px;color:var(--text-muted);">${escapeHtml(e.boundary_note)}</td>
+            </tr>`
+          )
+          .join("");
+        body.innerHTML = `
+          <div class="summary-callout">
+            本工作台面向具备高中至大学通识理科背景的深度科普读者：重点讲清物理问题背景、实验逻辑与思想跃迁，省略公式繁琐推导，显式串联物理学向化学、生命科学、天文、工程、军事与哲学的辐射链路。
+          </div>
+          <h4>一、分层数据口径（B 类分层）</h4>
+          <ul>
+            <li><strong>科普主线层（默认展开）</strong>：依托权威科学史专著、诺贝尔奖开放数据、斯坦福哲学百科全书（SEP）与美国物理联合会（AIP）等公开权威出处撰写，保证脉络连贯可读。</li>
+            <li><strong>学术考据与争议层（默认折叠）</strong>：保留 A（一手文献与档案）/ B（权威学术专著与同行评议论文）/ C（百科与通俗线索）三级置信度，显式呈现如“比萨斜塔实验史实性”“牛顿—胡克平方反比优先权”等史学争议。</li>
+          </ul>
+          <h4>二、全史八大时代分册规划（含多地域扩展接口）</h4>
+          <table class="dir-table" style="margin-top:8px;">
+            <thead><tr><th>时代</th><th>时间区间</th><th>状态</th><th>分界标志与核心内容</th></tr></thead>
+            <tbody>${erasHtml}</tbody>
+          </table>
+        `;
+      }
+
+      // ------------------- Main Render Dispatcher -------------------
+      function renderMain() {
+        const nodes = getFilteredNodes();
+        const nodeSet = new Set(nodes.map((n) => n.id));
+        const edges = getVisibleEdges(nodeSet);
+
+        if (state.mainView !== "graph" || state.graphSubView !== "force") {
+          if (forceAnimId) {
+            cancelAnimationFrame(forceAnimId);
+            forceAnimId = null;
+          }
+        }
+
+        renderSubToolbar(nodes.length, edges.length);
+        if (state.mainView === "timeline") {
+          renderTimeline(nodes, edges);
+        } else if (state.mainView === "graph") {
+          if (state.graphSubView === "focus") renderFocusGraph(nodes, edges);
+          else renderForceGraph(nodes, edges);
+        } else {
+          renderDirectory(nodes);
+        }
+      }
+
+      // ------------------- Wire Up Global Events -------------------
+      document.querySelectorAll(".view-tab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          state.mainView = tab.dataset.view;
+          renderTabs();
+          renderMain();
+          syncUrl();
+        });
+      });
+
+      document.getElementById("btnResetFilters").addEventListener("click", () => {
+        state.activeKinds = new Set(TAX.node_kinds.map((k) => k.id));
+        state.activeImpact = "all";
+        state.activeRegion = "all";
+        state.activeRelGroups = new Set(["lineage", "radiation", "parallel"]);
+        renderFilters();
+        renderMain();
+      });
+
+      document.getElementById("btnTheme").addEventListener("click", () => {
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          document.documentElement.removeAttribute("data-theme");
+          localStorage.setItem("phyhist_theme", "light");
+        } else {
+          document.documentElement.setAttribute("data-theme", "dark");
+          localStorage.setItem("phyhist_theme", "dark");
+        }
+      });
+
+      document.getElementById("btnBack").addEventListener("click", () => {
+        const prev = state.historyStack.pop();
+        if (prev) selectNode(prev, { skipHistory: true });
+      });
+
+      document.getElementById("recentSelect").addEventListener("change", (ev) => {
+        if (ev.target.value) selectNode(ev.target.value);
+      });
+
+      document.getElementById("btnPathFinder").addEventListener("click", () => {
+        openPathModal(state.selectedId || "sci-copernicus", "imp-enlightenment-determinism");
+      });
+
+      document.getElementById("btnPathWithPrev").addEventListener("click", () => {
+        if (state.recentIds.length >= 2) {
+          openPathModal(state.recentIds[1], state.recentIds[0]);
+        }
+      });
+
+      document.getElementById("btnRunPath").addEventListener("click", executePathQuery);
+
+      document.getElementById("btnGuide").addEventListener("click", () => {
+        renderGuideModal();
+        document.getElementById("guideModal").classList.add("open");
+      });
+
+      document.getElementById("btnCopyCite").addEventListener("click", () => {
+        if (!state.selectedId) return;
+        const n = NODE_MAP.get(state.selectedId);
+        const doc = DOCS[n.id];
+        const firstSrc = doc?.scholarly_layer?.sources?.[0]?.citation || "";
+        const text = `${n.title}（${n.english_title}，${n.year_display}）. ${n.summary}${firstSrc ? " 来源：" + firstSrc : ""}`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast("已复制标准简介与首条参考文献"));
+        } else {
+          showToast(text.slice(0, 60) + "…");
+        }
+      });
+
+      document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.getElementById(btn.dataset.closeModal).classList.remove("open");
+        });
+      });
+
+      document.querySelectorAll(".modal-backdrop").forEach((bd) => {
+        bd.addEventListener("click", (ev) => {
+          if (ev.target === bd) bd.classList.remove("open");
+        });
+      });
+
+      const lightboxEl = document.getElementById("lightboxModal");
+      document.getElementById("btnCloseLightbox").addEventListener("click", () => lightboxEl.classList.remove("open"));
+      lightboxEl.addEventListener("click", (ev) => {
+        if (ev.target === lightboxEl) lightboxEl.classList.remove("open");
+      });
+      window.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape") lightboxEl.classList.remove("open");
+      });
+
+      // Resizer drag logic
+      const resizer = document.getElementById("drawerResizer");
+      let resizing = false;
+      resizer.addEventListener("mousedown", () => {
+        resizing = true;
+        resizer.classList.add("active");
+      });
+      resizer.addEventListener("dblclick", () => {
+        drawerEl.style.width = "430px";
+        localStorage.setItem("phyhist_drawer_width", "430");
+      });
+      window.addEventListener("mousemove", (ev) => {
+        if (!resizing) return;
+        const nextW = Math.max(300, Math.min(680, window.innerWidth - ev.clientX));
+        drawerEl.style.width = nextW + "px";
+      });
+      window.addEventListener("mouseup", () => {
+        if (!resizing) return;
+        resizing = false;
+        resizer.classList.remove("active");
+        localStorage.setItem("phyhist_drawer_width", String(parseInt(drawerEl.style.width, 10) || 430));
+      });
+
+      // Mobile close button
+      const mobileClose = document.getElementById("btnCloseMobileDrawer");
+      function syncMobileBtn() {
+        mobileClose.style.display = window.innerWidth <= 980 ? "inline-flex" : "none";
+      }
+      syncMobileBtn();
+      window.addEventListener("resize", syncMobileBtn);
+      mobileClose.addEventListener("click", () => drawerEl.classList.remove("mobile-open"));
+
+      // Safe PWA registration under http/https only
+      if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      }
+
+      // Initialize
+      loadFromUrl();
+      renderHeaderStats();
+      renderEraRibbon();
+      renderFilters();
+      renderTabs();
+      renderDrawer();
+      renderMain();
+    })();
+  </script>
+</body>
+</html>

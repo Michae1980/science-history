@@ -1,0 +1,158 @@
+[
+  {
+    "filename": "sci-copernicus.jpg",
+    "commons_file": "Nikolaus Kopernikus.jpg",
+    "credit": "托伦市政厅藏肖像（约 1580），公有领域（Wikimedia Commons）",
+    "bytes": 52463,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-tycho.jpg",
+    "commons_file": "Tycho Brahe.JPG",
+    "credit": "Eduard Ender 绘第谷肖像，公有领域（Wikimedia Commons）",
+    "bytes": 132711,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-gilbert.jpg",
+    "commons_file": "William Gilbert.jpg",
+    "credit": "威廉·吉尔伯特历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 328768,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-kepler.jpg",
+    "commons_file": "Johannes Kepler Uffizien.jpg",
+    "credit": "约翰内斯·开普勒历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 113806,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-galileo.jpg",
+    "commons_file": "Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+    "credit": "Justus Sustermans 绘伽利略肖像（1636），公有领域（Wikimedia Commons）",
+    "bytes": 92470,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-torricelli.jpg",
+    "commons_file": "Evangelista Torricelli by Lorenzo Lippi (circa 1647, Galleria Silvano Lodi & Due).jpg",
+    "credit": "Lorenzo Lippi 绘托里拆利肖像（约 1647），公有领域（Wikimedia Commons）",
+    "bytes": 84050,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-pascal.jpg",
+    "commons_file": "Blaise Pascal Versailles.JPG",
+    "credit": "布莱兹·帕斯卡历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 61510,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-huygens.jpg",
+    "commons_file": "Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg",
+    "credit": "Caspar Netscher 绘惠更斯肖像（1671），公有领域（Wikimedia Commons）",
+    "bytes": 100338,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-boyle.jpg",
+    "commons_file": "Robert Boyle by Johann Kerseboom.jpg",
+    "credit": "Johann Kerseboom 绘罗伯特·波义耳肖像，公有领域（Wikimedia Commons）",
+    "bytes": 38281,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-newton.jpg",
+    "commons_file": "GodfreyKneller-IsaacNewton-1689.jpg",
+    "credit": "Godfrey Kneller 绘牛顿肖像（1689），公有领域（Wikimedia Commons）",
+    "bytes": 106067,
+    "status": "cached"
+  },
+  {
+    "filename": "brk-de-revolutionibus.jpg",
+    "commons_file": "De revolutionibus orbium coelestium (Nuremberg Johann Petreius 1543) title page.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/De_revolutionibus_orbium_coelestium_%28Nuremberg_Johann_Petreius_1543%29_title_page.jpg/500px-De_revolutionibus_orbium_coelestium_%28Nuremberg_Johann_Petreius_1543%29_title_page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "《天体运行论》1543 年纽伦堡初版扉页，公有领域（Wikimedia Commons）",
+    "bytes": 91708,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-tycho-quadrant.jpg",
+    "commons_file": "Tycho-Brahe-Mural-Quadrant.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tycho-Brahe-Mural-Quadrant.jpg/500px-Tycho-Brahe-Mural-Quadrant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "第谷《新天文学仪器》墙象限仪历史版画，公有领域（Wikimedia Commons）",
+    "bytes": 202109,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-de-magnete.jpg",
+    "commons_file": "Gilbert De Magnete Illo103.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Gilbert_De_Magnete_Illo103.jpg/500px-Gilbert_De_Magnete_Illo103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "吉尔伯特《论磁石》（1600）原著插图，公有领域（Wikimedia Commons）",
+    "bytes": 42128,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-astronomia-nova.jpg",
+    "commons_file": "Astronomia Nova Title Page.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Astronomia_Nova_Title_Page.jpg/500px-Astronomia_Nova_Title_Page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "开普勒《新天文学》（1609）初版扉页，公有领域（Wikimedia Commons）",
+    "bytes": 30829,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-sidereus-nuncius.jpg",
+    "commons_file": "Sidereus Nuncius 1610.Galileo.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sidereus_Nuncius_1610.Galileo.jpg/500px-Sidereus_Nuncius_1610.Galileo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "伽利略《星际信使》（1610）初版扉页，公有领域（Wikimedia Commons）",
+    "bytes": 129741,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-two-new-sciences.jpg",
+    "commons_file": "Galileo Galilei, Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Galileo_Galilei%2C_Discorsi_e_Dimostrazioni_Matematiche_Intorno_a_Due_Nuove_Scienze.jpg/500px-Galileo_Galilei%2C_Discorsi_e_Dimostrazioni_Matematiche_Intorno_a_Due_Nuove_Scienze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "伽利略《关于两门新科学的谈话》（1638）原版插图/扉页，公有领域（Wikimedia Commons）",
+    "bytes": 117031,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-magdeburg.jpg",
+    "commons_file": "Magdeburg.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Magdeburg.jpg/500px-Magdeburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "盖里克马德堡半球真空实验历史铜版画，公有领域（Wikimedia Commons）",
+    "bytes": 96404,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-huygens-clock.jpg",
+    "commons_file": "Huygens horologium.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Huygens_horologium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "惠更斯《摆钟论》（1673）摆钟机械结构版画，公有领域（Wikimedia Commons）",
+    "bytes": 26369,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-sceptical-chymist.jpg",
+    "commons_file": "Sceptical chymist 1661 Boyle Title page AQ18 (3).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sceptical_chymist_1661_Boyle_Title_page_AQ18_%283%29.jpg/500px-Sceptical_chymist_1661_Boyle_Title_page_AQ18_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "波义耳《怀疑的化学家》（1661）初版扉页，公有领域（Wikimedia Commons）",
+    "bytes": 98717,
+    "status": "downloaded"
+  },
+  {
+    "filename": "brk-micrographia-cork.png",
+    "commons_file": "Cork Micrographia Hooke.png",
+    "credit": "胡克《显微图谱》（1665）软木细胞铜版画，公有领域（Wikimedia Commons）",
+    "bytes": 116487,
+    "status": "cached"
+  },
+  {
+    "filename": "brk-principia-title.png",
+    "commons_file": "Newton's Principia title page.png",
+    "credit": "牛顿《自然哲学的数学原理》（1687）初版扉页，公有领域（Wikimedia Commons）",
+    "bytes": 559767,
+    "status": "cached"
+  }
+]

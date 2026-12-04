@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <marker id="arrGreen" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#047857"/>
+    </marker>
+    <marker id="arrViolet" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">伽利略落体与抛体运动合成（Galileo's Law of Fall &amp; Projectile Motion）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">剥离空气阻力后，水平惯性匀速与竖直匀加速落体互不干扰地叠加为抛物线</text>
+
+  <!-- Left: Inclined plane -->
+  <rect x="24" y="72" width="268" height="258" rx="10" fill="#ffffff" stroke="#dcd8cc"/>
+  <text x="158" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#047857">斜面减缓下落：位移正比于时间平方</text>
+  <polygon points="44,264 268,264 44,136" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+  <!-- Equal time ticks: 1, 4, 9 spacing -->
+  <circle cx="56" cy="143" r="6" fill="#1d4ed8"/>
+  <circle cx="84" cy="159" r="6" fill="#1d4ed8"/>
+  <circle cx="140" cy="191" r="6" fill="#1d4ed8"/>
+  <circle cx="242" cy="249" r="6" fill="#1d4ed8"/>
+  <text x="64" y="132" font-size="10.5" fill="#1d4ed8">t=1 (1份)</text>
+  <text x="108" y="158" font-size="10.5" fill="#1d4ed8">t=2 (4份)</text>
+  <text x="160" y="190" font-size="10.5" fill="#1d4ed8">t=3 (9份)</text>
+  <text x="158" y="294" text-anchor="middle" font-size="11.5" fill="#334155">水钟测时可精确检验匀加速规律</text>
+  <text x="158" y="312" text-anchor="middle" font-size="11.5" fill="#475569">无摩擦延伸至水平面即得惯性保持</text>
+
+  <!-- Right: Projectile independence -->
+  <rect x="308" y="72" width="308" height="258" rx="10" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="462" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#6d28d9">水平匀速 + 竖直下落 = 抛物线弹道</text>
+  <!-- Grid guides -->
+  <line x1="346" y1="126" x2="574" y2="126" stroke="#94a3b8" stroke-dasharray="4 3"/>
+  <line x1="346" y1="126" x2="346" y2="274" stroke="#94a3b8" stroke-dasharray="4 3"/>
+  <!-- Equal horizontal ticks -->
+  <circle cx="400" cy="126" r="4" fill="#64748b"/>
+  <circle cx="454" cy="126" r="4" fill="#64748b"/>
+  <circle cx="508" cy="126" r="4" fill="#64748b"/>
+  <circle cx="562" cy="126" r="4" fill="#64748b"/>
+  <!-- Parabolic path -->
+  <path d="M 346 126 Q 465 126 562 270" fill="none" stroke="#be123c" stroke-width="2.6"/>
+  <!-- Points on parabola -->
+  <circle cx="346" cy="126" r="6" fill="#be123c"/>
+  <circle cx="400" cy="135" r="5" fill="#be123c"/>
+  <circle cx="454" cy="162" r="5" fill="#be123c"/>
+  <circle cx="508" cy="207" r="5" fill="#be123c"/>
+  <circle cx="562" cy="270" r="6" fill="#be123c"/>
+  <!-- Drop guides -->
+  <line x1="454" y1="126" x2="454" y2="162" stroke="#6d28d9" stroke-dasharray="3 3"/>
+  <line x1="508" y1="126" x2="508" y2="207" stroke="#6d28d9" stroke-dasharray="3 3"/>
+  <line x1="562" y1="126" x2="562" y2="270" stroke="#6d28d9" stroke-dasharray="3 3" marker-end="url(#arrViolet)"/>
+  <path d="M 346 118 L 410 118" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <text x="416" y="116" font-size="11" fill="#047857" font-weight="700">水平匀速（惯性）</text>
+  <text x="546" y="210" text-anchor="end" font-size="11" fill="#6d28d9" font-weight="700">竖直加速落体</text>
+  <text x="462" y="294" text-anchor="middle" font-size="11.5" fill="#1e293b">船舱水滴落回原位同理：运动状态共享（相对性）</text>
+  <text x="462" y="312" text-anchor="middle" font-size="11.5" fill="#475569">直接奠定近代火炮外弹道学第一代数学模型</text>
+</svg>

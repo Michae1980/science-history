@@ -1,0 +1,13 @@
+# macOS 与编辑器杂项
+.DS_Store
+.vscode/
+.idea/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+
+# 本地项目交接与过程文档（不上传 GitHub）
+AI_HANDOFF.md
+project-docs/

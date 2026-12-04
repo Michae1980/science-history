@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">牛顿色散与罗默测光速（Newton's Prism &amp; Rømer's Speed of Light）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">白光由不同折射率色光复合而成；光穿越太阳系轨道直径需要有限时间</text>
+
+  <!-- Top: Double prism experiment -->
+  <rect x="24" y="72" width="592" height="126" rx="10" fill="#ffffff" stroke="#dcd8cc"/>
+  <text x="38" y="94" font-size="12.5" font-weight="700" fill="#1d4ed8">① 双棱镜关键判决实验（打破“玻璃染色说”）</text>
+  <!-- Sunlight beam -->
+  <line x1="42" y1="138" x2="150" y2="138" stroke="#f59e0b" stroke-width="5"/>
+  <text x="88" y="128" text-anchor="middle" font-size="11" fill="#b45309" font-weight="700">太阳白光</text>
+  <!-- Prism 1 -->
+  <polygon points="145,162 185,162 165,118" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Spectrum rays -->
+  <line x1="173" y1="136" x2="292" y2="118" stroke="#dc2626" stroke-width="2.4"/>
+  <line x1="174" y1="140" x2="292" y2="138" stroke="#16a34a" stroke-width="2.4"/>
+  <line x1="175" y1="144" x2="292" y2="158" stroke="#7c3aed" stroke-width="2.4"/>
+  <!-- Slit board -->
+  <rect x="292" y="106" width="8" height="72" fill="#334155"/>
+  <rect x="292" y="115" width="8" height="7" fill="#ffffff"/>
+  <text x="306" y="168" font-size="11" fill="#475569">窄缝只放行单色红光</text>
+  <!-- Prism 2 -->
+  <polygon points="396,160 436,160 416,116" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="300" y1="118" x2="408" y2="132" stroke="#dc2626" stroke-width="2.6"/>
+  <line x1="426" y1="138" x2="546" y2="156" stroke="#dc2626" stroke-width="2.8"/>
+  <rect x="546" y="114" width="8" height="62" fill="#334155"/>
+  <text x="500" y="124" font-size="11.5" font-weight="700" fill="#dc2626">二次折射仍为纯红光</text>
+  <text x="500" y="176" font-size="11" fill="#475569">证明颜色属光固有属性</text>
+
+  <!-- Bottom: Romer speed of light -->
+  <rect x="24" y="210" width="592" height="122" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.4"/>
+  <text x="38" y="232" font-size="12.5" font-weight="700" fill="#0f766e">② 罗默木卫一食光速推算（1676）</text>
+  <!-- Sun -->
+  <circle cx="170" cy="278" r="14" fill="#f59e0b"/>
+  <text x="170" y="306" text-anchor="middle" font-size="11" fill="#b45309">太阳</text>
+  <!-- Earth orbit -->
+  <circle cx="170" cy="278" r="46" fill="none" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="216" cy="278" r="6" fill="#0284c7"/>
+  <text x="234" y="294" font-size="10.5" fill="#0284c7" font-weight="700">地球近端</text>
+  <circle cx="124" cy="278" r="6" fill="#0284c7"/>
+  <text x="88" y="294" font-size="10.5" fill="#0284c7" font-weight="700">地球远端</text>
+  <!-- Jupiter & Io -->
+  <circle cx="514" cy="278" r="16" fill="#d97706" opacity="0.85"/>
+  <circle cx="514" cy="250" r="4" fill="#1e293b"/>
+  <text x="546" y="282" font-size="11" font-weight="700" fill="#92400e">木星与木卫一</text>
+  <line x1="222" y1="276" x2="496" y2="254" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <line x1="130" y1="274" x2="496" y2="252" stroke="#be123c" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="356" y="246" text-anchor="middle" font-size="11" font-weight="700" fill="#be123c">地球远离时木卫食观测迟到十余分钟</text>
+  <text x="356" y="316" text-anchor="middle" font-size="11.5" fill="#334155">推翻“光传播无需时间”成见，估算光速达每秒二十余万公里量级</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <marker id="arrDown" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">托里拆利气压计与多姆山实验（Torricelli's Barometer &amp; Pascal's Experiment）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">海平面“空气海洋”重量支撑约 76 厘米水银柱；登高后气压下降证实外部空气承重</text>
+
+  <!-- Left: Barometer -->
+  <rect x="24" y="72" width="276" height="258" rx="10" fill="#ffffff" stroke="#dcd8cc"/>
+  <text x="162" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0284c7">1643 托里拆利管内真空与液柱平衡</text>
+  <!-- Mercury trough -->
+  <rect x="86" y="252" width="152" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+  <!-- Glass tube -->
+  <rect x="148" y="114" width="28" height="156" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+  <!-- Mercury column -->
+  <rect x="150" y="162" width="24" height="106" fill="#64748b"/>
+  <!-- Vacuum label -->
+  <text x="196" y="140" font-size="11.5" font-weight="700" fill="#6d28d9">管顶真空区</text>
+  <line x1="176" y1="138" x2="193" y2="138" stroke="#6d28d9" stroke-width="1.2"/>
+  <!-- Height annotation -->
+  <line x1="126" y1="162" x2="126" y2="252" stroke="#be123c" stroke-width="1.6"/>
+  <text x="118" y="210" text-anchor="end" font-size="11.5" font-weight="700" fill="#be123c">~760 mm</text>
+  <!-- Atmospheric pressure arrows -->
+  <line x1="108" y1="214" x2="108" y2="246" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrDown)"/>
+  <line x1="216" y1="214" x2="216" y2="246" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrDown)"/>
+  <text x="108" y="206" text-anchor="middle" font-size="11" font-weight="700" fill="#0284c7">大气压</text>
+  <text x="216" y="206" text-anchor="middle" font-size="11" font-weight="700" fill="#0284c7">大气压</text>
+  <text x="162" y="312" text-anchor="middle" font-size="11.5" fill="#475569">并非“自然厌恶真空”，而是外气压托起液柱</text>
+
+  <!-- Right: Puy-de-Dome altitude comparison -->
+  <rect x="316" y="72" width="300" height="258" rx="10" fill="#ffffff" stroke="#047857" stroke-width="1.5"/>
+  <text x="466" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#047857">1648 多姆山海拔对比：排除内部蒸汽假说</text>
+  <!-- Mountain silhouette -->
+  <polygon points="340,282 468,148 594,282" fill="#d1fae5" stroke="#047857" stroke-width="1.6"/>
+  <!-- Valley tube -->
+  <rect x="364" y="220" width="14" height="58" fill="#ffffff" stroke="#334155"/>
+  <rect x="366" y="232" width="10" height="44" fill="#475569"/>
+  <text x="372" y="212" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">山脚：柱高</text>
+  <!-- Summit tube -->
+  <rect x="461" y="114" width="14" height="58" fill="#ffffff" stroke="#334155"/>
+  <rect x="463" y="140" width="10" height="30" fill="#475569"/>
+  <text x="536" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#be123c">山顶：空气变薄</text>
+  <text x="536" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#be123c">水银柱明显回落</text>
+  <text x="466" y="302" text-anchor="middle" font-size="11.5" fill="#1e293b">可重复的对照变量检验确立大气压梯度</text>
+  <text x="466" y="318" text-anchor="middle" font-size="11.5" fill="#475569">后续催生马德堡抽气演示与大气压蒸汽机</text>
+</svg>

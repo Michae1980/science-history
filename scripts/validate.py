@@ -1,0 +1,329 @@
+#!/usr/bin/env python3
+"""Zero-dependency quality, connectivity, privacy, and artifact gate for Physics History Workbench."""
+
+from __future__ import annotations
+
+import json
+import re
+import shutil
+import subprocess
+import tempfile
+from collections import Counter, deque
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SCHEMA_DIR = ROOT / "schema"
+DATA_DIR = ROOT / "data"
+PROTOTYPE_DIR = ROOT / "prototype"
+SITE_DIR = ROOT / "site"
+
+FORBIDDEN_RESIDUALS = [
+    "formula-graph",
+    "finlex",
+    "tongjian",
+    "thegreatplan",
+]
+
+ABS_PATH_PATTERNS = [
+    re.compile(r"/Users/[A-Za-z0-9_.-]+"),
+    re.compile(r"C:\\\\?Users\\\\?[A-Za-z0-9_.-]+"),
+]
+
+BAD_RHETORIC_RE = re.compile(r"不是[^。；\n]{0,20}而是")
+
+
+def load_json(path: Path) -> dict:
+    with path.open("r", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def has_pua(text: str) -> bool:
+    return any("\ue000" <= ch <= "\uf8ff" for ch in text)
+
+
+def validate() -> tuple[list[str], list[str]]:
+    errors: list[str] = []
+    warnings: list[str] = []
+
+    taxonomy = load_json(SCHEMA_DIR / "taxonomy.v1.json")
+    _schema = load_json(SCHEMA_DIR / "physics-history.v1.schema.json")
+
+    valid_eras = {e["id"] for e in taxonomy["eras"]}
+    valid_kinds = {k["id"] for k in taxonomy["node_kinds"]}
+    valid_impacts = {d["id"] for d in taxonomy["impact_domains"]}
+    valid_regions = {r["id"] for r in taxonomy["regions"]}
+    valid_branches = {b["id"] for b in taxonomy["branches"]}
+    valid_relations = {r["id"] for r in taxonomy["relation_types"]}
+
+    data_files = sorted(DATA_DIR.glob("*.json"))
+    if not data_files:
+        errors.append("data/ 目录下没有任何数据包")
+        return errors, warnings
+
+    node_map: dict[str, dict] = {}
+    edge_map: dict[str, dict] = {}
+    adj: dict[str, set[str]] = {}
+    kind_counter: Counter[str] = Counter()
+    impact_counter: Counter[str] = Counter()
+
+    for df in data_files:
+        pack = load_json(df)
+        pack_era = pack.get("era_id")
+        if pack_era not in valid_eras:
+            errors.append(f"{df.name}: 非法 era_id '{pack_era}'")
+
+        for n in pack.get("nodes", []):
+            nid = n.get("id", "")
+            if not re.match(r"^[a-z0-9-]+$", nid):
+                errors.append(f"{df.name}: 非法节点 ID '{nid}'")
+            if nid in node_map:
+                errors.append(f"重复节点 ID: '{nid}'")
+            node_map[nid] = n
+            adj.setdefault(nid, set())
+
+            if n.get("era_id") != pack_era:
+                errors.append(f"节点 {nid}: era_id '{n.get('era_id')}' 与分册 '{pack_era}' 不一致")
+            if n.get("node_kind") not in valid_kinds:
+                errors.append(f"节点 {nid}: 非法 node_kind '{n.get('node_kind')}'")
+            else:
+                kind_counter[n["node_kind"]] += 1
+
+            if n.get("region") not in valid_regions:
+                errors.append(f"节点 {nid}: 非法 region '{n.get('region')}'")
+
+            branches = n.get("branches", [])
+            if not branches:
+                errors.append(f"节点 {nid}: branches 不能为空")
+            for b in branches:
+                if b not in valid_branches:
+                    errors.append(f"节点 {nid}: 非法 branch '{b}'")
+
+            impacts = n.get("impact_domains", [])
+            if n.get("node_kind") == "impact" and not impacts:
+                errors.append(f"跨领域影响节点 {nid}: impact_domains 不能为空")
+            for dom in impacts:
+                if dom not in valid_impacts:
+                    errors.append(f"节点 {nid}: 非法 impact_domain '{dom}'")
+                else:
+                    impact_counter[dom] += 1
+
+            year = n.get("year")
+            end_year = n.get("end_year")
+            if not isinstance(year, int):
+                errors.append(f"节点 {nid}: year 必须为整数")
+            if end_year is not None and isinstance(year, int) and end_year < year:
+                errors.append(f"节点 {nid}: end_year ({end_year}) 小于 year ({year})")
+
+            pop = n.get("popular_layer", {})
+            for field in ("background", "core_insight", "evolution_chain", "external_impact"):
+                val = pop.get(field, "")
+                if not isinstance(val, str) or len(val.strip()) < 15:
+                    errors.append(f"节点 {nid}: popular_layer.{field} 过短或缺失")
+
+            sch = n.get("scholarly_layer", {})
+            if sch.get("confidence") not in {"A", "B", "C"}:
+                errors.append(f"节点 {nid}: 非法 confidence '{sch.get('confidence')}'")
+            if not sch.get("sources"):
+                errors.append(f"节点 {nid}: scholarly_layer.sources 不能为空")
+
+            media_items = n.get("media", [])
+            if n.get("node_kind") in {"scientist", "breakthrough", "concept"} and not media_items:
+                errors.append(f"主干节点 {nid} ({n.get('node_kind')}): 缺少代表性图文 media")
+            for idx, m in enumerate(media_items):
+                msrc = m.get("src", "")
+                if msrc.startswith("http://") or msrc.startswith("https://"):
+                    errors.append(f"节点 {nid} media[{idx}]: 禁止使用远程外链 '{msrc}'")
+                else:
+                    proto_asset = PROTOTYPE_DIR / msrc
+                    site_asset = SITE_DIR / msrc
+                    if not proto_asset.exists() or proto_asset.stat().st_size == 0:
+                        errors.append(f"节点 {nid} media[{idx}]: prototype 资产缺失或为空 '{msrc}'")
+                    if not site_asset.exists() or site_asset.stat().st_size == 0:
+                        errors.append(f"节点 {nid} media[{idx}]: site 构建资产缺失或为空 '{msrc}'")
+
+            serialized = json.dumps(n, ensure_ascii=False)
+            if has_pua(serialized):
+                errors.append(f"节点 {nid}: 检测到私用区乱码 (PUA)")
+            if BAD_RHETORIC_RE.search(serialized):
+                errors.append(f"节点 {nid}: 检测到禁用修辞 '不是…而是…'")
+            if re.search(r"（[^）]*（", serialized) or re.search(r"）[（(]", serialized):
+                errors.append(f"节点 {nid}: 检测到括号嵌套或双括号残留")
+
+        for e in pack.get("edges", []):
+            eid = e.get("id", "")
+            if eid in edge_map:
+                errors.append(f"重复边 ID: '{eid}'")
+            edge_map[eid] = e
+
+            src = e.get("source")
+            tgt = e.get("target")
+            if e.get("relation_type") not in valid_relations:
+                errors.append(f"边 {eid}: 非法 relation_type '{e.get('relation_type')}'")
+            if src == tgt:
+                errors.append(f"边 {eid}: 存在自环 '{src}'")
+            if not e.get("note") or len(e["note"].strip()) < 5:
+                errors.append(f"边 {eid}: note 过短或缺失")
+
+            serialized_edge = json.dumps(e, ensure_ascii=False)
+            if BAD_RHETORIC_RE.search(serialized_edge):
+                errors.append(f"边 {eid}: 检测到禁用修辞 '不是…而是…'")
+
+    # Check dangling edges & connectivity
+    for eid, e in edge_map.items():
+        src, tgt = e["source"], e["target"]
+        if src not in node_map:
+            errors.append(f"边 {eid}: 悬空起点 '{src}'")
+            continue
+        if tgt not in node_map:
+            errors.append(f"边 {eid}: 悬空终点 '{tgt}'")
+            continue
+        adj[src].add(tgt)
+        adj[tgt].add(src)
+
+    isolated = [nid for nid, nbrs in adj.items() if not nbrs]
+    if isolated:
+        errors.append(f"存在孤立节点: {isolated}")
+
+    if node_map:
+        visited: set[str] = set()
+        components = 0
+        for nid in node_map:
+            if nid in visited:
+                continue
+            components += 1
+            q = deque([nid])
+            visited.add(nid)
+            while q:
+                cur = q.popleft()
+                for nxt in adj[cur]:
+                    if nxt not in visited:
+                        visited.add(nxt)
+                        q.append(nxt)
+        if components != 1:
+            errors.append(f"图谱非单连通: 存在 {components} 个连通分量")
+
+    # Coverage checks
+    missing_kinds = valid_kinds - set(kind_counter.keys())
+    if missing_kinds:
+        errors.append(f"未覆盖实体类型: {sorted(missing_kinds)}")
+    missing_impacts = valid_impacts - set(impact_counter.keys())
+    if missing_impacts:
+        errors.append(f"未覆盖影响域: {sorted(missing_impacts)}")
+
+    # Artifact checks
+    required_site_files = [
+        SITE_DIR / "index.html",
+        SITE_DIR / ".nojekyll",
+        SITE_DIR / "manifest.webmanifest",
+        SITE_DIR / "sw.js",
+        SITE_DIR / "icon.svg",
+        SITE_DIR / "data" / "index.js",
+    ]
+    for rf in required_site_files:
+        if not rf.exists():
+            errors.append(f"缺少构建产物: {rf.relative_to(ROOT)}")
+
+    index_js = SITE_DIR / "data" / "index.js"
+    if index_js.exists() and index_js.stat().st_size >= 1.5 * 1024 * 1024:
+        warnings.append(f"index.js 体积较大 ({index_js.stat().st_size} bytes)")
+
+    for shard in list((SITE_DIR / "data" / "docs").glob("*.js")) + list((SITE_DIR / "data" / "ft").glob("*.js")):
+        if shard.stat().st_size > 2048 * 1024:
+            errors.append(f"分片体积超过 2048 KB: {shard.name}")
+
+    site_html = SITE_DIR / "index.html"
+    if site_html.exists():
+        html_text = site_html.read_text(encoding="utf-8")
+        if "<!-- PHYHIST_ERA_SCRIPTS -->" in html_text:
+            errors.append("site/index.html 未替换脚本注入占位符")
+        if "fetch(" in html_text:
+            # Ensure fetch is only in comments or never used for local JSON loading
+            for line in html_text.splitlines():
+                if "fetch(" in line and not line.strip().startswith("//"):
+                    warnings.append("template/index.html 存在 fetch( 调用，需确认不影响 file:// 离线运行")
+
+    # Privacy & residual scan across public source and site dirs
+    scan_targets = (
+        list(SCHEMA_DIR.glob("*"))
+        + list(DATA_DIR.glob("*.json"))
+        + [PROTOTYPE_DIR / "template.html", ROOT / "README.md"]
+        + list((PROTOTYPE_DIR / "pwa").glob("*"))
+        + list(SITE_DIR.rglob("*"))
+    )
+    for target in scan_targets:
+        if not target.is_file():
+            continue
+        if target.suffix in {".png", ".jpg", ".ico"}:
+            continue
+        text = target.read_text(encoding="utf-8", errors="ignore")
+        rel = target.relative_to(ROOT)
+        for pat in ABS_PATH_PATTERNS:
+            if pat.search(text):
+                errors.append(f"隐私路径泄漏 ({pat.pattern}): {rel}")
+        lowered = text.lower()
+        for word in FORBIDDEN_RESIDUALS:
+            if word in lowered:
+                errors.append(f"旧项目残留关键词 '{word}': {rel}")
+        if BAD_RHETORIC_RE.search(text) and target.suffix in {".html", ".md", ".json"}:
+            errors.append(f"受控语言禁用修辞 '不是…而是…': {rel}")
+
+    # Gitignore & tracking isolation check
+    gitignore_path = ROOT / ".gitignore"
+    if not gitignore_path.exists():
+        errors.append("缺少 .gitignore")
+    else:
+        gi = gitignore_path.read_text(encoding="utf-8")
+        for req_ignore in ("AI_HANDOFF.md", "project-docs/"):
+            if req_ignore not in gi:
+                errors.append(f".gitignore 未排除 '{req_ignore}'")
+
+    if (ROOT / ".git").exists():
+        proc = subprocess.run(
+            ["git", "-C", str(ROOT), "ls-files"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        tracked = proc.stdout.splitlines()
+        for t in tracked:
+            if t == "AI_HANDOFF.md" or t.startswith("project-docs/"):
+                errors.append(f"本地交接文档被 Git 跟踪: {t}")
+
+    # Optional Node syntax check
+    node_bin = shutil.which("node")
+    if node_bin and site_html.exists():
+        js_files = [SITE_DIR / "sw.js", SITE_DIR / "data" / "index.js"]
+        js_files += sorted((SITE_DIR / "data" / "docs").glob("*.js"))
+        js_files += sorted((SITE_DIR / "data" / "ft").glob("*.js"))
+        for jf in js_files:
+            if jf.exists():
+                res = subprocess.run([node_bin, "--check", str(jf)], capture_output=True, text=True)
+                if res.returncode != 0:
+                    errors.append(f"JS 语法错误 ({jf.relative_to(ROOT)}): {res.stderr.strip()}")
+
+        # Extract inline <script> blocks from site/index.html
+        html_text = site_html.read_text(encoding="utf-8")
+        scripts = re.findall(r"<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>", html_text, re.DOTALL)
+        for idx, code in enumerate(scripts, start=1):
+            with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8", delete=True) as tmp:
+                tmp.write(code)
+                tmp.flush()
+                res = subprocess.run([node_bin, "--check", tmp.name], capture_output=True, text=True)
+                if res.returncode != 0:
+                    errors.append(f"site/index.html 内联脚本 #{idx} 语法错误: {res.stderr.strip()}")
+
+    print(
+        f"校验统计: 节点 {len(node_map)}, 边 {len(edge_map)}, "
+        f"实体分布 {dict(kind_counter)}, 影响域覆盖 {len(impact_counter)}/{len(valid_impacts)}"
+    )
+    print(f"errors: {len(errors)}, warnings: {len(warnings)}")
+    for w in warnings:
+        print(f"  [WARN] {w}")
+    for e in errors:
+        print(f"  [ERR]  {e}")
+    return errors, warnings
+
+
+if __name__ == "__main__":
+    errs, warns = validate()
+    raise SystemExit(1 if errs or warns else 0)

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">牛顿高山大炮与万有引力（Newton's Cannonball &amp; Universal Gravitation）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">同一股地球引力同时支配落地炮弹与绕地月球：只要初速度足够大，下落弧度便与地球曲率一致</text>
+
+  <!-- Diagram frame -->
+  <rect x="24" y="72" width="380" height="258" rx="10" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5"/>
+  <!-- Outer orbital circle (orbit C) -->
+  <circle cx="214" cy="204" r="106" fill="none" stroke="#047857" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <!-- Earth sphere -->
+  <circle cx="214" cy="204" r="72" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="214" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">地球</text>
+  <!-- High mountain peak -->
+  <polygon points="198,136 230,136 214,98" fill="#64748b"/>
+  <circle cx="214" cy="98" r="5" fill="#be123c"/>
+  <!-- Trajectory A: short drop -->
+  <path d="M 218 98 Q 252 100 264 152" fill="none" stroke="#d97706" stroke-width="2.2"/>
+  <!-- Trajectory B: farther drop -->
+  <path d="M 218 98 Q 292 102 284 222" fill="none" stroke="#be123c" stroke-width="2.2"/>
+  <!-- Labels on curves -->
+  <text x="268" y="114" font-size="11" font-weight="700" fill="#d97706">A 较慢：落回地面</text>
+  <text x="296" y="168" font-size="11" font-weight="700" fill="#be123c">B 更快：飞越半圈落地</text>
+  <text x="328" y="274" text-anchor="end" font-size="11" font-weight="700" fill="#047857">C 环绕速度：持续下落成卫星</text>
+
+  <!-- Right explanation box -->
+  <rect x="420" y="72" width="196" height="258" rx="10" fill="#ffffff" stroke="#dcd8cc"/>
+  <text x="434" y="98" font-size="13" font-weight="700" fill="#1e3a8a">为什么这是思想飞跃？</text>
+  <text x="434" y="124" font-size="11.5" fill="#1e293b">1. 取消“天上”与“地上”</text>
+  <text x="448" y="142" font-size="11.5" fill="#475569">物理规律的本质界限。</text>
+  <text x="434" y="170" font-size="11.5" fill="#1e293b">2. 月球与苹果受同一平方</text>
+  <text x="448" y="188" font-size="11.5" fill="#475569">反比万有引力牵引。</text>
+  <text x="434" y="216" font-size="11.5" fill="#1e293b">3. 惯性切线 + 向心吸引</text>
+  <text x="448" y="234" font-size="11.5" fill="#475569">统一导出开普勒椭圆。</text>
+  <rect x="434" y="256" width="168" height="58" rx="8" fill="#ffe4e6"/>
+  <text x="518" y="278" text-anchor="middle" font-size="11" font-weight="700" fill="#be123c">跨领域辐射</text>
+  <text x="518" y="298" text-anchor="middle" font-size="11" fill="#881337">天体力学 · 航天 · 启蒙理性</text>
+</svg>
