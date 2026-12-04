@@ -2349,13 +2349,21 @@
           })
           .join("");
 
-        const impOpts = ['<option value="all">全部影响域</option>']
-          .concat(
-            TAX.impact_domains
-              .filter((d) => d.core_coverage !== false || discNodes.some((n) => n.impact_domains.includes(d.id)))
-              .map((d) => `<option value="${d.id}" ${state.activeImpact === d.id ? "selected" : ""}>${escapeHtml(d.label)}</option>`)
-          )
+        const availableImpacts = TAX.impact_domains.filter(
+          (d) => d.core_coverage !== false || discNodes.some((n) => n.impact_domains.includes(d.id))
+        );
+        const sciImps = availableImpacts
+          .filter((d) => d.group === "science")
+          .map((d) => `<option value="${d.id}" ${state.activeImpact === d.id ? "selected" : ""}>${escapeHtml(d.label)}</option>`)
           .join("");
+        const extImps = availableImpacts
+          .filter((d) => d.group !== "science")
+          .map((d) => `<option value="${d.id}" ${state.activeImpact === d.id ? "selected" : ""}>${escapeHtml(d.label)}</option>`)
+          .join("");
+        const impOpts =
+          '<option value="all">全部影响域</option>' +
+          (sciImps ? `<optgroup label="基础科学交叉">${sciImps}</optgroup>` : "") +
+          (extImps ? `<optgroup label="工程、医学与人文外溢">${extImps}</optgroup>` : "");
 
         const regOpts = ['<option value="all">全部地域</option>']
           .concat(
@@ -3921,6 +3929,15 @@
           .map((did) => DISC_MAP.get(did)?.label || did)
           .join(" / ");
 
+        const roleEntries = Object.entries(n.discipline_roles || {});
+        const rolesHtml = roleEntries.length
+          ? `<div style="font-size:12px;color:var(--text-muted);margin:0 0 10px;line-height:1.55;">
+              ${roleEntries
+                .map(([did, txt]) => `<div><strong style="color:${DISC_MAP.get(did)?.color || "var(--text)"};">${escapeHtml(DISC_MAP.get(did)?.label || did)}：</strong>${escapeHtml(txt)}</div>`)
+                .join("")}
+            </div>`
+          : "";
+
         body.innerHTML = `
           <div class="drawer-eyebrow">
             <span class="pill-dot" style="background:${kind.color}"></span>
@@ -3935,6 +3952,7 @@
           <h2 class="drawer-title">${escapeHtml(n.title)}</h2>
           <div class="drawer-subtitle">${escapeHtml(n.english_title)}</div>
           <div class="meta-tags">${branchChips}${impactChips}</div>
+          ${rolesHtml}
 
           <div class="summary-callout">${escapeHtml(n.summary)}</div>
           ${mediaHtml}

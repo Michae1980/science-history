@@ -20,7 +20,7 @@
         "mechanics"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "philosophy_worldview"
       ],
       "summary": "战国墨家学派在《墨经》中独立开展小孔成像实验、平面镜与凹凸面镜成像及杠杆滑轮力学定义，早于希腊系统光学。",
@@ -67,7 +67,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-aristotle",
@@ -86,7 +87,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "古希腊哲学家与百科全书式学者，构建了统治欧洲近两千年的自然哲学、运动学与地心宇宙论体系。",
       "popular_layer": {
@@ -140,7 +141,16 @@
           "credit": "亚里士多德胸像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "biology"
+      ],
+      "discipline_roles": {
+        "physics": "构建古代目的论自然哲学与运动分类体系",
+        "biology": "开创动物比较解剖、发育观测与生物分类传统"
+      }
     },
     {
       "id": "con-aristotelian-physics",
@@ -158,7 +168,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "以目的论、四元素天然位置、天上永恒正圆与地上直线生灭二分为核心的古典物理世界观，也是科学革命所要突破的旧范式整体。",
       "popular_layer": {
@@ -203,7 +213,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-archimedes",
@@ -220,8 +231,9 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "engineering_info",
-        "military_geopolitics"
+        "engineering_materials",
+        "military_geopolitics",
+        "mathematics"
       ],
       "summary": "古希腊数学家与工程师，以欧几里得（Euclid）公理化几何方法建立静力学杠杆原理与流体静力学浮力定律，是伽利略（Galileo Galilei）最推崇的古典典范。",
       "popular_layer": {
@@ -275,7 +287,16 @@
           "credit": "阿基米德历史肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "physics": "静力学杠杆原理与浮力定律奠基人",
+        "mathematics": "发展穷竭法逼近圆周率与抛物线弓形面积"
+      }
     },
     {
       "id": "brk-archimedes-statics",
@@ -291,7 +312,7 @@
         "mechanics"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "military_geopolitics"
       ],
       "summary": "确立杠杆力臂平衡比例与流体静浮力等于排开流体重量两大定律，首次用公理化几何推演精密物理规律。",
@@ -332,7 +353,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-almagest",
@@ -348,7 +370,7 @@
         "astronomy_celestial"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "托勒密十三卷天文学总集，用可计算三角弦表与多重圆周组合实现行星方位长期预报，主导西方天文学逾千四百年。",
@@ -389,7 +411,8 @@
           "credit": "《天文学大成》文献页图，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-ptolemy",
@@ -406,8 +429,8 @@
         "optics"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
-        "engineering_info"
+        "astronomy_earth",
+        "engineering_materials"
       ],
       "summary": "亚历山大里亚天文学家与地理学家，集希腊数理天文学大成著成《天文学大成》，以均轮、本轮与偏心匀速点构建高精度地心预报模型。",
       "popular_layer": {
@@ -447,7 +470,18 @@
           "credit": "托勒密历史版画肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "astronomy_earth",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "physics": "编写光学折射测量与球面坐标投影研究",
+        "astronomy_earth": "《天文学大成》构建精密地心本轮几何预报体系",
+        "mathematics": "完善弦表计算与球面三角学"
+      }
     },
     {
       "id": "mil-house-of-wisdom",
@@ -466,7 +500,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "阿拉伯学者在巴格达智慧宫译介保存希腊数学天文遗产并融入印度数字与实验光学，随后通过西班牙托莱多回传拉丁欧洲。",
       "popular_layer": {
@@ -502,7 +536,8 @@
         "翻译运动",
         "阿拉伯科学",
         "大学兴起"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-book-of-optics",
@@ -519,9 +554,10 @@
         "methodology_institution"
       ],
       "impact_domains": [
-        "life_medicine",
+        "biology",
+        "medicine_health",
         "philosophy_worldview",
-        "engineering_info"
+        "engineering_materials"
       ],
       "summary": "伊本·海赛姆七卷本光学巨著，结合几何证明与暗箱对照实验阐明视觉机理、反射定律、球面镜焦散及大气折射。",
       "popular_layer": {
@@ -567,7 +603,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-geometric-statics-optics",
@@ -584,8 +621,8 @@
         "optics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "astronomy_cosmology"
+        "engineering_materials",
+        "astronomy_earth"
       ],
       "summary": "跨文明交汇出的第一批精确物理规律：把力学平衡与光线传播转化为严格几何比例与暗箱受控实验。",
       "popular_layer": {
@@ -630,7 +667,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-alhazen",
@@ -648,7 +686,8 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "life_medicine"
+        "biology",
+        "medicine_health"
       ],
       "summary": "中世纪伊斯兰黄金时代杰出物理学家与光学大师，凭借受控暗箱实验确立“外部光线进入人眼成像”原理，被广泛视作现代实验科学方法的关键先驱。",
       "popular_layer": {
@@ -694,7 +733,17 @@
           "credit": "伊本·海赛姆历史绘像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "mathematics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "physics": "确立光线直线传播与受控暗箱光学实验方法",
+        "mathematics": "提出光学反射作图与几何综合解法"
+      }
     },
     {
       "id": "sci-shenkuo",
@@ -712,7 +761,7 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "military_geopolitics"
       ],
       "summary": "北宋科学家与政治家，在《梦溪笔谈》中最早系统记载磁针指南偏角（磁偏角），并记录凹面镜焦距、声学共振与历法革新思想。",
@@ -760,7 +809,16 @@
           "credit": "沈括历史绘像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "physics": "记录磁偏角与凹面镜光学实验",
+        "astronomy_earth": "总结流水侵蚀地貌、化石成因与气候变迁观察"
+      }
     },
     {
       "id": "mil-chinese-compass-astronomy",
@@ -778,9 +836,9 @@
         "astronomy_celestial"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "military_geopolitics",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "以苏颂水运仪象台、郭守敬简仪及北宋航海指南针为代表的宋元精密机械与磁学工程高峰。",
       "popular_layer": {
@@ -816,7 +874,8 @@
         "水运仪象台",
         "苏颂",
         "郭守敬"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-ancient-engineering-maritime",
@@ -834,9 +893,9 @@
         "magnetism_electricity"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "military_geopolitics",
-        "chemistry_materials"
+        "chemistry"
       ],
       "summary": "古典静力学、磁罗盘与透镜磨制技艺共同撑起了古代筑城水利、远洋大航海以及欧洲眼镜工业的物理技术底盘。",
       "popular_layer": {
@@ -868,7 +927,8 @@
         "大航海",
         "机械",
         "工匠传统"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-medieval-scholastic-cosmology",
@@ -886,7 +946,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "亚里士多德与托勒密框架塑造了中世纪大学课程、神学宇宙等级及历法秩序，也为科学革命提供了严谨的逻辑辨析训练。",
       "popular_layer": {
@@ -923,7 +983,8 @@
         "大学体系",
         "宇宙层级",
         "历法"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-impetus-mean-speed",
@@ -940,7 +1001,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "牛津默顿学院学者与巴黎布里丹（Jean Buridan）、奥雷姆（Nicole Oresme）提出“冲力”概念并几何证明匀加速运动的平均速度定理。",
       "popular_layer": {
@@ -985,7 +1046,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     }
   ],
   "edges": [
@@ -1172,6 +1234,22 @@
       "relation_type": "built_on",
       "label": "磁偏角经验引发地磁探究",
       "note": "全球航海积累的磁偏角与倾角之谜推动吉尔伯特（William Gilbert）展开系统磁学实验。"
+    },
+    {
+      "id": "ep0-01",
+      "source": "sci-ptolemy",
+      "target": "con-aristotelian-physics",
+      "relation_type": "built_on",
+      "label": "宇宙框架承接",
+      "note": "托勒密将亚里士多德地心静止同心宇宙观转化为可用本轮、均轮与偏心等距点精密计算的行星几何预测体系。"
+    },
+    {
+      "id": "ep0-02",
+      "source": "sci-mozi",
+      "target": "sci-alhazen",
+      "relation_type": "parallel_with",
+      "label": "独立光学实验呼应",
+      "note": "先秦墨家小孔成像实验与伊斯兰伊本·海赛姆暗箱成像法分别在不同文明脉络下独立验证光线直线传播规律。"
     }
   ]
 }

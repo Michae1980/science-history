@@ -21,8 +21,8 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "life_medicine",
-        "chemistry_materials"
+        "medicine_health",
+        "chemistry"
       ],
       "summary": "德国实验物理学家，1895 年在阴极射线实验中意外发现穿透性极强的 X 射线并拍出人类首张活体手骨透视片，获首届诺贝尔物理学奖。",
       "popular_layer": {
@@ -68,7 +68,8 @@
           "credit": "威廉·伦琴历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-curie",
@@ -85,8 +86,8 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "chemistry_materials",
-        "life_medicine"
+        "chemistry",
+        "medicine_health"
       ],
       "summary": "波兰—法国物理学家与化学家，创造“放射性（Radioactivity）”一词，从成吨沥青铀矿中提纯钋和镭，证明辐射源自原子内部而非化学反应。",
       "popular_layer": {
@@ -132,7 +133,16 @@
           "credit": "玛丽·居里历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "chemistry"
+      ],
+      "discipline_roles": {
+        "physics": "开创放射性物理研究并推动亚原子结构探索",
+        "chemistry": "分离发现钋与镭元素并确立放射化学方法"
+      }
     },
     {
       "id": "sci-planck",
@@ -150,7 +160,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "engineering_info"
+        "engineering_materials"
       ],
       "summary": "德国理论物理学家，为调和高温炉膛“黑体辐射”实验曲线，于 1900 年底被迫提出能量只能一份份不连续发射的量子假说，引入普朗克常数 h。",
       "popular_layer": {
@@ -205,7 +215,8 @@
           "credit": "马克斯·普朗克历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-einstein",
@@ -223,7 +234,7 @@
         "condensed_matter"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
+        "astronomy_earth",
         "military_geopolitics",
         "philosophy_worldview"
       ],
@@ -280,7 +291,8 @@
           "credit": "爱因斯坦肖像照片（1921），公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-rutherford",
@@ -297,7 +309,7 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "chemistry_materials",
+        "chemistry",
         "military_geopolitics"
       ],
       "summary": "新西兰—英国实验物理巨匠，通过 α 粒子散射实验发现原子绝大部分空间空空如也、质量与正电荷集中在极微小的原子核内，并完成首个核蜕变反应。",
@@ -344,7 +356,16 @@
           "credit": "卢瑟福历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "chemistry"
+      ],
+      "discipline_roles": {
+        "physics": "发现原子核与实现人工核蜕变",
+        "chemistry": "阐明放射性元素衰变嬗变规律并获诺贝尔化学奖"
+      }
     },
     {
       "id": "sci-bohr",
@@ -361,7 +382,7 @@
         "nuclear_particle"
       ],
       "impact_domains": [
-        "chemistry_materials",
+        "chemistry",
         "philosophy_worldview"
       ],
       "summary": "丹麦理论物理学家与哥本哈根学派精神领袖，1913 年将量子化引入卢瑟福原子模型解释氢原子分立光谱与元素周期表，并创立互补原理。",
@@ -408,7 +429,8 @@
           "credit": "尼尔斯·玻尔历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-schrodinger",
@@ -424,8 +446,8 @@
         "quantum_physics"
       ],
       "impact_domains": [
-        "chemistry_materials",
-        "life_medicine",
+        "chemistry",
+        "biology",
         "philosophy_worldview"
       ],
       "summary": "奥地利物理学家，受德布罗意（Louis de Broglie）物质波启发建立波动力学与薛定谔方程，晚年撰写《生命是什么》直接启迪分子生物学。",
@@ -472,7 +494,16 @@
           "credit": "薛定谔历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "biology"
+      ],
+      "discipline_roles": {
+        "physics": "创立波动力学与薛定谔方程",
+        "biology": "《生命是什么》提出遗传信息“非周期晶体”物理设想，启发分子生物学"
+      }
     },
     {
       "id": "sci-heisenberg",
@@ -489,7 +520,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "chemistry_materials"
+        "chemistry"
       ],
       "summary": "德国理论物理学家，1925 年放弃不可观测的“电子轨道”图像创立矩阵力学，1927 年提出根本性的量子不确定性原理。",
       "popular_layer": {
@@ -534,7 +565,8 @@
           "credit": "海森堡历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-xray-radioactivity",
@@ -551,8 +583,8 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "life_medicine",
-        "chemistry_materials",
+        "medicine_health",
+        "chemistry",
         "philosophy_worldview"
       ],
       "summary": "短短三年间，伦琴 X 射线（1895）、贝克勒尔/居里放射性（1896–1898）与汤姆逊电子（1897）连续破除“原子不可分割”铁律，揭开现代物理序幕。",
@@ -594,7 +626,8 @@
           "credit": "伦琴 1895 年 X 射线手骨透视片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-planck-quantum",
@@ -611,8 +644,8 @@
         "thermodynamics_pneumatics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "astronomy_cosmology"
+        "engineering_materials",
+        "astronomy_earth"
       ],
       "summary": "普朗克为拟合 PTR 精密黑体光谱打破“自然界没有跳跃”的连续性信条，宣告微观能量只能按最小颗粒 hν 分立交换。",
       "popular_layer": {
@@ -652,7 +685,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-photoelectric-effect",
@@ -669,8 +703,8 @@
         "optics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials"
+        "engineering_materials",
+        "chemistry"
       ],
       "summary": "爱因斯坦大胆推广能量子概念，提出电磁波自身在发射与吸收时也由一份份“光量子（光子）”组成，完满解释金属光电发射阈值现象。",
       "popular_layer": {
@@ -717,7 +751,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-special-relativity",
@@ -736,7 +771,7 @@
       "impact_domains": [
         "philosophy_worldview",
         "military_geopolitics",
-        "engineering_info"
+        "engineering_materials"
       ],
       "summary": "基于相对性原理与真空光速不变两条公设，推翻绝对时间与绝对同时性，揭示时间膨胀、尺缩效应以及质量与能量之间的惊人等价转化关系。",
       "popular_layer": {
@@ -776,7 +811,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-rutherford-nucleus",
@@ -793,7 +829,7 @@
         "quantum_physics"
       ],
       "impact_domains": [
-        "chemistry_materials",
+        "chemistry",
         "philosophy_worldview"
       ],
       "summary": "卢瑟福由 α 散射定出中心原子核，玻尔随即用量子化定态跃迁解释电子轨道稳定性与氢原子谱线，揭开原子内部物理规律。",
@@ -835,7 +871,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-general-relativity",
@@ -852,9 +889,10 @@
         "astronomy_celestial"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
-        "engineering_info",
-        "philosophy_worldview"
+        "astronomy_earth",
+        "engineering_materials",
+        "philosophy_worldview",
+        "mathematics"
       ],
       "summary": "爱因斯坦 1915 年完成引力场方程把引力几何化为四维时空弯曲，1919 年爱丁顿日全食远征观测证实遥远星光经过太阳边缘如期弯曲。",
       "popular_layer": {
@@ -895,7 +933,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-quantum-mechanics-1926",
@@ -912,8 +951,8 @@
         "nuclear_particle"
       ],
       "impact_domains": [
-        "chemistry_materials",
-        "engineering_info",
+        "chemistry",
+        "engineering_materials",
         "philosophy_worldview"
       ],
       "summary": "1925–1928 年矩阵力学、薛定谔方程、不确定性原理、狄拉克相对论方程合流定型完整量子力学框架；1932 年查德威克发现中子揭开原子核组成之谜。",
@@ -956,7 +995,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-relativity-spacetime",
@@ -974,7 +1014,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "彻底告别独立流逝的“绝对时间”与空洞平坦的“绝对舞台空间”，把时空合为受物质能量分布塑造并参与动力学演化的活跃物理实体。",
       "popular_layer": {
@@ -1014,7 +1054,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-quantum-mechanics",
@@ -1031,8 +1072,8 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "chemistry_materials",
-        "engineering_info"
+        "chemistry",
+        "engineering_materials"
       ],
       "summary": "微观实体不能简化为经典小弹球或经典水波，只能以概率波函数叠加与本征态跃迁刻画，观测精度存在由普朗克常数锁定的内在极限。",
       "popular_layer": {
@@ -1072,7 +1113,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "mil-solvay-1927",
@@ -1129,7 +1171,8 @@
           "credit": "1927 年索尔维会议合影（Benjamin Couprie 摄），公有领域（Wikimedia Commons）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-medical-imaging-quantum-chem",
@@ -1147,9 +1190,10 @@
         "optics"
       ],
       "impact_domains": [
-        "life_medicine",
-        "chemistry_materials",
-        "astronomy_cosmology"
+        "biology",
+        "medicine_health",
+        "chemistry",
+        "astronomy_earth"
       ],
       "summary": "X 射线与放射性重塑现代临床医学，薛定谔与泡利彻底从电子量子轨道推导出化学键本质，而广义相对论配合哈勃红移观测揭示宇宙正在膨胀。",
       "popular_layer": {
@@ -1183,7 +1227,8 @@
         "共价键",
         "哈勃膨胀",
         "红移"
-      ]
+      ],
+      "primary_discipline": "physics"
     }
   ],
   "edges": [
@@ -1426,6 +1471,62 @@
       "relation_type": "impacted",
       "label": "量子力学彻底阐明化学键",
       "note": "海特勒—伦敦与鲍林（Linus Pauling）以电子波函数叠加解释分子成键与周期律。"
+    },
+    {
+      "id": "ep0-18",
+      "source": "sci-roentgen",
+      "target": "sci-curie",
+      "relation_type": "catalyzed",
+      "label": "射线研究浪潮",
+      "note": "伦琴发现 X 射线引发欧洲实验室寻找未知穿透射线的热潮，贝克勒尔与居里夫妇由此相继发现铀与钋镭的天然放射性。"
+    },
+    {
+      "id": "ep0-19",
+      "source": "sci-curie",
+      "target": "sci-rutherford",
+      "relation_type": "built_on",
+      "label": "射线粒子探测",
+      "note": "居里夫妇确立的放射性现象为卢瑟福提供天然高能 α 粒子“子弹”，使其得以轰击金箔揭示原子核结构。"
+    },
+    {
+      "id": "ep0-20",
+      "source": "sci-planck",
+      "target": "sci-einstein",
+      "relation_type": "built_on",
+      "label": "光量子化跃迁",
+      "note": "普朗克将黑体振子能量量子化视为计算权宜之计，爱因斯坦则在光电效应论文中将其彻底推广为电磁辐射本身由光量子构成。"
+    },
+    {
+      "id": "ep0-21",
+      "source": "sci-rutherford",
+      "target": "sci-bohr",
+      "relation_type": "built_on",
+      "label": "挽救核式原子稳定性",
+      "note": "玻尔在卢瑟福曼彻斯特实验室深感经典有核原子会辐射坍缩，遂结合量子条件提出定态轨道跃迁原子模型。"
+    },
+    {
+      "id": "ep0-22",
+      "source": "sci-bohr",
+      "target": "sci-heisenberg",
+      "relation_type": "catalyzed",
+      "label": "哥本哈根师承启发",
+      "note": "海森堡在哥本哈根与玻尔深度讨论原子光谱与对应原理后，放弃不可观测电子轨道，创立只基于可观测量矩阵的矩阵力学。"
+    },
+    {
+      "id": "ep0-23",
+      "source": "sci-heisenberg",
+      "target": "mil-solvay-1927",
+      "relation_type": "debated_or_competed",
+      "label": "不确定性与论战焦点",
+      "note": "海森堡在 1927 年提出不确定性原理并确立哥本哈根诠释核心论点，成为同年索尔维会议玻尔与爱因斯坦交锋的核心内容。"
+    },
+    {
+      "id": "ep0-24",
+      "source": "con-least-action",
+      "target": "brk-quantum-mechanics-1926",
+      "relation_type": "built_on",
+      "label": "哈密顿—雅可比类比",
+      "note": "薛定谔直接利用经典分析力学最小作用量与几何光学的数学同构关系（哈密顿—雅可比方程）推导出物质波波动方程。"
     }
   ]
 }

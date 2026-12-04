@@ -20,8 +20,9 @@
         "mechanics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "life_medicine"
+        "engineering_materials",
+        "biology",
+        "medicine_health"
       ],
       "summary": "英国博学家、医生与物理学家，以双缝干涉实验复兴光的波动说，并引入杨氏弹性模量与首次现代意义下的“能量”概念。",
       "popular_layer": {
@@ -61,7 +62,16 @@
           "credit": "托马斯·杨肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "biology"
+      ],
+      "discipline_roles": {
+        "physics": "双缝干涉证实光波动性并定义杨氏弹性模量",
+        "biology": "提出人眼三原色视觉生理机制与血液流动流体分析"
+      }
     },
     {
       "id": "sci-carnot",
@@ -77,7 +87,7 @@
         "thermodynamics_pneumatics"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "philosophy_worldview"
       ],
       "summary": "法国军事工程师，追问蒸汽机效率极限时提出理想可逆热机循环（卡诺循环），发现最高热机效率仅取决于高温与低温热源温差。",
@@ -123,7 +133,8 @@
           "credit": "萨迪·卡诺肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-faraday",
@@ -140,8 +151,8 @@
         "magnetism_electricity"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials",
+        "engineering_materials",
+        "chemistry",
         "philosophy_worldview"
       ],
       "summary": "英国实验物理学大师，从装订学徒成长为皇家研究院首席科学家，发现电磁感应定律、电解定律、磁光效应并首创“力线”与“场”的物理图像。",
@@ -188,7 +199,16 @@
           "credit": "法拉第肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "chemistry"
+      ],
+      "discipline_roles": {
+        "physics": "发现电磁感应并提出场线图景",
+        "chemistry": "发现苯、创立电解定律并命名电极与离子术语"
+      }
     },
     {
       "id": "sci-joule",
@@ -204,8 +224,8 @@
         "thermodynamics_pneumatics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials"
+        "engineering_materials",
+        "chemistry"
       ],
       "summary": "英国曼彻斯特实验物理学家，利用极高精度的落重搅水装置测出机械功转化为热量的确定换算当量，为能量守恒定律提供决定性实验基石。",
       "popular_layer": {
@@ -254,7 +274,8 @@
           "credit": "詹姆斯·焦耳肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-maxwell",
@@ -272,8 +293,8 @@
         "condensed_matter"
       ],
       "impact_domains": [
-        "engineering_info",
-        "astronomy_cosmology",
+        "engineering_materials",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "苏格兰理论物理学家，建立麦克斯韦方程组完成电、磁、光大统一，同时开创气体分子速度分布统计物理并建造剑桥卡文迪许实验室。",
@@ -320,7 +341,16 @@
           "credit": "麦克斯韦历史肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "physics": "麦克斯韦方程组统一电、磁、光并奠基统计速度分布",
+        "astronomy_earth": "用力学模型首次证明土星环由离散颗粒组成"
+      }
     },
     {
       "id": "sci-boltzmann",
@@ -337,8 +367,8 @@
         "condensed_matter"
       ],
       "impact_domains": [
-        "chemistry_materials",
-        "engineering_info",
+        "chemistry",
+        "engineering_materials",
         "philosophy_worldview"
       ],
       "summary": "奥地利理论物理学家，用亿万微观原子分子的概率组合诠释宏观热力学熵增（S = k ln W），在原子真实性尚未被全盘接受的时代孤勇捍卫原子论。",
@@ -389,7 +419,8 @@
           "credit": "玻尔兹曼历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-hertz",
@@ -406,7 +437,8 @@
         "optics"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
+        "computer_info",
         "military_geopolitics"
       ],
       "summary": "德国物理学家，在实验室用高频火花隙发射并远距接收电磁波，测定其波速、反射与偏振，完美证实麦克斯韦预言并意外发现光电效应。",
@@ -448,7 +480,8 @@
           "credit": "海因里希·赫兹历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-young-double-slit",
@@ -464,8 +497,8 @@
         "optics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "astronomy_cosmology"
+        "engineering_materials",
+        "astronomy_earth"
       ],
       "summary": "托马斯·杨（Thomas Young）双缝实验与菲涅耳（Augustin-Jean Fresnel）横波衍射理论用清晰的相长相消条纹证实光的波动属性。",
       "popular_layer": {
@@ -505,7 +538,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-carnot-cycle",
@@ -521,8 +555,8 @@
         "thermodynamics_pneumatics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials"
+        "engineering_materials",
+        "chemistry"
       ],
       "summary": "1824 年卡诺确立热机温差效率上限，1840 年代迈尔、焦耳与亥姆霍兹确立能量守恒定律，随后克劳修斯将两者严密综合为热力学第一、第二定律。",
       "popular_layer": {
@@ -567,7 +601,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-faraday-induction",
@@ -583,7 +618,7 @@
         "electromagnetism"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "philosophy_worldview"
       ],
       "summary": "1831 年法拉第用铁环双线圈与磁铁插拔实验证明“磁通量变化产生感应电动势”，并制出第一台圆盘直流发电机原型。",
@@ -624,7 +659,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-maxwell-equations",
@@ -641,8 +677,9 @@
         "optics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "astronomy_cosmology",
+        "engineering_materials",
+        "computer_info",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "将高斯电/磁定律、法拉第感应定律与加入位移电流的安培定律综合为对称优美的电磁场方程组，揭示光只是电磁波谱中的一窄段。",
@@ -688,7 +725,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-hertz-waves",
@@ -705,9 +743,10 @@
         "optics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials",
-        "astronomy_cosmology"
+        "engineering_materials",
+        "computer_info",
+        "chemistry",
+        "astronomy_earth"
       ],
       "summary": "继基尔霍夫—本生 1859 年建立元素光谱分析之后，赫兹 1887 年在实验室产生并测出射频电磁波的波长与反射驻波，彻底确认电磁场理论。",
       "popular_layer": {
@@ -748,7 +787,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-michelson-morley",
@@ -767,7 +807,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "迈克尔逊与莫雷利用高精度光学干涉仪寻找地球公转穿行“光以太”引起的微小光速差，却测出惊人的零结果，成为经典物理大厦上的著名乌云。",
       "popular_layer": {
@@ -816,7 +856,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-electromagnetic-field",
@@ -834,7 +875,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "engineering_info"
+        "engineering_materials"
       ],
       "summary": "用充满连续空间、携带真实能量与动量并以有限速度传播的“物理场”，彻底取代牛顿力学时代难以解释的“超距瞬时作用”。",
       "popular_layer": {
@@ -879,7 +920,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-entropy-statistical",
@@ -897,8 +939,8 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "chemistry_materials",
-        "engineering_info"
+        "chemistry",
+        "engineering_materials"
       ],
       "summary": "首次把概率统计与“不可逆时间方向（熵增）”引入物理学核心定律，揭示宏观确定规律只是大量微观分子随机运动的统计涌现。",
       "popular_layer": {
@@ -944,7 +986,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "mil-cavendish-lab-physikalisch",
@@ -961,7 +1004,7 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "philosophy_worldview"
       ],
       "summary": "1874 年剑桥卡文迪许实验室落成（麦克斯韦任首任主任）与 1887 年德国帝国物理技术研究所（PTR）设立，标志着有组织大学物理实验室与国家计量院成熟。",
@@ -992,7 +1035,8 @@
         "PTR",
         "研究型大学",
         "国家计量"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-electrification-telecom",
@@ -1008,7 +1052,8 @@
         "electromagnetism"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
+        "computer_info",
         "military_geopolitics"
       ],
       "summary": "电磁感应与电磁波理论走出实验室，催生跨洋海底电报、交直流输电电网、电动机工厂与无线电通讯，重塑全球工业、城市照明与军事指挥。",
@@ -1042,7 +1087,8 @@
         "电报",
         "无线电",
         "第二次工业革命"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-physical-chemistry-materials",
@@ -1060,8 +1106,9 @@
         "condensed_matter"
       ],
       "impact_domains": [
-        "chemistry_materials",
-        "astronomy_cosmology"
+        "chemistry",
+        "engineering_materials",
+        "astronomy_earth"
       ],
       "summary": "热力学自由能判据、光谱分析与电解定律合流催生现代物理化学学科，直接指导合成氨化工平衡、高炉冶金与恒星元素化学研究。",
       "popular_layer": {
@@ -1093,7 +1140,8 @@
         "物理化学",
         "氦发现",
         "合成化工"
-      ]
+      ],
+      "primary_discipline": "physics"
     }
   ],
   "edges": [
@@ -1296,6 +1344,78 @@
       "relation_type": "catalyzed",
       "label": "精密计量服务化工与电气标准",
       "note": "德国 PTR 与剑桥实验室直接为电力与化工产业提供绝对电学与热学标度。"
+    },
+    {
+      "id": "ep0-10",
+      "source": "sci-huygens",
+      "target": "sci-young",
+      "relation_type": "built_on",
+      "label": "波动说跨代复活",
+      "note": "托马斯·杨重新启用惠更斯的波前传播图像解释双缝干涉明暗条纹，打破了持续百年的牛顿光微粒说权威。"
+    },
+    {
+      "id": "ep0-11",
+      "source": "sci-coulomb",
+      "target": "sci-faraday",
+      "relation_type": "built_on",
+      "label": "超距力转向近距场",
+      "note": "法拉第不满库仑静电超距作用图像，用遍布空间的磁力线和电力线概念重新阐释电磁相互作用。"
+    },
+    {
+      "id": "ep0-12",
+      "source": "sci-faraday",
+      "target": "sci-maxwell",
+      "relation_type": "built_on",
+      "label": "力线数学化",
+      "note": "麦克斯韦立志把法拉第几何直觉式的电磁力线语言严格翻译为偏微分场方程体系。"
+    },
+    {
+      "id": "ep0-13",
+      "source": "sci-young",
+      "target": "brk-maxwell-equations",
+      "relation_type": "built_on",
+      "label": "波动理论合流",
+      "note": "托马斯·杨确立的横向光波概念在麦克斯韦方程组中获得电磁波速这一第一性物理基础。"
+    },
+    {
+      "id": "ep0-14",
+      "source": "sci-carnot",
+      "target": "sci-joule",
+      "relation_type": "challenged_or_overturned",
+      "label": "打破热质守恒",
+      "note": "卡诺热机时代流行热质守恒观念，而焦耳精确的热功当量实验证明机械功与热可以定量相互转化，推动能量守恒确立。"
+    },
+    {
+      "id": "ep0-15",
+      "source": "sci-joule",
+      "target": "sci-boltzmann",
+      "relation_type": "built_on",
+      "label": "热本质统计化",
+      "note": "焦耳揭示热的机械运动本质，而玻尔兹曼进一步用海量分子碰撞概率分布推导出热力学第二定律的微观统计起源。"
+    },
+    {
+      "id": "ep0-16",
+      "source": "sci-maxwell",
+      "target": "sci-boltzmann",
+      "relation_type": "parallel_with",
+      "label": "气体动理论双璧",
+      "note": "麦克斯韦与玻尔兹曼分别并互相推进了平衡态气体分子速率分布与非平衡态统计输运理论，合称麦克斯韦—玻尔兹曼分布。"
+    },
+    {
+      "id": "ep0-17",
+      "source": "sci-maxwell",
+      "target": "sci-hertz",
+      "relation_type": "verified_or_enabled",
+      "label": "实验检验场论预言",
+      "note": "赫兹在实验室设计火花隙振子发生器发射并接收电磁波，直接证实了麦克斯韦方程组预言的自由空间电磁波传播。"
+    },
+    {
+      "id": "ep0-54",
+      "source": "brk-pendulum-clock",
+      "target": "brk-young-double-slit",
+      "relation_type": "parallel_with",
+      "label": "波动图像方法延展",
+      "note": "惠更斯在《光论》与周期振荡研究中所锤炼出的机械波动波前传播思路，在百余年后托马斯·杨的光学双缝实验中获得复活与定量化证实。"
     }
   ]
 }

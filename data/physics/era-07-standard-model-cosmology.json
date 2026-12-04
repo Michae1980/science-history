@@ -21,7 +21,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "美国理论物理学家，与格拉肖、萨拉姆共同完成电磁力与弱核力的电弱统一理论，是粒子物理标准模型与现代早期宇宙学的重要架构师。",
       "popular_layer": {
@@ -67,7 +67,8 @@
           "credit": "史蒂文·温伯格公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-hawking",
@@ -85,7 +86,7 @@
         "quantum_physics"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "英国理论物理学家，与彭罗斯（Roger Penrose）证明广义相对论奇点定理，1974 年结合量子场论与黑洞视界提出震惊学界的“霍金辐射”，并著《时间简史》影响全球科普。",
@@ -136,7 +137,16 @@
           "credit": "斯蒂芬·霍金照片（NASA），公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "physics": "预言黑洞霍金辐射并连接广义相对论与量子场论",
+        "astronomy_earth": "推动奇点定理与量子宇宙学演化研究"
+      }
     },
     {
       "id": "sci-rubin",
@@ -153,7 +163,7 @@
         "astronomy_celestial"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "美国观测天体物理学家，通过精密测量旋涡星系外围恒星和气体旋转速度，发现外缘星体转速并未按可见物质引力衰减，提供暗物质存在的决定性观测证据。",
@@ -204,7 +214,16 @@
           "credit": "薇拉·鲁宾公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "physics": "通过星系动力学为暗物质引力效应提供关键实证",
+        "astronomy_earth": "精密测定旋涡星系平坦旋转曲线，重塑星系演化图像"
+      }
     },
     {
       "id": "brk-electroweak-qcd",
@@ -222,7 +241,8 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "engineering_info"
+        "engineering_materials",
+        "mathematics"
       ],
       "summary": "电弱规范统一、夸克胶子量子色动力学（渐近自由）与三代夸克—轻子框架在 1970 年代完成理论合流，并由 1983 年 W/Z 玻色子与 1995 年顶夸克发现全面检验。",
       "popular_layer": {
@@ -269,7 +289,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-hawking-radiation",
@@ -287,7 +308,7 @@
         "thermodynamics_pneumatics"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "贝肯斯坦（Jacob Bekenstein）提出黑洞视界面积正比于熵，霍金随即将量子场论引入弯曲视界证明黑洞具有真实热辐射温度。",
@@ -329,7 +350,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-dark-matter-energy",
@@ -347,7 +369,7 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "从鲁宾星系暗物质证据、1990 年哈勃空间望远镜升空，到 1998 年两个独立超新星团队震惊地测出宇宙不在引力刹车减速、而是在“暗能量”推动下加速膨胀。",
@@ -397,7 +419,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-standard-model",
@@ -455,7 +478,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-precision-cosmology",
@@ -472,7 +496,7 @@
         "relativity"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "宇宙学从思辨猜想转变为可高精度定量检验的实证科学：早期暴胀与量子涨落印刻在微波背景中，通过暗物质骨架演化出今天由暗能量主导的加速膨胀宇宙。",
@@ -513,7 +537,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-cern-www",
@@ -530,7 +555,8 @@
         "nuclear_particle"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
+        "computer_info",
         "philosophy_worldview"
       ],
       "summary": "CERN 物理实验室为解决数千名跨国高能物理学家共享实验文档与数据的协同难题，由伯纳斯-李（Tim Berners-Lee）于 1989 年发明万维网（HTTP/HTML/URL）并免费向全球开放。",
@@ -573,6 +599,75 @@
           "credit": "CERN 大型强子对撞机环境照片，开放许可（Wikimedia Commons）",
           "aspect": "landscape"
         }
+      ],
+      "primary_discipline": "physics"
+    },
+    {
+      "id": "mil-cern-neutral-currents-cobe",
+      "title": "CERN 弱中性流发现、LEP 检验与 COBE 巡天",
+      "english_title": "CERN Weak Neutral Currents, LEP Precision Tests & COBE Survey",
+      "node_kind": "milestone",
+      "era_id": "era-07",
+      "primary_discipline": "physics",
+      "year": 1973,
+      "end_year": 1992,
+      "year_display": "1973–1992",
+      "region": "global",
+      "branches": [
+        "nuclear_particle",
+        "astrophysics_cosmology"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "computer_info",
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "1973 年 CERN 重液泡室发现弱中性流验证电弱理论，随后 LEP 对撞机精确测定 Z 玻色子线宽并配合 COBE 卫星测量宇宙微波背景涨落，巩固标准模型与热大爆炸实证框架。",
+      "popular_layer": {
+        "background": "20 世纪 70 至 90 年代初，粒子物理学需要精密高能对撞实验检验标准模型预言，而现代宇宙学则急需卫星平台摆脱大气水汽干扰，测出早期宇宙留下的微弱温度起伏。",
+        "core_insight": "CERN 加尔加梅勒泡室首次看到无电荷转移的中微子散射（弱中性流），随后 LEP 用海量正负电子对撞把弱作用参数测到千分之一精度；COBE 卫星则同时验证微波背景完美符合黑体辐射谱并首次绘出原初各向异性图像。",
+        "evolution_chain": "高能粒子实验室的庞大实验数据流催生了跨机构共享需求，直接促成 CERN 万维网诞生；高能对撞与空间宇宙学卫星的双向精密测量，共同搭建起后续大型强子对撞机（LHC）与普朗克卫星的工作基准。",
+        "external_impact": "跨国科研合作体制促使欧美及世界多国共担大科学装置造价与开放数据治理，为后续全球气候观测、基因组数据共享与万维网开放信息协议树立了协同样板。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "CERN 实验日志、泡室发表论文及 NASA COBE 2006 年诺贝尔物理学奖档案均属一手档案。",
+        "controversies": [
+          {
+            "topic": "1973 年弱中性流信号发现初期的数据可信度争论",
+            "positions": [
+              "Gargamelle 合作组与费米实验室早期实验曾因中子背景干扰在信号真伪上出现反复，被称为“交替中性流”。",
+              "随后双方提高统计显著性并核实背景估算后，弱中性流存在达成普遍共识并成为电弱理论的决定性支柱。"
+            ],
+            "takeaway": "大科学时代的关键发现依赖独立合作组交叉复现与严格系统误差控制。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "S-CERN-73",
+            "citation": "Hasert, F. J. et al. (Gargamelle Collaboration), Search for elastic muon-neutrino electron scattering / Observation of neutrino-like interactions without muon or electron in the Gargamelle neutrino experiment, Physics Letters B, 1973.",
+            "level": "A"
+          },
+          {
+            "id": "S-COBE-06",
+            "citation": "Nobel Prize in Physics 2006 (John C. Mather & George F. Smoot) — Cosmic Microwave Background Radiation Discovery & Blackbody Form.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "大科学装置",
+        "弱中性流",
+        "LEP对撞机",
+        "COBE卫星"
+      ],
+      "keywords": [
+        "Gargamelle",
+        "LEP",
+        "COBE",
+        "CERN",
+        "中性流"
       ]
     }
   ],
@@ -696,6 +791,70 @@
       "relation_type": "parallel_with",
       "label": "极微观与极宏观相互锁扣",
       "note": "标准模型粒子过程支配早期宇宙核合成，而暗物质揭露超越标准模型新需求。"
+    },
+    {
+      "id": "ep0-33",
+      "source": "brk-electroweak-qcd",
+      "target": "mil-cern-neutral-currents-cobe",
+      "relation_type": "verified_or_enabled",
+      "label": "CERN 实验检验证实",
+      "note": "CERN 泡室发现弱中性流与随后 LEP 对撞机精度测定直接验证了温伯格—萨拉姆电弱统一模型及 QCD 三代粒子框架。"
+    },
+    {
+      "id": "ep0-34",
+      "source": "mil-cern-neutral-currents-cobe",
+      "target": "con-standard-model",
+      "relation_type": "verified_or_enabled",
+      "label": "确立标准模型地位",
+      "note": "LEP 精密电弱数据与中微子世代数目测定消除关键实验疑点，使粒子物理标准模型在实验层面全面立稳。"
+    },
+    {
+      "id": "ep0-35",
+      "source": "mil-cern-neutral-currents-cobe",
+      "target": "brk-dark-matter-energy",
+      "relation_type": "verified_or_enabled",
+      "label": "COBE 打开原初涨落测量",
+      "note": "COBE 卫星绘出宇宙微波背景仅十万分之一的微弱温度起伏，为暗物质引力成团与暴胀演化图景提供了最早期宇宙印记。"
+    },
+    {
+      "id": "ep0-36",
+      "source": "mil-cern-neutral-currents-cobe",
+      "target": "imp-cern-www",
+      "relation_type": "catalyzed",
+      "label": "大型实验合作组催生 Web",
+      "note": "LEP 时代 CERN 数千名物理学者跨校异地共享文档的迫切需要，直接促使蒂姆·伯纳斯-李发明超文本万维网协议。"
+    },
+    {
+      "id": "ep0-37",
+      "source": "sci-weinberg",
+      "target": "con-standard-model",
+      "relation_type": "authored_or_led",
+      "label": "电弱综合奠基",
+      "note": "史蒂文·温伯格构建规范自发破缺电弱统一模型，确立标准模型的核心理论架构与可重整性语言。"
+    },
+    {
+      "id": "ep0-38",
+      "source": "sci-hawking",
+      "target": "con-precision-cosmology",
+      "relation_type": "built_on",
+      "label": "量子涨落与早期宇宙",
+      "note": "霍金早期参与建立暴胀量子涨落生成大尺度结构种子的理论联系，使宇宙背景微弱起伏研究融入精密宇宙学体系。"
+    },
+    {
+      "id": "ep0-39",
+      "source": "sci-rubin",
+      "target": "con-precision-cosmology",
+      "relation_type": "verified_or_enabled",
+      "label": "确立暗物质宇宙组分",
+      "note": "薇拉·鲁宾对数百个星系旋转曲线的系统测定证实非发光暗物质主导星系外围引力，成为标准宇宙学（ΛCDM）重要实证支柱。"
+    },
+    {
+      "id": "ep0-40",
+      "source": "sci-gellmann",
+      "target": "brk-electroweak-qcd",
+      "relation_type": "built_on",
+      "label": "从夸克构想到 QCD",
+      "note": "量子色动力学（QCD）直接在盖尔曼与茨威格夸克模型及色荷假说基础上利用渐近自由完善强相互作用动力学方程。"
     }
   ]
 }

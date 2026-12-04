@@ -4,7 +4,7 @@
 
 ## 文件命名与数据包结构
 
-- 文件命名建议：`<discA>-<discB>-links.json`（例如 `physics-chemistry-links.json`、`physics-life-links.json`、`math-physics-links.json`）。
+- 文件命名建议：`<discA>-<discB>-links.json`（例如 `physics-chemistry-links.json`、`physics-biology-links.json`、`math-physics-links.json`）。
 - 遵循 `schema/science-history.v2.schema.json`：
 
 ```json

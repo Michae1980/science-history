@@ -61,7 +61,8 @@
           "credit": "彼得·希格斯公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-thorne",
@@ -79,8 +80,8 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
-        "engineering_info"
+        "astronomy_earth",
+        "engineering_materials"
       ],
       "summary": "美国理论天体物理学家，与韦斯（Rainer Weiss）、德雷弗（Ronald Drever）及巴里什（Barry Barish）推动建造激光干涉引力波天文台（LIGO），2015 年首次直接聆听双黑洞并合时空涟漪。",
       "popular_layer": {
@@ -121,7 +122,16 @@
           "credit": "基普·索恩公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "physics": "引领广义相对论天体物理与引力波探测器物理设计",
+        "astronomy_earth": "推动 LIGO 联合天文台开启引力波多信使天文学"
+      }
     },
     {
       "id": "sci-pan-aspect-bell",
@@ -138,7 +148,8 @@
         "quantum_information"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
+        "computer_info",
         "philosophy_worldview"
       ],
       "summary": "从约翰·贝尔 1964 年提出可实验判决的贝尔不等式，到阿斯佩（Alain Aspect）、克劳泽（John Clauser）、塞林格（Anton Zeilinger）完成无漏洞实验验证及潘建伟团队实现千公里级墨子号星地量子纠缠分发。",
@@ -181,7 +192,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-higgs-discovery",
@@ -198,7 +210,7 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "philosophy_worldview"
       ],
       "summary": "位于法瑞边境地下 27 公里环形的 LHC（ATLAS 与 CMS 合作组）在质子高能对撞海啸数据中捕获质量约 125 GeV 的希格斯玻色子，完整拼齐粒子物理标准模型。",
@@ -248,7 +260,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-ligo-gravitational-waves",
@@ -266,8 +279,8 @@
         "optics"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
-        "engineering_info"
+        "astronomy_earth",
+        "engineering_materials"
       ],
       "summary": "LIGO 双站 4 公里激光干涉仪首次直接测得 13 亿光年外两颗黑洞碰撞并合发出的引力波信号 GW150914，验证爱因斯坦百年前的最后一项宏大预言。",
       "popular_layer": {
@@ -315,7 +328,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-eht-blackhole",
@@ -333,8 +347,8 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
-        "engineering_info"
+        "astronomy_earth",
+        "engineering_materials"
       ],
       "summary": "全球多洲射电望远镜组成口径等效地球大小的“事件视界望远镜（EHT）”，利用原子钟同步干涉于 2019 年拍出 M87*、2022 年拍出银河系中心黑洞阴影照片。",
       "popular_layer": {
@@ -375,7 +389,8 @@
           "credit": "Event Horizon Telescope Collaboration，CC BY 4.0（Wikimedia Commons）",
           "aspect": "square"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-graphene-topological",
@@ -392,8 +407,8 @@
         "quantum_physics"
       ],
       "impact_domains": [
-        "chemistry_materials",
-        "engineering_info"
+        "chemistry",
+        "engineering_materials"
       ],
       "summary": "2004 年海姆（Andre Geim）与诺沃肖洛夫（Konstantin Novoselov）分离出单原子层二维石墨烯；随后拓扑绝缘体与量子反常霍尔效应把几何拓扑不变量引入材料导电规律。",
       "popular_layer": {
@@ -434,7 +449,8 @@
           "credit": "石墨烯晶格模型，开放许可（Wikimedia Commons）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-bell-mozi-quantum",
@@ -452,7 +468,8 @@
         "optics"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
+        "computer_info",
         "military_geopolitics",
         "philosophy_worldview"
       ],
@@ -510,7 +527,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-multimessenger-astrophysics",
@@ -527,7 +545,7 @@
         "relativity"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "告别单一依赖光子（视觉/射电/X 射线）望远天空的传统，人类学会同时联合引力波、中微子与全波段电磁光波交叉解剖宇宙最剧烈极端天体事件。",
@@ -568,7 +586,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-quantum-information-topology",
@@ -585,8 +604,9 @@
         "condensed_matter"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials",
+        "engineering_materials",
+        "computer_info",
+        "chemistry",
         "philosophy_worldview"
       ],
       "summary": "将量子叠加、纠缠与几何拓扑从被动解释物质性质的理论概念，升级为可主动设计芯片、防窃听信道、新型低耗材料与量子传感器的物理工程资源。",
@@ -628,7 +648,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-quantum-security-ai-materials",
@@ -646,9 +667,10 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
+        "computer_info",
         "military_geopolitics",
-        "chemistry_materials"
+        "chemistry"
       ],
       "summary": "量子计算潜能推动全球金融与政务系统启动抗量子密码标准迁移；拓扑二维新材料支撑后摩尔器件极限突破；物理规律亦正与人工智能世界模型深度耦合。",
       "popular_layer": {
@@ -680,6 +702,77 @@
         "物理AI",
         "后摩尔时代",
         "可控核聚变"
+      ],
+      "primary_discipline": "physics"
+    },
+    {
+      "id": "mil-lhc-ligo-global-big-science",
+      "title": "LHC 启用与全球多信使大科学协同",
+      "english_title": "LHC Commissioning & Global Multi-Messenger Big Science Collaboration",
+      "node_kind": "milestone",
+      "era_id": "era-08",
+      "primary_discipline": "physics",
+      "year": 2008,
+      "end_year": 2024,
+      "year_display": "2008–2024",
+      "region": "global",
+      "branches": [
+        "nuclear_particle",
+        "relativity",
+        "astrophysics_cosmology"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "computer_info",
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "大型强子对撞机（LHC）上万名科学家与 LIGO—Virgo—KAGRA 引力波网络及事件视界望远镜（EHT）跨洲际联网运行，标志着当代基础物理学全面进入全球超大规模分布式协同实验时代。",
+      "popular_layer": {
+        "background": "无论是寻找 125 GeV 希格斯玻色子还是捕获比质子直径还要小一万倍的时空涟漪，单个国家实验室都无法独自承担经费、基线长度与极低温/超高真空工程挑战。",
+        "core_insight": "CERN 采用分布全球的网格计算架构处理 LHC 每秒数十太字节的碰撞筛选，LIGO 与欧洲 Virgo、日本 KAGRA 构成跨大陆激光干涉网以交叉排查地震干扰并精确定位天区，EHT 则将分散在全球高海拔地区的射电望远镜以原子钟同步为地球口径虚拟阵列。",
+        "evolution_chain": "承接 20 世纪冷战大科学体制与 CERN 开放协作网络，把单一装置升级为跨洲际多设备联合观测，让同一天体事件能够在几秒至几小时内获得全球光学、伽马射线与引力波联合跟踪。",
+        "external_impact": "大规模分布式数据处理、超精密原子钟时间同步、激光隔振材料与开放预印本审稿文化深度反哺全球云计算架构、金融/通信授时与跨国科技治理规则。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "LHC ATLAS/CMS、LIGO-Virgo 与 EHT 合作组官方运行年报与联合署名单论文均为公开档案。",
+        "controversies": [
+          {
+            "topic": "超大型合作组数千人共同署名体制下的个体贡献评价问题",
+            "positions": [
+              "以 ATLAS/CMS 及 LIGO 为代表的大型物理合作组通常按字母顺序全员署名，强调硬件建造、软件校准与数据分析的整体协同价值。",
+              "诺贝尔奖等传统个体表彰制度（限最多三人）与千人合作组之间的张力引发科技政策界持续讨论团体颁奖改革。"
+            ],
+            "takeaway": "当代基础物理已形成高度社会化协作体系，但学术评价制度仍在适应大科学分工。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "S-LHC-12",
+            "citation": "ATLAS & CMS Collaborations, Observation of a new particle in the search for the Standard Model Higgs boson, Physics Letters B, 2012.",
+            "level": "A"
+          },
+          {
+            "id": "S-LVK-17",
+            "citation": "LIGO Scientific Collaboration & Virgo Collaboration, Multi-messenger Observations of a Binary Neutron Star Merger (GW170817), Astrophysical Journal Letters, 2017.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "全球协作",
+        "LHC",
+        "LIGO网络",
+        "多信使",
+        "EHT"
+      ],
+      "keywords": [
+        "Big Science",
+        "Grid Computing",
+        "Multi-messenger",
+        "LHC",
+        "LIGO"
       ]
     }
   ],
@@ -811,6 +904,94 @@
       "relation_type": "parallel_with",
       "label": "微观对撞与宏观天文共探未知",
       "note": "地面最大对撞机与深空天文阵协同寻找暗物质与超越标准模型新物理。"
+    },
+    {
+      "id": "ep0-41",
+      "source": "mil-cern-neutral-currents-cobe",
+      "target": "mil-lhc-ligo-global-big-science",
+      "relation_type": "built_on",
+      "label": "LEP 隧道升级为 LHC",
+      "note": "LHC 直接复用 LEP 留下的 27 公里地下环形隧道并将 CERN 分布式科研合作拓展为面向全人类基础极限的全球网格协作。"
+    },
+    {
+      "id": "ep0-42",
+      "source": "imp-cern-www",
+      "target": "mil-lhc-ligo-global-big-science",
+      "relation_type": "verified_or_enabled",
+      "label": "网络基座支撑全球数据网格",
+      "note": "源自 CERN 的开放网络与数据协同理念成长为 LHC Computing Grid 等全球跨洲际实时数据交换基础设施。"
+    },
+    {
+      "id": "ep0-43",
+      "source": "brk-hawking-radiation",
+      "target": "brk-eht-blackhole",
+      "relation_type": "built_on",
+      "label": "黑洞事件视界直接成像验证",
+      "note": "黑洞热力学视界面积定律与强引力极限时空预言促使 EHT 全球阵列通过直接拍摄 M87* 黑洞阴影检验近视界弯曲效应。"
+    },
+    {
+      "id": "ep0-44",
+      "source": "mil-lhc-ligo-global-big-science",
+      "target": "brk-higgs-discovery",
+      "relation_type": "catalyzed",
+      "label": "大型强子对撞发现希格斯",
+      "note": "ATLAS 与 CMS 两大合作组在 LHC 协同运行中交叉独立检测到 125 GeV 玻色子共振峰。"
+    },
+    {
+      "id": "ep0-45",
+      "source": "mil-lhc-ligo-global-big-science",
+      "target": "brk-ligo-gravitational-waves",
+      "relation_type": "catalyzed",
+      "label": "跨大陆干涉网捕获双黑洞",
+      "note": "LIGO 汉福德与利文斯顿双站联动并在随后接入 Virgo/KAGRA 组成多信使全球网络，实现高置信度引力波定位。"
+    },
+    {
+      "id": "ep0-46",
+      "source": "mil-lhc-ligo-global-big-science",
+      "target": "brk-eht-blackhole",
+      "relation_type": "catalyzed",
+      "label": "全球射电阵列口径综合",
+      "note": "遍布美洲、欧洲与南极的高海拔射电望远镜以原子钟同步协同成像，构建相当于地球直径尺度的 EHT 观测网络。"
+    },
+    {
+      "id": "ep0-47",
+      "source": "sci-higgs",
+      "target": "con-standard-model",
+      "relation_type": "built_on",
+      "label": "质量生成机制入典",
+      "note": "希格斯破缺机制解释 W/Z 规范玻色子与费米子如何获得质量而不破坏规范对称性，完善粒子标准模型内在逻辑。"
+    },
+    {
+      "id": "ep0-48",
+      "source": "sci-thorne",
+      "target": "con-multimessenger-astrophysics",
+      "relation_type": "authored_or_led",
+      "label": "推动引力波天文学成形",
+      "note": "基普·索恩联合雷纳·韦斯与巴里·巴里什创立 LIGO 并奠基引力波波形模板匹配理论，直接促成多信使天体物理时代。"
+    },
+    {
+      "id": "ep0-49",
+      "source": "sci-pan-aspect-bell",
+      "target": "con-quantum-information-topology",
+      "relation_type": "authored_or_led",
+      "label": "贝尔实证开启量子信息",
+      "note": "贝尔不等式实验验证将量子纠缠从哲学佯谬转化为量子隐形传态、量子密钥分发与量子纠错的关键资源。"
+    },
+    {
+      "id": "ep0-50",
+      "source": "sci-feynman",
+      "target": "brk-bell-mozi-quantum",
+      "relation_type": "catalyzed",
+      "label": "量子计算思想远源",
+      "note": "费曼提出以可控量子系统模拟量子多体演化的前瞻构想，为超导量子处理器与光量子计算实验指明方向。"
+    },
+    {
+      "id": "ep0-51",
+      "source": "brk-graphene-topological",
+      "target": "imp-quantum-security-ai-materials",
+      "relation_type": "impacted",
+      "label": "赋能二维器件与量子材料设计",
+      "note": "石墨烯与拓扑绝缘体等量子物态激发低功耗电子器件与表面无耗散传导材料革命。"
     }
   ]
 }

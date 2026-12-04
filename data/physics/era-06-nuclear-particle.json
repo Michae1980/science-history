@@ -20,7 +20,7 @@
       ],
       "impact_domains": [
         "military_geopolitics",
-        "engineering_info"
+        "engineering_materials"
       ],
       "summary": "奥地利—瑞典核物理学家，在流亡瑞典期间与外甥弗里施（Otto Frisch）最先给出哈恩—施特拉斯曼铀核分裂实验的正确物理机制并首次提出“核裂变”概念。",
       "popular_layer": {
@@ -70,7 +70,8 @@
           "credit": "莉泽·迈特纳历史照片，公有领域/开放档案（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-fermi",
@@ -87,7 +88,7 @@
         "quantum_physics"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "military_geopolitics"
       ],
       "summary": "意大利—美国少有的理论与实验双全大师，提出弱相互作用 β 衰变理论与费米—狄拉克统计，并在 1942 年主导建成人类首座受控自持核反应堆。",
@@ -134,7 +135,8 @@
           "credit": "恩里科·费米历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-feynman",
@@ -152,7 +154,8 @@
         "quantum_information"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
+        "computer_info",
         "philosophy_worldview"
       ],
       "summary": "美国理论物理学家，创立量子电动力学路径积分与直观费曼图语言，并与施温格、朝永振一郎共同解决量子场论发散重整化危机，晚年率先提出量子计算机设想。",
@@ -200,7 +203,16 @@
           "credit": "理查德·费曼历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "computer_info"
+      ],
+      "discipline_roles": {
+        "physics": "创立量子电动力学路径积分与费曼图方法",
+        "computer_info": "最早系统提出量子计算机模拟量子系统的核心思想"
+      }
     },
     {
       "id": "sci-bardeen",
@@ -217,8 +229,9 @@
         "quantum_physics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials"
+        "engineering_materials",
+        "computer_info",
+        "chemistry"
       ],
       "summary": "美国凝聚态物理学家，历史上唯一两次荣获诺贝尔物理学奖的学者：1947 年参与发明改变信息时代的晶体管，1957 年联合创立低温超导微观理论（BCS 理论）。",
       "popular_layer": {
@@ -265,7 +278,16 @@
           "credit": "约翰·巴丁历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "computer_info"
+      ],
+      "discipline_roles": {
+        "physics": "合创双极晶体管并共同提出 BCS 超导微观理论",
+        "computer_info": "半导体晶体管奠基现代电子计算机逻辑开关硬件底座"
+      }
     },
     {
       "id": "sci-yang",
@@ -329,7 +351,8 @@
           "credit": "杨振宁历史照片，公开档案（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-wu",
@@ -347,7 +370,8 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "life_medicine"
+        "biology",
+        "medicine_health"
       ],
       "summary": "美籍华裔核物理实验大师，受杨振宁—李政道启发，于 1956 年底联合低温团队完成极低温钴-60 β 衰变不对称实验，一举推翻物理学界奉为金科玉律的左右镜像守恒信条。",
       "popular_layer": {
@@ -397,7 +421,8 @@
           "credit": "吴健雄历史照片，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-gellmann",
@@ -459,7 +484,8 @@
           "credit": "盖尔曼历史照片，开放档案（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-nuclear-fission",
@@ -476,7 +502,7 @@
       ],
       "impact_domains": [
         "military_geopolitics",
-        "engineering_info"
+        "engineering_materials"
       ],
       "summary": "从哈恩—迈特纳阐明铀核分裂释放 E=mc² 巨能，到费米 1942 年点亮人类首座自持核反应堆，正式迈入原子能时代。",
       "popular_layer": {
@@ -516,7 +542,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-qed-feynman",
@@ -578,7 +605,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-transistor",
@@ -596,8 +624,9 @@
         "optics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "life_medicine",
+        "engineering_materials",
+        "computer_info",
+        "medicine_health",
         "military_geopolitics"
       ],
       "summary": "量子力学走出高能原子核，在固体半导体、低温宏观量子态（BCS 超导）与受激辐射相干光（激光）三线并进，直接改写现代科技面貌。",
@@ -651,7 +680,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-parity-violation",
@@ -713,7 +743,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-gauge-symmetry-breaking",
@@ -730,7 +761,8 @@
         "condensed_matter"
       ],
       "impact_domains": [
-        "philosophy_worldview"
+        "philosophy_worldview",
+        "mathematics"
       ],
       "summary": "现代基础物理最核心的思想引擎：基本相互作用源于定域规范对称性，而看似复杂的粒子质量差异源于真空自身的“自发对称破缺”。",
       "popular_layer": {
@@ -770,7 +802,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-quantum-solids",
@@ -787,8 +820,8 @@
         "quantum_physics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials"
+        "engineering_materials",
+        "chemistry"
       ],
       "summary": "突破单原子视野，用晶格周期势场中的电子能带结构与多体准粒子集体激发解释半导体调控、激光相干与超导宏观量子现象。",
       "popular_layer": {
@@ -828,7 +861,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "mil-manhattan-cern",
@@ -878,7 +912,8 @@
         "CERN",
         "大科学",
         "核威慑"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-semiconductor-coldwar",
@@ -896,7 +931,8 @@
       ],
       "impact_domains": [
         "military_geopolitics",
-        "engineering_info"
+        "engineering_materials",
+        "computer_info"
       ],
       "summary": "原子弹与核电站重塑冷战全球政治安全格局，晶体管与集成电路同步启动摩尔定律与计算机微型化浪潮，奠定当代数字社会硬件根基。",
       "popular_layer": {
@@ -928,7 +964,8 @@
         "集成电路",
         "摩尔定律",
         "阿波罗登月"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-dna-molecular-biology",
@@ -946,8 +983,9 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "life_medicine",
-        "chemistry_materials"
+        "biology",
+        "medicine_health",
+        "chemistry"
       ],
       "summary": "薛定谔《生命是什么》吸引大批物理学家跨界生物学，而卡文迪许实验室的 X 射线晶体衍射技术直接拍摄出决定遗传奥秘的 DNA 第 51 号照片。",
       "popular_layer": {
@@ -988,7 +1026,8 @@
         "富兰克林",
         "分子生物学",
         "冷冻电镜"
-      ]
+      ],
+      "primary_discipline": "physics"
     }
   ],
   "edges": [
@@ -1175,6 +1214,70 @@
       "relation_type": "parallel_with",
       "label": "战后高能物理实验体系协同",
       "note": "CERN 与美国国家实验室加速器共同推动粒子物理井喷式发现。"
+    },
+    {
+      "id": "ep0-25",
+      "source": "imp-microscopy-biology",
+      "target": "imp-dna-molecular-biology",
+      "relation_type": "built_on",
+      "label": "生命观测跨入分子尺度",
+      "note": "生物学观测从胡克光学显微镜细胞层级进一步下探至富兰克林 X 射线衍射晶体学原子间距，破译遗传物质双螺旋结构。"
+    },
+    {
+      "id": "ep0-26",
+      "source": "sci-meitner",
+      "target": "sci-fermi",
+      "relation_type": "built_on",
+      "label": "裂变机制到慢中子堆",
+      "note": "迈特纳与弗里施阐明重核吸收中子分裂并释放巨大结合能的物理机理，推动费米团队设计实现首个自持链式核反应堆。"
+    },
+    {
+      "id": "ep0-27",
+      "source": "sci-fermi",
+      "target": "mil-manhattan-cern",
+      "relation_type": "authored_or_led",
+      "label": "主持首批受控堆",
+      "note": "费米在芝加哥大学冶金实验室主持建成人类首座自持核反应堆 CP-1，成为曼哈顿计划工程化转向的关键转折点。"
+    },
+    {
+      "id": "ep0-28",
+      "source": "sci-feynman",
+      "target": "con-gauge-symmetry-breaking",
+      "relation_type": "built_on",
+      "label": "QED 规范结构推广",
+      "note": "量子电动力学（QED）作为最简单的阿贝尔局域规范理论，为杨—米尔斯非阿贝尔规范场及电弱破缺机制提供清晰数学蓝本。"
+    },
+    {
+      "id": "ep0-29",
+      "source": "sci-bardeen",
+      "target": "con-quantum-solids",
+      "relation_type": "authored_or_led",
+      "label": "宏观量子凝聚态理论",
+      "note": "约翰·巴丁通过半导体能带控制（晶体管）与库珀对 BCS 超导理论，奠定了现代凝聚态宏微观量子物态范式。"
+    },
+    {
+      "id": "ep0-30",
+      "source": "sci-yang",
+      "target": "sci-wu",
+      "relation_type": "catalyzed",
+      "label": "提出弱作用实验检验",
+      "note": "杨振宁与李政道发现宇称守恒在弱相互作用中缺乏实证依据，邀请吴健雄设计低温极化核 β 衰变检验实验。"
+    },
+    {
+      "id": "ep0-31",
+      "source": "sci-wu",
+      "target": "con-gauge-symmetry-breaking",
+      "relation_type": "verified_or_enabled",
+      "label": "证实弱作用手征对称破缺",
+      "note": "吴健雄钴-60 实验直接证明弱相互作用最大程度破坏空间反演宇称对称，成为后来标准模型左旋手征规范耦合的基石。"
+    },
+    {
+      "id": "ep0-32",
+      "source": "sci-gellmann",
+      "target": "con-gauge-symmetry-breaking",
+      "relation_type": "built_on",
+      "label": "味与色对称性群论",
+      "note": "盖尔曼将 SU(3) 对称群引入强子分类并提出夸克模型，随后催生以 SU(3) 色规范对称性为基础的量子色动力学（QCD）。"
     }
   ]
 }

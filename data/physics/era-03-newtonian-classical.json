@@ -21,8 +21,9 @@
         "optics"
       ],
       "impact_domains": [
-        "engineering_info",
-        "astronomy_cosmology"
+        "engineering_materials",
+        "astronomy_earth",
+        "mathematics"
       ],
       "summary": "瑞士数学家与物理学家，把牛顿《原理》的几何证明翻译为现代微积分矢量方程，并奠定刚体转动、流体动力学与连续介质力学基础。",
       "popular_layer": {
@@ -67,7 +68,16 @@
           "credit": "Jakob Emanuel Handmann 绘欧拉肖像（1753），公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "physics": "建立刚体动力学与理想流体欧拉方程",
+        "mathematics": "现代数学分析符号体系、图论与变分法奠基人"
+      }
     },
     {
       "id": "sci-lagrange",
@@ -84,8 +94,9 @@
         "astronomy_celestial"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
-        "philosophy_worldview"
+        "astronomy_earth",
+        "philosophy_worldview",
+        "mathematics"
       ],
       "summary": "意大利—法国数学与力学大师，在 1788 年出版的《分析力学》中全书不画一张几何图，凭借能量标量与最小作用量变分原理重构经典力学。",
       "popular_layer": {
@@ -130,7 +141,16 @@
           "credit": "拉格朗日历史肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "physics": "《分析力学》以广义坐标统一经典力学",
+        "mathematics": "开创变分法（欧拉—拉格朗日方程）与群论先声"
+      }
     },
     {
       "id": "sci-laplace",
@@ -147,7 +167,7 @@
         "mechanics"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
+        "astronomy_earth",
         "philosophy_worldview"
       ],
       "summary": "法国天文学家与数学物理学家，在《天体力学》中论证太阳系长期摄动稳定性，提出“拉普拉斯妖”因果决定论，并将势论引入引力场分析。",
@@ -202,7 +222,18 @@
           "credit": "拉普拉斯肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "mathematics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "physics": "提出拉普拉斯方程势场与声速绝热修正",
+        "mathematics": "系统化概率论（Laplace Transform）与调和分析",
+        "astronomy_earth": "证明太阳系长期稳定性与星云假说"
+      }
     },
     {
       "id": "sci-franklin",
@@ -218,7 +249,7 @@
         "magnetism_electricity"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "philosophy_worldview"
       ],
       "summary": "美国科学家与政治家，提出单电流体正负电荷守恒概念，证实天上闪电与实验室摩擦静电属于同一物理现象并发明避雷针。",
@@ -268,7 +299,8 @@
           "credit": "富兰克林肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-coulomb",
@@ -285,8 +317,8 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials"
+        "engineering_materials",
+        "chemistry"
       ],
       "summary": "法国军事工程师与物理学家，研制成极高灵敏度的金属悬丝扭秤，直接测出静电荷与磁极间的作用力严格遵循距离平方反比定律。",
       "popular_layer": {
@@ -332,7 +364,8 @@
           "credit": "夏尔·库仑历史肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "sci-cavendish",
@@ -350,8 +383,8 @@
         "thermodynamics_pneumatics"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
-        "chemistry_materials"
+        "astronomy_earth",
+        "chemistry"
       ],
       "summary": "英国隐居实验物理学家与化学家，改进米歇尔（John Michell）扭秤在隔绝气流的密室内直接测出大铅球对小铅球的微弱引力，首次算出地球平均密度与引力常数。",
       "popular_layer": {
@@ -396,7 +429,16 @@
           "credit": "亨利·卡文迪许肖像，公有领域（Wikimedia Commons）",
           "aspect": "portrait"
         }
-      ]
+      ],
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "chemistry"
+      ],
+      "discipline_roles": {
+        "physics": "卡文迪许扭秤测定引力常数并预见静电平方反比",
+        "chemistry": "发现“可燃空气”（氢气）并测定水与空气组成"
+      }
     },
     {
       "id": "brk-analytical-mechanics",
@@ -413,9 +455,10 @@
         "astronomy_celestial"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
-        "engineering_info",
-        "philosophy_worldview"
+        "astronomy_earth",
+        "engineering_materials",
+        "philosophy_worldview",
+        "mathematics"
       ],
       "summary": "涵盖欧拉《力学》微积分方程、莫佩尔蒂（Maupertuis）最小作用量与拉格朗日 1788《分析力学》，完成经典力学的彻底解析化。",
       "popular_layer": {
@@ -460,7 +503,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-coulomb-law",
@@ -477,8 +521,8 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "engineering_info",
-        "chemistry_materials"
+        "engineering_materials",
+        "chemistry"
       ],
       "summary": "1785 年库仑以扭秤精密测量带电金属球间斥力，正式将电荷相互作用纳入与万有引力对称的平方反比定量定律。",
       "popular_layer": {
@@ -534,7 +578,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-cavendish-experiment",
@@ -551,8 +596,8 @@
         "measurement_instruments"
       ],
       "impact_domains": [
-        "astronomy_cosmology",
-        "engineering_info"
+        "astronomy_earth",
+        "engineering_materials"
       ],
       "summary": "卡文迪许在《哲学汇刊》报告利用密室扭秤测出 158 公斤大铅球与小铅球之间仅约千万分之一牛顿的引力，定出地球平均密度。",
       "popular_layer": {
@@ -597,7 +642,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "brk-galvani-volta-battery",
@@ -613,9 +659,9 @@
         "magnetism_electricity"
       ],
       "impact_domains": [
-        "chemistry_materials",
-        "life_medicine",
-        "engineering_info"
+        "chemistry",
+        "engineering_materials",
+        "biology"
       ],
       "summary": "从伽伐尼（Luigi Galvani）发现金属接触蛙腿抽搐到 1800 年伏打（Alessandro Volta）叠起铜锌盐水圆盘制成第一座持续稳流电池（伏打电堆）。",
       "popular_layer": {
@@ -665,7 +711,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-least-action",
@@ -682,7 +729,8 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "engineering_info"
+        "engineering_materials",
+        "mathematics"
       ],
       "summary": "从局部瞬时因果推拉（受力加速度）跃迁到全局路径极值（自然以最经济的作用量路径运行），构筑物理学最深邃的统一表述原则。",
       "popular_layer": {
@@ -722,7 +770,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "con-laplace-determinism",
@@ -740,7 +789,7 @@
       ],
       "impact_domains": [
         "philosophy_worldview",
-        "astronomy_cosmology"
+        "astronomy_earth"
       ],
       "summary": "经典物理世界观的哲学顶点：把空间力相互作用抽象为连续势场，并宣布在严格微分方程下宇宙未来与过去均可精确推算。",
       "popular_layer": {
@@ -781,7 +830,8 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "mil-metric-system",
@@ -798,7 +848,7 @@
         "methodology_institution"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "military_geopolitics",
         "philosophy_worldview"
       ],
@@ -831,7 +881,8 @@
         "米制",
         "千克",
         "国际单位制"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-industrial-revolution",
@@ -848,7 +899,7 @@
         "thermodynamics_pneumatics"
       ],
       "impact_domains": [
-        "engineering_info",
+        "engineering_materials",
         "military_geopolitics"
       ],
       "summary": "大气压活塞、瓦特分离冷凝器改良、机械离心调速器与刚体/流体力学共同催生高效率蒸汽机、纺织机械与精准航海天文钟。",
@@ -882,7 +933,8 @@
         "哈里森",
         "工业革命",
         "调速器"
-      ]
+      ],
+      "primary_discipline": "physics"
     },
     {
       "id": "imp-chemical-electrochemistry",
@@ -899,8 +951,8 @@
         "magnetism_electricity"
       ],
       "impact_domains": [
-        "chemistry_materials",
-        "life_medicine"
+        "chemistry",
+        "biology"
       ],
       "summary": "拉瓦锡与拉普拉斯协作将精密天平称重与量热计引入化学燃烧分析推翻燃素说，伏打电堆紧随其后开启电解分离新元素时代。",
       "popular_layer": {
@@ -933,7 +985,8 @@
         "燃素说",
         "量热计",
         "电化学"
-      ]
+      ],
+      "primary_discipline": "physics"
     }
   ],
   "edges": [
@@ -1096,6 +1149,30 @@
       "relation_type": "impacted",
       "label": "结构屈曲与流体力学支撑工程",
       "note": "欧拉（Leonhard Euler）力学理论为机械结构强度与水力工程提供数学计算工具。"
+    },
+    {
+      "id": "ep0-07",
+      "source": "sci-gilbert",
+      "target": "brk-coulomb-law",
+      "relation_type": "built_on",
+      "label": "电性分类奠基",
+      "note": "吉尔伯特最早区分琥珀静电（Electric）与磁石磁力，为库仑用扭秤测定静电平方反比力奠定概念起点。"
+    },
+    {
+      "id": "ep0-08",
+      "source": "sci-coulomb",
+      "target": "brk-galvani-volta-battery",
+      "relation_type": "built_on",
+      "label": "从静电到流电",
+      "note": "库仑确立静电相互作用定量规律后，伏打电堆将电学研究从瞬间静电释放推进至持续稳恒电流时代。"
+    },
+    {
+      "id": "ep0-09",
+      "source": "sci-cavendish",
+      "target": "con-universal-gravitation",
+      "relation_type": "verified_or_enabled",
+      "label": "实验测定 G 基准",
+      "note": "卡文迪许在实验室直接测出铅球间的微弱万有引力，首次在地面尺度标定出引力强度与地球平均密度。"
     }
   ]
 }
