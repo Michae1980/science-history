@@ -278,6 +278,7 @@ def validate() -> tuple[list[str], list[str]]:
     scan_targets = (
         list(SCHEMA_DIR.glob("*"))
         + list(DATA_DIR.rglob("*.json"))
+        + list((ROOT / ".github" / "workflows").glob("*.yml"))
         + [PROTOTYPE_DIR / "template.html", ROOT / "README.md"]
         + list((PROTOTYPE_DIR / "pwa").glob("*"))
         + list(SITE_DIR.rglob("*"))

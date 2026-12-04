@@ -23,6 +23,9 @@
 ```text
 science-history/
 ├── .gitignore
+├── .github/
+│   └── workflows/
+│       └── deploy-pages.yml               # 构建、校验与 GitHub Pages 自动部署工作流
 ├── README.md
 ├── schema/
 │   ├── science-history.v2.schema.json     # 多学科与跨学科关联包 JSON Schema 契约
@@ -52,3 +55,9 @@ python3 scripts/build_site.py && python3 scripts/validate.py
 # 直接用浏览器打开 site/index.html，或启动本地静态服务体验 PWA：
 python3 -m http.server 8080 -d site
 ```
+
+## 在线访问与 GitHub Pages 部署
+
+- **在线站点**：`https://michae1980.github.io/science-history/`
+- **GitHub 仓库**：`https://github.com/Michae1980/science-history`
+- **自动部署**：每次向 `main` 分支推送代码时，`.github/workflows/deploy-pages.yml` 会自动执行 `python3 scripts/build_site.py` 与 `python3 scripts/validate.py`，校验零错误后将 `./site` 发布至 GitHub Pages。
