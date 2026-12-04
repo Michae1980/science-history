@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">双名法分类、光合作用与牛痘免疫（Taxonomy, Photosynthesis &amp; Vaccine）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">18 世纪确立全球统一生物命名阶元，揭示植物光照产氧与物种灭绝，并开启疫苗免疫学</text>
+
+  <rect x="24" y="72" width="292" height="258" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">① 林奈分类阶元与双名法（1735）</text>
+  <rect x="92" y="114" width="156" height="26" rx="5" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="170" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">界 → 纲 → 目</text>
+  <rect x="74" y="150" width="192" height="26" rx="5" fill="#d1fae5" stroke="#047857"/>
+  <text x="170" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#065f46">属（Genus）+ 种（Species）</text>
+  <rect x="56" y="186" width="228" height="44" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-dasharray="4 3"/>
+  <text x="170" y="205" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14532d">例：Homo sapiens（智人）</text>
+  <text x="170" y="222" text-anchor="middle" font-size="10.5" fill="#15803d">全球统一拉丁学名，消除同物异名混乱</text>
+  <text x="170" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">居维叶比较解剖化石首次证实“物种灭绝”</text>
+  <text x="170" y="304" text-anchor="middle" font-size="11.5" fill="#475569">布封地球深时观为 19 世纪进化论埋下伏笔</text>
+
+  <rect x="330" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="473" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0284c7">② 光合作用与琴纳牛痘疫苗（1796）</text>
+  <rect x="358" y="116" width="230" height="50" rx="8" fill="#fef9c3" stroke="#ca8a04"/>
+  <text x="473" y="137" text-anchor="middle" font-size="11.5" font-weight="700" fill="#854d0e">英根豪斯（1779）：阳光 + 绿叶 + CO₂ → O₂</text>
+  <text x="473" y="155" text-anchor="middle" font-size="10.5" fill="#854d0e">阐明植物光合作用依赖阳光与绿色部分</text>
+  <rect x="358" y="182" width="230" height="54" rx="8" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="473" y="204" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">琴纳（1796）：接种牛痘预防天花</text>
+  <text x="473" y="224" text-anchor="middle" font-size="10.5" fill="#0369a1">交叉免疫开创疫苗学，最终在 1980 根除天花</text>
+  <text x="473" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">斯帕兰扎尼高温密封肉汤实验进一步反驳自然发生</text>
+  <text x="473" y="304" text-anchor="middle" font-size="11.5" fill="#475569">生物学从静态描述迈向实验生理与公共卫生</text>
+</svg>

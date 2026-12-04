@@ -1,0 +1,104 @@
+{
+  "pack_kind": "cross_links",
+  "title": "物理学与生物学跨学科演化关联包",
+  "description": "串联从亚里士多德动物分类、胡克光学显微镜与细胞命名、杨氏视觉生理、X 射线晶体衍射、薛定谔《生命是什么》到光遗传学神经物理操控的物理—生物双向脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xpb-01",
+      "source": "sci-aristotle",
+      "target": "con-bio-humoral-natural-history",
+      "relation_type": "authored_or_led",
+      "label": "开创动物比较解剖与分类传统",
+      "note": "亚里士多德亲自解剖观察逾 500 种动物，提出“自然阶梯”并奠基古典动物学与胚胎观测。"
+    },
+    {
+      "id": "xpb-02",
+      "source": "sci-aristotle",
+      "target": "sci-bio-theophrastus",
+      "relation_type": "catalyzed",
+      "label": "吕克昂学园师承开创植物学",
+      "note": "泰奥弗拉斯托斯继承亚里士多德学园衣钵，将自然分类方法系统应用于植物界。"
+    },
+    {
+      "id": "xpb-03",
+      "source": "sci-hooke",
+      "target": "brk-bio-microbes-capillaries",
+      "relation_type": "authored_or_led",
+      "label": "《显微图谱》命名生物“细胞”",
+      "note": "胡克 1665 年以复式显微镜观察软木薄片并首创“Cell（细胞）”一词，与马尔皮基、列文虎克共启显微时代。"
+    },
+    {
+      "id": "xpb-04",
+      "source": "brk-micrographia",
+      "target": "brk-bio-cell-theory",
+      "relation_type": "built_on",
+      "label": "显微镜观察与细胞命名直通细胞学说",
+      "note": "胡克《显微图谱》确立的显微观察范式与“细胞”术语在 19 世纪演化为施莱登—施旺细胞学说。"
+    },
+    {
+      "id": "xpb-05",
+      "source": "imp-microscopy-biology",
+      "target": "brk-bio-cell-theory",
+      "relation_type": "verified_or_enabled",
+      "label": "消色差光学物镜赋能细胞核发现",
+      "note": "光学镜头像差消除技术使 19 世纪生物学家得以清晰分辨细胞核与细胞分裂过程。"
+    },
+    {
+      "id": "xpb-06",
+      "source": "sci-young",
+      "target": "sci-bio-bernard",
+      "relation_type": "parallel_with",
+      "label": "物理光学视觉生理与实验医学呼应",
+      "note": "托马斯·杨创立三原色视觉理论与散光生理学，与 19 世纪实验生理学共同用物理定量工具解析感官机制。"
+    },
+    {
+      "id": "xpb-07",
+      "source": "brk-xray-radioactivity",
+      "target": "brk-bio-dna-double-helix",
+      "relation_type": "verified_or_enabled",
+      "label": "X 射线衍射拍出 DNA 双螺旋关键证据",
+      "note": "伦琴发现 X 射线与布拉格衍射物理原理成为富兰克林拍摄 51 号照片并锁定双螺旋几何参数的物理利器。"
+    },
+    {
+      "id": "xpb-08",
+      "source": "sci-schrodinger",
+      "target": "brk-bio-dna-double-helix",
+      "relation_type": "catalyzed",
+      "label": "《生命是什么》预言非周期性晶体",
+      "note": "薛定谔 1944 年著作以量子物理视角预言遗传物质是“非周期性晶体”并引入负熵概念，直接感召沃森、克里克与威尔金斯投身 DNA 探索。"
+    },
+    {
+      "id": "xpb-09",
+      "source": "brk-bio-dna-double-helix",
+      "target": "imp-dna-molecular-biology",
+      "relation_type": "authored_or_led",
+      "label": "物理晶体学与遗传学合流为分子生物学",
+      "note": "DNA 双螺旋结构确立标志物理学结构解析手段彻底融入生命遗传核心。"
+    },
+    {
+      "id": "xpb-10",
+      "source": "brk-transistor",
+      "target": "brk-bio-human-genome-completed",
+      "relation_type": "verified_or_enabled",
+      "label": "半导体算力与激光器赋能高通量测序",
+      "note": "激光荧光检测与集成电路并行计算使 30 亿碱基对人类基因组鸟枪法拼接成为可能。"
+    },
+    {
+      "id": "xpb-11",
+      "source": "brk-bio-neuron-doctrine",
+      "target": "imp-quantum-security-ai-materials",
+      "relation_type": "impacted",
+      "label": "神经元突触网络启发当代人工智能架构",
+      "note": "卡哈尔揭示的分立神经元与突触连接原则成为深度神经网络与类脑计算的生物原型。"
+    },
+    {
+      "id": "xpb-12",
+      "source": "brk-transistor",
+      "target": "sci-bio-sakaguchi-deisseroth",
+      "relation_type": "verified_or_enabled",
+      "label": "半导体激光光纤技术赋能光遗传学",
+      "note": "微型高亮度激光二极管与光纤探针使光遗传学得以在活体自由活动动物脑中毫秒级精准控光。"
+    }
+  ]
+}

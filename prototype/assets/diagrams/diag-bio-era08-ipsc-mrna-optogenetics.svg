@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">干细胞重编程、mRNA 疫苗与古基因组（iPSC, mRNA &amp; Frontiers）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">人类基因组完成、iPSC 重编程、mRNA 疫苗、肿瘤免疫、古基因组与光遗传学重构 21 世纪生命科学</text>
+
+  <rect x="24" y="72" width="292" height="258" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">① iPSC 重编程（2006）与古基因组学</text>
+  <rect x="46" y="122" width="90" height="44" rx="8" fill="#f1f5f9" stroke="#475569"/>
+  <text x="91" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">成体体细胞</text>
+  <text x="91" y="158" text-anchor="middle" font-size="9.5" fill="#475569">皮肤成纤维细胞</text>
+  <text x="166" y="140" text-anchor="middle" font-size="10" font-weight="700" fill="#16a34a">4 个转录因子</text>
+  <text x="166" y="156" text-anchor="middle" font-size="14" font-weight="700" fill="#16a34a">→</text>
+  <rect x="196" y="122" width="98" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="245" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">多能干细胞</text>
+  <text x="245" y="158" text-anchor="middle" font-size="9.5" fill="#15803d">iPSC（山中伸弥）</text>
+  <rect x="46" y="186" width="248" height="52" rx="8" fill="#fef3c7" stroke="#b45309"/>
+  <text x="170" y="207" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">帕博古基因组学（2010 / 2022 诺奖）</text>
+  <text x="170" y="226" text-anchor="middle" font-size="10" fill="#92400e">破译尼安德特人与丹尼索瓦人基因组及基因交流</text>
+  <text x="170" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">2003 人类基因组完成 + CRISPR 精准编辑</text>
+  <text x="170" y="304" text-anchor="middle" font-size="11.5" fill="#475569">生命演化与发育分化时钟均可精准读取与改写</text>
+
+  <rect x="330" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+  <text x="473" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#be123c">② mRNA 疫苗、免疫调控与光遗传学</text>
+  <rect x="354" y="118" width="238" height="50" rx="8" fill="#ffe4e6" stroke="#be123c"/>
+  <text x="473" y="139" text-anchor="middle" font-size="11" font-weight="700" fill="#9f1239">核苷修饰 mRNA 疫苗（2023 诺奖）</text>
+  <text x="473" y="157" text-anchor="middle" font-size="10" fill="#9f1239">考里科/韦斯曼消除炎症风暴，实现快速应急疫苗</text>
+  <rect x="354" y="182" width="238" height="54" rx="8" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="473" y="203" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">免疫检查点（2018）与外周耐受（2025 诺奖）</text>
+  <text x="473" y="222" text-anchor="middle" font-size="10" fill="#5b21b6">释放 T 细胞抗癌并阐明 Treg 细胞免疫稳态</text>
+  <text x="473" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">2024 microRNA 调控 · 2026 光遗传学（神经操控）</text>
+  <text x="473" y="304" text-anchor="middle" font-size="11.5" fill="#475569">联合 AlphaFold 与合成生物学开启精准医药新时代</text>
+</svg>

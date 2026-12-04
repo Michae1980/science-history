@@ -1011,6 +1011,13 @@
       ],
       "media": [
         {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-franklin.jpg",
+          "caption": "罗莎琳德·富兰克林历史肖像",
+          "credit": "罗莎琳德·富兰克林历史照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
           "type": "diagram",
           "src": "assets/diagrams/diag-chem-era06-hybrid-polymer.svg",
           "caption": "X 射线纤维衍射、生物大分子结构测定与化学键理论示意",

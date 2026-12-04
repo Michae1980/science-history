@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">染色体遗传学、病毒与青霉素发现（Chromosomes, Viruses &amp; Penicillin）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">孟德尔定律重新发现与果蝇染色体定位打通达尔文演化与遗传机制，青霉素开启抗感染新纪元</text>
+
+  <rect x="24" y="72" width="292" height="258" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">① 摩尔根果蝇染色体连锁图（1910–1913）</text>
+  <!-- Chromosome bar -->
+  <rect x="64" y="152" width="212" height="24" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <circle cx="96" cy="164" r="6" fill="#be123c"/>
+  <circle cx="152" cy="164" r="6" fill="#1d4ed8"/>
+  <circle cx="228" cy="164" r="6" fill="#047857"/>
+  <text x="96" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#be123c">白眼基因</text>
+  <text x="152" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">翅型位点</text>
+  <text x="228" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#047857">体色位点</text>
+  <text x="170" y="206" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">基因沿染色体线性排列，重组率反映距离</text>
+  <text x="170" y="232" text-anchor="middle" font-size="10.5" fill="#475569">费舍尔等以群体遗传数学开启“现代综合”</text>
+  <text x="170" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">1900 年三位植物学家重新发现孟德尔定律</text>
+  <text x="170" y="304" text-anchor="middle" font-size="11.5" fill="#475569">抽象“遗传因子”首次锚定在细胞核实体上</text>
+
+  <rect x="330" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="473" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">② 病毒、ABO 血型与青霉素（1898–1928）</text>
+  <!-- Petri dish inhibition zone -->
+  <circle cx="473" cy="176" r="52" fill="#f0fdf4" stroke="#0d9488" stroke-width="2"/>
+  <circle cx="473" cy="176" r="24" fill="#ffffff" stroke="#0d9488" stroke-dasharray="4 3"/>
+  <circle cx="473" cy="176" r="9" fill="#047857"/>
+  <text x="473" y="246" text-anchor="middle" font-size="11" font-weight="700" fill="#065f46">1928 弗莱明发现青霉菌抑菌透明圈</text>
+  <text x="473" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">1898 贝杰林克确立滤过性病毒 · 1901 ABO 血型</text>
+  <text x="473" y="304" text-anchor="middle" font-size="11.5" fill="#475569">1904 巴甫洛夫条件反射开启实验行为神经学</text>
+</svg>

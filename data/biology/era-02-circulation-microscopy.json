@@ -1,0 +1,989 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "biology",
+  "era_id": "era-02",
+  "title": "血液循环与显微生命开启",
+  "description": "1543–1687 年，涵盖维萨里《人体的构造》、李时珍《本草纲目》、哈维血液闭合双循环、马尔皮基发现毛细血管、雷迪纱布对照实验与列文虎克发现微生物世界。",
+  "nodes": [
+    {
+      "id": "sci-bio-vesalius",
+      "title": "安德烈亚斯·维萨里",
+      "english_title": "Andreas Vesalius",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1543,
+      "end_year": 1555,
+      "year_display": "1514–1564（《人体的构造》1543）",
+      "region": "western",
+      "branches": [
+        "natural_history_anatomy"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "佛兰德斯解剖学家、近代解剖学之父，在帕多瓦大学亲手操刀解剖人体而非仅靠助手代劳，1543 年出版《人体的构造》纠正盖伦逾两百处解剖错误。",
+      "popular_layer": {
+        "background": "中世纪医学院教授高坐讲台诵读盖伦拉丁文本，由不懂医学的理发师在台下粗略切割，教科书与尸体实况严重脱节。",
+        "core_insight": "28 岁的维萨里（Andreas Vesalius）走下讲台亲手解剖人体并聘请文艺复兴顶尖画师绘制精密木刻版画，指明盖伦所谓“人下颌骨分两块”“肝脏分五叶”“心室中隔有微孔”全系以猿猴和狗推人导致的失误。",
+        "evolution_chain": "《人体的构造》与哥白尼《天体运行论》同年问世（1543），分别开启了微观人体与宏观宇宙两场科学革命，帕多瓦解剖学派随后直接培养出威廉·哈维。",
+        "external_impact": "把亲眼实证确立为近代医学最高准则，并深刻影响了文艺复兴艺术人体写实传统与现代外科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1543 年巴塞尔初版《人体的构造》（De humani corporis fabrica）及 Porter（1997）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-007",
+            "citation": "Vesalius, A. De humani corporis fabrica libri septem. Basel: Oporinus, 1543.",
+            "level": "A"
+          },
+          {
+            "id": "BIO-BIB-001",
+            "citation": "Porter, R. The Greatest Benefit to Mankind: A Medical History of Humanity. W. W. Norton, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "解剖学",
+        "人物"
+      ],
+      "keywords": [
+        "维萨里",
+        "Vesalius",
+        "人体的构造",
+        "近代解剖学"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-vesalius.jpg",
+          "caption": "安德烈亚斯·维萨里历史肖像",
+          "credit": "维萨里历史版画肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "1543 维萨里解剖革命与 1628 哈维血液双循环脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-fabrica-anatomy",
+      "title": "《人体的构造》与近代实证解剖学诞生",
+      "english_title": "De humani corporis fabrica & Empirical Anatomy (1543)",
+      "node_kind": "breakthrough",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1543,
+      "end_year": 1543,
+      "year_display": "1543",
+      "region": "western",
+      "branches": [
+        "natural_history_anatomy"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "七卷本精装解剖巨著以写实木刻图谱系统描绘人体骨骼、肌肉、血管与神经，首次以直接人体解剖观测全面超越盖伦经典。",
+      "popular_layer": {
+        "background": "印刷术与写实透视绘画的成熟，使得高精度解剖图谱首次能够原样复制到全欧洲医学院。",
+        "core_insight": "《人体的构造》将文字说明与精细编号插图严密对应，明确宣告人体本身才是比任何古代权威典籍更可靠的唯一教科书。",
+        "evolution_chain": "维萨里的帕多瓦继任者法布里修斯（Fabricius）进一步发现静脉瓣膜，直接为学生哈维揭示血流单向循环提供了关键钥匙。",
+        "external_impact": "为外科止血结扎、骨科复位与法医解剖奠定了准确的人体空间地图。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1543 年初版《人体的构造》原著及 Magner（2002）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-007",
+            "citation": "Vesalius, A. De humani corporis fabrica libri septem. Basel: Oporinus, 1543.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "著作出版",
+        "解剖学"
+      ],
+      "keywords": [
+        "人体的构造",
+        "Fabrica",
+        "解剖图谱",
+        "1543"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "《人体的构造》开启近代实证人体解剖学",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-li-shizhen",
+      "title": "李时珍",
+      "english_title": "Li Shizhen",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1578,
+      "end_year": 1596,
+      "year_display": "1518–1593（《本草纲目》1578 定稿 / 1596 刊行）",
+      "region": "chinese",
+      "branches": [
+        "natural_history_anatomy",
+        "evolution_ecology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "chemistry"
+      ],
+      "summary": "明代医药学家与博物学家，历时 27 年实地考察并辨误订正，撰成 52 卷《本草纲目》，建立从无机到植物、动物再到人类的十六部自然分类体系。",
+      "popular_layer": {
+        "background": "明代以前历代本草沿用上中下三品旧分类，同名异物、异名同物与炼丹剧毒方剂混杂，临床用药极易误服致险。",
+        "core_insight": "李时珍（Li Shizhen）深入山林采访药农猎户并亲身解剖穿山甲、白花蛇等动物，按“从微至巨、从贱至贵”的自然逻辑将 1,892 种药物分为水、火、土、金石、草、谷、菜、果、木、虫、鳞、介、禽、兽、人等 16 部 60 类，驳斥了水银丹砂服食长生之谬。",
+        "evolution_chain": "该书 17 世纪传入日本与欧洲，达尔文在《动物和植物在家养下的变异》中多次引用其育种与变异记载并盛赞其为“中国古代百科全书”。",
+        "external_impact": "成为东亚药物学、植物学、动物学与矿物学的集大成典籍，其“析族区类”思想早于林奈分类学逾百年。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1596 年金陵初刻本《本草纲目》及李约瑟《中国科学技术史》第六卷植物学分册。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-008",
+            "citation": "李时珍. 本草纲目（1596 年金陵初刻本）. 北京: 人民卫生出版社校点本.",
+            "level": "A"
+          },
+          {
+            "id": "BIO-BIB-004",
+            "citation": "Needham, J., & Lu, G.-D. Science and Civilisation in China, Vol. 6, Part 6: Medicine. Cambridge University Press, 2000.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "中国传统",
+        "博物学",
+        "人物"
+      ],
+      "keywords": [
+        "李时珍",
+        "本草纲目",
+        "十六部分类",
+        "博物学"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-li-shizhen.jpg",
+          "caption": "李时珍历史肖像",
+          "credit": "李时珍历史绘像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "明代《本草纲目》博物分类与 16–17 世纪生命实证呼应",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-bencao-gangmu",
+      "title": "《本草纲目》与十六部药物博物分类体系",
+      "english_title": "Bencao Gangmu (Compendium of Materia Medica, 1578/1596)",
+      "node_kind": "breakthrough",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1578,
+      "end_year": 1596,
+      "year_display": "1578 定稿 / 1596 刊行",
+      "region": "chinese",
+      "branches": [
+        "natural_history_anatomy"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "chemistry"
+      ],
+      "summary": "收录 1,892 种药物、11,096 首附方与 1,100 余幅插图，打破传统三品分类，以自然属性由无机到有机、由低等到高等建立严密博物分类体系。",
+      "popular_layer": {
+        "background": "明代农业引进玉米、番薯等新作物且药材贸易繁盛，迫切需要一部基于实地核验的全新自然志与药物总典。",
+        "core_insight": "《本草纲目》按“纲（16部）—目（60类）”层级整理动植物与矿物，详细记录生境、形态、采收、炮制与毒理，并系统总结金鱼人工选育、嫁接杂交与蒸汽蒸馏工艺。",
+        "evolution_chain": "在东亚引发清代植物图考与日本本草博物学热潮，同时通过传教士译介进入欧洲 18–19 世纪博物学视野。",
+        "external_impact": "为东亚临床药房、生态资源调查与近代天然药物化学提供了最详尽的历史文献基础。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据《本草纲目》（1596）原著及达尔文引用考证。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-008",
+            "citation": "李时珍. 本草纲目（1596 年金陵初刻本）. 北京: 人民卫生出版社校点本.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "中国传统",
+        "著作出版"
+      ],
+      "keywords": [
+        "本草纲目",
+        "纲目分类",
+        "药物志",
+        "人工选育"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "《本草纲目》十六部自然分类体系与 16 世纪实证博物学",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-bio-padua-anatomy-theater",
+      "title": "帕多瓦解剖剧场与皇家学会显微图录通信",
+      "english_title": "Padua Anatomical Theater & Royal Society Microscopy Network",
+      "node_kind": "milestone",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1594,
+      "end_year": 1680,
+      "year_display": "1594–1680",
+      "region": "western",
+      "branches": [
+        "natural_history_anatomy",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "1594 年帕多瓦大学建成史上首座永久性阶梯解剖剧场，17 世纪下半叶伦敦皇家学会则通过《哲学汇刊》核验并发表列文虎克与马尔皮基的显微发现，确立生命科学公共见证机制。",
+      "popular_layer": {
+        "background": "解剖实证与前所未见的微生物发现都极易遭到保守学界质疑，必须依靠公开集体见证才能确立为科学事实。",
+        "core_insight": "帕多瓦解剖剧场让数百名师生围绕解剖台亲眼验证器官构造；伦敦皇家学会则派出代表赴荷兰复核列文虎克的细菌观察并在《哲学汇刊》公开发表数百封通信，使显微生命科学迅速成为跨国事业。",
+        "evolution_chain": "公开解剖演示与学会同行复核共同塑造了近代实验生物学的制度规范。",
+        "external_impact": "为现代医学院临床解剖教学与国际科学期刊同行评议奠定早期制度雏形。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Porter（1997）与 Magner（2002）关于帕多瓦学派及皇家学会显微通信史的论述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-001",
+            "citation": "Porter, R. The Greatest Benefit to Mankind: A Medical History of Humanity. W. W. Norton, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "机构建制",
+        "公共见证"
+      ],
+      "keywords": [
+        "帕多瓦解剖剧场",
+        "皇家学会",
+        "哲学汇刊",
+        "同行复核"
+      ]
+    },
+    {
+      "id": "sci-bio-harvey",
+      "title": "威廉·哈维",
+      "english_title": "William Harvey",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1628,
+      "end_year": 1651,
+      "year_display": "1578–1657（《心血运动论》1628）",
+      "region": "western",
+      "branches": [
+        "physiology_metabolism",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "physics"
+      ],
+      "summary": "英国医生与实验生理学之父，1628 年出版《心血运动论》，用活体结扎、静脉瓣单向性检验和血流量定量计算证明心脏像机械水泵一样驱动血液在封闭血管内循环往复。",
+      "popular_layer": {
+        "background": "帕多瓦求学期间，哈维（William Harvey）注意到导师法布里修斯发现的静脉瓣膜只允许血液流向心脏，这与盖伦“静脉血由肝脏流向四肢并被消耗”的学说彻底矛盾。",
+        "core_insight": "哈维做了一道震动生理学史的简单算术：心脏每跳动一次泵出约两盎司血，一小时内泵出的总血量竟高达数百磅、远超人体自身体重！肝脏绝不可能凭空制造如此巨量的新血，唯一合理的结论便是同一批血液在动脉与静脉构成的封闭回路中循环不息。",
+        "evolution_chain": "哈维受限于当时没有显微镜，只能大胆预言动脉末梢与静脉起点间存在不可见微小通道；在他去世四年后，马尔皮基用显微镜看到了毛细血管，完美补全最后一环。",
+        "external_impact": "把定量测量与受控实验引入生命科学，标志着近代实验生理学的正式诞生，并推动了后世输血、血压监测与心脏外科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据哈维《心血运动论》（De Motu Cordis, 1628）初版及 Porter（1997）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-009",
+            "citation": "Harvey, W. Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus. Frankfurt, 1628.",
+            "level": "A"
+          },
+          {
+            "id": "BIO-BIB-001",
+            "citation": "Porter, R. The Greatest Benefit to Mankind: A Medical History of Humanity. W. W. Norton, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "生理学",
+        "血液循环",
+        "人物"
+      ],
+      "keywords": [
+        "哈维",
+        "Harvey",
+        "心血运动论",
+        "血液循环"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-harvey.jpg",
+          "caption": "威廉·哈维历史肖像",
+          "credit": "威廉·哈维历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "威廉·哈维心脏泵血与闭合双循环定量证明",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-de-motu-cordis",
+      "title": "《心血运动论》与血液闭合双循环定量证明",
+      "english_title": "De Motu Cordis & Quantitative Proof of Blood Circulation (1628)",
+      "node_kind": "breakthrough",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1628,
+      "end_year": 1628,
+      "year_display": "1628",
+      "region": "western",
+      "branches": [
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "physics"
+      ],
+      "summary": "仅 72 页的精悍实验专著，以动脉—静脉结扎、手臂静脉瓣压迫实验与心输出量计算彻底推翻盖伦血液消耗说，确立现代心血管生理学。",
+      "popular_layer": {
+        "background": "面对统治千年的盖伦生理学，光靠零散解剖细节难以说服保守医师，需要一击致命的定量证据。",
+        "core_insight": "《心血运动论》先用结扎手臂展示动脉血由心向外、静脉血由外向心，再通过计算心室容积与心率证明血液总量不可能现造现耗，首次在生物学中展示了“定量计算裁决理论”的威力。",
+        "evolution_chain": "血液循环确立后，科学家立刻追问“血液流经肺部究竟吸收了什么、流经全身又运送了什么”，直接牵引出 18 世纪拉瓦锡呼吸氧化理论。",
+        "external_impact": "为静脉注射、安全输血、心血管药物递送与人工心肺机提供了根本生理原理。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1628 年法兰克福初版《心血运动论》。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-009",
+            "citation": "Harvey, W. Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus. Frankfurt, 1628.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "著作出版",
+        "实验生理"
+      ],
+      "keywords": [
+        "心血运动论",
+        "静脉瓣",
+        "血流量",
+        "双循环"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "《心血运动论》动脉流出与静脉瓣单向回流机制",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-malpighi",
+      "title": "马尔切洛·马尔皮基",
+      "english_title": "Marcello Malpighi",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1661,
+      "end_year": 1675,
+      "year_display": "1628–1694（1661 发现毛细血管）",
+      "region": "western",
+      "branches": [
+        "natural_history_anatomy",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "medicine_health"
+      ],
+      "summary": "意大利显微解剖学与组织学之父，1661 年用显微镜观察青蛙肺部首次目睹连接动脉与静脉的毛细血管网，并细致描绘红细胞、肾小球、皮肤生发层与植物维管束。",
+      "popular_layer": {
+        "background": "哈维证明了血液循环，但肉眼始终看不到动脉最细端如何把血液交给静脉，留给了怀疑者最后的攻击口实。",
+        "core_insight": "1661 年马尔皮基（Marcello Malpighi）把半透明的活体青蛙肺置于复式显微镜下，清晰看到微小的血管网络像渔网一样将小动脉与小静脉首尾相连，血液中的红细胞正沿着这些毛细血管源源不断流动。",
+        "evolution_chain": "他把显微镜系统引入动植物微细组织与鸡胚发育观察，创立了显微解剖学与比较胚胎学。",
+        "external_impact": "肾小球（马尔皮基小体）、昆虫排泄管（马氏管）等众多基础解剖结构均以他的姓氏命名。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据马尔皮基《论肺》（De pulmonibus, 1661）及 Magner（2002）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-010",
+            "citation": "Malpighi, M. De pulmonibus observationes anatomicae. Bologna, 1661.",
+            "level": "A"
+          },
+          {
+            "id": "BIO-BIB-005",
+            "citation": "Magner, L. N. A History of the Life Sciences (3rd ed.). Marcel Dekker, 2002.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "显微解剖",
+        "组织学",
+        "人物"
+      ],
+      "keywords": [
+        "马尔皮基",
+        "毛细血管",
+        "组织学",
+        "肾小球"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-malpighi.jpg",
+          "caption": "马尔切洛·马尔皮基历史肖像",
+          "credit": "马尔皮基历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "1661 年马尔皮基显微镜实证蛙肺毛细血管闭合回路",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-bio-mechanistic-physiology",
+      "title": "机械论循环生理观与微观细胞生命图景",
+      "english_title": "Mechanistic Physiology & Microscopic Life Paradigm",
+      "node_kind": "concept",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1665,
+      "end_year": 1687,
+      "year_display": "1628–1687",
+      "region": "western",
+      "branches": [
+        "physiology_metabolism",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview",
+        "medicine_health"
+      ],
+      "summary": "17 世纪生命科学告别神秘“灵气”解释，把心脏与骨骼肌肉理解为遵循力学与流体规律的精密机关，同时借显微镜首次揭示生命在微观尺度上由细胞与微小生物构成。",
+      "popular_layer": {
+        "background": "当伽利略和牛顿把宇宙描绘为精密运转的力学机器时，生物学家也开始尝试用泵、阀门、杠杆和微观腔室来理解活体器官。",
+        "core_insight": "心脏泵血、肌肉杠杆发力、毛细血管网微循环与软木塞中排列整齐的“细胞（Cell）”小室，证明生命结构在肉眼不可见的微观尺度同样井然有序。",
+        "evolution_chain": "机械论生理观虽在 19 世纪因无法单独解释化学代谢与遗传信息而得到扩充，但“用定量实验和显微镜拆解生命机制”从此成为现代生物学的根本范式。",
+        "external_impact": "启发了笛卡尔等哲学家的身心机制探讨，也为生物力学、微循环医学和细胞学说铺设了思想轨道。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Magner（2002）与 Mayr（1982）关于 17 世纪机械论生理学与显微革命的综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-005",
+            "citation": "Magner, L. N. A History of the Life Sciences (3rd ed.). Marcel Dekker, 2002.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "科学概念",
+        "机械论生理"
+      ],
+      "keywords": [
+        "机械论生理",
+        "显微生命",
+        "生物力学",
+        "细胞"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "机械泵血循环与显微镜下的微观生命世界",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-redi",
+      "title": "弗朗切斯科·雷迪",
+      "english_title": "Francesco Redi",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1668,
+      "end_year": 1668,
+      "year_display": "1626–1697（1668 昆虫发生对照实验）",
+      "region": "western",
+      "branches": [
+        "microbiology_immunology",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "medicine_health"
+      ],
+      "summary": "意大利医生与博物学家，1668 年设计经典的三组肉罐对照实验（敞口、封口与细纱布罩口），以严密对照设计首次在宏观生物层面证伪“腐肉自然生蛆”。",
+      "popular_layer": {
+        "background": "人们长期坚信肉放久了会自动生出蛆虫，即便有人封住瓶口没有生蛆，反对者仍辩称是“缺少新鲜空气”阻止了生命化生。",
+        "core_insight": "雷迪（Francesco Redi）巧妙地增加了第三组实验——用细密纱布蒙住瓶口，让空气自由流通却挡住苍蝇落脚；结果肉照常腐烂却毫无蛆虫，苍蝇反而把卵产在了纱布表面，一举证明“蛆来自苍蝇产卵，所有生物源于亲代”。",
+        "evolution_chain": "雷迪的对照实验打响了推翻自然发生说的第一枪，随后 18 世纪斯帕兰扎尼与 19 世纪巴斯德将这场实验检验推向微生物世界。",
+        "external_impact": "树立了现代生物学“设置对照组隔离单一变量”的经典实验范式。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据雷迪《昆虫发生实验》（Esperienze intorno alla generazione degl'insetti, 1668）及 Magner（2002）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-011",
+            "citation": "Redi, F. Esperienze intorno alla generazione degl'insetti. Florence, 1668.",
+            "level": "A"
+          },
+          {
+            "id": "BIO-BIB-005",
+            "citation": "Magner, L. N. A History of the Life Sciences (3rd ed.). Marcel Dekker, 2002.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "对照实验",
+        "自然发生说",
+        "人物"
+      ],
+      "keywords": [
+        "雷迪",
+        "纱布对照实验",
+        "腐肉生蛆",
+        "对照组"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-redi.jpg",
+          "caption": "弗朗切斯科·雷迪历史肖像",
+          "credit": "雷迪历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "1668 年雷迪纱布对照实验首次以严格控制变量质疑自然发生说",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-leeuwenhoek",
+      "title": "安东尼·范·列文虎克",
+      "english_title": "Antonie van Leeuwenhoek",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1676,
+      "end_year": 1683,
+      "year_display": "1632–1723（1676 发现细菌 / 1677 发现精子）",
+      "region": "western",
+      "branches": [
+        "microbiology_immunology",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "physics"
+      ],
+      "summary": "荷兰布商与微生物学之父，亲手磨制放大近 300 倍的微型单透镜显微镜，在一滴雨水、胡椒浸液与牙垢中首次发现原生动物、细菌、红细胞与哺乳动物精子。",
+      "popular_layer": {
+        "background": "17 世纪的复式显微镜因色差与球差严重，放大倍数低且成像模糊，难以看清微米级单细胞生物。",
+        "core_insight": "自学成才的列文虎克（Antonie van Leeuwenhoek）一生亲手磨制了五百余枚芝麻大小的极高曲率玻璃球单透镜，把清晰放大率推至 270 倍以上；1676 年他向伦敦皇家学会报告在一滴水中看到数以百万计自由游动的“微小动物（Animalcules）”，人类历史上第一次看见细菌真容。",
+        "evolution_chain": "列文虎克打开了肉眼之外的庞大微生物王国，两百年后巴斯德与科赫最终揭示了这些“微小动物”与发酵、传染病之间的致命因果。",
+        "external_impact": "他还首次观察并绘制了人类与动物精子，彻底改写了受精与胚胎发育认知。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据列文虎克致伦敦皇家学会《哲学汇刊》1676–1683 年通信档案及 Dobell 权威传记。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-012",
+            "citation": "van Leeuwenhoek, A. Observations, communicated to the publisher by Mr. Antony van Leewenhoeck, in a Dutch letter of the 9th of Octob. 1676. Philosophical Transactions of the Royal Society, 1677, 12(133): 821–831.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "微生物学",
+        "显微镜",
+        "人物"
+      ],
+      "keywords": [
+        "列文虎克",
+        "Leeuwenhoek",
+        "细菌发现",
+        "单透镜显微镜"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-leeuwenhoek.jpg",
+          "caption": "安东尼·范·列文虎克历史肖像",
+          "credit": "列文虎克历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "列文虎克单透镜显微镜首次揭示水滴中的细菌与原生动物",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-microbes-capillaries",
+      "title": "毛细血管实证与单透镜显微镜发现微生物世界",
+      "english_title": "Capillaries Observed & Discovery of the Microbial World (1661–1683)",
+      "node_kind": "breakthrough",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1676,
+      "end_year": 1683,
+      "year_display": "1661–1683",
+      "region": "western",
+      "branches": [
+        "microbiology_immunology",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "马尔皮基发现毛细血管、胡克命名细胞、列文虎克首次观测到细菌与精子，短短二十余年间显微镜为人类揭开了隐藏在微米尺度的全新生命疆域。",
+      "popular_layer": {
+        "background": "在光学透镜引入生命观察前，人类一直以为自然界最小的有生命物体就是跳蚤或尘螨。",
+        "core_insight": "显微镜既证实了动物体内的闭合微循环和植物组织的规整细胞结构，又展示了每滴池水中栖息着比当时全地球人口还要庞大的单细胞微生物群体。",
+        "evolution_chain": "受限于早期透镜极难复制，微生物学在列文虎克去世后沉寂近百年，直至 19 世纪消色差复式显微镜问世才引爆细胞学说与病原菌革命。",
+        "external_impact": "从根本上拓展了人类的生命尺度认知，为传染病学、生殖生物学与组织病理学奠定直接观察手段。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Malpighi（1661）、van Leeuwenhoek（1677）原文献及 Magner（2002）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-012",
+            "citation": "van Leeuwenhoek, A. Observations, communicated to the publisher by Mr. Antony van Leewenhoeck, in a Dutch letter of the 9th of Octob. 1676. Philosophical Transactions of the Royal Society, 1677, 12(133): 821–831.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "显微发现",
+        "微生物"
+      ],
+      "keywords": [
+        "毛细血管",
+        "细菌",
+        "原生动物",
+        "显微革命"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era02-circulation-microscope.svg",
+          "caption": "17 世纪显微观测同时补全毛细血管并发现细菌王国",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-bio-modern-surgery-microscopy",
+      "title": "近代外科解剖学奠基与人类首次认知微生物界",
+      "english_title": "Foundation of Modern Surgical Anatomy & Awareness of Microbes",
+      "node_kind": "impact",
+      "era_id": "era-02",
+      "primary_discipline": "biology",
+      "year": 1680,
+      "end_year": 1687,
+      "year_display": "17世纪下半叶",
+      "region": "global",
+      "branches": [
+        "natural_history_anatomy",
+        "microbiology_immunology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "精确人体图谱与血液循环知识推动外科手术告别粗放放血与盲目截肢，而显微镜下的细菌与细胞则彻底改写了人类对生命尺度与自然秩序的哲学想象。",
+      "popular_layer": {
+        "background": "16 世纪前外科由理发师兼任，止血依赖烧红烙铁烫伤，对人体血管走向与微观致病因素一无所知。",
+        "core_insight": "维萨里的解剖图谱与帕雷（Ambroise Paré）动脉结扎术结合，加上哈维血液循环和列文虎克微米生命图景，让医学逐步从古典文本注疏转向实体结构与实验检验。",
+        "evolution_chain": "同时，微生物的发现也让自然发生说从肉眼可见的蛆虫退守到了微小肉汤细菌领域，引发了 18–19 世纪长达两百年的精密灭菌实验论战。",
+        "external_impact": "为近代医院外科专业化、法医学发展与启蒙时代生命哲学奠定了实证基础。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Porter（1997）与 Magner（2002）关于科学革命时期医学与博物学影响的综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-001",
+            "citation": "Porter, R. The Greatest Benefit to Mankind: A Medical History of Humanity. W. W. Norton, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "跨领域影响",
+        "外科学",
+        "微生物认知"
+      ],
+      "keywords": [
+        "近代外科",
+        "动脉结扎",
+        "微生物界",
+        "实证医学"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "eb02-01",
+      "source": "brk-bio-galenic-anatomy",
+      "target": "brk-bio-fabrica-anatomy",
+      "relation_type": "challenged_or_overturned",
+      "label": "亲手解剖人体纠正盖伦失误",
+      "note": "维萨里以直接人体解剖推翻盖伦以动物推人留下的逾两百处解剖错误。"
+    },
+    {
+      "id": "eb02-02",
+      "source": "sci-bio-vesalius",
+      "target": "brk-bio-fabrica-anatomy",
+      "relation_type": "authored_or_led",
+      "label": "出版《人体的构造》",
+      "note": "维萨里于 1543 年出版七卷本实证人体解剖图谱，确立近代解剖学。"
+    },
+    {
+      "id": "eb02-03",
+      "source": "sci-bio-vesalius",
+      "target": "mil-bio-padua-anatomy-theater",
+      "relation_type": "catalyzed",
+      "label": "奠定帕多瓦实证解剖传统",
+      "note": "维萨里亲手解剖教学开创帕多瓦学派，直接促成 1594 年永久解剖剧场建成。"
+    },
+    {
+      "id": "eb02-04",
+      "source": "brk-bio-fabrica-anatomy",
+      "target": "brk-bio-de-motu-cordis",
+      "relation_type": "built_on",
+      "label": "解剖纠错与静脉瓣铺路循环论",
+      "note": "维萨里及帕多瓦学派对心室中隔无孔与静脉瓣的观测为哈维血液循环奠基。"
+    },
+    {
+      "id": "eb02-05",
+      "source": "brk-bio-pulmonary-circulation",
+      "target": "brk-bio-de-motu-cordis",
+      "relation_type": "built_on",
+      "label": "肺循环汇入全身双循环体系",
+      "note": "肺循环路径与全身动脉—静脉大循环在哈维《心血运动论》中完成定量闭合。"
+    },
+    {
+      "id": "eb02-06",
+      "source": "mil-bio-padua-anatomy-theater",
+      "target": "sci-bio-harvey",
+      "relation_type": "catalyzed",
+      "label": "帕多瓦求学启发静脉瓣思考",
+      "note": "哈维在帕多瓦师从法布里修斯，对单向静脉瓣功能的追问直接引出血液循环理论。"
+    },
+    {
+      "id": "eb02-07",
+      "source": "sci-bio-harvey",
+      "target": "brk-bio-de-motu-cordis",
+      "relation_type": "authored_or_led",
+      "label": "定量证明血液闭合双循环",
+      "note": "哈维以心输出量计算与结扎实验确立心脏泵血与血液循环定律。"
+    },
+    {
+      "id": "eb02-08",
+      "source": "brk-bio-de-motu-cordis",
+      "target": "sci-bio-malpighi",
+      "relation_type": "catalyzed",
+      "label": "循环预言驱使寻找微细通道",
+      "note": "哈维预言动静脉末梢存在微小通道，马尔皮基 1661 年在蛙肺中实证发现毛细血管。"
+    },
+    {
+      "id": "eb02-09",
+      "source": "sci-bio-malpighi",
+      "target": "brk-bio-microbes-capillaries",
+      "relation_type": "authored_or_led",
+      "label": "显微镜实证毛细血管与组织",
+      "note": "马尔皮基观测到毛细血管与红细胞，补全血液循环最后一环并创立组织学。"
+    },
+    {
+      "id": "eb02-10",
+      "source": "sci-bio-leeuwenhoek",
+      "target": "brk-bio-microbes-capillaries",
+      "relation_type": "authored_or_led",
+      "label": "单透镜首次发现细菌与精子",
+      "note": "列文虎克用自制高倍单透镜首次目睹细菌、原生动物与精子，开启微生物学。"
+    },
+    {
+      "id": "eb02-11",
+      "source": "mil-bio-padua-anatomy-theater",
+      "target": "sci-bio-leeuwenhoek",
+      "relation_type": "verified_or_enabled",
+      "label": "皇家学会派员复核并公开发表",
+      "note": "伦敦皇家学会核实列文虎克显微观察并通过《哲学汇刊》向全欧传播。"
+    },
+    {
+      "id": "eb02-12",
+      "source": "brk-bio-de-motu-cordis",
+      "target": "con-bio-mechanistic-physiology",
+      "relation_type": "authored_or_led",
+      "label": "确立心脏泵血机械生理范式",
+      "note": "血液循环定量模型将力学与流体逻辑引入生命器官功能研究。"
+    },
+    {
+      "id": "eb02-13",
+      "source": "brk-bio-microbes-capillaries",
+      "target": "con-bio-mechanistic-physiology",
+      "relation_type": "built_on",
+      "label": "把生命图景拓展至微米尺度",
+      "note": "毛细血管、细胞与微生物发现共同确立微观实证生命观。"
+    },
+    {
+      "id": "eb02-14",
+      "source": "con-bio-spontaneous-generation",
+      "target": "sci-bio-redi",
+      "relation_type": "challenged_or_overturned",
+      "label": "纱布对照实验证伪腐肉生蛆",
+      "note": "雷迪用敞口、封口与纱布三组对照实验首次在宏观层面推翻自然发生说。"
+    },
+    {
+      "id": "eb02-15",
+      "source": "sci-bio-redi",
+      "target": "con-bio-mechanistic-physiology",
+      "relation_type": "built_on",
+      "label": "树立严格对照实验生物学范式",
+      "note": "雷迪对照组方法与哈维定量法共同确立近代实验生物学研究规范。"
+    },
+    {
+      "id": "eb02-16",
+      "source": "sci-bio-li-shizhen",
+      "target": "brk-bio-bencao-gangmu",
+      "relation_type": "authored_or_led",
+      "label": "撰成十六部《本草纲目》",
+      "note": "李时珍历时 27 年实地核验，以自然属性由微至巨重构中国博物与药物分类。"
+    },
+    {
+      "id": "eb02-17",
+      "source": "imp-bio-classical-medicine-herbal",
+      "target": "sci-bio-li-shizhen",
+      "relation_type": "built_on",
+      "label": "集历代本草大成并实证订误",
+      "note": "李时珍系统梳理历代官修本草文献并通过实地采药解剖纠正前人讹误。"
+    },
+    {
+      "id": "eb02-18",
+      "source": "brk-bio-bencao-gangmu",
+      "target": "imp-bio-modern-surgery-microscopy",
+      "relation_type": "parallel_with",
+      "label": "东西方 16–17 世纪博物实证呼应",
+      "note": "明代《本草纲目》系统博物分类与欧洲解剖显微革命各自将生命观察推向实证新高度。"
+    },
+    {
+      "id": "eb02-19",
+      "source": "brk-bio-microbes-capillaries",
+      "target": "imp-bio-modern-surgery-microscopy",
+      "relation_type": "impacted",
+      "label": "首次揭示微生物界与微观结构",
+      "note": "显微镜拓展了人类对生命尺度的认知并为后世病原学埋下火种。"
+    },
+    {
+      "id": "eb02-20",
+      "source": "brk-bio-fabrica-anatomy",
+      "target": "imp-bio-modern-surgery-microscopy",
+      "relation_type": "impacted",
+      "label": "精确图谱奠基近代外科学",
+      "note": "实证解剖图谱与血液循环知识使近代外科告别盲目放血并走向精准结扎。"
+    }
+  ]
+}

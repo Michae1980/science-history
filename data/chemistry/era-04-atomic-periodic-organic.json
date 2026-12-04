@@ -1379,6 +1379,13 @@
       ],
       "media": [
         {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-liebig.jpg",
+          "caption": "尤斯图斯·冯·李比希历史肖像",
+          "credit": "尤斯图斯·冯·李比希历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
           "type": "diagram",
           "src": "assets/diagrams/diag-chem-era04-periodic-benzene.svg",
           "caption": "19 世纪有机定量分析与结构化学实验室谱系示意",
@@ -1593,6 +1600,13 @@
         "相律"
       ],
       "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-gibbs.jpg",
+          "caption": "约西亚·威拉德·吉布斯历史肖像",
+          "credit": "约西亚·威拉德·吉布斯历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
         {
           "type": "diagram",
           "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",

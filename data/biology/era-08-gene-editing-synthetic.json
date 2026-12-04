@@ -1,0 +1,966 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "biology",
+  "era_id": "era-08",
+  "title": "基因编辑、合成生物学与蛋白质结构预测",
+  "description": "2000 年至今，涵盖人类基因组完成、山中伸弥 iPSC 重编程、帕博古基因组学、肿瘤免疫检查点疗法、核苷修饰 mRNA 疫苗、microRNA 调控、外周免疫耐受（2025 诺奖）与光遗传学（2026 诺奖）。",
+  "nodes": [
+    {
+      "id": "sci-bio-venter-collins",
+      "title": "弗朗西斯·柯林斯与克雷格·文特尔",
+      "english_title": "Francis Collins & J. Craig Venter",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2003,
+      "end_year": 2010,
+      "year_display": "2003 人类基因组完成 / 2010 人工合成细菌基因组",
+      "region": "western",
+      "branches": [
+        "genetics_heredity",
+        "synthetic_gene_editing"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "分别领衔国际人类基因组计划公营联盟（柯林斯）与塞莱拉鸟枪法私营竞速（文特尔），2003 年宣告人类基因组图谱完成，文特尔团队更于 2010 年创制首例由人工化学合成基因组驱动的细胞。",
+      "popular_layer": {
+        "background": "如何把长达 30 亿碱基对、包含约两万个编码基因的人类基因组在有限预算和时间内精准拼接出来，曾面临巨大工程挑战。",
+        "core_insight": "柯林斯（Francis Collins）领导六国科学家采取逐段精细作图测序并每日免费公开，文特尔（J. Craig Venter）则以高并发计算“全基因组鸟枪法”高速拼接，双方竞争合作提前两年于 2003 年交出完整参考图谱；2010 年文特尔团队更用计算机设计并化学合成整个支原体基因组移植入受体细胞，开启合成生物学新篇章。",
+        "evolution_chain": "高通量二代测序（NGS）随即把单人全基因组测序成本从 30 亿美元骤降至数百美元，使群体基因组医学成为现实。",
+        "external_impact": "把人类遗传参考蓝图转化为全球共享的公共科学基础设施，全面赋能罕见病诊断与肿瘤精准靶向治疗。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 IHGSC（Nature, 2001/2004）与 Venter et al.（Science, 2001/2010）原论文。",
+        "controversies": [
+          {
+            "topic": "人类基因组测序公私竞速与基因可专利性争议",
+            "positions": [
+              "塞莱拉公司一度计划对部分测得基因序列申请商业专利并采用订阅访问模式。",
+              "国际公营联盟坚持《百慕大原则》免费公开序列；2013 年美国最高法院裁定“自然存在的人类基因片段不可授予专利”，确立了人类自然基因组属于全人类共享知识的法律基石。"
+            ],
+            "takeaway": "公私竞速大幅提前了测序完工时间，而开放共享原则保护了全球生命科学创新底座。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "BIO-BIB-050",
+            "citation": "International Human Genome Sequencing Consortium. Finishing the euchromatic sequence of the human genome. Nature, 2004, 431: 931–945.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "基因组学",
+        "合成生物学",
+        "人物"
+      ],
+      "keywords": [
+        "柯林斯",
+        "文特尔",
+        "人类基因组计划",
+        "合成细胞"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-venter-collins.jpg",
+          "caption": "弗朗西斯·柯林斯公开照片（国际人类基因组计划负责人）",
+          "credit": "弗朗西斯·柯林斯公开照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "2003 年人类基因组完成与 21 世纪可编程生命科学前沿",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-human-genome-completed",
+      "title": "人类基因组计划完成与全基因组高通量测序",
+      "english_title": "Completion of the Human Genome Project & High-Throughput Sequencing (2003)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2003,
+      "end_year": 2022,
+      "year_display": "2003（2022 T2T 无缺口补全）",
+      "region": "global",
+      "branches": [
+        "genetics_heredity"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "computer_info"
+      ],
+      "summary": "完整测定人类约 30 亿碱基对参考序列，令人意外地发现人类仅编码约 2 万个蛋白质基因（其余大片非编码区深度参与精密调控），并在 2022 年由 T2T 联盟补齐最后 8% 高度重复端粒区域。",
+      "popular_layer": {
+        "background": "测序前科学家普遍猜测人类至少有 10 万个基因，才能撑起如此复杂的大脑与免疫系统。",
+        "core_insight": "图谱揭晓人类蛋白编码基因仅约 2 万个，生命复杂性源自可变剪接、表观修饰与海量非编码 RNA（含 2024 年获诺奖的 microRNA 调控网络）的精密组合；随后二代/三代高通量测序成本下降百万倍，速度超越摩尔定律。",
+        "evolution_chain": "高通量测序与单细胞 RNA 测序联手，正在绘制覆盖人体全部器官的“人类细胞图谱”。",
+        "external_impact": "无创产前基因筛查、新生儿罕见病快检与癌症液体活检已走进全球普通医院。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 IHGSC（Nature, 2004）及 2024 年诺贝尔生理学或医学奖（microRNA）官方资料。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-050",
+            "citation": "International Human Genome Sequencing Consortium. Finishing the euchromatic sequence of the human genome. Nature, 2004, 431: 931–945.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "基因组突破",
+        "高通量测序"
+      ],
+      "keywords": [
+        "人类基因组",
+        "30亿碱基",
+        "microRNA",
+        "高通量测序"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "人类基因组参考图谱与细胞重编程、基因编辑底座",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-kariko-weissman",
+      "title": "卡塔琳·考里科与德鲁·韦斯曼",
+      "english_title": "Katalin Karikó & Drew Weissman",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2005,
+      "end_year": 2023,
+      "year_display": "2005 核苷修饰突破 / 2023 诺贝尔医学奖",
+      "region": "western",
+      "branches": [
+        "microbiology_immunology",
+        "molecular_biology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "chemistry"
+      ],
+      "summary": "2023 年诺贝尔生理学或医学奖得主，历经数十年冷遇坚持探索信使 RNA（mRNA）成药路径，2005 年发现用假尿苷替换尿苷可消除剧烈免疫炎症并大幅提升蛋白表达，为新冠 mRNA 疫苗奠定核心基石。",
+      "popular_layer": {
+        "background": "直接把体外合成的 mRNA 注射进人体曾被视为死胡同：不仅极易被酶降解，更会触发免疫细胞剧烈炎症风暴且几乎造不出目标蛋白。",
+        "core_insight": "匈牙利裔生物化学家考里科（Katalin Karikó）与免疫学家韦斯曼（Drew Weissman）注意到天然 tRNA 富含化学修饰碱基而不会引发炎症，于 2005 年证明只要把合成 mRNA 中的尿苷替换为“假尿苷（Pseudouridine）”，就能同时避开先天免疫警报并让核糖体高效翻译出抗原蛋白。",
+        "evolution_chain": "配合脂质纳米颗粒（LNP）递送外壳，mRNA 疫苗在 2020 年新冠大流行暴发后仅用不到一年便创纪录完成临床获批与数十亿剂接种。",
+        "external_impact": "把疫苗研发从耗时数年的传统病毒培养转变为按病毒基因序列数周快速编码打印的新范式，现正向个体化癌症疫苗扩展。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Karikó et al.（Immunity, 2005）及 2023 年诺贝尔生理学或医学奖官方档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-051",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2023: Katalin Karikó and Drew Weissman.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "mRNA疫苗",
+        "诺贝尔医学奖",
+        "人物"
+      ],
+      "keywords": [
+        "考里科",
+        "韦斯曼",
+        "mRNA疫苗",
+        "假尿苷"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-kariko-weissman.jpg",
+          "caption": "卡塔琳·考里科公开照片（核苷修饰 mRNA 共同发现者）",
+          "credit": "卡塔琳·考里科公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "2005 年考里科与韦斯曼核苷修饰突破支撑现代 mRNA 疫苗",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-sakaguchi-deisseroth",
+      "title": "坂口志文与卡尔·戴瑟罗斯",
+      "english_title": "Shimon Sakaguchi & Karl Deisseroth",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2005,
+      "end_year": 2026,
+      "year_display": "2025 诺奖（外周免疫耐受）/ 2026 诺奖（光遗传学）",
+      "region": "global",
+      "branches": [
+        "microbiology_immunology",
+        "neuroscience_behavior"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "physics"
+      ],
+      "summary": "当代免疫调控与神经工程两大标志性领军者：坂口志文（与布伦科、拉姆斯德尔共享 2025 诺奖）阐明调节性 T 细胞（Treg）防止免疫误伤自身的外周耐受机制；戴瑟罗斯（与赫格曼、纳格尔共享 2026 诺奖）开创用毫秒级蓝光精准开关特定脑神经元的“光遗传学”。",
+      "popular_layer": {
+        "background": "免疫系统如何精准区分敌我、大脑亿万神经元各自负责何种行为，是 21 世纪免疫学与脑科学最核心的两道关卡。",
+        "core_insight": "坂口志文（Shimon Sakaguchi）顶住早期质疑，确证表达 FOXP3 的调节性 T 细胞（Treg）充当免疫系统的“安全卫士”，阻止免疫细胞攻击自身器官；戴瑟罗斯（Karl Deisseroth）则把藻类光敏离子通道蛋白（ChR2）导入特定哺乳动物神经元，首次用一束极细光纤在活体动物脑中毫秒级精准激活或静默目标神经环路。",
+        "evolution_chain": "外周免疫耐受正催生自身免疫病与器官移植抗排斥新疗法，光遗传学则已成为全球数千家神经实验室解析记忆、情绪与帕金森病环路的革命性仪器。",
+        "external_impact": "分别在系统免疫稳态治疗与精准脑科学干预两个维度打开 21 世纪医学新局。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 NobelPrize.org 官方名录（2025 年诺贝尔生理学或医学奖：Brunkow, Ramsdell, Sakaguchi；2026 年诺贝尔生理学或医学奖：Deisseroth, Hegemann, Nagel）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-052",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2025 (Mary E. Brunkow, Fred Ramsdell, Shimon Sakaguchi) & 2026 (Karl Deisseroth, Peter Hegemann, Georg Nagel).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "免疫耐受",
+        "光遗传学",
+        "人物"
+      ],
+      "keywords": [
+        "坂口志文",
+        "戴瑟罗斯",
+        "调节性T细胞",
+        "光遗传学"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-sakaguchi-deisseroth.jpg",
+          "caption": "坂口志文公开照片（外周免疫耐受与调节性 T 细胞发现者）",
+          "credit": "坂口志文公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "外周免疫耐受（2025 诺奖）与光遗传学（2026 诺奖）前沿",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-yamanaka",
+      "title": "山中伸弥",
+      "english_title": "Shinya Yamanaka",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2006,
+      "end_year": 2012,
+      "year_display": "1962–（2006 发现 iPSC / 2012 诺贝尔医学奖）",
+      "region": "global",
+      "branches": [
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "日本干细胞科学家，与约翰·格登共享 2012 年诺贝尔生理学或医学奖，2006 年发现仅向成年皮肤细胞导入四个转录因子（山中因子）即可将其逆转为具备全能分化潜力的诱导多能干细胞（iPSC）。",
+      "popular_layer": {
+        "background": "胚胎干细胞虽能分化成心肌、神经等任意人体组织，却受限于摧毁人类胚胎的伦理争议与移植免疫排斥两大难题。",
+        "core_insight": "山中伸弥（Shinya Yamanaka）系统筛选 24 个候选基因，用逐一剔除法惊讶地发现只需要 Oct4、Sox2、Klf4、c-Myc 四个转录因子，就能在培养皿中直接把成熟皮肤细胞“拨回发育时钟起点”，变成与患者基因完全匹配的诱导多能干细胞（iPSC）。",
+        "evolution_chain": "短短一年后他与汤姆森团队将该方法成功用于人类体细胞，迅速在全球催生出“类器官（Organoids）”培养与自体细胞再生疗法。",
+        "external_impact": "既彻底绕开了人类胚胎伦理困境，又让用患者自身皮肤细胞培养视网膜、心肌与多巴胺神经元修复退行性疾病成为可能。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Takahashi & Yamanaka（Cell, 2006）及 2012 年诺贝尔生理学或医学奖官方档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-053",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2012: Sir John B. Gurdon and Shinya Yamanaka.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "干细胞",
+        "诺贝尔医学奖",
+        "人物"
+      ],
+      "keywords": [
+        "山中伸弥",
+        "Yamanaka",
+        "iPSC",
+        "细胞重编程"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-yamanaka.jpg",
+          "caption": "山中伸弥公开肖像",
+          "credit": "山中伸弥公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "2006 年山中四因子将成体皮肤细胞重编程为多能干细胞（iPSC）",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-ipsc-reprogramming",
+      "title": "诱导多能干细胞（iPSC）体细胞重编程突破",
+      "english_title": "Induced Pluripotent Stem Cells (iPSCs) Reprogramming (2006–2007)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2006,
+      "end_year": 2007,
+      "year_display": "2006–2007",
+      "region": "global",
+      "branches": [
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "仅凭四个转录因子即可抹除成体细胞表观遗传记忆、逆转其发育命运为多能干细胞，重塑发育生物学并打开无胚胎伦理障碍的个体化再生医学大门。",
+      "popular_layer": {
+        "background": "沃丁顿经典的“发育表观遗传坡道”比喻曾认为滚落谷底的成熟细胞极难再爬回山顶。",
+        "core_insight": "iPSC 技术证明成体细胞命运是动态受控的转录因子平衡态，只需输入极少数核心转录开关就能让细胞重新获得分化为神经、肝脏、胰岛或心肌的潜能。",
+        "evolution_chain": "结合 CRISPR 基因编辑后，科学家可先在体外修正患者自体 iPSC 的致病突变，再诱导分化为健康细胞回输体内。",
+        "external_impact": "推动黄斑变性视网膜移植、帕金森病细胞替代临床试验及体外人体迷你器官（类器官）药物毒理筛选。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2012 年诺贝尔生理学或医学奖官方科学背景报告。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-059",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2012: Scientific Background.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "发育突破",
+        "再生医学"
+      ],
+      "keywords": [
+        "iPSC",
+        "体细胞重编程",
+        "山中因子",
+        "类器官"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "成体体细胞经四转录因子重编程逆转为 iPSC 流程",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-paabo",
+      "title": "斯万特·帕博",
+      "english_title": "Svante Pääbo",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2010,
+      "end_year": 2022,
+      "year_display": "1955–（2010 尼安德特人基因组 / 2022 诺奖）",
+      "region": "western",
+      "branches": [
+        "paleogenomics_evo_devo",
+        "genetics_heredity"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "medicine_health"
+      ],
+      "summary": "瑞典演化遗传学家、2022 年诺贝尔生理学或医学奖得主，攻克数万年前化石碎片微痕 DNA 提取防污染难题，完成尼安德特人基因组测序并仅凭一截小指骨发现全新古人类“丹尼索瓦人”，创立古基因组学。",
+      "popular_layer": {
+        "background": "数万年古骨中的 DNA 早已碎成极短片段且被海量细菌与现代操作者 DNA 污染，学界曾普遍认为读取已灭绝古人类核基因组是不可能完成的任务。",
+        "core_insight": "帕博（Svante Pääbo）建立超洁净古 DNA 实验室并开发靶向富集与化学损伤校正算法，2010 年率先公布尼安德特人基因组，震撼证实走出非洲的现代智人曾与尼安德特人发生基因交流（当今欧亚人群基因组中仍保留约 1%–4% 尼安德特人 DNA），并从西伯利亚洞穴指骨中发现此前未知的丹尼索瓦人。",
+        "evolution_chain": "古基因组学把考古骨骼与分子遗传学彻底打通，改写了全球智人迁徙、青藏高原高海拔适应基因（EPAS1 源自丹尼索瓦人）与免疫演化的历史认知。",
+        "external_impact": "揭示了已灭绝古人类基因至今仍在影响现代人的高海拔耐受、疼痛敏感度与新冠等传染病免疫反应。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Green et al.（Science, 2010）及 2022 年诺贝尔生理学或医学奖官方新闻稿。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-054",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2022: Svante Pääbo.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "古基因组学",
+        "诺贝尔医学奖",
+        "人物"
+      ],
+      "keywords": [
+        "帕博",
+        "Pääbo",
+        "尼安德特人",
+        "丹尼索瓦人"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-paabo.jpg",
+          "caption": "斯万特·帕博公开肖像",
+          "credit": "斯万特·帕博公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "2010 年帕博破译尼安德特人与丹尼索瓦人古基因组",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-paleogenomics-neanderthal",
+      "title": "尼安德特人与丹尼索瓦人古基因组测序",
+      "english_title": "Neanderthal & Denisovan Paleogenomics (2010)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2010,
+      "end_year": 2012,
+      "year_display": "2010",
+      "region": "western",
+      "branches": [
+        "paleogenomics_evo_devo",
+        "evolution_ecology"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "medicine_health"
+      ],
+      "summary": "首次从四万年前灭绝古人类骨骼中完整重构核基因组，证实早期现代人与尼安德特人、丹尼索瓦人曾存在跨族群通婚与适应性基因渗入，创立古基因组学新学科。",
+      "popular_layer": {
+        "background": "单凭化石头骨形态，古人类学家长期争论现代智人走出非洲后究竟是彻底替代了欧亚古人类，还是曾发生融合。",
+        "core_insight": "古基因组序列给出了铁证：现代人与尼安德特人、丹尼索瓦人在欧亚大陆相遇并留下可遗传后代，甚至仅凭一根 4 万年前的指骨 DNA 便识别出一个全新古人类分支。",
+        "evolution_chain": "古 DNA 技术现已拓展至猛犸象、古代瘟疫鼠疫杆菌溯源与数千年欧亚农业人群迁徙重建。",
+        "external_impact": "把人类起源研究从静态化石形态对比带入精确到碱基和年代的分子历史重建。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2022 年诺贝尔生理学或医学奖官方科学背景资料。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-060",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2022: Press Release.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "演化突破",
+        "古基因组学"
+      ],
+      "keywords": [
+        "古基因组学",
+        "基因渗入",
+        "丹尼索瓦人",
+        "人类演化"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "古基因组测序揭示智人与尼安德特人、丹尼索瓦人基因交流",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-allison-honjo",
+      "title": "詹姆斯·艾利森与本庶佑",
+      "english_title": "James P. Allison & Tasuku Honjo",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2011,
+      "end_year": 2018,
+      "year_display": "2011 首药获批 / 2018 诺贝尔医学奖",
+      "region": "global",
+      "branches": [
+        "microbiology_immunology"
+      ],
+      "impact_domains": [
+        "medicine_health"
+      ],
+      "summary": "2018 年诺贝尔生理学或医学奖得主，分别发现 T 细胞表面免疫“刹车”蛋白 CTLA-4（艾利森）与 PD-1（本庶佑），开创用抗体松开免疫刹车、动员人体自身免疫系统清除晚期肿瘤的免疫检查点疗法。",
+      "popular_layer": {
+        "background": "过去百年癌症治疗主要依赖手术、放疗和化疗直接杀伤肿瘤，对广泛转移的晚期黑色素瘤与肺癌往往束手无策。",
+        "core_insight": "艾利森（James P. Allison）与本庶佑（Tasuku Honjo）揭示狡猾的癌细胞会利用 T 细胞表面的 CTLA-4 与 PD-1“刹车开关”让免疫卫士陷入休眠；使用单克隆抗体阻断这两个检查点后，被束缚的自身 T 细胞立即苏醒并持久识别清除全身癌细胞。",
+        "evolution_chain": "免疫检查点抑制剂与 CAR-T 细胞疗法、2025 年获诺奖的外周免疫耐受研究共同重塑了现代肿瘤免疫学版图。",
+        "external_impact": "成为继手术、放疗、化疗之后的第四大癌症治疗支柱，令部分以往毫无希望的晚期癌症患者实现长期无病生存。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2018 年诺贝尔生理学或医学奖官方档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-055",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2018: James P. Allison and Tasuku Honjo.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "肿瘤免疫",
+        "诺贝尔医学奖",
+        "人物"
+      ],
+      "keywords": [
+        "艾利森",
+        "本庶佑",
+        "PD-1",
+        "免疫检查点"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-allison-honjo.jpg",
+          "caption": "詹姆斯·艾利森公开照片（免疫检查点疗法共同奠基人）",
+          "credit": "詹姆斯·艾利森公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "CTLA-4 与 PD-1 免疫检查点阻断释放 T 细胞抗癌潜能",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-mrna-vaccines-immunotherapy",
+      "title": "核苷修饰 mRNA 疫苗与免疫检查点抗癌疗法",
+      "english_title": "Nucleoside-Modified mRNA Vaccines & Cancer Checkpoint Immunotherapy (2011–2020)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2020,
+      "end_year": 2023,
+      "year_display": "2011–2023",
+      "region": "global",
+      "branches": [
+        "microbiology_immunology",
+        "molecular_biology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "chemistry"
+      ],
+      "summary": "免疫学在传染病应急防御与晚期肿瘤治疗两条战线双双突破：修饰 mRNA 疫苗按基因序列快速编码抗原，PD-1/CTLA-4 抑制剂释放人体自身 T 细胞抗癌潜能。",
+      "popular_layer": {
+        "background": "21 世纪人类同时面临新发烈性大流行传染病和老龄化恶性肿瘤两大健康威胁。",
+        "core_insight": "核苷化学修饰配脂质纳米颗粒把人体自身细胞变成临时疫苗工厂；免疫检查点阻断则把抗癌靶标从癌细胞本身转向激活宿主免疫微环境，两者均体现了“精准编程人体自身生物机器”的新医学思路。",
+        "evolution_chain": "如今个体化新抗原 mRNA 疫苗正与 PD-1 免疫疗法联合进入黑色素瘤与胰腺癌临床试验。",
+        "external_impact": "在全球新冠疫情防控与晚期实体瘤临床救治中挽救了数以千万计生命。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2018 年与 2023 年诺贝尔生理学或医学奖官方档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-051",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2023: Katalin Karikó and Drew Weissman.",
+            "level": "A"
+          },
+          {
+            "id": "BIO-BIB-055",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2018: James P. Allison and Tasuku Honjo.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "医学突破",
+        "免疫学"
+      ],
+      "keywords": [
+        "mRNA疫苗",
+        "PD-1抑制剂",
+        "肿瘤免疫",
+        "脂质纳米颗粒"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "核苷修饰 mRNA 疫苗与免疫检查点抗癌双线突破",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-bio-covid-mrna-global-genomics",
+      "title": "全球病原基因组实时监测与 mRNA 疫苗大规模应急落地",
+      "english_title": "Global Real-Time Pathogen Genomics & Rapid mRNA Vaccine Rollout (2020–2023)",
+      "node_kind": "milestone",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2020,
+      "end_year": 2023,
+      "year_display": "2020–2023",
+      "region": "global",
+      "branches": [
+        "microbiology_immunology",
+        "genetics_heredity"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "computer_info"
+      ],
+      "summary": "2020 年初新冠病毒全基因组在数日内完成测定并全球共享，各国科研团队依托 mRNA、腺病毒载体与重组蛋白平台创纪录推出多款疫苗，同时实现千万级病毒变异株实时系统发育追踪。",
+      "popular_layer": {
+        "background": "历史上新发传染病从发现病原到疫苗上市往往需要五至十年以上。",
+        "core_insight": "高通量测序、生物信息共享数据库（GISAID）、冷冻电镜刺突蛋白构象锁定与核苷修饰 mRNA 平台无缝衔接，使人类首次在十一个月内完成新发大流行疫苗从序列设计到全球大规模接种。",
+        "evolution_chain": "这次史无前例的全球大考永久重塑了传染病预警、疫苗快速响应平台与开放科学协同机制。",
+        "external_impact": "证明数十年看似冷门的基础生物化学与结构生物学积累，在重大公共卫生危机中具有决定性护佑力量。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2023 年诺贝尔生理学或医学奖官方背景报告与世界卫生组织档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-051",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2023: Katalin Karikó and Drew Weissman.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "公共卫生",
+        "基因组监测"
+      ],
+      "keywords": [
+        "病原基因组",
+        "应急疫苗",
+        "GISAID",
+        "开放科学"
+      ]
+    },
+    {
+      "id": "con-bio-programmable-life-systems",
+      "title": "可编程合成生物学、表观重编程与系统免疫调控范式",
+      "english_title": "Programmable Synthetic Biology, Epigenetic Reprogramming & Systems Immunology",
+      "node_kind": "concept",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2023,
+      "end_year": 2026,
+      "year_display": "2006–2026",
+      "region": "global",
+      "branches": [
+        "synthetic_gene_editing",
+        "cell_developmental",
+        "microbiology_immunology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "21 世纪生命科学的核心范式跃迁：从被动观察解剖跃升为对基因组（CRISPR）、细胞命运（iPSC）、蛋白质折叠（AlphaFold）、免疫平衡（检查点/Treg）与神经环路（光遗传学）的全方位精准编程。",
+      "popular_layer": {
+        "background": "过去三百年生物学主要回答“生命由什么构成、如何演化”，如今技术工具箱已使人类具备按需求重编生命过程的能力。",
+        "core_insight": "核酸序列、表观开关、蛋白三维结构与免疫/神经细胞网络均可作为可设计、可定量建模的工程模块，生物医学由此进入与人工智能深度融合的系统编程时代。",
+        "evolution_chain": "能力越强大，生物安全与生殖系基因编辑伦理共识也越发成为国际科学共同体的核心议题。",
+        "external_impact": "正在重塑全球医药研发模式、绿色生物制造与人类健康衰老干预前沿。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2012–2026 年诺贝尔生理学或医学奖及化学奖官方科学评述综合提炼。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-052",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2025 (Mary E. Brunkow, Fred Ramsdell, Shimon Sakaguchi) & 2026 (Karl Deisseroth, Peter Hegemann, Georg Nagel).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "科学概念",
+        "可编程生命"
+      ],
+      "keywords": [
+        "合成生物学",
+        "系统免疫",
+        "表观重编程",
+        "光遗传学"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era08-ipsc-mrna-optogenetics.svg",
+          "caption": "iPSC、mRNA、系统免疫与光遗传学构成可编程生命科学范式",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-bio-regenerative-precision-medicine",
+      "title": "再生医学、肿瘤免疫治愈希望与人类演化史改写",
+      "english_title": "Regenerative Medicine, Cancer Immunotherapy & Rewritten Human Origins",
+      "node_kind": "impact",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "year": 2025,
+      "end_year": 2026,
+      "year_display": "2018–2026",
+      "region": "global",
+      "branches": [
+        "cell_developmental",
+        "microbiology_immunology",
+        "paleogenomics_evo_devo"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "iPSC 干细胞与基因编辑推动遗传病与退行性疾病走向根治性再生医学，肿瘤免疫与 mRNA 平台重塑临床抗癌与防疫，古基因组学则彻底刷新了人类对自身起源的认知。",
+      "popular_layer": {
+        "background": "21 世纪生命科学突破正以前所未有的速度从顶尖实验室直接跨越到医院病床与公众视野。",
+        "core_insight": "免疫检查点抑制剂与调节性 T 细胞调控让我们得以双向微调免疫平衡；iPSC、CRISPR 与 AlphaFold 协同压缩新药与细胞疗法研发周期；古基因组学则证明全人类共同携带多元演化遗产。",
+        "evolution_chain": "面对成本可及性与基因伦理治理挑战，普惠精准医疗将成为下一个十年的核心命题。",
+        "external_impact": "深刻改写临床医学治疗上限、公共卫生应急能力以及全人类对生命与演化共同体的理解。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 2018–2026 年诺贝尔生理学或医学奖官方公共影响综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-052",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2025 (Mary E. Brunkow, Fred Ramsdell, Shimon Sakaguchi) & 2026 (Karl Deisseroth, Peter Hegemann, Georg Nagel).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代生命科学",
+        "跨领域影响",
+        "精准医疗",
+        "再生医学"
+      ],
+      "keywords": [
+        "再生医学",
+        "精准医疗",
+        "肿瘤免疫",
+        "人类起源"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "eb08-01",
+      "source": "mil-bio-asilomar-hgp-launch",
+      "target": "brk-bio-human-genome-completed",
+      "relation_type": "catalyzed",
+      "label": "十三年跨国协同完成参考图谱",
+      "note": "1990 年启动的国际人类基因组计划于 2003 年提前完成人类 30 亿碱基参考序列测定。"
+    },
+    {
+      "id": "eb08-02",
+      "source": "sci-bio-venter-collins",
+      "target": "brk-bio-human-genome-completed",
+      "relation_type": "authored_or_led",
+      "label": "公私双轨竞速交出人类基因组",
+      "note": "柯林斯公营联盟与文特尔鸟枪法团队共同加速完成人类基因组测序并推动合成生物学。"
+    },
+    {
+      "id": "eb08-03",
+      "source": "sci-bio-venter-collins",
+      "target": "con-bio-programmable-life-systems",
+      "relation_type": "authored_or_led",
+      "label": "全基因组合成开启可编程细胞",
+      "note": "文特尔团队 2010 年化学合成全套细菌基因组，示范了从读生命迈向写生命。"
+    },
+    {
+      "id": "eb08-04",
+      "source": "brk-bio-dolly-cloning",
+      "target": "sci-bio-yamanaka",
+      "relation_type": "catalyzed",
+      "label": "核移植重编程启发寻找转录因子",
+      "note": "多莉克隆证实成体细胞可逆转全能性，直接启发山中伸弥筛出四个核心重编程因子。"
+    },
+    {
+      "id": "eb08-05",
+      "source": "sci-bio-yamanaka",
+      "target": "brk-bio-ipsc-reprogramming",
+      "relation_type": "authored_or_led",
+      "label": "四因子将皮肤细胞逆转为 iPSC",
+      "note": "山中伸弥于 2006 年建立无需卵母细胞的诱导多能干细胞重编程技术。"
+    },
+    {
+      "id": "eb08-06",
+      "source": "brk-bio-ipsc-reprogramming",
+      "target": "con-bio-programmable-life-systems",
+      "relation_type": "authored_or_led",
+      "label": "确立细胞命运可逆重编程范式",
+      "note": "iPSC 技术使分化细胞表观命运成为可精准操控的再生医学模块。"
+    },
+    {
+      "id": "eb08-07",
+      "source": "brk-bio-pcr-amplification",
+      "target": "sci-bio-paabo",
+      "relation_type": "verified_or_enabled",
+      "label": "PCR 与高通量测序赋能古 DNA 提取",
+      "note": "微量扩增与防污染测序算法使帕博得以从四万年前化石碎片重构完整古人类基因组。"
+    },
+    {
+      "id": "eb08-08",
+      "source": "sci-bio-paabo",
+      "target": "brk-bio-paleogenomics-neanderthal",
+      "relation_type": "authored_or_led",
+      "label": "破译尼安德特与丹尼索瓦基因组",
+      "note": "帕博证实早期现代人与灭绝古人类存在基因交流并创立古基因组学。"
+    },
+    {
+      "id": "eb08-09",
+      "source": "brk-bio-paleogenomics-neanderthal",
+      "target": "imp-bio-regenerative-precision-medicine",
+      "relation_type": "impacted",
+      "label": "刷新人类演化史与免疫基因溯源",
+      "note": "古基因组研究改写智人迁徙史并揭示古人类渗入基因对现代人免疫与高原适应的影响。"
+    },
+    {
+      "id": "eb08-10",
+      "source": "sci-bio-allison-honjo",
+      "target": "brk-bio-mrna-vaccines-immunotherapy",
+      "relation_type": "authored_or_led",
+      "label": "发现 CTLA-4 与 PD-1 免疫刹车",
+      "note": "艾利森与本庶佑开创阻断免疫检查点、释放自身 T 细胞清除晚期肿瘤的新疗法。"
+    },
+    {
+      "id": "eb08-11",
+      "source": "sci-bio-allison-honjo",
+      "target": "imp-bio-regenerative-precision-medicine",
+      "relation_type": "impacted",
+      "label": "确立肿瘤免疫第四大抗癌支柱",
+      "note": "免疫检查点抑制剂改写黑色素瘤、肺癌等多种晚期恶性肿瘤的临床生存结局。"
+    },
+    {
+      "id": "eb08-12",
+      "source": "sci-bio-kariko-weissman",
+      "target": "brk-bio-mrna-vaccines-immunotherapy",
+      "relation_type": "authored_or_led",
+      "label": "假尿苷修饰消除炎症促成 mRNA 疫苗",
+      "note": "考里科与韦斯曼于 2005 年攻克体外合成 mRNA 致炎与低表达瓶颈。"
+    },
+    {
+      "id": "eb08-13",
+      "source": "sci-bio-kariko-weissman",
+      "target": "mil-bio-covid-mrna-global-genomics",
+      "relation_type": "verified_or_enabled",
+      "label": "十年冷板凳积累支撑应急疫苗落地",
+      "note": "核苷修饰技术使新冠 mRNA 疫苗在不到一年内创纪录完成研发与全球接种。"
+    },
+    {
+      "id": "eb08-14",
+      "source": "brk-bio-human-genome-completed",
+      "target": "mil-bio-covid-mrna-global-genomics",
+      "relation_type": "verified_or_enabled",
+      "label": "高通量测序支撑全球病原实时追踪",
+      "note": "成熟的高通量基因组测序与开放数据平台让全球科学家得以实时监测病毒变异演化。"
+    },
+    {
+      "id": "eb08-15",
+      "source": "brk-bio-mrna-vaccines-immunotherapy",
+      "target": "imp-bio-regenerative-precision-medicine",
+      "relation_type": "impacted",
+      "label": "重塑传染病防控与精准肿瘤治疗",
+      "note": "mRNA 疫苗与免疫检查点疗法正联合迈向个体化肿瘤疫苗与精准免疫时代。"
+    },
+    {
+      "id": "eb08-16",
+      "source": "sci-bio-sakaguchi-deisseroth",
+      "target": "con-bio-programmable-life-systems",
+      "relation_type": "authored_or_led",
+      "label": "外周免疫耐受与光遗传学双翼推进",
+      "note": "调节性 T 细胞免疫稳态（2025 诺奖）与光控神经环路（2026 诺奖）拓展可编程生命边界。"
+    },
+    {
+      "id": "eb08-17",
+      "source": "sci-bio-sakaguchi-deisseroth",
+      "target": "imp-bio-regenerative-precision-medicine",
+      "relation_type": "impacted",
+      "label": "赋能自身免疫病治疗与精准脑干预",
+      "note": "Treg 细胞调控与光遗传学环路解析正在催生新一代自身免疫及神经疾病精准疗法。"
+    },
+    {
+      "id": "eb08-18",
+      "source": "con-bio-programmable-life-systems",
+      "target": "imp-bio-regenerative-precision-medicine",
+      "relation_type": "impacted",
+      "label": "系统编程范式全面落地精准医学",
+      "note": "基因编辑、细胞重编程与系统免疫协同把生命科学推向根治性精准医疗时代。"
+    }
+  ]
+}

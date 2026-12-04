@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">古典解剖、肺循环与本草医学传统（Classical Medicine &amp; Anatomy）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">古希腊体液学说、中国脏腑辨证与中世纪伊斯兰肺循环实证共同构成前近代生命科学基座</text>
+
+  <rect x="24" y="72" width="292" height="258" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">① 希波克拉底—盖伦体系与肺循环突破</text>
+  <rect x="52" y="114" width="236" height="44" rx="8" fill="#fef3c7" stroke="#b45309"/>
+  <text x="170" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">四体液平衡：血液 / 黏液 / 黄胆汁 / 黑胆汁</text>
+  <text x="170" y="150" text-anchor="middle" font-size="10" fill="#92400e">摆脱神罚致病观，转向自然观察与临床记录</text>
+  <text x="170" y="176" text-anchor="middle" font-size="12" font-weight="700" fill="#16a34a">↓ 1242 伊本·纳菲斯修正盖伦</text>
+  <rect x="52" y="186" width="236" height="58" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="170" y="208" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">右心室 → 肺动脉 → 肺换气 → 左心室</text>
+  <text x="170" y="228" text-anchor="middle" font-size="10.5" fill="#166534">指出心室中隔无微孔，首次阐明肺循环路径</text>
+  <text x="170" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">亚里士多德动物分类与泰奥弗拉斯托斯植物学</text>
+  <text x="170" y="304" text-anchor="middle" font-size="11.5" fill="#475569">确立“按形态解剖归类生命”的博物学传统</text>
+
+  <rect x="330" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="473" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">② 《黄帝内经》与张仲景临床辨证</text>
+  <circle cx="473" cy="176" r="52" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="473" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">整体动态平衡</text>
+  <text x="473" y="188" text-anchor="middle" font-size="10.5" fill="#15803d">脏腑 · 气血 · 季节节律</text>
+  <text x="473" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#0d9488">《伤寒杂病论》（约 205）确立六经辨证</text>
+  <text x="473" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">积累系统本草药效、疫病观察与处方经验</text>
+  <text x="473" y="304" text-anchor="middle" font-size="11.5" fill="#475569">为明代《本草纲目》博物分类奠定深厚基础</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">血液闭合循环与显微生命世界开启（Circulation &amp; Microscopy）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">维萨里实证解剖、哈维定量血液循环与列文虎克显微镜发现细菌，开启近代实验生物学</text>
+
+  <rect x="24" y="72" width="292" height="258" rx="10" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+  <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#be123c">① 哈维血液闭合双循环（1628）</text>
+  <ellipse cx="170" cy="180" rx="88" ry="52" fill="none" stroke="#be123c" stroke-width="2.6"/>
+  <rect x="132" y="164" width="76" height="32" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.8"/>
+  <text x="170" y="184" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9f1239">心脏泵血</text>
+  <text x="170" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#be123c">动脉流出 → 静脉瓣单向回流</text>
+  <text x="170" y="248" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d9488">1661 马尔皮基显微镜实证毛细血管</text>
+  <text x="170" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">以每小时泵血量定量计算证伪盖伦旧说</text>
+  <text x="170" y="304" text-anchor="middle" font-size="11.5" fill="#475569">1543 维萨里《人体的构造》革新人体解剖</text>
+
+  <rect x="330" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="473" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">② 显微镜开启细胞与微生物界</text>
+  <circle cx="473" cy="176" r="54" fill="#dcfce7" stroke="#16a34a" stroke-width="2.2"/>
+  <circle cx="452" cy="164" r="10" fill="#0d9488" fill-opacity="0.7"/>
+  <ellipse cx="490" cy="178" rx="16" ry="7" fill="#15803d" fill-opacity="0.75"/>
+  <circle cx="464" cy="196" r="7" fill="#0284c7" fill-opacity="0.75"/>
+  <text x="473" y="248" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">1665 胡克“细胞” · 1676 列文虎克细菌</text>
+  <text x="473" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">同期 1578 李时珍《本草纲目》系统归类动植物</text>
+  <text x="473" y="304" text-anchor="middle" font-size="11.5" fill="#475569">1668 雷迪纱布对照实验首次质疑自然发生说</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">重组 DNA、PCR 扩增与三域生命树（Recombinant DNA, PCR &amp; Genomics）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">基因工程、桑格测序、PCR、杂交水稻与体细胞克隆把生物学从“解读生命”推向“读写生命”</text>
+
+  <rect x="24" y="72" width="292" height="258" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">① 重组 DNA（1973）与 PCR 指数扩增</text>
+  <circle cx="110" cy="176" r="34" fill="none" stroke="#0d9488" stroke-width="4"/>
+  <path d="M 110 142 A 34 34 0 0 1 144 176" fill="none" stroke="#be123c" stroke-width="5"/>
+  <text x="110" y="180" text-anchor="middle" font-size="10.5" font-weight="700" fill="#115e59">重组质粒</text>
+  <rect x="172" y="142" width="122" height="68" rx="8" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="233" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">PCR 热循环（1983）</text>
+  <text x="233" y="184" text-anchor="middle" font-size="10.5" fill="#0369a1">1 → 2 → 4 → 2³⁰ 份</text>
+  <text x="233" y="200" text-anchor="middle" font-size="9.5" fill="#0369a1">Taq 耐热聚合酶自动化</text>
+  <text x="170" y="246" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">1977 桑格双脱氧测序法开启基因组读取时代</text>
+  <text x="170" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">1975 阿西洛马会议确立基因工程安全自律</text>
+  <text x="170" y="304" text-anchor="middle" font-size="11.5" fill="#475569">细菌工程生产人胰岛素开创现代生物制药</text>
+
+  <rect x="330" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="473" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">② 古菌三域生命树、杂交稻与克隆多莉</text>
+  <rect x="354" y="116" width="72" height="40" rx="6" fill="#dbeafe" stroke="#1d4ed8"/>
+  <text x="390" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">细菌域</text>
+  <rect x="437" y="116" width="72" height="40" rx="6" fill="#fef3c7" stroke="#b45309"/>
+  <text x="473" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">古菌域</text>
+  <rect x="520" y="116" width="72" height="40" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="556" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">真核域</text>
+  <text x="473" y="182" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">1977 沃斯依据 rRNA 序列重构生命之树</text>
+  <rect x="358" y="198" width="230" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="473" y="218" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">1973 袁隆平三系杂交水稻 · 1996 克隆羊多莉</text>
+  <text x="473" y="236" text-anchor="middle" font-size="10" fill="#15803d">1990 国际人类基因组计划正式启动</text>
+  <text x="473" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">杂交优势利用大幅提升全球水稻单产保障粮安</text>
+  <text x="473" y="304" text-anchor="middle" font-size="11.5" fill="#475569">哺乳动物体细胞克隆证实分化细胞全能性</text>
+</svg>

@@ -1,0 +1,892 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "biology",
+  "era_id": "era-01",
+  "title": "古典博物学与医学",
+  "description": "截至 1542 年，涵盖希波克拉底临床观察、泰奥弗拉斯托斯植物学、盖伦解剖体系、《黄帝内经》与张仲景临床辨证，以及伊本·纳菲斯发现肺循环。",
+  "nodes": [
+    {
+      "id": "sci-bio-hippocrates",
+      "title": "希波克拉底",
+      "english_title": "Hippocrates of Kos",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": -400,
+      "end_year": -370,
+      "year_display": "约前460–约前370",
+      "region": "western",
+      "branches": [
+        "natural_history_anatomy",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "古希腊医学之父，率先把疾病从神罚与巫术解释中剥离，主张依据气候、饮食与体液失衡等自然原因进行长期临床病例记录与预后判断。",
+      "popular_layer": {
+        "background": "公元前 5 世纪地中海世界普遍认为癫痫、瘟疫等疾病源自神灵震怒，治疗依赖祭祀与神庙占卜。",
+        "core_insight": "希波克拉底（Hippocrates）学派在《论圣病》中明确主张癫痫与其他疾病一样具有自然生理成因，并以血液、黏液、黄胆汁、黑胆汁四体液平衡解释健康与病变，强调床旁系统观察与饮食起居调理。",
+        "evolution_chain": "他的自然致病观经盖伦系统化后主导欧洲与伊斯兰医学近两千年，直至近代解剖学与病理学兴起。",
+        "external_impact": "归于其学派名下的《希波克拉底誓言》至今仍是全球医生职业伦理与患者隐私保护的象征基石。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据《希波克拉底文集》研究及 Porter（1997）医学史通史。",
+        "controversies": [
+          {
+            "topic": "《希波克拉底文集》的作者归属与四体液说的历史评价",
+            "positions": [
+              "传统叙述常把《希波克拉底文集》六十余篇论著全部归于希波克拉底本人。",
+              "现代古典医学史考证指出，该文集由前 5 至前 4 世纪多位科斯学派与克尼多斯学派医生共同撰写，四体液说虽在现代生理学上已被淘汰，但其“拒绝超自然解释、坚持临床病历观察”的方法论具有里程碑意义。"
+            ],
+            "takeaway": "希波克拉底代表了西方医学脱离巫术、走向理性自然观察的关键历史转折。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "BIO-BIB-001",
+            "citation": "Porter, R. The Greatest Benefit to Mankind: A Medical History of Humanity. W. W. Norton, 1997.",
+            "level": "B"
+          },
+          {
+            "id": "BIO-BIB-002",
+            "citation": "Mayr, E. The Growth of Biological Thought: Diversity, Evolution, and Inheritance. Harvard University Press, 1982.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "医学史",
+        "临床观察",
+        "人物"
+      ],
+      "keywords": [
+        "希波克拉底",
+        "四体液说",
+        "论圣病",
+        "医学伦理"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-hippocrates.jpg",
+          "caption": "希波克拉底历史肖像",
+          "credit": "希波克拉底历史胸像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "希波克拉底四体液平衡观与古典医学体系示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-bio-humoral-natural-history",
+      "title": "四体液平衡观与古典生物分类传统",
+      "english_title": "Humoral Balance Theory & Classical Natural History",
+      "node_kind": "concept",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": -350,
+      "end_year": 1542,
+      "year_display": "前5世纪–16世纪",
+      "region": "global",
+      "branches": [
+        "natural_history_anatomy",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "古希腊以四体液平衡解释人体健康，以“自然阶梯”和形态特征归类动植物；古代中国则以阴阳脏腑平衡与本草性味建立整体生命认知。",
+      "popular_layer": {
+        "background": "在显微镜、解剖法规与化学分析出现之前，人类只能依托肉眼形态、生态环境与临床症状来梳理繁复的生命世界。",
+        "core_insight": "东西方古典生命观不约而同地强调“动态平衡”：健康即体液或气血的和谐，失衡即生病；同时学者尝试按栖息地、繁殖方式或药用功效将数百种动植物分门别类。",
+        "evolution_chain": "这套定性框架维持了近两千年，直到 16–18 世纪被血液循环实证、细胞显微镜观测与林奈双名法逐项重塑。",
+        "external_impact": "奠定了古代医院膳食调理、本草药典编纂与博物学标本观察的长期传统。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Mayr（1982）生物学思想史与 Porter（1997）综合梳理。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-002",
+            "citation": "Mayr, E. The Growth of Biological Thought: Diversity, Evolution, and Inheritance. Harvard University Press, 1982.",
+            "level": "B"
+          },
+          {
+            "id": "BIO-BIB-001",
+            "citation": "Porter, R. The Greatest Benefit to Mankind: A Medical History of Humanity. W. W. Norton, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "科学概念",
+        "博物学"
+      ],
+      "keywords": [
+        "四体液",
+        "自然阶梯",
+        "古典分类",
+        "整体观"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "东西方古典整体生命观与博物分类传统",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-bio-spontaneous-generation",
+      "title": "自然发生说与物种不变观念",
+      "english_title": "Spontaneous Generation & Fixity of Species",
+      "node_kind": "concept",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": -330,
+      "end_year": 1542,
+      "year_display": "前4世纪–16世纪",
+      "region": "western",
+      "branches": [
+        "evolution_ecology",
+        "microbiology_immunology"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "古典时代普遍相信腐肉可自发化生蛆虫、淤泥可生蛙类，且每种生物自诞生起便拥有永恒不变的本质，成为近代生物学所要突破的两大核心旧范式。",
+      "popular_layer": {
+        "background": "古人无法用肉眼看见苍蝇产卵或空气中的微生物孢子，观察到潮湿腐败有机物中凭空冒出小虫便以为生命可由无生命泥土直接化生。",
+        "core_insight": "自然发生说认为特定条件下非生命物质可自发产生低等生物；本质论物种观则认定每种生物对应永恒固定的理想型，物种既不会灭绝也不会演变。",
+        "evolution_chain": "这两大观念直到 17–19 世纪才分别被雷迪、斯帕兰扎尼与巴斯德的对照灭菌实验，以及居维叶化石灭绝证据与达尔文自然选择彻底终结。",
+        "external_impact": "深刻影响了中世纪神学创世秩序观，也反过来促使近代生物学家发明严密的对照实验设计来逐项证伪。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Mayr（1982）关于本质论与自然发生说演变的系统论述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-002",
+            "citation": "Mayr, E. The Growth of Biological Thought: Diversity, Evolution, and Inheritance. Harvard University Press, 1982.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "科学概念",
+        "旧范式"
+      ],
+      "keywords": [
+        "自然发生说",
+        "物种不变",
+        "本质论",
+        "旧范式"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "古典本质论物种观与自然发生说旧范式示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-theophrastus",
+      "title": "泰奥弗拉斯托斯",
+      "english_title": "Theophrastus",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": -300,
+      "end_year": -287,
+      "year_display": "约前371–约前287",
+      "region": "western",
+      "branches": [
+        "natural_history_anatomy",
+        "evolution_ecology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "engineering_materials"
+      ],
+      "summary": "亚里士多德的继承人与西方植物学之父，在《植物研究》与《植物本原》中系统描述 500 余种植物，按乔木、灌木、亚灌木和草本分类并探讨植物与气候土壤的生态关系。",
+      "popular_layer": {
+        "background": "此前人类对植物的记载大多零散附属于药方或农谚，缺乏以植物本身形态与生长规律为中心的系统分类。",
+        "core_insight": "泰奥弗拉斯托斯（Theophrastus）不仅细心区分单子叶与双子叶种子萌发差异、记录枣椰树雌雄异株授粉现象，还分析不同气候、海拔与土壤对植物形态的影响。",
+        "evolution_chain": "他的植物形态术语与分类框架在文艺复兴重新发现后，直接滋养了切萨尔皮诺与林奈的现代植物分类学。",
+        "external_impact": "为地中海园艺嫁接、林业木材选材及古典药用植物学提供了权威参考。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据《植物研究》（Historia Plantarum）英译本及 Morton 植物学史专著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-003",
+            "citation": "Morton, A. G. History of Botanical Science. Academic Press, 1981.",
+            "level": "B"
+          },
+          {
+            "id": "BIO-BIB-002",
+            "citation": "Mayr, E. The Growth of Biological Thought: Diversity, Evolution, and Inheritance. Harvard University Press, 1982.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "植物学",
+        "分类学",
+        "人物"
+      ],
+      "keywords": [
+        "泰奥弗拉斯托斯",
+        "植物研究",
+        "植物学之父",
+        "生态"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-theophrastus.jpg",
+          "caption": "泰奥弗拉斯托斯历史肖像",
+          "credit": "泰奥弗拉斯托斯历史胸像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "泰奥弗拉斯托斯植物形态分类与古典博物学传统",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-bio-alexandria-baghdad-medicine",
+      "title": "亚历山大里亚解剖学派与巴格达医院临床制度",
+      "english_title": "Alexandrian Anatomy School & Baghdad Teaching Hospitals",
+      "node_kind": "milestone",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": -280,
+      "end_year": 1100,
+      "year_display": "前3世纪–11世纪",
+      "region": "global",
+      "branches": [
+        "natural_history_anatomy",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "希腊化时期亚历山大里亚的赫罗菲卢斯率先开展系统人体解剖并区分动静脉与神经，中世纪巴格达与开罗则建立分科住院、临床教学与行医考核的近代医院雏形。",
+      "popular_layer": {
+        "background": "在古代世界，人体解剖长期受宗教与习俗禁忌限制，医疗实践也多为游医个体行医。",
+        "core_insight": "公元前 3 世纪赫罗菲卢斯（Herophilus）在亚历山大里亚证实大脑主司思维并区分感觉与运动神经；9–11 世纪伊斯兰世界建立公共教学医院（Bimaristan），实行内科、外科、眼科分科住院、免费收治与医师执业考试，伊本·西那（Avicenna）的《医典》成为欧亚通用教材。",
+        "evolution_chain": "解剖实证传统与医院临床制度经西班牙和意大利传入欧洲大学医学院，直接孕育了帕多瓦与博洛尼亚解剖学派。",
+        "external_impact": "塑造了人类现代分科医院管理、病历随访与临床教学体系的历史原型。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Porter（1997）关于亚历山大里亚学派及伊斯兰医院制度的医学史梳理。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-001",
+            "citation": "Porter, R. The Greatest Benefit to Mankind: A Medical History of Humanity. W. W. Norton, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "机构建制",
+        "医院制度"
+      ],
+      "keywords": [
+        "亚历山大里亚",
+        "赫罗菲卢斯",
+        "巴格达医院",
+        "伊本·西那"
+      ]
+    },
+    {
+      "id": "brk-bio-huangdi-neijing",
+      "title": "《黄帝内经》与脏腑经络整体医学观",
+      "english_title": "Huangdi Neijing & Holistic Organ-Meridian Medicine",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": -200,
+      "end_year": 100,
+      "year_display": "约前2世纪–1世纪（战国至两汉编定）",
+      "region": "chinese",
+      "branches": [
+        "physiology_metabolism",
+        "natural_history_anatomy"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "中国现存最早的医学理论典籍，综合《素问》与《灵枢》，构建以阴阳五行、脏腑功能、气血流行与四季气候节律为核心的整体生命与养生医学体系。",
+      "popular_layer": {
+        "background": "先秦至两汉时期中国医学从巫祝祝由分离，迫切需要把零散针灸、脉诊与解剖观察整合成可传承的理论框架。",
+        "core_insight": "《黄帝内经》记载“心主身之血脉”“流行不止，环周不休”，将人体视为与自然节律共振的有机整体，提出“治未病”的预防医学理念，并记载了消化道长度比例等早期实体解剖观测。",
+        "evolution_chain": "该书奠定了两千年东亚传统医学的理论基座，直接滋养了东汉张仲景临床辨证与明代李时珍《本草纲目》。",
+        "external_impact": "深刻塑造了东亚地区的饮食养生、针灸诊疗与预防保健文化。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据《黄帝内经》传世本及李约瑟《中国科学技术史》第六卷医学分册研究。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-004",
+            "citation": "Needham, J., & Lu, G.-D. Science and Civilisation in China, Vol. 6, Part 6: Medicine. Cambridge University Press, 2000.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "中国传统",
+        "著作出版",
+        "整体医学"
+      ],
+      "keywords": [
+        "黄帝内经",
+        "脏腑",
+        "治未病",
+        "传统医学"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "《黄帝内经》整体动态平衡与东亚传统医学框架",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-galen",
+      "title": "克劳狄乌斯·盖伦",
+      "english_title": "Galen of Pergamon",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": 170,
+      "end_year": 210,
+      "year_display": "129–约216",
+      "region": "western",
+      "branches": [
+        "natural_history_anatomy",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "罗马帝国时期最具影响力的医学家与解剖学家，通过动物活体解剖证实动脉内流淌的是血液（推翻动脉充气说）并阐明喉返神经与肾脏泌尿功能，其解剖体系主导西方医学逾 1,300 年。",
+      "popular_layer": {
+        "background": "罗马法律禁止常规解剖人体尸体，早年担任角斗士外科医生的盖伦（Galen）主要通过解剖猕猴、猪和牛羊来推断人体结构。",
+        "core_insight": "盖伦用活体结扎实验证明输尿管将尿液从肾脏送往膀胱、切断猪喉返神经会立刻失声（证实大脑通过神经控制发声），并构建了以肝、心、脑三大器官与三类“灵气”为核心的生理系统。",
+        "evolution_chain": "受限于以动物推人，盖伦错误设想心脏左右心室中隔存在不可见微孔让血液渗漏；13 世纪伊本·纳菲斯与 16–17 世纪维萨里、哈维正是通过逐项检验并修正盖伦失误开启了近代解剖与生理学。",
+        "external_impact": "他的数百卷著作经阿拉伯文与拉丁文流传，成为中世纪欧洲大学医学院的绝对权威教材。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Porter（1997）与 Nutton 古代医学史专著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-001",
+            "citation": "Porter, R. The Greatest Benefit to Mankind: A Medical History of Humanity. W. W. Norton, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "解剖学",
+        "生理学",
+        "人物"
+      ],
+      "keywords": [
+        "盖伦",
+        "Galen",
+        "三灵气",
+        "动物解剖"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-galen.jpg",
+          "caption": "克劳狄乌斯·盖伦历史肖像",
+          "credit": "盖伦历史版画肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "盖伦动物解剖生理体系与后世肺循环修正对照",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-galenic-anatomy",
+      "title": "盖伦解剖学与三灵气生理体系",
+      "english_title": "Galenic Anatomy & Tripartite Spirit Physiology",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": 175,
+      "end_year": 200,
+      "year_display": "约175–200",
+      "region": "western",
+      "branches": [
+        "natural_history_anatomy",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "古代西方最完备的实验解剖与生理学总成，确立动脉含血、神经源于脑脊髓等正确实证，但也留下心室中隔微孔与血液消耗说等后世科学革命核心靶标。",
+      "popular_layer": {
+        "background": "古罗马医疗界学派林立，迫切需要一套能把解剖结构、器官功能与临床处方融为一体的权威体系。",
+        "core_insight": "盖伦体系将静脉血归于肝脏生成（自然灵气）、动脉血归于心脏混合空气（生命灵气）、神经冲动归于大脑分配（动物灵气），认为血液流向全身组织即被消耗而无需循环。",
+        "evolution_chain": "该体系在欧洲统治逾千年，直至 1543 年维萨里直接解剖人体纠错、1628 年哈维以血流量计算推翻血液消耗说。",
+        "external_impact": "使“通过实验结扎检验器官功能”的方法得以存续，同时构建了古典西医放血与草药复方体系。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Porter（1997）与 Magner（2002）生命科学史。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-005",
+            "citation": "Magner, L. N. A History of the Life Sciences (3rd ed.). Marcel Dekker, 2002.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "解剖学",
+        "体系构建"
+      ],
+      "keywords": [
+        "盖伦体系",
+        "心室中隔",
+        "动物实验",
+        "三灵气"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "盖伦解剖体系与中世纪肺循环实证突破对照",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-zhang-zhongjing",
+      "title": "张仲景",
+      "english_title": "Zhang Zhongjing",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": 205,
+      "end_year": 219,
+      "year_display": "约150–约219（《伤寒杂病论》约205）",
+      "region": "chinese",
+      "branches": [
+        "physiology_metabolism",
+        "microbiology_immunology"
+      ],
+      "impact_domains": [
+        "medicine_health"
+      ],
+      "summary": "东汉临床医学家，面对东汉末年大瘟疫系统总结外感热病与内伤杂病诊疗规律，撰成《伤寒杂病论》确立辨证论治临床体系。",
+      "popular_layer": {
+        "background": "东汉末年连年大疫导致张仲景宗族十去其七，促使他博采众方并结合亲身救治记录总结热病演变规律。",
+        "core_insight": "《伤寒杂病论》（后世析为《伤寒论》与《金匮要略》）把急性传染热病的发展阶段归纳为“六经辨证”，针对不同证候给出配伍严谨、剂量清晰的经典方剂（经方），将《黄帝内经》理论真正落到临床实操。",
+        "evolution_chain": "他的方证对应模式成为东亚临床医学近两千年的核心规范，并与后世温病学派共同应对多次大规模传染病。",
+        "external_impact": "其记录的大量植物与矿物复方为现代天然产物药理学与活性成分筛选留下了珍贵历史经验库。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据《伤寒论》宋刻本传统及 Needham & Lu（2000）中国医学史研究。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-004",
+            "citation": "Needham, J., & Lu, G.-D. Science and Civilisation in China, Vol. 6, Part 6: Medicine. Cambridge University Press, 2000.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "中国传统",
+        "临床医学",
+        "人物"
+      ],
+      "keywords": [
+        "张仲景",
+        "伤寒杂病论",
+        "六经辨证",
+        "经方"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-zhang-zhongjing.jpg",
+          "caption": "张仲景历史肖像",
+          "credit": "张仲景历史绘像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "张仲景《伤寒杂病论》临床辨证与中国传统医学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-bio-classical-medicine-herbal",
+      "title": "古典本草药典、临床观察与中世纪医学教育体系",
+      "english_title": "Classical Pharmacopoeias, Clinical Observation & Medieval Medical Schools",
+      "node_kind": "impact",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": 1100,
+      "end_year": 1542,
+      "year_display": "11–16世纪初",
+      "region": "global",
+      "branches": [
+        "natural_history_anatomy",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "希腊植物志、中国历代官修本草与伊斯兰《医典》在欧亚大陆汇聚，建立起大学医学院课程、药典编纂制度与植物园栽培传统。",
+      "popular_layer": {
+        "background": "跨地域丝绸之路与 12 世纪拉丁翻译运动让希腊、阿拉伯与东亚的药用植物和临床知识得以广泛保存和教学化。",
+        "core_insight": "萨莱诺、蒙彼利埃、博洛尼亚和帕多瓦大学率先设立系统医学学位，结合药用植物园和官修本草图鉴培养专业医师与药剂师。",
+        "evolution_chain": "正是这批欧洲大学医学院与药用植物园，在 16 世纪直接孕育了维萨里人体解剖革命与近代植物分类学。",
+        "external_impact": "把零散民间草药经验制度化为专业医疗教育、药房监管与公共卫生隔离实践（如威尼斯首创 40 天鼠疫检疫 Quarantine）。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Porter（1997）与 Magner（2002）关于中世纪医学教育与检疫制度的史料梳理。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-001",
+            "citation": "Porter, R. The Greatest Benefit to Mankind: A Medical History of Humanity. W. W. Norton, 1997.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "跨领域影响",
+        "医学教育",
+        "药典"
+      ],
+      "keywords": [
+        "医学院",
+        "本草药典",
+        "检疫制度",
+        "植物园"
+      ]
+    },
+    {
+      "id": "sci-bio-ibn-al-nafis",
+      "title": "伊本·纳菲斯",
+      "english_title": "Ibn al-Nafis",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": 1242,
+      "end_year": 1288,
+      "year_display": "1213–1288（《医典解剖注释》1242）",
+      "region": "islamic",
+      "branches": [
+        "natural_history_anatomy",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "medicine_health"
+      ],
+      "summary": "大马士革与开罗杰出医学家，1242 年在注释伊本·西那《医典》时明确指出左右心室中隔致密无孔，早于欧洲三百余年首次正确描述血液经肺动脉入肺换气再回左心室的肺循环。",
+      "popular_layer": {
+        "background": "自盖伦以来，欧亚医学界整整一千年都深信血液是穿过心脏中隔的“隐形小孔”从右心室直接渗入左心室的。",
+        "core_insight": "伊本·纳菲斯（Ibn al-Nafis）指出心脏中隔厚实致密，既无可见孔洞也无不可见微孔，因此右心室血液必然经肺动脉流入肺部，在肺内与空气充分混合净化，再经肺静脉返回左心室，并预言肺动脉与肺静脉间必有细微连通管道。",
+        "evolution_chain": "他的手稿在 20 世纪初于柏林图书馆重新被发现，与 16 世纪塞尔维特（Michael Servetus）及 17 世纪哈维的工作构成跨文明心脏生理学接力。",
+        "external_impact": "他还首次提出心脏心肌本身由冠状动脉供血，打破了盖伦关于心脏直接从心腔吸取营养的旧误解。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据伊本·纳菲斯 1242 年阿拉伯文手稿《医典解剖注释》（Sharh Tashrih al-Qanun）及 West（2008）生理学史考证。",
+        "controversies": [
+          {
+            "topic": "伊本·纳菲斯的肺循环发现是否曾通过拉丁译本间接影响欧洲学者",
+            "positions": [
+              "部分医学史家注意到，1547 年威尼斯出版的阿尔帕戈（Andrea Alpago）拉丁译本收录了伊本·纳菲斯部分著作，塞尔维特与科隆博可能间接接触过相关线索。",
+              "另一派学者认为现有文献尚无确凿证据证明哈维读过伊本·纳菲斯，欧洲肺循环与体循环体系大概率属于独立再发现。"
+            ],
+            "takeaway": "无论传播路径是否直接相连，伊本·纳菲斯拥有肺循环与冠状动脉供血记载的明确历史优先权。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "BIO-BIB-006",
+            "citation": "Ibn al-Nafis. Sharh Tashrih al-Qanun (Commentary on Anatomy in Avicenna's Canon, 1242); analyzed in West, J. B. Journal of Applied Physiology, 2008, 105(6): 1877–1880.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "伊斯兰传统",
+        "肺循环",
+        "人物"
+      ],
+      "keywords": [
+        "伊本·纳菲斯",
+        "肺循环",
+        "心室中隔",
+        "冠状动脉"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-ibn-al-nafis.jpg",
+          "caption": "伊本·纳菲斯历史肖像",
+          "credit": "伊本·纳菲斯历史绘像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "伊本·纳菲斯 1242 年肺循环路径实证示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-pulmonary-circulation",
+      "title": "伊本·纳菲斯肺循环发现",
+      "english_title": "Ibn al-Nafis's Discovery of Pulmonary Circulation (1242)",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "year": 1242,
+      "end_year": 1242,
+      "year_display": "1242",
+      "region": "islamic",
+      "branches": [
+        "physiology_metabolism",
+        "natural_history_anatomy"
+      ],
+      "impact_domains": [
+        "medicine_health"
+      ],
+      "summary": "首次驳斥盖伦“心室中隔微孔渗血”教条，完整勾勒右心室—肺动脉—肺毛细通道—肺静脉—左心室的肺循环回路。",
+      "popular_layer": {
+        "background": "长期盲从盖伦权威导致医学界对心脏与肺部的真实连接方式视而不见。",
+        "core_insight": "通过观察心室中隔致密肌壁结构与肺血管粗细比例，伊本·纳菲斯推理出全部右心室血液都必须流经肺部完成气体交换后再回到左心室，打破了千年解剖教条。",
+        "evolution_chain": "肺循环构成了心脏双循环系统的前半环，三百八十六年后威廉·哈维将其与全身动脉—静脉大循环完整闭合。",
+        "external_impact": "成为中世纪伊斯兰医学勇于凭实证挑战古希腊最高权威的典范成就。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据伊本·纳菲斯 1242 年原手稿及 West（2008）考证。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-006",
+            "citation": "Ibn al-Nafis. Sharh Tashrih al-Qanun (Commentary on Anatomy in Avicenna's Canon, 1242); analyzed in West, J. B. Journal of Applied Physiology, 2008, 105(6): 1877–1880.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "伊斯兰传统",
+        "生理突破"
+      ],
+      "keywords": [
+        "肺循环",
+        "小循环",
+        "盖伦修正",
+        "心肺生理"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era01-anatomy-herbal.svg",
+          "caption": "1242 年肺循环路径打破盖伦心室中隔微孔旧说",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "eb01-01",
+      "source": "sci-bio-hippocrates",
+      "target": "con-bio-humoral-natural-history",
+      "relation_type": "authored_or_led",
+      "label": "确立四体液自然致病观",
+      "note": "希波克拉底学派以四体液平衡与自然观察取代巫术神罚解释疾病。"
+    },
+    {
+      "id": "eb01-02",
+      "source": "sci-bio-hippocrates",
+      "target": "sci-bio-galen",
+      "relation_type": "built_on",
+      "label": "承接体液理论并融合解剖",
+      "note": "盖伦系统继承希波克拉底四体液临床原则，并与动物解剖生理整合为庞大体系。"
+    },
+    {
+      "id": "eb01-03",
+      "source": "con-bio-humoral-natural-history",
+      "target": "sci-bio-theophrastus",
+      "relation_type": "catalyzed",
+      "label": "推动古典植物形态归类",
+      "note": "古典博物分类传统在泰奥弗拉斯托斯《植物研究》中形成系统植物学。"
+    },
+    {
+      "id": "eb01-04",
+      "source": "sci-bio-theophrastus",
+      "target": "imp-bio-classical-medicine-herbal",
+      "relation_type": "impacted",
+      "label": "奠基药用植物与本草分类",
+      "note": "泰奥弗拉斯托斯的植物形态描述长期支撑地中海与欧洲药用植物图鉴编纂。"
+    },
+    {
+      "id": "eb01-05",
+      "source": "con-bio-spontaneous-generation",
+      "target": "con-bio-humoral-natural-history",
+      "relation_type": "parallel_with",
+      "label": "共同构成古典定性生命图景",
+      "note": "四体液平衡、物种不变与自然发生说共同组成了前近代生命认知底座。"
+    },
+    {
+      "id": "eb01-06",
+      "source": "mil-bio-alexandria-baghdad-medicine",
+      "target": "brk-bio-galenic-anatomy",
+      "relation_type": "built_on",
+      "label": "吸收亚历山大里亚解剖遗产",
+      "note": "盖伦早年在亚历山大里亚研习解剖传统并系统整理为罗马时代生理学总集。"
+    },
+    {
+      "id": "eb01-07",
+      "source": "sci-bio-galen",
+      "target": "brk-bio-galenic-anatomy",
+      "relation_type": "authored_or_led",
+      "label": "构建三灵气解剖生理体系",
+      "note": "盖伦以活体动物实验确立动脉含血、神经源自大脑并提出三灵气学说。"
+    },
+    {
+      "id": "eb01-08",
+      "source": "brk-bio-galenic-anatomy",
+      "target": "imp-bio-classical-medicine-herbal",
+      "relation_type": "impacted",
+      "label": "主导欧亚中世纪医学教育",
+      "note": "盖伦著作经阿拉伯《医典》综合后成为中世纪大学医学院核心教材。"
+    },
+    {
+      "id": "eb01-09",
+      "source": "mil-bio-alexandria-baghdad-medicine",
+      "target": "sci-bio-ibn-al-nafis",
+      "relation_type": "catalyzed",
+      "label": "伊斯兰教学医院孕育解剖纠错",
+      "note": "巴格达与开罗医院临床教学体制支撑伊本·纳菲斯重新审视《医典》解剖论述。"
+    },
+    {
+      "id": "eb01-10",
+      "source": "sci-bio-ibn-al-nafis",
+      "target": "brk-bio-pulmonary-circulation",
+      "relation_type": "authored_or_led",
+      "label": "首次阐明肺循环路径",
+      "note": "伊本·纳菲斯于 1242 年指出心室中隔无孔，血液必经肺动脉入肺换气再回左心室。"
+    },
+    {
+      "id": "eb01-11",
+      "source": "brk-bio-galenic-anatomy",
+      "target": "brk-bio-pulmonary-circulation",
+      "relation_type": "challenged_or_overturned",
+      "label": "实证推翻心室中隔微孔教条",
+      "note": "肺循环发现首次从解剖实证上正面否定盖伦关于心室中隔渗血的权威设定。"
+    },
+    {
+      "id": "eb01-12",
+      "source": "brk-bio-huangdi-neijing",
+      "target": "sci-bio-zhang-zhongjing",
+      "relation_type": "built_on",
+      "label": "整体理论落地临床六经辨证",
+      "note": "张仲景承接《黄帝内经》脏腑经络观，撰成《伤寒杂病论》确立临床辨证范式。"
+    },
+    {
+      "id": "eb01-13",
+      "source": "sci-bio-zhang-zhongjing",
+      "target": "imp-bio-classical-medicine-herbal",
+      "relation_type": "impacted",
+      "label": "经方体系沉淀东亚临床药典",
+      "note": "《伤寒杂病论》经典方剂与诊疗规范成为东亚传统临床医学核心支柱。"
+    },
+    {
+      "id": "eb01-14",
+      "source": "brk-bio-huangdi-neijing",
+      "target": "con-bio-humoral-natural-history",
+      "relation_type": "parallel_with",
+      "label": "东西方动态平衡生命观呼应",
+      "note": "先秦两汉阴阳气血整体观与古希腊四体液平衡说在东西方各自开启理性医学。"
+    },
+    {
+      "id": "eb01-15",
+      "source": "con-bio-spontaneous-generation",
+      "target": "imp-bio-classical-medicine-herbal",
+      "relation_type": "catalyzed",
+      "label": "塑造中世纪对疫病与物种的认知",
+      "note": "物种不变与瘴气/自然发生观念长期影响前近代医学对腐败与传染病的解释。"
+    }
+  ]
+}

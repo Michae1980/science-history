@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="14" fill="#faf9f5" stroke="#dcd8cc"/>
+  <text x="24" y="34" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1c2430">细胞学说、自然选择演化与孟德尔遗传（Cell, Evolution &amp; Genetics）</text>
+  <text x="24" y="54" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5a6475">19 世纪生物学确立三大基石：细胞统一性、达尔文自然选择演化树与孟德尔颗粒遗传定律</text>
+
+  <rect x="24" y="72" width="292" height="258" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">① 达尔文—华莱士自然选择演化树（1859）</text>
+  <!-- Evolution branching tree -->
+  <line x1="170" y1="232" x2="170" y2="188" stroke="#16a34a" stroke-width="3"/>
+  <line x1="170" y1="188" x2="112" y2="148" stroke="#16a34a" stroke-width="2.4"/>
+  <line x1="170" y1="188" x2="228" y2="148" stroke="#16a34a" stroke-width="2.4"/>
+  <line x1="112" y1="148" x2="82" y2="118" stroke="#0d9488" stroke-width="2"/>
+  <line x1="112" y1="148" x2="138" y2="118" stroke="#0d9488" stroke-width="2"/>
+  <line x1="228" y1="148" x2="200" y2="118" stroke="#0d9488" stroke-width="2"/>
+  <line x1="228" y1="148" x2="258" y2="118" stroke="#0d9488" stroke-width="2"/>
+  <circle cx="170" cy="232" r="5" fill="#166534"/>
+  <text x="170" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">共同祖先 → 变异 + 自然选择 → 物种分化</text>
+  <text x="170" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">施莱登—施旺—微耳和确立细胞生命统一性</text>
+  <text x="170" y="304" text-anchor="middle" font-size="11.5" fill="#475569">科赫法则与巴斯德彻底确立病原菌致病论</text>
+
+  <rect x="330" y="72" width="286" height="258" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="473" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">② 孟德尔豌豆杂交 3:1 分离律（1866）</text>
+  <!-- Punnett square -->
+  <g font-family="PingFang SC, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    <rect x="413" y="122" width="58" height="44" rx="4" fill="#dcfce7" stroke="#16a34a"/><text x="442" y="149" fill="#166534">AA 显</text>
+    <rect x="475" y="122" width="58" height="44" rx="4" fill="#dcfce7" stroke="#16a34a"/><text x="504" y="149" fill="#166534">Aa 显</text>
+    <rect x="413" y="170" width="58" height="44" rx="4" fill="#dcfce7" stroke="#16a34a"/><text x="442" y="197" fill="#166534">Aa 显</text>
+    <rect x="475" y="170" width="58" height="44" rx="4" fill="#fef3c7" stroke="#d97706"/><text x="504" y="197" fill="#92400e">aa 隐</text>
+  </g>
+  <text x="473" y="240" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">F₂ 显隐性状严格呈 3 : 1 离散颗粒遗传</text>
+  <text x="473" y="284" text-anchor="middle" font-size="11.5" fill="#1e293b">卡哈尔（1888）确立神经元独立细胞学说</text>
+  <text x="473" y="304" text-anchor="middle" font-size="11.5" fill="#475569">贝尔纳提出内环境稳态奠基现代生理学</text>
+</svg>

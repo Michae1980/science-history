@@ -1,0 +1,1059 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "biology",
+  "era_id": "era-06",
+  "title": "DNA 双螺旋与分子生物学中心法则",
+  "description": "1933–1969 年，涵盖克雷布斯三羧酸循环、艾弗里证实 DNA 遗传载体、麦克林托克转座子、DNA 双螺旋结构模型、中心法则、遗传密码破译、乳糖操纵子调控与卡逊《寂静的春天》。",
+  "nodes": [
+    {
+      "id": "sci-bio-krebs",
+      "title": "汉斯·克雷布斯",
+      "english_title": "Hans Adolf Krebs",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "disciplines": [
+        "biology",
+        "chemistry"
+      ],
+      "discipline_roles": {
+        "biology": "阐明细胞有氧呼吸核心代谢通路——三羧酸循环（柠檬酸循环），获 1953 年诺贝尔生理学或医学奖",
+        "chemistry": "将酶促有机催化反应串联为闭环生物能量代谢网络"
+      },
+      "year": 1937,
+      "end_year": 1953,
+      "year_display": "1900–1981（1937 提出三羧酸循环 / 1953 诺奖）",
+      "region": "western",
+      "branches": [
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "medicine_health"
+      ],
+      "summary": "德裔英国生物化学家、1953 年诺贝尔生理学或医学奖得主，发现尿素循环与细胞呼吸核心“三羧酸循环（克雷布斯循环）”，揭开一切需氧生命将食物转化为 ATP 能量的底层引擎。",
+      "popular_layer": {
+        "background": "20 世纪 30 年代生物化学家已知道糖类分解成丙酮酸，但始终不清楚细胞如何把碳骨架彻底氧化成二氧化碳并高效捕获能量。",
+        "core_insight": "克雷布斯（Hans Krebs）在鸽子胸肌组织中巧妙测定柠檬酸等有机酸的催化加速效应，于 1937 年发现碳水化合物、脂肪和蛋白质的分解产物在线粒体内汇入同一条循环代谢环路，逐级脱氢供能并再生起始分子（该论文当年竟遭《自然》杂志退稿，后发表于《酶学》）。",
+        "evolution_chain": "配合 1961 年米切尔（Peter Mitchell）的化学渗透假说，细胞有氧呼吸产生 ATP 的完整分子机制得以彻底阐明。",
+        "external_impact": "成为全部现代代谢生物化学、运动生理学、线粒体疾病与肿瘤代谢重编程研究的核心枢纽。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1953 年诺贝尔生理学或医学奖官方档案及 Krebs & Johnson（1937）原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-034",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 1953: Hans Adolf Krebs.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "代谢循环",
+        "诺贝尔医学奖",
+        "人物"
+      ],
+      "keywords": [
+        "克雷布斯",
+        "三羧酸循环",
+        "柠檬酸循环",
+        "ATP代谢"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-krebs.jpg",
+          "caption": "汉斯·克雷布斯历史肖像",
+          "credit": "汉斯·克雷布斯历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "克雷布斯三羧酸循环与 20 世纪中叶分子生物学体系",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-avery",
+      "title": "奥斯瓦尔德·艾弗里",
+      "english_title": "Oswald Avery",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1944,
+      "end_year": 1944,
+      "year_display": "1877–1955（1944 DNA 转化论文）",
+      "region": "western",
+      "branches": [
+        "molecular_biology",
+        "genetics_heredity"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "chemistry"
+      ],
+      "summary": "美国洛克菲勒研究所细菌学家，1944 年与麦克劳德、麦卡蒂通过严密酶解剔除实验证实，能够把无毒肺炎双球菌永久转化为有毒菌株的遗传物质正是 DNA 而非蛋白质。",
+      "popular_layer": {
+        "background": "20 世纪 40 年代学界几乎一致认定，由 20 种氨基酸构成的复杂蛋白质才是基因载体，仅由 4 种碱基组成的 DNA 看起来过于单调，顶多是染色体的结构支架。",
+        "core_insight": "艾弗里（Oswald Avery）团队耗时十年反复提纯格里菲斯（Frederick Griffith）发现的“转化因子”，分别加入蛋白酶、RNA 酶和 DNA 酶：唯有 DNA 酶彻底摧毁了转化活性，无可辩驳地指明 DNA 承载遗传信息。",
+        "evolution_chain": "该发现在 1952 年经赫尔希—蔡斯（Hershey-Chase）放射性同位素噬菌体实验再度确证，直接点燃了沃森、克里克与富兰克林解析 DNA 结构的冲刺。",
+        "external_impact": "把遗传学从宏观杂交计数彻底推入核酸分子时代，被诺贝尔奖委员会日后公认为最遗憾的未获奖里程碑之一。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Avery, MacLeod & McCarty（1944）《实验医学杂志》原论文及 Judson 分子生物学史。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-035",
+            "citation": "Avery, O. T., MacLeod, C. M., & McCarty, M. Studies on the Chemical Nature of the Substance Inducing Transformation of Pneumococcal Types. Journal of Experimental Medicine, 1944, 79(2): 137–158.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "DNA载体",
+        "人物"
+      ],
+      "keywords": [
+        "艾弗里",
+        "Avery",
+        "肺炎双球菌转化",
+        "遗传物质"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-avery.jpg",
+          "caption": "奥斯瓦尔德·艾弗里历史肖像",
+          "credit": "奥斯瓦尔德·艾弗里历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "1944 年艾弗里转化实验确立 DNA 遗传载体地位",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-dna-heredity-avery",
+      "title": "肺炎双球菌转化实验证实 DNA 是遗传物质",
+      "english_title": "Avery-MacLeod-McCarty & Hershey-Chase Proof of DNA Heredity (1944–1952)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1944,
+      "end_year": 1952,
+      "year_display": "1944–1952",
+      "region": "western",
+      "branches": [
+        "molecular_biology",
+        "genetics_heredity"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "medicine_health"
+      ],
+      "summary": "艾弗里酶解转化实验（1944）与赫尔希—蔡斯 ³²P/³⁵S 噬菌体示踪实验（1952）两度独立证明，脱氧核糖核酸（DNA）才是生命代际传递遗传指令的分子实体。",
+      "popular_layer": {
+        "background": "染色体同时含有蛋白质和 DNA，不厘清谁是真正的主角，就无法解开遗传复制的化学机理。",
+        "core_insight": "艾弗里证明纯化 DNA 即可永久改变细菌荚膜性状；八年后赫尔希与蔡斯用放射性磷标记 DNA、放射性硫标记蛋白外壳，搅拌离心后发现只有带 ³²P 的 DNA 钻进细菌内部指导合成子代噬菌体，彻底平息了蛋白质—核酸之争。",
+        "evolution_chain": "DNA 的遗传主角地位一经坐实，仅仅一年后其三维双螺旋结构便告破译。",
+        "external_impact": "为全部现代分子诊断、法医 DNA 指纹与基因工程奠定前提。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Avery et al.（1944）与 Hershey & Chase（1952）原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-035",
+            "citation": "Avery, O. T., MacLeod, C. M., & McCarty, M. Studies on the Chemical Nature of the Substance Inducing Transformation of Pneumococcal Types. Journal of Experimental Medicine, 1944, 79(2): 137–158.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "实验突破",
+        "DNA"
+      ],
+      "keywords": [
+        "艾弗里实验",
+        "赫尔希蔡斯",
+        "噬菌体示踪",
+        "DNA遗传"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "转化与噬菌体示踪实验锁定 DNA 为遗传信息载体",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-mcclintock",
+      "title": "芭芭拉·麦克林托克",
+      "english_title": "Barbara McClintock",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1950,
+      "end_year": 1953,
+      "year_display": "1902–1992（1950 发现转座子 / 1983 独享诺奖）",
+      "region": "western",
+      "branches": [
+        "genetics_heredity",
+        "molecular_biology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "美国细胞遗传学家、首位独享诺贝尔生理学或医学奖的女性（1983），在冷泉港潜心观察彩色玉米籽粒遗传与染色体断裂，早在 1950 年发现能自我“跳跃”并开关邻近基因的转座子。",
+      "popular_layer": {
+        "background": "20 世纪中叶遗传学界把染色体上的基因视作像铁轨枕木一样固定不动的静态串珠。",
+        "core_insight": "麦克林托克（Barbara McClintock）通过显微镜追踪玉米染色体形态与籽粒紫斑花纹，发现某些遗传片段（Ac/Ds 元件）竟能在基因组不同位置间主动“跳跃”插入并调控其他基因表达；这一超前三十年的洞见在 1951 年冷泉港年会上遭到全场冷遇，直到细菌和真核分子克隆证实转座子遍布生命界后才大获平反。",
+        "evolution_chain": "转座子发现揭示基因组是一个高度动态、具备自我重塑与表观调控能力的演化系统。",
+        "external_impact": "转座子不仅是推动物种演化与细菌耐药基因扩散的关键推手，如今更被改造为非病毒基因治疗载体。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1983 年诺贝尔生理学或医学奖官方档案及麦克林托克 1950 年 PNAS 论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-036",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 1983: Barbara McClintock.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "转座子",
+        "诺贝尔医学奖",
+        "人物"
+      ],
+      "keywords": [
+        "麦克林托克",
+        "转座子",
+        "跳跃基因",
+        "玉米遗传"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-mcclintock.jpg",
+          "caption": "芭芭拉·麦克林托克公开肖像",
+          "credit": "芭芭拉·麦克林托克历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "麦克林托克发现可移动转座子打破静态基因组旧观",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-watson-crick",
+      "title": "詹姆斯·沃森与弗朗西斯·克里克",
+      "english_title": "James D. Watson & Francis Crick",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1953,
+      "end_year": 1962,
+      "year_display": "1953 DNA 双螺旋 / 1962 诺贝尔奖",
+      "region": "western",
+      "branches": [
+        "molecular_biology"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "medicine_health",
+        "computer_info"
+      ],
+      "summary": "剑桥大学卡文迪许实验室合作搭档，与莫里斯·威尔金斯共享 1962 年诺贝尔生理学或医学奖，整合罗莎琳德·富兰克林关键 X 射线衍射数据与查加夫碱基比例，1953 年建构 DNA 双螺旋模型并提出中心法则。",
+      "popular_layer": {
+        "background": "1950 年代初谁能率先解开 DNA 三维构型，谁就能直接看懂生命如何精确复制自身。",
+        "core_insight": "沃森（James Watson）与克里克（Francis Crick）受鲍林模型构建法启发，结合伦敦国王学院罗莎琳德·富兰克林（Rosalind Franklin）拍摄的清晰 B 型 DNA“51 号照片”及查加夫 A=T、G=C 定律，拼出两条反向平行糖—磷酸骨架在外、互补碱基对在内以氢键配对的右手双螺旋，一眼便揭示每条单链都可作为精确模板半保留复制出全新子代双链。",
+        "evolution_chain": "克里克随后于 1958 年提出“中心法则”与三联体密码假说，引领整个 1960 年代遗传密码破译浪潮。",
+        "external_impact": "DNA 双螺旋成为现代科学最具辨识度的视觉图腾，直接奠定现代分子医学、基因测序与生物技术产业。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Watson & Crick（Nature, 1953）原论文及 1962 年诺贝尔生理学或医学奖官方档案。",
+        "controversies": [
+          {
+            "topic": "罗莎琳德·富兰克林在 DNA 双螺旋发现中的贡献与署名争议",
+            "positions": [
+              "1953 年《自然》同期刊发了沃森—克里克、威尔金斯及富兰克林—高斯林三篇背靠背论文，但沃森和克里克在未经富兰克林本人知情同意下参考了其 51 号衍射图与 MRC 报告精确晶胞参数。",
+              "富兰克林于 1958 年因卵巢癌早逝（年仅 37 岁），而诺贝尔奖不追授已故学者；现代科学史界（Maddox 2002；Cobb & Comfort 2023）一致确认富兰克林是 DNA 双螺旋发现中不可或缺的平等核心贡献者。"
+            ],
+            "takeaway": "DNA 双螺旋是卡文迪许模型推演与伦敦国王学院精密 X 射线衍射实验共同成就的里程碑。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "BIO-BIB-037",
+            "citation": "Watson, J. D., & Crick, F. H. C. Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid. Nature, 1953, 171: 737–738.",
+            "level": "A"
+          },
+          {
+            "id": "BIO-BIB-038",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 1962: Francis Crick, James Watson and Maurice Wilkins.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "DNA双螺旋",
+        "诺贝尔医学奖",
+        "人物"
+      ],
+      "keywords": [
+        "沃森",
+        "克里克",
+        "DNA双螺旋",
+        "碱基互补"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-watson-crick.jpg",
+          "caption": "弗朗西斯·克里克公开肖像（DNA 双螺旋共同发现者之一）",
+          "credit": "弗朗西斯·克里克公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "1953 年 DNA 反向平行双螺旋与 A-T / G-C 碱基互补配对",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-dna-double-helix",
+      "title": "DNA 双螺旋结构模型与半保留复制机制",
+      "english_title": "DNA Double Helix Structure & Semi-Conservative Replication (1953–1958)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1953,
+      "end_year": 1958,
+      "year_display": "1953（1958 梅塞尔森—斯塔尔实验证实）",
+      "region": "western",
+      "branches": [
+        "molecular_biology",
+        "genetics_heredity"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "medicine_health",
+        "computer_info"
+      ],
+      "summary": "揭示 DNA 反向平行双链与 A=T、G≡C 特异氢键配对结构，并于 1958 年经梅塞尔森—斯塔尔氮同位素密度梯度离心实验完美证实半保留复制机理。",
+      "popular_layer": {
+        "background": "在 1953 年前，生物学家完全无法想象单个无生命分子如何能够自我复印出丝毫不差的副本。",
+        "core_insight": "双螺旋内部严格的碱基互补规则，使两条单链像拉链一样解开后，每一半都能按照配对法则补全另一半；1958 年梅塞尔森与斯塔尔用重氮（¹⁵N）与轻氮（¹⁴N）标记大肠杆菌，被誉为“生物学史上最美的实验”证实每一代子链都保留一条旧链、合成一条新链。",
+        "evolution_chain": "双螺旋结构立刻引爆了破译遗传密码、发现 mRNA 与核糖体翻译以及 1970 年代重组 DNA 基因工程的连锁革命。",
+        "external_impact": "把生命遗传本质转化为四字母（A、T、C、G）可编码、可复制、可纠错的分子信息系统。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Watson & Crick（1953）及 Meselson & Stahl（PNAS, 1958）原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-037",
+            "citation": "Watson, J. D., & Crick, F. H. C. Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid. Nature, 1953, 171: 737–738.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "结构突破",
+        "双螺旋"
+      ],
+      "keywords": [
+        "DNA双螺旋",
+        "半保留复制",
+        "梅塞尔森斯塔尔",
+        "碱基配对"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "DNA 双螺旋碱基互补配对与半保留复制机制示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-bio-molecular-biology-labs",
+      "title": "剑桥卡文迪许与巴斯德研究所分子生物学学派崛起",
+      "english_title": "Rise of Cambridge LMB & Pasteur Institute Molecular Biology Schools",
+      "node_kind": "milestone",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1953,
+      "end_year": 1965,
+      "year_display": "1947–1965",
+      "region": "western",
+      "branches": [
+        "molecular_biology"
+      ],
+      "impact_domains": [
+        "physics",
+        "chemistry",
+        "medicine_health"
+      ],
+      "summary": "英国 MRC 分子生物学实验室（LMB）、法国巴斯德研究所与美国冷泉港噬菌体小组打破物理、化学与生物学学科壁垒，孕育出分子生物学黄金时代与十余项诺贝尔奖。",
+      "popular_layer": {
+        "background": "二战后一批物理学家（如德尔布吕克、克里克、威尔金斯）携 X 射线晶体学与定量思维转投生命科学，迫切需要跨学科自由协作的新型科研机构。",
+        "core_insight": "剑桥 LMB（由佩鲁茨、肯德鲁、克里克、布伦纳、桑格领衔）与巴黎巴斯德研究所（雅各布、莫诺、利沃夫）以小型扁平化团队、每日茶歇思想碰撞，接连拿下 DNA 双螺旋、蛋白质晶体学、mRNA、操纵子与 DNA 测序等里程碑突破。",
+        "evolution_chain": "这种跨学科“大问题导向 + 小团队自由探索”模式成为全球顶尖生命科学研究所争相效仿的治理标杆。",
+        "external_impact": "确立了“分子生物学（Molecular Biology）”作为统领 20 世纪下半叶生命科学的核心前沿学科。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Judson（1979）《创世的第八天》分子生物学史专著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-039",
+            "citation": "Judson, H. F. The Eighth Day of Creation: Makers of the Revolution in Biology. Simon & Schuster, 1979.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "机构建制",
+        "跨学科"
+      ],
+      "keywords": [
+        "剑桥LMB",
+        "巴斯德研究所",
+        "噬菌体小组",
+        "分子生物学"
+      ]
+    },
+    {
+      "id": "con-bio-central-dogma",
+      "title": "分子生物学中心法则与信息遗传范式",
+      "english_title": "Central Dogma of Molecular Biology & Genetic Information Paradigm (1958)",
+      "node_kind": "concept",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1958,
+      "end_year": 1969,
+      "year_display": "1958–1969",
+      "region": "western",
+      "branches": [
+        "molecular_biology",
+        "genetics_heredity"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "克里克提出“遗传序列信息从 DNA 经信使 RNA 流向蛋白质、一旦进入蛋白质便无法逆向写回核酸”的中心法则，确立生命本质上是分子信息编码与解码系统。",
+      "popular_layer": {
+        "background": "DNA 位于细胞核内，而蛋白质在细胞质核糖体上合成，两者之间如何传递制造蓝图曾是最大谜团。",
+        "core_insight": "中心法则（Central Dogma）勾勒出清晰的信息流主干：DNA 复制保存蓝图 → 转录为信使 RNA（mRNA）→ 在核糖体上由转运 RNA 按三联体密码翻译成特定氨基酸序列蛋白质；1970 年逆转录酶（RNA → DNA）的发现进一步完善了核酸间的信息回路，却依然守住了“蛋白不逆写核酸”的核心边界。",
+        "evolution_chain": "中心法则把信息论词汇（编码、转录、翻译、校对）永久引入生物学，成为基因工程、mRNA 疫苗与合成生物学的统一底层操作系统。",
+        "external_impact": "深刻启发了生物信息学、DNA 存储计算与精准靶向核酸药物研发。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据克里克 1958 年《论蛋白质合成》演讲与 1970 年 Nature 修订论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-040",
+            "citation": "Crick, F. On Protein Synthesis. Symposia of the Society for Experimental Biology, 1958, 12: 138–163; Central Dogma of Molecular Biology, Nature, 1970, 227: 561–563.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "科学概念",
+        "中心法则"
+      ],
+      "keywords": [
+        "中心法则",
+        "转录",
+        "翻译",
+        "信息遗传"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "DNA → mRNA → 蛋白质分子生物学中心法则信息流",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-jacob-monod",
+      "title": "弗朗索瓦·雅各布与雅克·莫诺",
+      "english_title": "François Jacob & Jacques Monod",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1961,
+      "end_year": 1965,
+      "year_display": "1961 乳糖操纵子与 mRNA / 1965 诺奖",
+      "region": "western",
+      "branches": [
+        "molecular_biology",
+        "genetics_heredity"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "medicine_health"
+      ],
+      "summary": "法国巴斯德研究所分子生物学家，与安德烈·利沃夫共享 1965 年诺贝尔生理学或医学奖，提出信使 RNA（mRNA）概念并创立解释基因如何按环境按需开关的“乳糖操纵子”模型。",
+      "popular_layer": {
+        "background": "人体肝细胞与脑细胞拥有完全相同的全套 DNA，细菌在有无乳糖时也会迅速切换消化酶，细胞如何精准控制“何时开启哪个基因”曾是未解之谜。",
+        "core_insight": "雅各布（François Jacob）与莫诺（Jacques Monod）通过大肠杆菌乳糖代谢突变体研究提出：基因组中不仅有编码酶的“结构基因”，还有充当分子开关的“操纵基因”和“阻遏蛋白”；无乳糖时阻遏蛋白锁死开关节省能量，乳糖出现时阻遏蛋白脱落、立即启动 mRNA 转录造酶。",
+        "evolution_chain": "基因调控逻辑门模型直接孕育了现代发育生物学调控网络与 21 世纪合成生物学人工基因线路。",
+        "external_impact": "证明活细胞内部运行着类似电子逻辑开关的精密分子调控电路。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Jacob & Monod（1961）J. Mol. Biol. 原论文及 1965 年诺贝尔生理学或医学奖官方档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-041",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 1965: François Jacob, André Lwoff and Jacques Monod.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "基因调控",
+        "诺贝尔医学奖",
+        "人物"
+      ],
+      "keywords": [
+        "雅各布",
+        "莫诺",
+        "乳糖操纵子",
+        "mRNA"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-jacob-monod.jpg",
+          "caption": "雅克·莫诺历史照片（乳糖操纵子共同提出者之一）",
+          "credit": "雅克·莫诺历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "乳糖操纵子分子开关与 mRNA 信使调控机制",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-nirenberg",
+      "title": "马歇尔·尼伦伯格",
+      "english_title": "Marshall W. Nirenberg",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1961,
+      "end_year": 1968,
+      "year_display": "1927–2010（1961 破译首个密码子 UUU / 1968 诺奖）",
+      "region": "western",
+      "branches": [
+        "molecular_biology"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "medicine_health"
+      ],
+      "summary": "美国生物化学家，与霍拉纳（Har Gobind Khorana）、霍利（Robert Holley）共享 1968 年诺贝尔生理学或医学奖，以无细胞人工合成多聚尿苷酸（Poly-U）实验破译首个三联体遗传密码“UUU = 苯丙氨酸”。",
+      "popular_layer": {
+        "background": "DNA 只有 4 种碱基却要编码 20 种氨基酸，理论物理学家伽莫夫与克里克推测每 3 个碱基组成一个“密码子”，但如何实验逐一查清 64 个密码子词典难倒了全世界顶尖实验室。",
+        "core_insight": "1961 年名不见经传的年轻学者尼伦伯格（Marshall Nirenberg）与马太伊将人工合成的纯 UUUUUU 长链放入大肠杆菌无细胞提取液，竟只合成出由单一苯丙氨酸串联而成的多肽，一举破开遗传密码第一道缺口；随后联合化学家霍拉纳在短短五年内将全部 64 个密码子词典彻底破译完毕。",
+        "evolution_chain": "证明从细菌、水稻到人类几乎共用同一套通用遗传密码表，成为地球生命同源共祖的最硬核分子铁证。",
+        "external_impact": "有了完整遗传密码词典，人类终于能够直接将任意 DNA 序列翻译为蛋白质序列，进而设计人工基因表达外源药物蛋白。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Nirenberg & Matthaei（PNAS, 1961）原论文及 1968 年诺贝尔生理学或医学奖官方档案。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-042",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 1968: Robert W. Holley, Har Gobind Khorana and Marshall W. Nirenberg.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "遗传密码",
+        "诺贝尔医学奖",
+        "人物"
+      ],
+      "keywords": [
+        "尼伦伯格",
+        "Poly-U实验",
+        "遗传密码",
+        "霍拉纳"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-nirenberg.jpg",
+          "caption": "马歇尔·尼伦伯格公开肖像",
+          "credit": "马歇尔·尼伦伯格历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "1961 年 Poly-U 无细胞实验破译生命通用三联体遗传密码",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-genetic-code-operon",
+      "title": "遗传密码破译与乳糖操纵子基因调控模型",
+      "english_title": "Cracking the Genetic Code & Lac Operon Regulation (1961–1966)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1961,
+      "end_year": 1966,
+      "year_display": "1961–1966",
+      "region": "western",
+      "branches": [
+        "molecular_biology",
+        "genetics_heredity"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "medicine_health"
+      ],
+      "summary": "破译全部 64 个三联体密码子对应 20 种氨基酸与终止信号的通用生命词典，并阐明阻遏蛋白与操纵子按环境动态开关基因转录的分子回路。",
+      "popular_layer": {
+        "background": "知道 DNA 是双螺旋只是看清了书本装帧，破译遗传密码和基因开关才真正读懂书页里的文字与阅读规则。",
+        "core_insight": "通用遗传密码表具有简并抗错性（多个密码子编码同一氨基酸以缓冲单碱基突变伤害），而操纵子调控揭示同一套基因组可以通过不同基因开关组合分化出千差万别的细胞形态。",
+        "evolution_chain": "两大突破共同为 1970 年代在细菌中精准插入并表达人类胰岛素基因提供了完整工程说明书。",
+        "external_impact": "把生命科学全面带入可计算、可编程的信息生物时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1965 年与 1968 年诺贝尔生理学或医学奖官方资料。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-042",
+            "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 1968: Robert W. Holley, Har Gobind Khorana and Marshall W. Nirenberg.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "实验突破",
+        "密码破译"
+      ],
+      "keywords": [
+        "64密码子",
+        "乳糖操纵子",
+        "基因开关",
+        "生命词典"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "通用三联体遗传密码与乳糖操纵子调控开关",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-carson",
+      "title": "蕾切尔·卡逊",
+      "english_title": "Rachel Carson",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1962,
+      "end_year": 1964,
+      "year_display": "1907–1964（《寂静的春天》1962）",
+      "region": "western",
+      "branches": [
+        "evolution_ecology"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "philosophy_worldview",
+        "medicine_health"
+      ],
+      "summary": "美国海洋生物学家与现代环境运动先驱，1962 年出版《寂静的春天》，以翔实生态毒理证据揭示滴滴涕（DDT）等持久性合成杀虫剂沿食物链生物富集并摧毁鸟类与生态系统的连锁危机。",
+      "popular_layer": {
+        "background": "二战后化学杀虫剂 DDT 因杀蚊灭虫奇效被大规模无节制空中喷洒，几乎无人追踪它在土壤、鱼类、猛禽与人类脂肪中的长期累积。",
+        "core_insight": "卡逊（Rachel Carson）耗费四年整合大量野外生态与毒理报告，清晰展示脂溶性有机氯农药沿“浮游生物 → 小鱼 → 大鱼 → 猛禽”逐级放大数万倍（生物放大效应），导致白头海雕蛋壳变薄破碎、春日林间鸟鸣消逝。",
+        "evolution_chain": "面对化工巨头猛烈攻击，卡逊坚持实证呼吁“理性控害而非盲目毒杀”，直接促成美国禁用 DDT、成立环境保护署（EPA）并推动全球现代生态学与环境法崛起。",
+        "external_impact": "彻底改变了人类“征服改造自然”的单向工业思维，开启全球可持续发展与生态保护时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据卡逊 1962 年原著 Silent Spring 及美国总统科学顾问委员会 1963 年复核报告。",
+        "controversies": [
+          {
+            "topic": "DDT 禁用政策与热带发展中国家抗疟权衡的后续讨论",
+            "positions": [
+              "部分批评者认为全面禁用 DDT 曾增加部分热带地区低成本室内控蚊难度。",
+              "环境史学者与《斯德哥尔摩公约》（2001）澄清：卡逊本人并未主张绝对禁用所有农药，而是反对农业无节制空中滥喷；现行国际公约严格禁止 DDT 农用，同时仍允许疟疾高发区在严密监管下有限开展室内滞留喷洒。"
+            ],
+            "takeaway": "《寂静的春天》的核心遗产是建立化学品的生态风险评估与生物富集监管制度。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "BIO-BIB-043",
+            "citation": "Carson, R. Silent Spring. Boston: Houghton Mifflin, 1962.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "生态学",
+        "环境运动",
+        "人物"
+      ],
+      "keywords": [
+        "卡逊",
+        "寂静的春天",
+        "DDT",
+        "生物富集"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-carson.jpg",
+          "caption": "蕾切尔·卡逊公开肖像",
+          "credit": "蕾切尔·卡逊历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "1962 年《寂静的春天》揭示食物链生物放大与生态保护意识",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-bio-ecosystem-ecology",
+      "title": "能量代谢循环与现代生态系统环境观",
+      "english_title": "Metabolic Energy Cycles & Modern Ecosystem Ecology",
+      "node_kind": "concept",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1962,
+      "end_year": 1969,
+      "year_display": "1935–1969",
+      "region": "global",
+      "branches": [
+        "evolution_ecology",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "philosophy_worldview"
+      ],
+      "summary": "从坦斯利提出“生态系统”、奥德姆量化生态能量金字塔到克雷布斯细胞呼吸循环与卡逊食物链预警，生命科学在微观细胞与宏观生物圈两端同步确立物质循环与能量流动统一观。",
+      "popular_layer": {
+        "background": "传统生物学常把单个物种孤立研究，忽略了生物群落与非生物环境之间牵一发而动全身的耦合网络。",
+        "core_insight": "微观上细胞依靠三羧酸循环高效流转化学能，宏观上生态群落依靠生产者、消费者与分解者构成食物网与营养级能量金字塔；人工干预任一环节都可能通过食物链放大为系统性生态震荡。",
+        "evolution_chain": "现代生态系统生态学与保护生物学由此成为 20 世纪后期气候变化、生物多样性公约与地球系统科学的核心支柱。",
+        "external_impact": "把“人与自然是命运共同体”从哲学直觉转化为可量化的生态科学原理。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Carson（1962）、Odum《生态学基础》（1953）及 Krebs（1953 诺奖档案）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-043",
+            "citation": "Carson, R. Silent Spring. Boston: Houghton Mifflin, 1962.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "科学概念",
+        "生态系统"
+      ],
+      "keywords": [
+        "生态系统",
+        "食物链",
+        "能量流",
+        "生态毒理"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "细胞能量代谢循环与宏观生态系统食物网统一图景",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-bio-biotech-environmental-movement",
+      "title": "分子遗传医学起步与《寂静的春天》催生全球环保运动",
+      "english_title": "Dawn of Molecular Medicine & Global Environmental Movement",
+      "node_kind": "impact",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1965,
+      "end_year": 1969,
+      "year_display": "1953–1969",
+      "region": "global",
+      "branches": [
+        "molecular_biology",
+        "evolution_ecology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "astronomy_earth",
+        "philosophy_worldview"
+      ],
+      "summary": "DNA 双螺旋与遗传密码破译把临床医学推向分子遗传病因解析，同期《寂静的春天》唤醒全球环保意识并促成各国环境监管机构与“地球日”诞生。",
+      "popular_layer": {
+        "background": "20 世纪 60 年代生命科学在微观分子与宏观生态两翼齐飞，深刻影响了公众健康与国家政策。",
+        "core_insight": "理解中心法则后，医生首次能够把先天性代谢病与血红蛋白病追溯到单个 DNA 碱基突变；在宏观公共政策领域，生态毒理证据直接催生了现代环境影响评价法与 1970 年首届世界地球日。",
+        "evolution_chain": "这两股力量分别演变为 1970 年代基因工程生物制药浪潮与国际生物多样性保护条约。",
+        "external_impact": "同时改写了现代医疗诊断精度与全球工业生产的环境合规底线。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Judson（1979）与环境史研究综合梳理。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "BIO-BIB-039",
+            "citation": "Judson, H. F. The Eighth Day of Creation: Makers of the Revolution in Biology. Simon & Schuster, 1979.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "分子生物学奠基",
+        "跨领域影响",
+        "分子医学",
+        "环保运动"
+      ],
+      "keywords": [
+        "分子遗传医学",
+        "地球日",
+        "环境保护署",
+        "生态立法"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "eb06-01",
+      "source": "brk-bio-chromosome-heredity",
+      "target": "brk-bio-dna-heredity-avery",
+      "relation_type": "built_on",
+      "label": "追问染色体遗传化学载体",
+      "note": "基因定位于染色体后，艾弗里与赫尔希—蔡斯实验进一步锁定 DNA 为真正遗传物质。"
+    },
+    {
+      "id": "eb06-02",
+      "source": "sci-bio-avery",
+      "target": "brk-bio-dna-heredity-avery",
+      "relation_type": "authored_or_led",
+      "label": "酶解转化实验证实 DNA 载体",
+      "note": "艾弗里团队于 1944 年证明唯有 DNA 酶能破坏肺炎双球菌遗传转化活性。"
+    },
+    {
+      "id": "eb06-03",
+      "source": "brk-bio-dna-heredity-avery",
+      "target": "brk-bio-dna-double-helix",
+      "relation_type": "catalyzed",
+      "label": "确立 DNA 主角点燃结构竞速",
+      "note": "DNA 遗传载体地位确立后，沃森、克里克与富兰克林随即攻克其三维双螺旋结构。"
+    },
+    {
+      "id": "eb06-04",
+      "source": "sci-bio-avery",
+      "target": "sci-bio-watson-crick",
+      "relation_type": "catalyzed",
+      "label": "转化论文直接指引研究靶标",
+      "note": "艾弗里 1944 年论文让沃森与克里克坚信解析 DNA 结构即可解开生命复制秘密。"
+    },
+    {
+      "id": "eb06-05",
+      "source": "sci-bio-watson-crick",
+      "target": "brk-bio-dna-double-helix",
+      "relation_type": "authored_or_led",
+      "label": "建构 DNA 反向平行双螺旋",
+      "note": "沃森与克里克整合衍射参数与碱基比例，提出碱基互补配对与半保留复制模型。"
+    },
+    {
+      "id": "eb06-06",
+      "source": "mil-bio-molecular-biology-labs",
+      "target": "brk-bio-dna-double-helix",
+      "relation_type": "catalyzed",
+      "label": "卡文迪许跨学科协作孵化双螺旋",
+      "note": "剑桥卡文迪许与伦敦国王学院的晶体学及物理生物交叉氛围孕育双螺旋突破。"
+    },
+    {
+      "id": "eb06-07",
+      "source": "brk-bio-dna-double-helix",
+      "target": "con-bio-central-dogma",
+      "relation_type": "authored_or_led",
+      "label": "从结构复制推演单向信息流",
+      "note": "克里克由双螺旋出发提出 DNA → RNA → 蛋白质中心法则与三联体编码假说。"
+    },
+    {
+      "id": "eb06-08",
+      "source": "con-bio-central-dogma",
+      "target": "brk-bio-genetic-code-operon",
+      "relation_type": "catalyzed",
+      "label": "指导破译密码子与基因开关",
+      "note": "中心法则确立后，尼伦伯格与雅各布/莫诺分别破译三联体词典与操纵子调控。"
+    },
+    {
+      "id": "eb06-09",
+      "source": "sci-bio-jacob-monod",
+      "target": "brk-bio-genetic-code-operon",
+      "relation_type": "authored_or_led",
+      "label": "提出 mRNA 与乳糖操纵子开关",
+      "note": "雅各布与莫诺阐明细菌通过阻遏蛋白动态开关基因转录的分子逻辑回路。"
+    },
+    {
+      "id": "eb06-10",
+      "source": "mil-bio-molecular-biology-labs",
+      "target": "sci-bio-jacob-monod",
+      "relation_type": "catalyzed",
+      "label": "巴斯德研究所孕育基因调控学派",
+      "note": "巴黎巴斯德研究所的跨团队合作为操纵子模型与变构酶理论提供核心土壤。"
+    },
+    {
+      "id": "eb06-11",
+      "source": "sci-bio-nirenberg",
+      "target": "brk-bio-genetic-code-operon",
+      "relation_type": "authored_or_led",
+      "label": "Poly-U 实验破开遗传密码词典",
+      "note": "尼伦伯格率先破译 UUU 编码苯丙氨酸，并与霍拉纳完成全部 64 个密码子破译。"
+    },
+    {
+      "id": "eb06-12",
+      "source": "sci-bio-nirenberg",
+      "target": "con-bio-central-dogma",
+      "relation_type": "verified_or_enabled",
+      "label": "实验坐实生命通用编码翻译表",
+      "note": "全部 64 个密码子的破译将中心法则翻译环节从假说转化为精确分子词典。"
+    },
+    {
+      "id": "eb06-13",
+      "source": "brk-bio-chromosome-heredity",
+      "target": "sci-bio-mcclintock",
+      "relation_type": "built_on",
+      "label": "细胞遗传学深化发现动态转座子",
+      "note": "麦克林托克在玉米染色体细胞遗传研究中突破静态基因观，发现可移动转座元件。"
+    },
+    {
+      "id": "eb06-14",
+      "source": "sci-bio-mcclintock",
+      "target": "brk-bio-genetic-code-operon",
+      "relation_type": "parallel_with",
+      "label": "真核控制元件与原核操纵子呼应",
+      "note": "麦克林托克早在 1950 年便提出“控制元件”调控基因表达，与十年后细菌操纵子模型遥相呼应。"
+    },
+    {
+      "id": "eb06-15",
+      "source": "sci-bio-krebs",
+      "target": "con-bio-ecosystem-ecology",
+      "relation_type": "authored_or_led",
+      "label": "揭示细胞呼吸核心能量循环",
+      "note": "三羧酸循环阐明生物体有氧氧化供能枢纽，与光合作用构成生物圈能量闭环。"
+    },
+    {
+      "id": "eb06-16",
+      "source": "brk-bio-photosynthesis-discovery",
+      "target": "sci-bio-krebs",
+      "relation_type": "parallel_with",
+      "label": "光合固碳与细胞呼吸能量互补",
+      "note": "植物光合作用固定太阳能与克雷布斯循环氧化释放 ATP 共同维系生命能量流。"
+    },
+    {
+      "id": "eb06-17",
+      "source": "sci-bio-carson",
+      "target": "con-bio-ecosystem-ecology",
+      "relation_type": "authored_or_led",
+      "label": "揭示食物链生物富集生态警钟",
+      "note": "《寂静的春天》以有机氯农药生物放大实证普及现代生态系统相互依存观。"
+    },
+    {
+      "id": "eb06-18",
+      "source": "sci-bio-carson",
+      "target": "imp-bio-biotech-environmental-movement",
+      "relation_type": "impacted",
+      "label": "催生全球环境立法与地球日",
+      "note": "《寂静的春天》直接推动美国禁用农用 DDT、设立环保署并点燃全球现代环保运动。"
+    },
+    {
+      "id": "eb06-19",
+      "source": "brk-bio-genetic-code-operon",
+      "target": "imp-bio-biotech-environmental-movement",
+      "relation_type": "impacted",
+      "label": "开启分子遗传医学诊断新纪元",
+      "note": "破译遗传密码与基因调控为遗传病分子诊断和后续重组生物制药奠定理论基础。"
+    }
+  ]
+}

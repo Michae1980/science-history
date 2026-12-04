@@ -1,0 +1,136 @@
+{
+  "pack_kind": "cross_links",
+  "title": "化学与生物学跨学科演化关联包",
+  "description": "串联从范·海尔蒙特柳树实验、拉瓦锡呼吸氧化、巴斯德手性与病原菌学说、鲍林与富兰克林大分子结构、青蒿素抗疟到 CRISPR 基因编辑与 AlphaFold2 蛋白质折叠的化学—生物双向脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xcb-01",
+      "source": "sci-chem-van-helmont",
+      "target": "brk-bio-photosynthesis-discovery",
+      "relation_type": "built_on",
+      "label": "五年柳树称重开启植物营养定量追问",
+      "note": "范·海尔蒙特证明植物干重不主要来自土壤，百年后英根豪斯最终揭示其碳源来自空气二氧化碳与光合作用。"
+    },
+    {
+      "id": "xcb-02",
+      "source": "sci-chem-lavoisier",
+      "target": "brk-bio-photosynthesis-discovery",
+      "relation_type": "verified_or_enabled",
+      "label": "氧化学说阐明呼吸与光合气体互补",
+      "note": "拉瓦锡确立氧气与二氧化碳概念并证明动物呼吸即缓慢氧化，使英根豪斯得以清晰表述植物吸碳放氧过程。"
+    },
+    {
+      "id": "xcb-03",
+      "source": "sci-chem-liebig",
+      "target": "sci-bio-bernard",
+      "relation_type": "parallel_with",
+      "label": "农业生化营养与动物内环境代谢呼应",
+      "note": "李比希阐明植物矿质营养与有机代谢化学，贝尔纳揭示动物肝糖原合成与稳态调控，共推生理生物化学成熟。"
+    },
+    {
+      "id": "xcb-04",
+      "source": "sci-chem-pasteur",
+      "target": "brk-bio-germ-theory-koch",
+      "relation_type": "authored_or_led",
+      "label": "鹅颈瓶实验与减毒疫苗奠基病原学",
+      "note": "巴斯德彻底推翻微生物自然发生说并创制炭疽与狂犬病疫苗，与科赫共筑现代传染病病原菌学说。"
+    },
+    {
+      "id": "xcb-05",
+      "source": "brk-bio-smallpox-vaccination",
+      "target": "sci-chem-pasteur",
+      "relation_type": "built_on",
+      "label": "牛痘启发人工减毒通用疫苗范式",
+      "note": "巴斯德在琴纳天然牛痘启发下开创实验室人工减毒法，并将“Vaccine”推广为一切疫苗统称。"
+    },
+    {
+      "id": "xcb-06",
+      "source": "sci-chem-pauling",
+      "target": "brk-bio-dna-double-helix",
+      "relation_type": "catalyzed",
+      "label": "蛋白质 α 螺旋与模型法直接启发双螺旋",
+      "note": "鲍林以精确键长键角和氢键拼出 α 螺旋，直接启发沃森与克里克用球棍模型求解 DNA 双螺旋。"
+    },
+    {
+      "id": "xcb-07",
+      "source": "sci-chem-franklin",
+      "target": "brk-bio-dna-double-helix",
+      "relation_type": "verified_or_enabled",
+      "label": "51 号衍射图精确锁定 B 型 DNA 参数",
+      "note": "罗莎琳德·富兰克林拍摄的高清 B 型 DNA X 射线衍射图证明磷酸骨架在外且精确测定螺旋螺距与半径。"
+    },
+    {
+      "id": "xcb-08",
+      "source": "brk-bio-penicillin-discovery",
+      "target": "brk-chem-xray-biomolecules",
+      "relation_type": "catalyzed",
+      "label": "青霉素临床急需催动晶体三维解析",
+      "note": "弗莱明发现青霉素后，霍奇金用 X 射线晶体学首次确证其四元 β-内酰胺环结构，铺路半合成抗生素。"
+    },
+    {
+      "id": "xcb-09",
+      "source": "sci-bio-sanger",
+      "target": "brk-chem-insulin-china-1965",
+      "relation_type": "verified_or_enabled",
+      "label": "胰岛素氨基酸序列指明化学全合成蓝图",
+      "note": "桑格 1955 年测出牛胰岛素 51 个氨基酸序列，十年后中国团队据此率先完成具有全部生物活性的结晶牛胰岛素全合成。"
+    },
+    {
+      "id": "xcb-10",
+      "source": "brk-chem-insulin-china-1965",
+      "target": "imp-bio-biopharma-food-security",
+      "relation_type": "parallel_with",
+      "label": "化学全合成与基因工程胰岛素双线演进",
+      "note": "1965 年化学全合成结晶牛胰岛素与 1978 年大肠杆菌重组人胰岛素共同标志人类掌握蛋白质人工制造能力。"
+    },
+    {
+      "id": "xcb-11",
+      "source": "sci-chem-tu-youyou",
+      "target": "imp-bio-biopharma-food-security",
+      "relation_type": "impacted",
+      "label": "青蒿素抗疟疗法挽救全球数百万生命",
+      "note": "屠呦呦团队低温乙醚冷萃发现青蒿素，成为全球公共卫生抗击耐药恶性疟疾的一线核心药物。"
+    },
+    {
+      "id": "xcb-12",
+      "source": "brk-bio-recombinant-dna",
+      "target": "brk-chem-crispr-gene-editing",
+      "relation_type": "built_on",
+      "label": "从体外质粒拼接跃迁至活体精准编辑",
+      "note": "重组 DNA 基因工程在 21 世纪进一步演进为由单向导 RNA 引导的 CRISPR-Cas9 活体基因组定点剪刀。"
+    },
+    {
+      "id": "xcb-13",
+      "source": "brk-chem-crispr-gene-editing",
+      "target": "con-bio-programmable-life-systems",
+      "relation_type": "authored_or_led",
+      "label": "可编程核酸剪刀重塑合成与发育生物学",
+      "note": "CRISPR-Cas9 把任意基因组位点的精准编辑变为常规实验室操作，成为可编程生命科学核心工具。"
+    },
+    {
+      "id": "xcb-14",
+      "source": "brk-bio-human-genome-completed",
+      "target": "brk-chem-alphafold-protein-design",
+      "relation_type": "verified_or_enabled",
+      "label": "海量基因组序列数据滋养 AI 蛋白折叠",
+      "note": "高通量基因组测序积累的数亿条多序列进化比对数据成为 AlphaFold2 实现原子级三维结构预测的核心输入。"
+    },
+    {
+      "id": "xcb-15",
+      "source": "brk-chem-alphafold-protein-design",
+      "target": "imp-bio-regenerative-precision-medicine",
+      "relation_type": "impacted",
+      "label": "AI 蛋白结构预测加速精准生物药设计",
+      "note": "AlphaFold2 与从头计算蛋白设计正在大幅缩短靶向抗体、人工酶与新型疫苗研发周期。"
+    },
+    {
+      "id": "xcb-16",
+      "source": "brk-chem-click-bioorthogonal",
+      "target": "imp-bio-regenerative-precision-medicine",
+      "relation_type": "impacted",
+      "label": "活体生物正交化学赋能肿瘤靶向偶联药",
+      "note": "贝尔托齐与夏普莱斯开创的生物正交点击反应可在活细胞内无毒示踪糖链并精准装配抗癌抗体偶联药物。"
+    }
+  ]
+}
