@@ -1,0 +1,952 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "astronomy_earth",
+  "era_id": "era-04",
+  "title": "恒星视差、海王星预言与近代地质地震学",
+  "description": "1801–1894 年，涵盖洪堡《宇宙》等温线地球观、赖尔《地质学原理》、贝塞尔首次恒星三角视差、勒威耶与亚当斯发现海王星、塞基与埃格斯特朗恒星光谱、克罗尔冰期理论及米尔恩现代地震学。",
+  "nodes": [
+    {
+      "id": "sci-astro-humboldt",
+      "title": "亚历山大·冯·洪堡",
+      "english_title": "Alexander von Humboldt",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1807,
+      "end_year": 1859,
+      "year_display": "1769–1859（《宇宙》1845–1862）",
+      "region": "western",
+      "branches": [
+        "oceanography_earth_system",
+        "atmospheric_climate_science",
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "德国自然地理学、气候学与地球系统科学之父，1799–1804 年深入南美安第斯山脉与奥里诺科河实测数千条气压、温度、地磁与海拔数据，首创“等温线”概念与垂直植被气候带图谱，并在巨著《宇宙》中把地球描绘为相互耦合的生命—气候—地质有机整体。",
+      "popular_layer": {
+        "background": "19 世纪初地质、气象、植物与地磁学仍各自孤立，尚无人从全球纬度与海拔耦合视角俯瞰整颗行星。",
+        "core_insight": "洪堡（Humboldt）发现同一纬度不同大陆气候迥异，遂绘制世界等温线（Isotherms）揭示洋流（洪堡寒流）与海陆分布对气候的调控，同时警示人类砍伐森林与灌溉对局部气候的长期破坏（近代生态气候警示先声）。",
+        "evolution_chain": "他的《宇宙》激发了年轻的查尔斯·达尔文登上小猎犬号环游世界，其等值线思维更成为现代气象图与地球系统科学（ESS）的直接源头。",
+        "external_impact": "全球地磁台网协作观测（洪堡与高斯共同推动）成为人类首个常态化地球物理国际监测网。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据洪堡 1807 年《植物地理学》与 1845–1862 年《宇宙》（Kosmos）原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-018",
+            "citation": "Humboldt, A. von. Kosmos: Entwurf einer physischen Weltbeschreibung (1845–1862) & Essai sur la géographie des plantes (1807).",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "地球系统先驱",
+        "等温线",
+        "人物"
+      ],
+      "keywords": [
+        "洪堡",
+        "宇宙Kosmos",
+        "等温线",
+        "洪堡寒流"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-humboldt.jpg",
+          "caption": "亚历山大·冯·洪堡历史肖像",
+          "credit": "亚历山大·冯·洪堡历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "洪堡等温线与全球垂直气候耦合整体观",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-lyell",
+      "title": "查尔斯·赖尔",
+      "english_title": "Charles Lyell",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1830,
+      "end_year": 1863,
+      "year_display": "1797–1875（《地质学原理》1830–1833）",
+      "region": "western",
+      "branches": [
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "英国地质学大师，1830–1833 年出版三卷本《地质学原理》，系统论证并确立“均变论（Uniformitarianism）”——“现在是理解过去的钥匙”，指出持续微小的侵蚀、沉积与火山地震力量在漫长地质时间中足以重塑地球面貌。",
+      "popular_layer": {
+        "background": "19 世纪初居维叶等人发现多次生物灭绝化石后，“灾变论”占据上风，认为地球历史由毁灭性全球大灾变主宰。",
+        "core_insight": "赖尔（Lyell）继承哈顿思想并以庞大全球田野证据反驳超自然灾变，提出古新世、始新世、中新世、上新世等新生代地层划分框架，使地质学真正成为一门以可观测现行规律推演远古历史的实证科学。",
+        "evolution_chain": "达尔文在小猎犬号航行途中精读《地质学原理》第一卷，直接将其“微变累积成巨变”的均变时间观移植到生物演化论中。",
+        "external_impact": "奠定了现代地层年代划分标准与沉积环境重建方法论。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据赖尔 1830–1833 年《地质学原理》（Principles of Geology）原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-019",
+            "citation": "Lyell, C. Principles of Geology (3 vols.). London: John Murray, 1830–1833.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "均变论",
+        "地质学原理",
+        "人物"
+      ],
+      "keywords": [
+        "查尔斯赖尔",
+        "地质学原理",
+        "均变论",
+        "新生代"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-lyell.jpg",
+          "caption": "查尔斯·赖尔历史肖像",
+          "credit": "查尔斯·赖尔历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "赖尔《地质学原理》确立均变论地质范式",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-uniformitarian-geology",
+      "title": "《地质学原理》确立均变论与古生代—新生代年表",
+      "english_title": "Principles of Geology & Stratigraphic Time Scale",
+      "node_kind": "breakthrough",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1830,
+      "end_year": 1859,
+      "year_display": "1830–1859",
+      "region": "western",
+      "branches": [
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "将全球岩层按化石组合与均变沉积速率系统编排为寒武纪、奥陶纪、泥盆纪直至第四纪的相对地质年代表，成为全人类读取地球四十六亿年史诗的通用目录。",
+      "popular_layer": {
+        "background": "在缺乏统一地质时代命名之前，英国、法国与德国地质学家各自使用地方岩石名称，跨国地层对比困难重重。",
+        "core_insight": "赖尔与塞奇威克、默奇森等通过标准化石与岩层对比，建立起全球通用地质年代框架（虽然当时仅知相对先后，直到 20 世纪放射性同位素定年才标上绝对亿年数字）。",
+        "evolution_chain": "该框架与达尔文《物种起源》共同打破“地球与生命一成不变”的旧观念，但在地球绝对年龄上一度引发与物理学家开尔文勋爵的著名争论。",
+        "external_impact": "为全球能源矿产勘查、地震断层年代评估与古气候重建提供统一时间坐标。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据赖尔（1830–1833）与 Oldroyd（1996）。",
+        "controversies": [
+          {
+            "topic": "19 世纪末地球年龄之争：开尔文物理冷却测算 vs. 地质演化深时",
+            "positions": [
+              "物理学家开尔文勋爵（Lord Kelvin）依据纯热传导冷却模型算出地球年龄仅约 2,000 万至 1 亿年，质疑地质学与达尔文进化论所需的漫长岁月。",
+              "地质学家与生物学家坚信岩层厚度与生物演化绝非几千万年所能完成，双方陷入长达三十年的跨学科僵局。"
+            ],
+            "takeaway": "1896 年放射性发现彻底解开了谜团：地球内部放射性衰变持续产热推翻了开尔文无热源假设，同位素定年最终将地球年龄定格在约 45.4 亿年。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-019",
+            "citation": "Lyell, C. Principles of Geology (3 vols.). London: John Murray, 1830–1833.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "地质年代表",
+        "范式确立"
+      ],
+      "keywords": [
+        "地质学原理",
+        "均变论",
+        "地质年代表",
+        "标准化石"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "均变论与全球相对地质年代表构建",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-bessel",
+      "title": "弗里德里希·贝塞尔",
+      "english_title": "Friedrich Wilhelm Bessel",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1838,
+      "end_year": 1844,
+      "year_display": "1784–1846（恒星视差 1838）",
+      "region": "western",
+      "branches": [
+        "stellar_galactic_astronomy",
+        "ancient_astronomy_cartography"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "physics"
+      ],
+      "summary": "德国哥尼斯堡天文台台长与数学家（贝塞尔函数提出者），1838 年以太阳系直径为基线，历经极高难度精密测微首次成功测出恒星“天鹅座 61”的周年三角视差（0.31 角秒），算出其距地球约 10.3 光年，首次把人类宇宙量尺伸向太阳系之外。",
+      "popular_layer": {
+        "background": "自哥白尼提出日心说三百年来，反对者一直质问：“若地球真的绕太阳公转，为何看不见恒星相对位置发生周年视差偏移？”其实只因恒星实在太过遥远。",
+        "core_insight": "贝塞尔（Bessel）选用自行极快、理应较近的暗星天鹅座 61，用精良的夫琅禾费太阳仪连续观测一年，捕捉到仅相当于十公里外一枚硬币宽度的微小椭圆摆动，人类首次实测出恒星以“光年”计的真实距离。",
+        "evolution_chain": "他还在 1844 年根据天狼星与南河三运动轨迹的周期性波浪摆动，准确预言这两颗亮星旁存在肉眼看不见的暗伴星（天狼星 B 后来被证实为人类发现的首颗白矮星）。",
+        "external_impact": "三角视差成为“宇宙距离阶梯”最底端、最直接可靠的几何锚点，延续至当代盖亚卫星十亿恒星测距。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据贝塞尔 1838 年《天文学通讯》天鹅座 61 视差测定原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-020",
+            "citation": "Bessel, F. W. Bestimmung der Entfernung des 61sten Sterns des Schwans. Astronomische Nachrichten, 1838, 16: 65–96.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "恒星视差",
+        "宇宙量尺",
+        "人物"
+      ],
+      "keywords": [
+        "贝塞尔",
+        "天鹅座61",
+        "周年视差",
+        "天狼星B"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-bessel.jpg",
+          "caption": "弗里德里希·贝塞尔历史肖像",
+          "credit": "弗里德里希·贝塞尔历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "贝塞尔 1838 年恒星三角视差突破太阳系",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-le-verrier-adams",
+      "title": "于尔班·勒威耶与约翰·亚当斯",
+      "english_title": "Urbain Le Verrier & John Couch Adams",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1846,
+      "end_year": 1846,
+      "year_display": "1845–1846（海王星发现 1846）",
+      "region": "western",
+      "branches": [
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "physics",
+        "mathematics"
+      ],
+      "summary": "19 世纪天体力学的巅峰双星：面对天王星实测轨道持续偏离牛顿引力预言的谜团，英国年轻学者亚当斯与法国天文学家勒威耶各自独立反演摄动方程，仅靠纸笔算出一颗未知大行星的精确坐标，1846 年 9 月柏林天文台伽勒按勒威耶来信当晚即在 1° 误差内找到“海王星”。",
+      "popular_layer": {
+        "background": "天王星自 1781 年发现后始终“不守规矩”，令天文学家怀疑万有引力定律在太阳系外缘是否已经失效。",
+        "core_insight": "亚当斯（Adams）与勒威耶（Le Verrier）反向求解牛顿三体摄动问题，把“轨道反常”转化为未知天体的引力指纹；勒威耶因精确给出位置并果断致信柏林天文台伽勒当夜实测捕获海王星而享誉世界（“在笔尖上发现的行星”）。",
+        "evolution_chain": "后来勒威耶试图用同样办法解释水星近日点每世纪 43 角秒的微小进动，预言水内“祝融星”却始终找不到——直到 1915 年爱因斯坦广义相对论才完美解释这 43 角秒源于太阳强引力场时空弯曲。",
+        "external_impact": "成为牛顿力学预测能力最辉煌的凯旋，也让数学反演推断深入地球与行星内部探索。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据勒威耶 1846 年法国科学院《Comptes Rendus》原报告与伽勒实测通报。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-021",
+            "citation": "Le Verrier, U. J. J. Recherches sur les mouvements d'Uranus (Comptes Rendus, 1846); Galle, J. G., Astronomische Nachrichten, 1846.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "海王星",
+        "天体力学",
+        "人物"
+      ],
+      "keywords": [
+        "勒威耶",
+        "亚当斯",
+        "海王星",
+        "笔尖上的行星"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-le-verrier-adams.jpg",
+          "caption": "于尔班·勒威耶历史照片",
+          "credit": "于尔班·勒威耶历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "勒威耶—亚当斯数学反演发现海王星",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-parallax-neptune",
+      "title": "恒星三角视差测距与海王星数学发现",
+      "english_title": "Stellar Trigonometric Parallax & Mathematical Discovery of Neptune",
+      "node_kind": "breakthrough",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1838,
+      "end_year": 1846,
+      "year_display": "1838–1846",
+      "region": "western",
+      "branches": [
+        "stellar_galactic_astronomy",
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "philosophy_worldview"
+      ],
+      "summary": "短短八年间天文学接连上演两大里程碑：向内用纯粹引力摄动计算“算出”太阳系第八颗大行星海王星，向外用周年三角视差首次直接“量出”恒星的光年距离。",
+      "popular_layer": {
+        "background": "天文学急需证明引力定律在太阳系极远边界依然有效，同时也需要实测证实太阳系外恒星的真实光年尺度。",
+        "core_insight": "海王星发现把牛顿力学的预测权威推至顶点，而恒星视差则把人类对太阳系外宇宙的几何测量从猜测变为实证。",
+        "evolution_chain": "视差测距与摄影巡天结合后，开启了 20 世纪初哈佛星表分类与造父变星量天尺的跃升。",
+        "external_impact": "这两项突破分别奠定了太阳系动力学与银河系几何测距两大实证基石。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据贝塞尔（1838）与勒威耶（1846）原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-020",
+            "citation": "Bessel, F. W. Bestimmung der Entfernung des 61sten Sterns des Schwans. Astronomische Nachrichten, 1838, 16: 65–96.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-021",
+            "citation": "Le Verrier, U. J. J. Recherches sur les mouvements d'Uranus (Comptes Rendus, 1846); Galle, J. G., Astronomische Nachrichten, 1846.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "天文里程碑",
+        "测距与预言"
+      ],
+      "keywords": [
+        "恒星视差",
+        "海王星",
+        "光年尺度",
+        "轨道摄动"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "向内算出行星海王星、向外量出恒星视差",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-secchi-angstrom",
+      "title": "安杰洛·塞基与安德斯·埃格斯特朗",
+      "english_title": "Angelo Secchi & Anders Jonas Ångström",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1863,
+      "end_year": 1868,
+      "year_display": "1863–1868",
+      "region": "western",
+      "branches": [
+        "observational_astrophysics",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "physics",
+        "chemistry"
+      ],
+      "summary": "天体物理光谱学奠基先驱：意大利耶稣会天文学家塞基率先对四千余颗恒星进行棱镜光谱分类并提出首批恒星光谱型；瑞典物理学家埃格斯特朗于 1868 年绘制精密太阳光谱波长图谱，证实太阳大气富含氢元素并留下长度单位“埃（Å）”。",
+      "popular_layer": {
+        "background": "1835 年哲学家孔德曾武断预言“人类永远不可能知道恒星的化学成分”，因为我们无法飞去恒星取样。",
+        "core_insight": "继 1859 年本生与基尔霍夫创立元素光谱分析后，塞基（Secchi）将分光镜接上罗马天文台望远镜，按颜色和吸收线把恒星分为四大谱型；埃格斯特朗（Ångström）则以十的负十次方米（1 Å）为单位精确标定上千条太阳夫琅禾费暗线。",
+        "evolution_chain": "人类自此无需飞离地球，仅凭星光指纹便能读取遥远恒星的温度、化学成分与视向速度（多普勒红移），经典“天体测量学”正式升级为现代“天体物理学（Astrophysics）”。",
+        "external_impact": "他们的工作直接催生了 20 世纪初哈佛 OBAFGKM 恒星光谱序列与赫罗图。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据塞基（1863–1868）恒星光谱分类论文与埃格斯特朗 1868 年太阳光谱图谱。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-022",
+            "citation": "Secchi, A. Sugli spettri prismatici delle stelle fisse (1863–1868); Ångström, A. J., Recherches sur le spectre solaire (1868).",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "天体光谱",
+        "天体物理诞生",
+        "人物"
+      ],
+      "keywords": [
+        "塞基",
+        "埃格斯特朗",
+        "恒星光谱",
+        "太阳氢元素"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-secchi-angstrom.jpg",
+          "caption": "安杰洛·塞基历史照片",
+          "credit": "安杰洛·塞基历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "恒星光谱分类开启现代天体物理学",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-croll",
+      "title": "詹姆斯·克罗尔",
+      "english_title": "James Croll",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1864,
+      "end_year": 1875,
+      "year_display": "1821–1890（《气候与时间》1875）",
+      "region": "western",
+      "branches": [
+        "atmospheric_climate_science",
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "physics",
+        "biology"
+      ],
+      "summary": "自学成才的苏格兰气象与地质思想家（曾任学校工友并借图书馆自修），1864 年起率先提出地球公转轨道偏心率与岁差周期变化（叠加冰雪反照率正反馈）驱动第四纪冰期旋回的天文理论。",
+      "popular_layer": {
+        "background": "19 世纪中叶阿加西证实欧洲与北美曾被厚重冰川覆盖，但为何地球气候会周期性在温暖间冰期与冰河时代之间来回切换，令学界百思不得其解。",
+        "core_insight": "克罗尔（Croll）敏锐意识到天文轨道造成的日照微弱变化本身不足以冰封大陆，但当冬季高纬积雪增多时，冰雪反射太阳光（反照率正反馈）与洋流改道会将微弱天文信号急剧放大为全球冰期。",
+        "evolution_chain": "尽管克罗尔受限于当时天文数据把冰期算得过早，但其“天文轨道 + 气候反馈放大”的核心机制在半个世纪后由米兰科维奇精密完善并被深海氧同位素完全证实。",
+        "external_impact": "他提出的“冰雪反照率正反馈”至今是现代气候变化模型最关键的反馈机制之一。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据克罗尔 1875 年《气候与时间》（Climate and Time）原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-023",
+            "citation": "Croll, J. Climate and Time in Their Geological Relations: A Theory of Secular Changes of the Earth's Climate. London: Daldy, Isbister & Co., 1875.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "冰期天文理论",
+        "气候反馈",
+        "人物"
+      ],
+      "keywords": [
+        "詹姆斯克罗尔",
+        "冰期旋回",
+        "反照率反馈",
+        "气候与时间"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-croll.jpg",
+          "caption": "詹姆斯·克罗尔历史肖像",
+          "credit": "詹姆斯·克罗尔历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "克罗尔地球轨道与冰雪反照率冰期机制",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-milne",
+      "title": "约翰·米尔恩",
+      "english_title": "John Milne",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1880,
+      "end_year": 1894,
+      "year_display": "1850–1913（近代地震仪 1880）",
+      "region": "western",
+      "branches": [
+        "plate_tectonics_geophysics"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "physics"
+      ],
+      "summary": "英国地质与矿业工程师、“现代地震学之父”，受聘日本明治政府期间目睹横滨地震，于 1880 年与格雷、尤因联合研制出人类首台现代水平摆机械地震仪并创立日本地震学会，随后在英国怀特岛建立全球首张地震台网。",
+      "popular_layer": {
+        "background": "此前人类对地震的记录仅限于灾后房屋倒塌烈度描述，无法连续记录地震波波形与传播速度。",
+        "core_insight": "米尔恩（Milne）设计出能将地面微弱振动放大记录在滚筒纸上的精密摆式地震仪，首次区分出纵波（P 波）、横波（S 波）与面波到达的时间差，从而能够用全球多台站数据精准定位千里之外的震中。",
+        "evolution_chain": "现代地震仪随后在 20 世纪初化作人类“透视地球深部的 CT 机”，先后照出莫霍面、液态外核与固态内核。",
+        "external_impact": "米尔恩倡导的抗震建筑结构设计与全球地震监测网至今挽救了无数生命。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据米尔恩 1886 年《地震与地球其他运动》原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-024",
+            "citation": "Milne, J. Earthquakes and Other Earth Movements. London: Kegan Paul, 1886.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "现代地震学",
+        "地震仪",
+        "人物"
+      ],
+      "keywords": [
+        "约翰米尔恩",
+        "现代地震仪",
+        "地震波",
+        "全球台网"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-milne.jpg",
+          "caption": "约翰·米尔恩历史肖像",
+          "credit": "约翰·米尔恩历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "米尔恩现代地震仪与地震波地球透视",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-astro-astrophysics-global-earth-system",
+      "title": "天体光谱物理化与地球系统整体监测观",
+      "english_title": "Spectral Astrophysics & Integrated Earth System Monitoring",
+      "node_kind": "concept",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1868,
+      "end_year": 1894,
+      "year_display": "19世纪下半叶",
+      "region": "western",
+      "branches": [
+        "observational_astrophysics",
+        "atmospheric_climate_science",
+        "plate_tectonics_geophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "chemistry"
+      ],
+      "summary": "19 世纪下半叶完成了从“纯粹几何位置天文学”向“物理化学成分天体物理学”的跃迁，同时地球科学借由等温线、均变论、气候反馈与地震波记录，把岩石圈、大气圈与海洋圈视作可定量监测的联动系统。",
+      "popular_layer": {
+        "background": "单靠望远镜记录星体坐标与肉眼描述岩石，已无法揭示恒星能量来源、冰期成因与地球深部结构。",
+        "core_insight": "光谱分析把物理实验室搬到遥远星辰之上，地震仪把人类听诊器贴向地下数千公里，气候反馈观则把天文轨道、洋流与冰盖连为一体。",
+        "evolution_chain": "这套多学科实证仪器矩阵直接为 20 世纪初赫罗图、大陆漂移说、地球圈层剖面与河外星系膨胀奠定基础。",
+        "external_impact": "奠定了现代天体物理学与地球物理学两大学科群的独立方法论。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Hoskin（1999）与 Oldroyd（1996）关于 19 世纪学科分化综合评述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "科学概念",
+        "天体物理转向"
+      ],
+      "keywords": [
+        "天体物理学",
+        "地球系统",
+        "光谱测星",
+        "地震透视"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "19 世纪天体物理化与地球物理监测双转型",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-astro-greenwich-prime-meridian-1884",
+      "title": "1884 年国际子午线会议与世界标准时确立",
+      "english_title": "1884 International Meridian Conference & Universal Time",
+      "node_kind": "milestone",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1884,
+      "end_year": 1884,
+      "year_display": "1884",
+      "region": "global",
+      "branches": [
+        "ancient_astronomy_cartography"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "1884 年 25 国代表齐聚华盛顿召开国际子午线会议，正式投票选定通过英国格林尼治皇家天文台的子午线为全球零度本初子午线，并确立以 24 时区为基础的世界标准时（GMT）体系。",
+      "popular_layer": {
+        "background": "随着蒸汽轮船、跨国铁路与海底电报网普及，各国海图零度经线不一（巴黎、格林尼治、加的斯并存）以及各城市地方真太阳时混乱造成了严重调度冲突与撞车风险。",
+        "core_insight": "会议确立了全球统一的经度起点与太阳日时间基准，把人类天文学积累的地球自转计时标准转化为现代世界交通与通信协同规则。",
+        "evolution_chain": "这一制度延续至今，演变为现代协调世界时（UTC）与卫星导航全球大地坐标系（WGS-84）。",
+        "external_impact": "标志天文学时间与空间标准正式成为全球化工业社会运行的底层公共协议。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Hoskin（1999）与 North（2008）关于 1884 年本初子午线会议史料。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "国际标准",
+        "本初子午线"
+      ],
+      "keywords": [
+        "1884子午线会议",
+        "格林尼治标准时",
+        "24时区",
+        "全球基准"
+      ]
+    },
+    {
+      "id": "imp-astro-telegraph-weather-geodesy",
+      "title": "电报天气预报网、全球地震监测与时区协同",
+      "english_title": "Telegraph Weather Networks, Seismic Monitoring & Global Time Zones",
+      "node_kind": "impact",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1885,
+      "end_year": 1894,
+      "year_display": "19世纪末",
+      "region": "global",
+      "branches": [
+        "atmospheric_climate_science",
+        "plate_tectonics_geophysics",
+        "ancient_astronomy_cartography"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "洪堡气候等值线与有线电报结合催生人类首批实时天气预报图，米尔恩全球地震台网开始追踪跨洋地震波，1884 年时区标准则打通了洲际铁路、航运与金融电报同步。",
+      "popular_layer": {
+        "background": "克里米亚战争暴风沉船惨剧与日本明治地震灾害迫切要求超越事后统计的实时地球灾害预警。",
+        "core_insight": "勒威耶在巴黎率先组织欧洲电报气象联防网绘制每日天气形势图，英国菲茨罗伊创造“Weather Forecast（天气预报）”一词；全球地震监测与标准时区则让地球首次拥有了全天候感知脉搏。",
+        "evolution_chain": "这套 19 世纪末的电报观测网在 20 世纪演变为气象雷达、地球静止气象卫星与全球数字地震台网。",
+        "external_impact": "显著降低了远洋航运风暴损失，并构建起现代跨国交通、通信与灾害预警底座。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Oldroyd（1996）与 Hoskin（1999）关于 19 世纪地球科学应用史的综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "跨领域影响",
+        "气象预警"
+      ],
+      "keywords": [
+        "电报天气图",
+        "地震台网",
+        "标准时区",
+        "防灾预警"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ea04-01",
+      "source": "con-astro-deep-time-galactic-scale",
+      "target": "sci-astro-humboldt",
+      "relation_type": "catalyzed",
+      "label": "综合全球测绘构建地球耦合整体观",
+      "note": "洪堡集大航海以来自然考察之大成，首创等温线并把地球视为耦合系统。"
+    },
+    {
+      "id": "ea04-02",
+      "source": "sci-astro-humboldt",
+      "target": "con-astro-astrophysics-global-earth-system",
+      "relation_type": "authored_or_led",
+      "label": "确立气候—洋流—植被地球整体观",
+      "note": "洪堡《宇宙》将地磁、气候与生态带统一纳入定量全球监测视野。"
+    },
+    {
+      "id": "ea04-03",
+      "source": "brk-astro-deep-time-uniformitarianism",
+      "target": "sci-astro-lyell",
+      "relation_type": "built_on",
+      "label": "系统论证哈顿均变论出版《地质学原理》",
+      "note": "赖尔以全球地层实证确立“现在是理解过去的钥匙”均变论范式。"
+    },
+    {
+      "id": "ea04-04",
+      "source": "sci-astro-lyell",
+      "target": "brk-astro-uniformitarian-geology",
+      "relation_type": "authored_or_led",
+      "label": "建立相对地质年代表与新生代分期",
+      "note": "《地质学原理》与化石层序律共同构建全球通用地质年表。"
+    },
+    {
+      "id": "ea04-05",
+      "source": "brk-astro-uniformitarian-geology",
+      "target": "sci-astro-croll",
+      "relation_type": "catalyzed",
+      "label": "地质冰川记录激发冰期天文驱动假说",
+      "note": "克罗尔结合轨道变化与冰雪反照率解释第四纪周期性大冰期成因。"
+    },
+    {
+      "id": "ea04-06",
+      "source": "sci-astro-croll",
+      "target": "con-astro-astrophysics-global-earth-system",
+      "relation_type": "authored_or_led",
+      "label": "提出冰雪反照率等气候正反馈机制",
+      "note": "克罗尔开启用物理反馈机制定量理解全球长期气候演变的先河。"
+    },
+    {
+      "id": "ea04-07",
+      "source": "sci-astro-bessel",
+      "target": "brk-astro-parallax-neptune",
+      "relation_type": "authored_or_led",
+      "label": "1838 年首次测出恒星天鹅座 61 三角视差",
+      "note": "贝塞尔把宇宙几何量尺首次伸向太阳系之外的恒星世界。"
+    },
+    {
+      "id": "ea04-08",
+      "source": "sci-astro-le-verrier-adams",
+      "target": "brk-astro-parallax-neptune",
+      "relation_type": "authored_or_led",
+      "label": "数学反演预言海王星并获当夜实测证实",
+      "note": "海王星发现成为牛顿引力摄动理论最辉煌的预言胜利。"
+    },
+    {
+      "id": "ea04-09",
+      "source": "brk-astro-parallax-neptune",
+      "target": "sci-astro-secchi-angstrom",
+      "relation_type": "built_on",
+      "label": "从几何测距迈向恒星光谱物理成分解析",
+      "note": "确定恒星距离与太阳系尺度后，塞基与埃格斯特朗用分光镜读取星光元素指纹。"
+    },
+    {
+      "id": "ea04-10",
+      "source": "sci-astro-secchi-angstrom",
+      "target": "con-astro-astrophysics-global-earth-system",
+      "relation_type": "authored_or_led",
+      "label": "开创恒星光谱分类与太阳物理化学分析",
+      "note": "天文学自此升级为研究天体物理性质与化学组成的现代天体物理学。"
+    },
+    {
+      "id": "ea04-11",
+      "source": "sci-astro-milne",
+      "target": "con-astro-astrophysics-global-earth-system",
+      "relation_type": "authored_or_led",
+      "label": "以现代机械地震仪开启地球内部透视",
+      "note": "米尔恩区分纵横波并建立全球首张地震台网，奠基现代地震学。"
+    },
+    {
+      "id": "ea04-12",
+      "source": "sci-astro-le-verrier-adams",
+      "target": "imp-astro-telegraph-weather-geodesy",
+      "relation_type": "impacted",
+      "label": "勒威耶牵头组建欧洲首批电报天气联防网",
+      "note": "海王星发现者同时也是近代实时电报气象预报图的重要组织先驱。"
+    },
+    {
+      "id": "ea04-13",
+      "source": "mil-astro-greenwich-prime-meridian-1884",
+      "target": "imp-astro-telegraph-weather-geodesy",
+      "relation_type": "catalyzed",
+      "label": "全球零度经线与标准时区赋能洲际协同",
+      "note": "1884 年国际子午线会议统一了全球海图经度与电报铁路标准时间。"
+    },
+    {
+      "id": "ea04-14",
+      "source": "sci-astro-milne",
+      "target": "imp-astro-telegraph-weather-geodesy",
+      "relation_type": "impacted",
+      "label": "全球地震监测网与抗震工程落地防灾",
+      "note": "地震仪器记录使震中定位与地震工程设防成为现代防灾体系核心。"
+    },
+    {
+      "id": "ea04-15",
+      "source": "con-astro-astrophysics-global-earth-system",
+      "target": "imp-astro-telegraph-weather-geodesy",
+      "relation_type": "impacted",
+      "label": "地球系统实时监测服务气象航运安全",
+      "note": "气候等值线、电报联网与地震观测共同构成近代地球感知网络。"
+    },
+    {
+      "id": "ea04-16",
+      "source": "sci-astro-flamsteed",
+      "target": "mil-astro-greenwich-prime-meridian-1884",
+      "relation_type": "catalyzed",
+      "label": "格林尼治百年星表积累成就世界零度经线",
+      "note": "格林尼治天文台自 1675 年积累的精密航海军表最终在 1884 年获选为本初子午线。"
+    }
+  ]
+}

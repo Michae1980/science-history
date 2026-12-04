@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect x="0" y="0" width="640" height="360" rx="14" fill="#faf9f5" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="24" y="18" width="592" height="46" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.2"/>
+  <text x="320" y="39" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">系外行星、暗能量与地球系统科学（1970–1999）</text>
+  <text x="320" y="56" text-anchor="middle" font-size="11.5" fill="#3730a3">Exoplanets, Dark Energy &amp; Earth System Science</text>
+
+  <rect x="28" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+  <rect x="42" y="92" width="248" height="28" rx="7" fill="#e0e7ff"/>
+  <text x="166" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4f46e5">暗能量与系外行星诞生</text>
+    <text x="50" y="142" font-size="13.5" fill="#334155">• 萨根 &amp; 旅行者号：行星巡礼与“暗淡蓝点”</text>
+    <text x="50" y="174" font-size="13.5" fill="#334155">• COBE 卫星 1992：测得 CMB 万分之一微小涨落</text>
+    <text x="50" y="206" font-size="13.5" fill="#334155">• 马约尔 &amp; 奎洛兹 1995：首颗系外行星飞马座 51b</text>
+    <text x="50" y="238" font-size="13.5" fill="#334155">• 1998 超新星观测：宇宙正在加速膨胀（暗能量）</text>
+
+  <rect x="336" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="350" y="92" width="248" height="28" rx="7" fill="#e0f2fe"/>
+  <text x="474" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0284c7">行星撞击与地球系统</text>
+    <text x="352" y="142" font-size="13.5" fill="#334155">• 洛夫洛克 &amp; 马古利斯：盖亚地球系统耦合观</text>
+    <text x="352" y="174" font-size="13.5" fill="#334155">• 阿尔瓦雷斯 1980：K–Pg 铱异常与小行星撞击</text>
+    <text x="352" y="206" font-size="13.5" fill="#334155">• IPCC 成立：全球气候变化耦合数值模拟</text>
+    <text x="352" y="238" font-size="13.5" fill="#334155">• 从孤立岩石圈走向生物—大气—海洋耦合</text>
+  <text x="166" y="281" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4f46e5">51 Pegasi b  |  Ω_Λ ≈ 68%</text>
+  <text x="474" y="281" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0284c7">Biosphere ↔ Atmosphere ↔ Ocean</text>
+  <line x1="306" y1="192" x2="334" y2="192" stroke="#4f46e5" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <polygon points="334,192 326,187 326,197" fill="#4f46e5"/>
+
+  <rect x="24" y="316" width="592" height="30" rx="8" fill="#f1f5f9"/>
+  <text x="320" y="336" text-anchor="middle" font-size="12" fill="#475569">人类既发现太阳系外行星与主宰宇宙的暗能量，也把地球本身视为脆弱耦合的生命系统</text>
+</svg>

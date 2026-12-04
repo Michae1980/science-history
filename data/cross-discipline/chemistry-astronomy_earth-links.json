@@ -1,0 +1,56 @@
+{
+  "pack_kind": "cross_links",
+  "title": "化学与天文学及地球科学跨学科演化关联包",
+  "description": "串联从阿格里科拉矿冶岩石学、本生—基尔霍夫光谱打开天体化学、阿伦尼乌斯温室效应定量计算、放射性定年解开地球年龄，到蒙特利尔臭氧保护、B²FH 恒星元素起源与嫦娥六号月背同位素定年的化学—天文地学交叉脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xca-01",
+      "source": "sci-chem-agricola",
+      "target": "sci-astro-steno",
+      "relation_type": "built_on",
+      "label": "矿脉岩石实证铺垫近代地层学诞生",
+      "note": "阿格里科拉《论矿冶》系统分类矿物矿脉，为斯坦诺研究岩层与晶体规律提供土壤。"
+    },
+    {
+      "id": "xca-02",
+      "source": "brk-chem-bunsen-kirchhoff-spectroscopy",
+      "target": "sci-astro-secchi-angstrom",
+      "relation_type": "verified_or_enabled",
+      "label": "实验室元素光谱线直接解锁太阳与恒星化学成分",
+      "note": "本生—基尔霍夫确立每元素独特光谱指纹，塞基与埃格斯特朗随即将其搬上天文望远镜。"
+    },
+    {
+      "id": "xca-03",
+      "source": "sci-chem-arrhenius",
+      "target": "brk-astro-keeling-curve",
+      "relation_type": "built_on",
+      "label": "1896 年温室效应定量公式在基林曲线获长期实证",
+      "note": "阿伦尼乌斯率先计算大气 CO₂ 翻倍对地表温度的影响，半世纪后由基林曲线精准追踪。"
+    },
+    {
+      "id": "xca-04",
+      "source": "mil-chem-montreal-protocol-ozone",
+      "target": "imp-astro-satellite-earth-obs-hazard",
+      "relation_type": "parallel_with",
+      "label": "大气臭氧卫星监测与全球碳监测共同护航地球大气",
+      "note": "对地遥感卫星同时支撑平流层臭氧空洞修复核查与全球碳中和排放追踪。"
+    },
+    {
+      "id": "xca-05",
+      "source": "brk-astro-b2fh-nucleosynthesis",
+      "target": "brk-chem-periodic-table",
+      "relation_type": "verified_or_enabled",
+      "label": "恒星核合成揭示门捷列夫周期表元素宇宙起源",
+      "note": "B²FH 理论解释了地球上全部天然化学元素如何在恒星与超新星中逐级锻造诞生。"
+    },
+    {
+      "id": "xca-06",
+      "source": "brk-astro-change6-lunar-farside",
+      "target": "brk-chem-nmr-mass-spec-chromatography",
+      "relation_type": "verified_or_enabled",
+      "label": "高精度同位素地球化学质谱定出 28.3 亿年月背玄武岩",
+      "note": "当代质谱同位素分析技术精准测定嫦娥六号月球背面样品年龄与极低 KREEP 亏损特征。"
+    }
+  ]
+}

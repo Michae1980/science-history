@@ -1,0 +1,872 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "astronomy_earth",
+  "era_id": "era-07",
+  "title": "系外行星发现、宇宙加速膨胀与地球系统科学",
+  "description": "1970–1999 年，涵盖洛夫洛克盖亚地球系统观、阿尔瓦雷斯 K–Pg 小行星撞击灭绝说、萨根比较行星学、COBE 测绘 CMB 涨落、首颗系外行星飞马座 51b、超新星揭示暗能量加速膨胀及 IPCC 气候模式。",
+  "nodes": [
+    {
+      "id": "sci-astro-lovelock",
+      "title": "詹姆斯·洛夫洛克",
+      "english_title": "James Lovelock",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1974,
+      "end_year": 1990,
+      "year_display": "1919–2022（盖亚假说 1974）",
+      "region": "western",
+      "branches": [
+        "oceanography_earth_system",
+        "atmospheric_climate_science"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "英国独立科学家与发明家（曾发明侦测氟利昂的电子捕获检测器），1970 年代在为 NASA 构思火星生命探测方案时顿悟地球大气极度远离化学平衡乃生命本身所致，遂与生物学家琳·马古利斯共同提出将地球生物圈、大气、海洋与岩石视为自调节耦合整体的“盖亚假说（Gaia Hypothesis）”。",
+      "popular_layer": {
+        "background": "传统学科把地球岩石、大气海洋与生物演化切割成互不相干的领地，难以解释为何太阳亮度在四十亿年里增强约 30% 而地球表面却始终维持液态水宜居温度。",
+        "core_insight": "洛夫洛克（Lovelock）提出生命并非被动适应地球环境的过客，而是通过碳—硅酸盐风化、氧含量调控与海洋二甲基硫成云等负反馈回路，与无机行星共同组成一个协同演化的自调节超级系统。",
+        "evolution_chain": "虽然早期“地球有意识调节”的拟人化隐喻遭达尔文主义者批评，但去拟人化后的核心洞见在 1980–2000 年代直接演化为现代主流“地球系统科学（Earth System Science）”。",
+        "external_impact": "他发明的超灵敏检测器还直接促成了臭氧层氟利昂积累与农药 DDT 全球扩散的发现。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据洛夫洛克与马古利斯 1974 年《Tellus》盖亚假说原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-044",
+            "citation": "Lovelock, J. E., & Margulis, L. Atmospheric Homeostasis by and for the Biosphere: The Gaia Hypothesis. Tellus, 1974, 26(1–2): 2–10.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-050",
+            "citation": "IPCC. Climate Change: The IPCC Scientific Assessment (1990) & AR6 Climate Change 2021: The Physical Science Basis.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "盖亚假说",
+        "地球系统",
+        "人物"
+      ],
+      "keywords": [
+        "洛夫洛克",
+        "盖亚假说",
+        "地球系统科学",
+        "生物圈反馈"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-lovelock.jpg",
+          "caption": "詹姆斯·洛夫洛克历史肖像",
+          "credit": "詹姆斯·洛夫洛克公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "洛夫洛克与马古利斯盖亚地球系统耦合观",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-alvarez",
+      "title": "路易斯·阿尔瓦雷斯与沃尔特·阿尔瓦雷斯",
+      "english_title": "Louis & Walter Alvarez",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1980,
+      "end_year": 1991,
+      "year_display": "1980（K–Pg 铱异常论文）",
+      "region": "western",
+      "branches": [
+        "geology_stratigraphy",
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "biology",
+        "chemistry"
+      ],
+      "summary": "诺贝尔物理学奖得主路易斯·阿尔瓦雷斯与其地质学家儿子沃尔特跨界联手，1980 年在意大利白垩纪—古近纪（K–Pg）粘土界线中测出浓度高出地壳背景数十至上百倍的稀有金属“铱（Iridium）”异常，据此大胆提出“约 6,600 万年前一颗直径十公里的小行星撞击地球导致非鸟恐龙与七成五物种灭绝”。",
+      "popular_layer": {
+        "background": "自从哈顿与赖尔确立均变论后，地质学界整整一百五十年对“突发全球性灾变”高度警惕，恐龙灭绝一直被归因于缓慢气候变冷或火山喷发。",
+        "core_insight": "阿尔瓦雷斯父子（Alvarez）指出铱在地球表层极其稀缺却富含于陨石，全球同步出现的铱富集粘土层只可能源自天外小行星撞击扬起的全球尘埃遮蔽阳光、引发“撞击冬天”。",
+        "evolution_chain": "1991 年地质学家在墨西哥尤卡坦半岛地下埋藏的希克苏鲁伯（Chicxulub）找到直径约 180 公里、年代精准吻合 6,600 万年前的巨型陨石坑与冲击石英，彻底证实撞击假说。",
+        "external_impact": "深刻修正了极端均变论，确立“长期均变演化与偶发剧烈地外撞击灾变并存”的现代地球史观，也催生了现代行星防御监测。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据阿尔瓦雷斯父子等 1980 年《科学》K–Pg 界线铱异常原论文。",
+        "controversies": [
+          {
+            "topic": "白垩纪末大灭绝主导诱因：希克苏鲁伯小行星撞击 vs. 印度德干暗色岩超级火山",
+            "positions": [
+              "撞击派以全球 K–Pg 铱异常、冲击石英与希克苏鲁伯撞击坑精确同位素测年为铁证，认为瞬时撞击触发了灾难性食物链崩溃。",
+              "火山派指出印度德干高原同期持续数十万年的大规模玄武岩喷发释放巨量 CO₂ 与硫化物，可能早已将生态系统推向崩溃边缘或因撞击地震波加剧喷发。"
+            ],
+            "takeaway": "当代地球科学已积累高分辨率定年证实希克苏鲁伯撞击与灭绝高峰精确同步，同时综合评估撞击与火山喷发的叠加环境压力。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-045",
+            "citation": "Alvarez, L. W., Alvarez, W., Asaro, F., & Michel, H. V. Extraterrestrial Cause for the Cretaceous–Tertiary Extinction. Science, 1980, 208(4448): 1095–1108.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "小行星撞击",
+        "恐龙灭绝",
+        "人物"
+      ],
+      "keywords": [
+        "阿尔瓦雷斯父子",
+        "铱异常",
+        "希克苏鲁伯",
+        "K-Pg灭绝"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-alvarez.jpg",
+          "caption": "路易斯·阿尔瓦雷斯公开照片",
+          "credit": "路易斯·阿尔瓦雷斯公开照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "阿尔瓦雷斯父子 K–Pg 铱异常与小行星撞击实证",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-kpg-impact-extinction",
+      "title": "K–Pg 界线铱异常与小行星撞击灭绝实证",
+      "english_title": "K–Pg Iridium Anomaly & Asteroid Impact Extinction",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1980,
+      "end_year": 1991,
+      "year_display": "1980–1991",
+      "region": "global",
+      "branches": [
+        "geology_stratigraphy",
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "把物理学中子活化痕量元素检测、地层岩石化学与太阳系小天体碰撞史融合为一，证实地外天体撞击曾真实改写地球生命演化航向（为哺乳动物兴起腾出生态位）。",
+      "popular_layer": {
+        "background": "此前天文学的小行星轨道研究与地质古生物的物种灭绝研究几乎完全隔绝在两栋大楼里。",
+        "core_insight": "全球逾百处同期地层中的铱异常、微玻璃陨石与希克苏鲁伯埋藏巨坑构成铁三角证据，宣告地球并非孤立封闭的温室，而是身处太阳系动力环境中的一颗行星。",
+        "evolution_chain": "1994 年“苏梅克—列维 9 号”彗星当着全球望远镜的面剧烈撞击木星，更直观唤醒各国政府资助近地小行星巡天与行星防御工程。",
+        "external_impact": "彻底重塑了现代演化生物学中的“间断平衡”与灾变事件认知。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据阿尔瓦雷斯等（1980）及 Oldroyd（1996）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-045",
+            "citation": "Alvarez, L. W., Alvarez, W., Asaro, F., & Michel, H. V. Extraterrestrial Cause for the Cretaceous–Tertiary Extinction. Science, 1980, 208(4448): 1095–1108.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "行星灾变",
+        "跨界实证"
+      ],
+      "keywords": [
+        "K-Pg界线",
+        "铱异常",
+        "希克苏鲁伯陨石坑",
+        "撞击冬天"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "铱异常与希克苏鲁伯撞击坑改写地球生物史",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-sagan",
+      "title": "卡尔·萨根",
+      "english_title": "Carl Sagan",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1977,
+      "end_year": 1994,
+      "year_display": "1934–1996（《暗淡蓝点》1994）",
+      "region": "western",
+      "branches": [
+        "planetary_solar_system",
+        "space_exploration_exoplanets",
+        "atmospheric_climate_science"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "biology"
+      ],
+      "summary": "美国行星科学家与天体生物学先驱，率先破解金星表面高达 460°C 源于失控二氧化碳温室效应、指出火星季节暗斑乃沙尘暴而非植物，深度主导水手号、海盗号与旅行者号（金唱片）外行星巡礼，并在 1990 年力促旅行者 1 号在 60 亿公里外回眸拍下震撼全人类的“暗淡蓝点（Pale Blue Dot）”。",
+      "popular_layer": {
+        "background": "1960 年代前人们对金星与火星表面环境充满浪漫幻想，且社会大众对冷战太空探测的科学意义所知甚少。",
+        "core_insight": "萨根（Sagan）用辐射传输大气模型把“比较行星学”引入温室气候警示，证明金星就是地球若发生极端温室失控的恐怖镜鉴；他同时参与推动搜索地外文明（SETI）与“核冬天”气候模拟研究。",
+        "evolution_chain": "他的《宇宙》（Cosmos）电视系列与著作激励了整整两代全球青年投身行星科学与天文探索。",
+        "external_impact": "“暗淡蓝点”成为人类生态保护与太空探索史上最具哲学感召力的文化符号。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据萨根 1994 年《暗淡蓝点》原著与旅行者号科学史文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-046",
+            "citation": "Sagan, C. Pale Blue Dot: A Vision of the Human Future in Space. Random House, 1994.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "比较行星学",
+        "暗淡蓝点",
+        "人物"
+      ],
+      "keywords": [
+        "卡尔萨根",
+        "暗淡蓝点",
+        "金星温室效应",
+        "旅行者号"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-sagan.jpg",
+          "caption": "卡尔·萨根历史肖像",
+          "credit": "卡尔·萨根公开照片（NASA），公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "萨根比较行星学与旅行者号“暗淡蓝点”回眸",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-cobe-cmb-anisotropy",
+      "title": "COBE 卫星测绘 CMB 微小涨落（宇宙种子）",
+      "english_title": "COBE Discovery of CMB Anisotropies (1992)",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1992,
+      "end_year": 1992,
+      "year_display": "1992",
+      "region": "western",
+      "branches": [
+        "cosmology_dark_universe",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "NASA 宇宙背景探测器（COBE）在脱离地球大气干扰的太空中，首次测出 2.725K 宇宙微波背景辐射极精准的黑体谱并在全天分布中捕捉到十万分之一（~30 μK）的微小温度起伏——人类第一次亲眼看见孕育日后全部星系与星系团的“原初密度种子”。",
+      "popular_layer": {
+        "background": "自 1965 年发现 CMB 以来，长达二十七年地面观测竟一直显得过于光滑均匀，令宇宙学家焦虑“若早期宇宙毫无起伏，引力如何能聚拢出今天的星系”。",
+        "core_insight": "乔治·斯穆特与约翰·马瑟团队于 1992 年公布 COBE 全天图（霍金盛赞为“世纪最伟大发现，即便不是史上最伟大”），在宇宙学尺度上实证了量子涨落经暴胀放大后的初始印记。",
+        "evolution_chain": "COBE 的成功直接引出 2001 年 WMAP 与 2009 年普朗克卫星以百倍分辨率绘就精密宇宙学参数（二人获 2006 年诺贝尔物理学奖）。",
+        "external_impact": "标志宇宙学正式跨入“精密定量测量时代”。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据斯穆特等 1992 年《天体物理学报快报》COBE 首批结果原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-047",
+            "citation": "Smoot, G. F., et al. Structure in the COBE Differential Microwave Radiometer First-Year Maps. Astrophysical Journal Letters, 1992, 396: L1–L5.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "宇宙微波背景",
+        "宇宙种子"
+      ],
+      "keywords": [
+        "COBE卫星",
+        "CMB涨落",
+        "斯穆特",
+        "马瑟"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "COBE 卫星测得十万分之一原初密度起伏",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-mayor-queloz",
+      "title": "米歇尔·马约尔与迪迪埃·奎洛兹",
+      "english_title": "Michel Mayor & Didier Queloz",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1995,
+      "end_year": 1995,
+      "year_display": "1995（飞马座 51b / 2019 诺贝尔物理学奖）",
+      "region": "western",
+      "branches": [
+        "space_exploration_exoplanets",
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "physics",
+        "biology"
+      ],
+      "summary": "瑞士日内瓦大学天文学家师徒，1995 年利用自主研制的高精度视向速度光谱仪（ELODIE），在距离地球约 50 光年的类太阳恒星“飞马座 51”周围测出仅每秒 56 米的周期性多普勒微晃，发现人类史上首颗绕主序类太阳恒星运行的系外行星——“飞马座 51b”。",
+      "popular_layer": {
+        "background": "此前天文学家普遍按太阳系模板搜寻系外行星，以为像木星这样的气态巨行星必定需要十几年才绕恒星公转一圈且极其冰冷遥远。",
+        "core_insight": "马约尔（Mayor）与奎洛兹（Queloz）震撼性地发现了一颗质量接近木星、却贴着恒星仅用 4.2 天就公转一圈的炽热“热木星”，彻底颠覆了人类对行星系统形成与轨道迁移的固有想象。",
+        "evolution_chain": "这一发现引爆了席卷当代天文学的系外行星淘金热：截至 2026 年，人类经开普勒与 TESS 卫星已确认逾五千六百颗系外行星。",
+        "external_impact": "他们也因此荣获 2019 年诺贝尔物理学奖，使“寻找另一个宜居地球与地外生命指纹”从科幻正式步入主流实证科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据马约尔与奎洛兹 1995 年《自然》飞马座 51b 原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-048",
+            "citation": "Mayor, M., & Queloz, D. A Jupiter-mass companion to a solar-type star. Nature, 1995, 378: 355–359.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "系外行星",
+        "热木星",
+        "人物"
+      ],
+      "keywords": [
+        "马约尔",
+        "奎洛兹",
+        "飞马座51b",
+        "视向速度法"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-mayor-queloz.jpg",
+          "caption": "米歇尔·马约尔公开照片",
+          "credit": "米歇尔·马约尔公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "马约尔—奎洛兹多普勒微晃发现飞马座 51b",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-exoplanet-51pegb",
+      "title": "首颗类太阳恒星系外行星发现（飞马座 51b）",
+      "english_title": "Discovery of 51 Pegasi b: First Exoplanet Around a Sun-like Star",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1995,
+      "end_year": 1995,
+      "year_display": "1995",
+      "region": "western",
+      "branches": [
+        "space_exploration_exoplanets",
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "biology"
+      ],
+      "summary": "人类首次在太阳系之外的类太阳恒星旁证实存在行星世界，打破太阳系作为行星体系样本的千年孤立地位，并揭示行星轨道并非固定不变，而是可在原行星盘中大幅向内迁移。",
+      "popular_layer": {
+        "background": "几百年来哲学家与天文学家一直争论“宇宙中究竟有多少颗行星围绕其他太阳旋转”，但恒星炫目光芒掩盖了暗弱伴侣。",
+        "core_insight": "高精度多普勒光谱测速技术首次绕过直接成像难题，通过探测恒星受行星引力拖拽产生的微弱来回晃动（相当于步行速度级别）成功锁定系外世界。",
+        "evolution_chain": "随后凌星法与开普勒空间望远镜将探测推向地球尺寸的岩石宜居带行星，并接入当代 JWST 系外大气成分光谱解析。",
+        "external_impact": "彻底开启了天体生物学与太阳系外宜居世界搜寻的新时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据马约尔与奎洛兹 1995 年《自然》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-048",
+            "citation": "Mayor, M., & Queloz, D. A Jupiter-mass companion to a solar-type star. Nature, 1995, 378: 355–359.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "系外行星",
+        "范式开启"
+      ],
+      "keywords": [
+        "飞马座51b",
+        "热木星",
+        "系外行星",
+        "行星迁移"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "飞马座 51b 开启系外行星与宜居带搜寻纪元",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-dark-energy-acceleration",
+      "title": "Ia 型超新星观测揭示宇宙加速膨胀与暗能量",
+      "english_title": "Accelerating Universe & Dark Energy via Type Ia Supernovae",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1998,
+      "end_year": 1999,
+      "year_display": "1998–1999",
+      "region": "global",
+      "branches": [
+        "cosmology_dark_universe",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "1998–1999 年由亚当·里斯、布莱恩·施密特（高红移超新星搜寻队）与索尔·珀尔马特（超新星宇宙学计划）两支竞争团队各自独立通过高红移 Ia 型“标准烛光”超新星测距，震撼性地发现宇宙膨胀非但没有因引力减速，反而在约五十亿年前开始“加速膨胀”。",
+      "popular_layer": {
+        "background": "此前宇宙学家几乎一致认为物质万有引力必将使宇宙膨胀不断减速，争论焦点只在于最终是永远慢下来还是回头坍缩（大挤压）。",
+        "core_insight": "观测显示遥远超新星比均匀或减速宇宙预言的更暗更远，唯一自洽解释是宇宙中充斥着占总能量密度约 68%、具有排斥效应的神秘“暗能量（Dark Energy）”——爱因斯坦当年放弃的宇宙学常数竟以全新面貌王者归来。",
+        "evolution_chain": "与薇拉·鲁宾等确立的 27% 暗物质叠加后，人类震惊地发现平时熟悉的普通原子物质竟然只占宇宙总能量成分的区区 5%！",
+        "external_impact": "三大发现团队领袖因此共获 2011 年诺贝尔物理学奖，暗能量本质成为 21 世纪物理与天文学头号终极悬案。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据里斯等（1998）与珀尔马特等（1999）超新星加速膨胀原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-049",
+            "citation": "Riess, A. G., et al. (1998) & Perlmutter, S., et al. (1999). Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant. AJ, 116: 1009; ApJ, 517: 565.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "暗能量",
+        "加速膨胀"
+      ],
+      "keywords": [
+        "暗能量",
+        "Ia型超新星",
+        "加速膨胀",
+        "宇宙学常数"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "Ia 型超新星亮度偏暗实证宇宙加速膨胀",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-astro-ipcc-earth-system-models",
+      "title": "IPCC 气候变化评估体系与地球气候数值模式",
+      "english_title": "Founding of IPCC & Coupled Earth System Climate Modeling",
+      "node_kind": "milestone",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1988,
+      "end_year": 1999,
+      "year_display": "1988–1999",
+      "region": "global",
+      "branches": [
+        "atmospheric_climate_science",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "1988 年联合国环境规划署与世界气象组织联合设立政府间气候变化专门委员会（IPCC），依托全球气象海洋观测网与超级计算机“大气—海洋—陆面—海冰”耦合数值模式（GCM），定期评估人类活动对全球气候系统的定量归因与未来百年情景预估。",
+      "popular_layer": {
+        "background": "面对日益攀升的基林曲线与全球气温异常，国际社会急需一套跨越国界、经过严格同行评议的权威科学共识评估机制。",
+        "core_insight": "现代气候数值模式将流体力学纳维—斯托克斯方程、辐射传输、碳循环与海洋环流编成百万行三维网格仿真代码，通过对比“仅含自然因素”与“叠加人类排放”实验严格归因全球变暖。",
+        "evolution_chain": "1990 年首份 IPCC 报告直接推动 1992 年《联合国气候变化框架公约》与 1997 年《京都议定书》签署（2021 年真锅淑郎因物理气候模型获诺贝尔物理学奖）。",
+        "external_impact": "使地球科学研究成果直接成为全球能源转型、碳市场与国际地缘外交谈判的核心科学依据。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 IPCC 首次（1990）与第六次评估报告（AR6, 2021）科学基础文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-050",
+            "citation": "IPCC. Climate Change: The IPCC Scientific Assessment (1990) & AR6 Climate Change 2021: The Physical Science Basis.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "国际评估",
+        "气候数值模式"
+      ],
+      "keywords": [
+        "IPCC",
+        "气候模型",
+        "全球变暖归因",
+        "耦合模式"
+      ]
+    },
+    {
+      "id": "con-astro-dark-cosmos-coupled-earth",
+      "title": "暗物质暗能量宇宙图景与耦合地球系统科学",
+      "english_title": "Dark Universe Cosmology & Coupled Earth System Science",
+      "node_kind": "concept",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1995,
+      "end_year": 1999,
+      "year_display": "1970–1999",
+      "region": "global",
+      "branches": [
+        "cosmology_dark_universe",
+        "space_exploration_exoplanets",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "physics",
+        "biology"
+      ],
+      "summary": "20 世纪末三十年在宇宙与地球两端同步重塑了根本科学图景：头顶的宇宙被发现 95% 由未知的暗物质与暗能量主导、且其他恒星普遍拥有行星；脚下的地球则被重新定义为岩石、海洋、大气、生物与太阳系撞击史高度耦合的精密生命系统。",
+      "popular_layer": {
+        "background": "此前人类还曾自信普通原子物质几乎就是宇宙全部，也习惯把地球大气、海洋与地质分开单独研究。",
+        "core_insight": "超级计算机数值模拟、太空微波辐射计与高精度光谱测速共同揭示出“暗宇宙 + 多世界 + 耦合地球系统”的全新三重认知框架。",
+        "evolution_chain": "这一综合认知直接引领 21 世纪初普朗克精密宇宙学、数千系外行星普查、火星/月球深入探测以及地球气候临界点预警。",
+        "external_impact": "使人类在面对宇宙浩瀚未知的同时，更加清醒地意识到地球宜居稳态的珍贵与可塑性。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 North（2008）与 IPCC / NASA 行星科学发展史综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-050",
+            "citation": "IPCC. Climate Change: The IPCC Scientific Assessment (1990) & AR6 Climate Change 2021: The Physical Science Basis.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "科学概念",
+        "三重认知跃迁"
+      ],
+      "keywords": [
+        "暗宇宙",
+        "系外世界",
+        "耦合地球系统",
+        "比较行星学"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "暗物质暗能量宇宙、系外行星与耦合地球系统",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-astro-gps-climate-policy-impact",
+      "title": "全球气候治理议程、行星保护与卫星导航普及",
+      "english_title": "Global Climate Governance, Planetary Protection & Satellite Navigation",
+      "node_kind": "impact",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1995,
+      "end_year": 1999,
+      "year_display": "1990s",
+      "region": "global",
+      "branches": [
+        "atmospheric_climate_science",
+        "planetary_solar_system",
+        "ancient_astronomy_cartography"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "engineering_materials"
+      ],
+      "summary": "地球系统数值模拟与 IPCC 共识直接塑造全球气候政策与能源转型，K–Pg 撞击研究催生近地小行星全球巡天防御网，而融合了广义相对论时间校准的天基 GPS/北斗卫星导航则从军用走向全球民用基础设施。",
+      "popular_layer": {
+        "background": "冷战结束后，太空星座与地球监测能力迫切需要服务于全人类的可持续发展与公共安全。",
+        "core_insight": "气候模型为各国减排目标提供量化基准；小行星监测网开始编目对地球有潜在威胁的千米与百米级近地天体；卫星导航与合成孔径雷达干涉（InSAR）甚至能毫米级监测地表板块断层微动。",
+        "evolution_chain": "天文与地学成果由此深度嵌入人类日常出行、国际能源博弈与全球风险治理之中。",
+        "external_impact": "彰显了基础空间与地球科学对现代全球治理的直接塑造力。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 IPCC（1990/2021）与 North（2008）应用综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-050",
+            "citation": "IPCC. Climate Change: The IPCC Scientific Assessment (1990) & AR6 Climate Change 2021: The Physical Science Basis.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "跨领域影响",
+        "气候治理与导航"
+      ],
+      "keywords": [
+        "气候政策",
+        "卫星导航",
+        "近地天体监测",
+        "InSAR形变"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ea07-01",
+      "source": "brk-astro-keeling-curve",
+      "target": "sci-astro-lovelock",
+      "relation_type": "catalyzed",
+      "label": "大气非平衡启发提出盖亚协同演化观",
+      "note": "洛夫洛克结合生命调控大气洞见与马古利斯共创地球耦合系统假说。"
+    },
+    {
+      "id": "ea07-02",
+      "source": "sci-astro-lovelock",
+      "target": "mil-astro-ipcc-earth-system-models",
+      "relation_type": "catalyzed",
+      "label": "盖亚思想去拟人化演进为地球系统科学",
+      "note": "生物—海洋—大气耦合反馈理念成为现代气候耦合模式核心框架。"
+    },
+    {
+      "id": "ea07-03",
+      "source": "brk-astro-uniformitarian-geology",
+      "target": "sci-astro-alvarez",
+      "relation_type": "challenged_or_overturned",
+      "label": "打破单一渐进均变论发现撞击灾变证据",
+      "note": "阿尔瓦雷斯父子测出 K–Pg 界线铱异常，证实小行星撞击曾触发大灭绝。"
+    },
+    {
+      "id": "ea07-04",
+      "source": "sci-astro-alvarez",
+      "target": "brk-astro-kpg-impact-extinction",
+      "relation_type": "authored_or_led",
+      "label": "确立 K–Pg 铱异常与希克苏鲁伯撞击说",
+      "note": "地质岩层化学与陨石坑同位素定年联合改写地球生物演化史。"
+    },
+    {
+      "id": "ea07-05",
+      "source": "brk-astro-kpg-impact-extinction",
+      "target": "imp-astro-gps-climate-policy-impact",
+      "relation_type": "impacted",
+      "label": "撞击灾变实证推动全球近地小行星巡天",
+      "note": "人类首次有组织地编目潜在撞击威胁天体并孕育行星防御计划。"
+    },
+    {
+      "id": "ea07-06",
+      "source": "mil-astro-sputnik-apollo11",
+      "target": "sci-astro-sagan",
+      "relation_type": "catalyzed",
+      "label": "旅行者与海盗号探测支撑比较行星学",
+      "note": "萨根深入参与太阳系无人探测器任务，揭示金星失控温室效应并留下“暗淡蓝点”。"
+    },
+    {
+      "id": "ea07-07",
+      "source": "sci-astro-sagan",
+      "target": "con-astro-dark-cosmos-coupled-earth",
+      "relation_type": "authored_or_led",
+      "label": "比较行星学警示人类守护地球脆弱宜居性",
+      "note": "金星温室镜像与火星荒漠对比深刻启发地球系统保护意识。"
+    },
+    {
+      "id": "ea07-08",
+      "source": "brk-astro-cmb-discovery",
+      "target": "brk-astro-cobe-cmb-anisotropy",
+      "relation_type": "built_on",
+      "label": "太空精细测绘揭晓 CMB 万分之一原初涨落",
+      "note": "COBE 卫星补全了从均匀余晖到星系引力成团之间缺失的密度种子证据。"
+    },
+    {
+      "id": "ea07-09",
+      "source": "brk-astro-cobe-cmb-anisotropy",
+      "target": "con-astro-dark-cosmos-coupled-earth",
+      "relation_type": "authored_or_led",
+      "label": "实证原初结构种子开启精密宇宙学大门",
+      "note": "CMB 微小涨落图谱为下一代 WMAP 与普朗克精密参数奠基。"
+    },
+    {
+      "id": "ea07-10",
+      "source": "sci-astro-mayor-queloz",
+      "target": "brk-astro-exoplanet-51pegb",
+      "relation_type": "authored_or_led",
+      "label": "多普勒光谱微晃发现首颗热木星飞马座 51b",
+      "note": "人类首次证实类太阳恒星周围存在系外行星系统。"
+    },
+    {
+      "id": "ea07-11",
+      "source": "brk-astro-exoplanet-51pegb",
+      "target": "con-astro-dark-cosmos-coupled-earth",
+      "relation_type": "authored_or_led",
+      "label": "拓展人类行星视野至太阳系外无数世界",
+      "note": "系外行星发现颠覆太阳系孤例观念并开启宜居带普查浪潮。"
+    },
+    {
+      "id": "ea07-12",
+      "source": "sci-astro-leavitt",
+      "target": "brk-astro-dark-energy-acceleration",
+      "relation_type": "built_on",
+      "label": "标准烛光测距阶梯延伸至高红移 Ia 超新星",
+      "note": "造父变星校准的 Ia 型超新星距离阶梯意外揭示宇宙正在加速膨胀。"
+    },
+    {
+      "id": "ea07-13",
+      "source": "brk-astro-dark-energy-acceleration",
+      "target": "con-astro-dark-cosmos-coupled-earth",
+      "relation_type": "authored_or_led",
+      "label": "确立暗能量主导 68% 的加速膨胀暗宇宙",
+      "note": "超新星加速膨胀与暗物质共同揭示普通物质仅占宇宙 5%。"
+    },
+    {
+      "id": "ea07-14",
+      "source": "mil-astro-ipcc-earth-system-models",
+      "target": "con-astro-dark-cosmos-coupled-earth",
+      "relation_type": "authored_or_led",
+      "label": "数值模式定量耦合大气海洋冰冻与生物圈",
+      "note": "IPCC 气候评估框架使地球系统科学拥有严格的物理预测能力。"
+    },
+    {
+      "id": "ea07-15",
+      "source": "mil-astro-ipcc-earth-system-models",
+      "target": "imp-astro-gps-climate-policy-impact",
+      "relation_type": "impacted",
+      "label": "科学归因评估直接驱动全球气候外交治理",
+      "note": "IPCC 系列报告构成全球减排公约与碳中和行动的科学基石。"
+    },
+    {
+      "id": "ea07-16",
+      "source": "con-astro-dark-cosmos-coupled-earth",
+      "target": "imp-astro-gps-climate-policy-impact",
+      "relation_type": "impacted",
+      "label": "天基观测、气候模拟与防御体系服务全人类",
+      "note": "精密导航、小行星巡天与气候模式共同支撑现代全球风险治理。"
+    },
+    {
+      "id": "ea07-17",
+      "source": "sci-astro-sagan",
+      "target": "sci-astro-mayor-queloz",
+      "relation_type": "catalyzed",
+      "label": "地外行星探索浪潮迎来首颗系外行星实证",
+      "note": "萨根推动的行星科学探索在 1995 年随着飞马座 51b 发现迈出太阳系。"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "pack_kind": "cross_links",
+  "title": "物理学与天文学及地球科学跨学科演化关联包",
+  "description": "串联从托勒密与沈括地磁偏角、哥白尼—第谷—开普勒—伽利略—牛顿天体力学、麦克斯韦土星环动力学、爱因斯坦相对论与勒梅特宇宙学，到薇拉·鲁宾暗物质、基普·索恩引力波与普朗克/JWST 前沿的物理—天文地学双向共生脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xpa-01",
+      "source": "sci-ptolemy",
+      "target": "con-astro-geocentric-cosmos-flat-earth-break",
+      "relation_type": "authored_or_led",
+      "label": "《天文学大成》集古典地心几何体系大成",
+      "note": "托勒密吸收喜帕恰斯星表与几何模型，建立预测行星位置逾千年的标准地心体系。"
+    },
+    {
+      "id": "xpa-02",
+      "source": "sci-alhazen",
+      "target": "con-astro-geocentric-cosmos-flat-earth-break",
+      "relation_type": "built_on",
+      "label": "光学大气折射与实证检验批判古代天球模型",
+      "note": "伊本·海赛姆《疑托勒密》质疑实心天球物理可行性并测定大气折射高度。"
+    },
+    {
+      "id": "xpa-03",
+      "source": "sci-shenkuo",
+      "target": "brk-astro-armillary-seismoscope",
+      "relation_type": "built_on",
+      "label": "《梦溪笔谈》记述磁偏角与浑仪改革",
+      "note": "沈括在北宋详载指南针磁偏角、太行山海相化石抬升与改进天文浑仪。"
+    },
+    {
+      "id": "xpa-04",
+      "source": "sci-copernicus",
+      "target": "con-astro-heliocentric-stratigraphic-time",
+      "relation_type": "authored_or_led",
+      "label": "日心宇宙模型彻底重构人类行星空间中心",
+      "note": "哥白尼 1543 年《天体运行论》把地球从宇宙中心移为普通绕日行星。"
+    },
+    {
+      "id": "xpa-05",
+      "source": "sci-tycho",
+      "target": "sci-astro-flamsteed",
+      "relation_type": "built_on",
+      "label": "肉眼观测精度极限交棒给格林尼治光学星表",
+      "note": "第谷在观天堡奠定精密天体位置观测标准，由弗拉姆斯蒂德在格林尼治光学化升级。"
+    },
+    {
+      "id": "xpa-06",
+      "source": "sci-kepler",
+      "target": "brk-astro-solar-parallax-halley-comet",
+      "relation_type": "built_on",
+      "label": "椭圆轨道三定律支撑哈雷彗星周期回归计算",
+      "note": "开普勒行星运动规律与牛顿引力共同让彗星长椭圆周期轨道成为可预测对象。"
+    },
+    {
+      "id": "xpa-07",
+      "source": "sci-galileo",
+      "target": "sci-astro-cassini",
+      "relation_type": "built_on",
+      "label": "望远镜观测传统延伸至土星环缝与太阳视差",
+      "note": "伽利略开启木星卫星与土星异常望远镜观测，卡西尼据此精测太阳系尺度与土星环结构。"
+    },
+    {
+      "id": "xpa-08",
+      "source": "sci-huygens",
+      "target": "sci-astro-cassini",
+      "relation_type": "parallel_with",
+      "label": "共同揭示土星光环真实盘面结构与泰坦卫星",
+      "note": "惠更斯率先解释土星环并发现土卫六，卡西尼继而发现土星四颗卫星与卡西尼缝。"
+    },
+    {
+      "id": "xpa-09",
+      "source": "sci-newton",
+      "target": "sci-astro-halley",
+      "relation_type": "catalyzed",
+      "label": "《原理》万有引力成就哈雷彗星周期预言",
+      "note": "哈雷亲自敦促并资助出版牛顿《原理》，随即用万有引力定律预测 1758 年彗星回归。"
+    },
+    {
+      "id": "xpa-10",
+      "source": "sci-laplace",
+      "target": "sci-astro-le-verrier-adams",
+      "relation_type": "built_on",
+      "label": "《天体力学》摄动分析直通海王星数学发现",
+      "note": "拉普拉斯摄动天体力学与星云假说成为勒威耶—亚当斯反演海王星位置的理论利器。"
+    },
+    {
+      "id": "xpa-11",
+      "source": "sci-maxwell",
+      "target": "sci-astro-cassini",
+      "relation_type": "built_on",
+      "label": "证明土星环必由无数独立微粒而非刚体构成",
+      "note": "麦克斯韦 1857 年从动力学稳定性严格证明土星光环只可能是分散岩石冰粒环带。"
+    },
+    {
+      "id": "xpa-12",
+      "source": "sci-einstein",
+      "target": "sci-astro-lemaitre",
+      "relation_type": "catalyzed",
+      "label": "广义相对论场方程孕育膨胀大爆炸宇宙学",
+      "note": "勒梅特直接求解爱因斯坦引力场方程得出膨胀宇宙解与原生原子假说。"
+    },
+    {
+      "id": "xpa-13",
+      "source": "sci-rubin",
+      "target": "brk-astro-planck-lcdm",
+      "relation_type": "verified_or_enabled",
+      "label": "星系旋转曲线暗物质证据融入 ΛCDM 标准模型",
+      "note": "薇拉·鲁宾确立的暗物质与普朗克 CMB 声学峰精确互证宇宙 27% 冷暗物质比例。"
+    },
+    {
+      "id": "xpa-14",
+      "source": "sci-hawking",
+      "target": "brk-astro-jwst-early-galaxies-exoplanets",
+      "relation_type": "catalyzed",
+      "label": "黑洞物理与早期宇宙量子起源指引深空前沿",
+      "note": "霍金奇点定理与原初黑洞思想持续启发 JWST 对极早期超大质量黑洞种子的观测检验。"
+    },
+    {
+      "id": "xpa-15",
+      "source": "sci-thorne",
+      "target": "con-astro-multi-messenger-digital-earth",
+      "relation_type": "authored_or_led",
+      "label": "LIGO 引力波探测开启多信使宇宙学新纪元",
+      "note": "基普·索恩推动的引力波天文学与 JWST、普朗克卫星共同构成当代多信使深空探测支柱。"
+    }
+  ]
+}

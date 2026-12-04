@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect x="0" y="0" width="640" height="360" rx="14" fill="#faf9f5" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="24" y="18" width="592" height="46" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.2"/>
+  <text x="320" y="39" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">地球深时均变论与太阳系疆域突破（1688–1800）</text>
+  <text x="320" y="56" text-anchor="middle" font-size="11.5" fill="#3730a3">Geological Deep Time &amp; Mapping the Milky Way</text>
+
+  <rect x="28" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+  <rect x="42" y="92" width="248" height="28" rx="7" fill="#e0e7ff"/>
+  <text x="166" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4f46e5">天王星与银河系盘面</text>
+    <text x="50" y="142" font-size="13.5" fill="#334155">• 莫佩尔蒂：拉普兰弧度实测地球扁球体</text>
+    <text x="50" y="174" font-size="13.5" fill="#334155">• 梅西耶星表：编目 110 个星云与星团</text>
+    <text x="50" y="206" font-size="13.5" fill="#334155">• 威廉·赫歇尔 1781：发现肉眼外天王星</text>
+    <text x="50" y="238" font-size="13.5" fill="#334155">• 卡罗琳·赫歇尔：恒星计数绘出银河盘面</text>
+
+  <rect x="336" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="350" y="92" width="248" height="28" rx="7" fill="#fef3c7"/>
+  <text x="474" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b45309">地球“深时”概念诞生</text>
+    <text x="352" y="142" font-size="13.5" fill="#334155">• 詹姆斯·哈顿 1788：不整合面揭示深时</text>
+    <text x="352" y="174" font-size="13.5" fill="#334155">• “无始之迹，无终之候”均变地质循环</text>
+    <text x="352" y="206" font-size="13.5" fill="#334155">• 打破地球仅六千年的传统神学年龄上限</text>
+    <text x="352" y="238" font-size="13.5" fill="#334155">• 岩浆侵入与风化沉积构建地球演化引擎</text>
+  <ellipse cx="166" cy="276" rx="44" ry="12" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+  <circle cx="166" cy="276" r="4" fill="#4f46e5"/>
+  <text x="474" y="281" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b45309">Deep Time: Millions–Billions of Years</text>
+  <line x1="306" y1="192" x2="334" y2="192" stroke="#4f46e5" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <polygon points="334,192 326,187 326,197" fill="#4f46e5"/>
+
+  <rect x="24" y="316" width="592" height="30" rx="8" fill="#f1f5f9"/>
+  <text x="320" y="336" text-anchor="middle" font-size="12" fill="#475569">太空疆域向银河星云延伸，地球年龄则向亿万年“深时”敞开，彻底重构宇宙时空尺度</text>
+</svg>

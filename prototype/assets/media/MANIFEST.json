@@ -1163,11 +1163,10 @@
   },
   {
     "filename": "sci-math-brahmagupta.jpg",
-    "source": "commons:Bas-relief of Brahmagupta.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bas-relief_of_Brahmagupta.jpg/500px-Bas-relief_of_Brahmagupta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "Brahmagupta",
     "credit": "婆罗摩笈多历史绘像，公有领域（Wikimedia Commons）",
     "bytes": 62953,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-math-al-khwarizmi.jpg",
@@ -1262,11 +1261,10 @@
   },
   {
     "filename": "sci-math-bayes.jpg",
-    "source": "commons:Bayes tab.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Bayes_tab.jpg/500px-Bayes_tab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "Thomas Bayes",
     "credit": "托马斯·贝叶斯历史肖像，公有领域（Wikimedia Commons）",
     "bytes": 78129,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-math-legendre.jpg",
@@ -1417,11 +1415,10 @@
   },
   {
     "filename": "sci-math-von-neumann.jpg",
-    "source": "commons:JohnvonNeumann-LosAlamos.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/JohnvonNeumann-LosAlamos.jpg/500px-JohnvonNeumann-LosAlamos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "John von Neumann",
     "credit": "约翰·冯·诺依曼历史照片，公有领域（Wikimedia Commons）",
     "bytes": 71824,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-math-chern.jpg",
@@ -1568,6 +1565,280 @@
     "source": "Hong Wang (mathematician)",
     "credit": "王虹公开照片，开放许可（Wikimedia Commons）",
     "bytes": 43475,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-eratosthenes.jpg",
+    "source": "Eratosthenes",
+    "credit": "埃拉托色尼历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 34884,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-hipparchus.jpg",
+    "source": "Hipparchus",
+    "credit": "喜帕恰斯历史版画，公有领域（Wikimedia Commons）",
+    "bytes": 46881,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-zhang-heng.jpg",
+    "source": "Zhang Heng",
+    "credit": "张衡历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 65636,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-guo-shoujing.jpg",
+    "source": "Guo Shoujing",
+    "credit": "郭守敬历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 41563,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-ulugh-beg.jpg",
+    "source": "Ulugh Beg",
+    "credit": "乌鲁伯格历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 63155,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-xu-xiake.jpg",
+    "source": "Xu Xiake",
+    "credit": "徐霞客历史绘像，公有领域（Wikimedia Commons）",
+    "bytes": 26426,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-steno.jpg",
+    "source": "Nicolas Steno",
+    "credit": "尼古拉斯·斯坦诺历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 42541,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-cassini.jpg",
+    "source": "Giovanni Domenico Cassini",
+    "credit": "乔瓦尼·卡西尼历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 40254,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-flamsteed.jpg",
+    "source": "John Flamsteed",
+    "credit": "约翰·弗拉姆斯蒂德历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 31387,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-halley.jpg",
+    "source": "Edmond Halley",
+    "credit": "埃德蒙·哈雷历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 30964,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-maupertuis.jpg",
+    "source": "Pierre-Louis Maupertuis",
+    "credit": "莫佩尔蒂历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 65887,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-messier.jpg",
+    "source": "Charles Messier",
+    "credit": "夏尔·梅西耶历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 38155,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-herschel.jpg",
+    "source": "William Herschel",
+    "credit": "威廉·赫歇尔历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 20474,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-hutton.jpg",
+    "source": "James Hutton",
+    "credit": "詹姆斯·哈顿历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 25487,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-humboldt.jpg",
+    "source": "Alexander von Humboldt",
+    "credit": "亚历山大·冯·洪堡历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 32486,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-lyell.jpg",
+    "source": "Charles Lyell",
+    "credit": "查尔斯·赖尔历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 30709,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-bessel.jpg",
+    "source": "Friedrich Wilhelm Bessel",
+    "credit": "弗里德里希·贝塞尔历史肖像，公有领域（Wikimedia Commons）",
+    "bytes": 13665,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-le-verrier-adams.jpg",
+    "source": "Urbain Le Verrier",
+    "credit": "于尔班·勒威耶历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 56289,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-secchi-angstrom.jpg",
+    "source": "Angelo Secchi",
+    "credit": "安杰洛·塞基历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 35303,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-croll.jpg",
+    "source": "James Croll",
+    "credit": "詹姆斯·克罗尔历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 54916,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-milne.jpg",
+    "source": "John Milne",
+    "credit": "约翰·米尔恩历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 53178,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-mohorovicic.jpg",
+    "source": "commons:Andrija Mohorovicic crop.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Andrija_Mohorovicic_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "安德里亚·莫霍洛维奇历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 30573,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-astro-leavitt.jpg",
+    "source": "Henrietta Swan Leavitt",
+    "credit": "亨丽埃塔·斯旺·勒维特历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 34270,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-wegener.jpg",
+    "source": "Alfred Wegener",
+    "credit": "阿尔弗雷德·魏格纳历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 37680,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-cannon-payne.jpg",
+    "source": "Cecilia Payne-Gaposchkin",
+    "credit": "塞西莉亚·佩恩-加波施金历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 19437,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-hubble.jpg",
+    "source": "Edwin Hubble",
+    "credit": "爱德温·哈勃历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 24712,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-lemaitre.jpg",
+    "source": "Georges Lemaître",
+    "credit": "乔治·勒梅特历史照片，开放许可（Wikimedia Commons）",
+    "bytes": 43442,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-milankovitch.jpg",
+    "source": "Milutin Milanković",
+    "credit": "米卢廷·米兰科维奇历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 43971,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-zhu-kezhen.jpg",
+    "source": "Zhu Kezhen",
+    "credit": "竺可桢历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 24944,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-jansky-reber.jpg",
+    "source": "Karl Guthe Jansky",
+    "credit": "卡尔·央斯基历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 39017,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-richter.jpg",
+    "source": "Charles Francis Richter",
+    "credit": "查尔斯·里克特历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 49491,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-lehmann.jpg",
+    "source": "Inge Lehmann",
+    "credit": "英格·莱曼历史照片，公有领域（Wikimedia Commons）",
+    "bytes": 29287,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-keeling.jpg",
+    "source": "Charles David Keeling",
+    "credit": "查尔斯·基林公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 24863,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-hess-tharp.jpg",
+    "source": "Marie Tharp",
+    "credit": "玛丽·萨普公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 17915,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-penzias-wilson.jpg",
+    "source": "Arno Allan Penzias",
+    "credit": "阿诺·彭齐亚斯公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 68288,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-lovelock.jpg",
+    "source": "James Lovelock",
+    "credit": "詹姆斯·洛夫洛克公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 49089,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-alvarez.jpg",
+    "source": "Luis Walter Alvarez",
+    "credit": "路易斯·阿尔瓦雷斯公开照片，公有领域（Wikimedia Commons）",
+    "bytes": 48230,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-sagan.jpg",
+    "source": "Carl Sagan",
+    "credit": "卡尔·萨根公开照片（NASA），公有领域（Wikimedia Commons）",
+    "bytes": 124697,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-mayor-queloz.jpg",
+    "source": "Michel Mayor",
+    "credit": "米歇尔·马约尔公开照片，开放许可（Wikimedia Commons）",
+    "bytes": 49195,
     "status": "cached"
   }
 ]

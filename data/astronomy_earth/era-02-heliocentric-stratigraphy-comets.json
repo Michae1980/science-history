@@ -1,0 +1,783 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "astronomy_earth",
+  "era_id": "era-02",
+  "title": "日心天文学、深地层序与彗星周期",
+  "description": "1543–1687 年，涵盖徐霞客喀斯特地貌考察、斯坦诺地层叠加律、卡西尼太阳视差测距、弗拉姆斯蒂德格林尼治光学星表与哈雷彗星周期轨道验证。",
+  "nodes": [
+    {
+      "id": "sci-astro-xu-xiake",
+      "title": "徐霞客",
+      "english_title": "Xu Xiake",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1613,
+      "end_year": 1640,
+      "year_display": "1587–1641（万里考察 1613–1640）",
+      "region": "chinese",
+      "branches": [
+        "geology_stratigraphy",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "明末地理学家与野外地质地貌先驱，历时近三十年徒步考察中国十六省山川，留下六十余万字《徐霞客游记》，首次对西南喀斯特（岩溶）地貌、溶洞峰林与流水侵蚀成因作出系统科学记录，早于欧洲同类研究百余年。",
+      "popular_layer": {
+        "background": "古代游记多偏重诗文山水抒怀或沿袭旧志转抄，极少通过长期野外实测纠正传统地理谬误。",
+        "core_insight": "徐霞客（Xu Xiake）冒死探查三百余处石灰岩溶洞，精确记录石钟乳、地下暗河、天坑与峰林形态，归因于水流长期溶蚀作用；同时考定金沙江为长江正源，打破“岷山导江”千年旧说。",
+        "evolution_chain": "他的《徐霞客游记》成为中国近代地貌学、洞穴学与水文地理学的奠基文献，与同时代欧洲斯坦诺地层研究遥相呼应。",
+        "external_impact": "“喀斯特”地貌学界公认徐霞客是世界最早系统描述并科学归因热带—亚热带岩溶地貌的先驱。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据《徐霞客游记》实地考察手稿（1642 年初编）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-010",
+            "citation": "徐弘祖《徐霞客游记》（1613–1640 年实地考察手稿，1642 年初编）。",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-005",
+            "citation": "Needham, J. Science and Civilisation in China, Vol. 3: Mathematics and the Sciences of the Heavens and the Earth. Cambridge University Press, 1959.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "中国传统",
+        "地貌学",
+        "人物"
+      ],
+      "keywords": [
+        "徐霞客",
+        "徐霞客游记",
+        "喀斯特地貌",
+        "长江正源"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-xu-xiake.jpg",
+          "caption": "徐霞客历史肖像",
+          "credit": "徐霞客历史绘像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era02-heliocentric-earth.svg",
+          "caption": "徐霞客喀斯特岩溶地貌实证考察",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-steno",
+      "title": "尼古拉斯·斯坦诺",
+      "english_title": "Nicolas Steno",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1669,
+      "end_year": 1669,
+      "year_display": "1638–1686（《固体中的固体》1669）",
+      "region": "western",
+      "branches": [
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "丹麦解剖学家与“现代地层学之父”，从解剖鲨鱼牙齿意外发现“舌石”实为古代鲨牙化石，进而在 1669 年提出著名的“地层叠加律、原始水平律与侧向连续律”，首次教人类如何从岩石中读取地球历史。",
+      "popular_layer": {
+        "background": "17 世纪欧洲普遍认为岩石里的贝壳和“舌石”只是大地自然长出的“石头游戏”或大洪水一次性遗物，岩石本身没有时间先后。",
+        "core_insight": "斯坦诺（Steno）在托斯卡纳山谷考察沉积岩剖面，确立三项基本地层公理：未受扰动时“下老上新”（叠加律）、沉积物最初呈水平铺展（原始水平律）、后来的断层与岩脉必然年轻于被它切断的岩层（切割律）。",
+        "evolution_chain": "他提出的地层三大定律至今仍是全球地质学家野外填图与相对定年的第一课，直接铺垫了 18 世纪詹姆斯·哈顿的“地球深时”革命。",
+        "external_impact": "他还发现石英晶体无论大小其晶面夹角恒定不变（斯坦诺定律），同时奠基了几何晶体学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据斯坦诺 1669 年《关于固体中自然包含固体的前论》（Winter 1916 英译本）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-009",
+            "citation": "Steno, N. De solido intra solidum naturaliter contento dissertationis prodromus (1669); Winter, J. G. (trans.), Macmillan, 1916.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "地层学之父",
+        "化石",
+        "人物"
+      ],
+      "keywords": [
+        "斯坦诺",
+        "地层叠加律",
+        "舌石化石",
+        "地质时间"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-steno.jpg",
+          "caption": "尼古拉斯·斯坦诺历史肖像",
+          "credit": "尼古拉斯·斯坦诺历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era02-heliocentric-earth.svg",
+          "caption": "斯坦诺地层叠加律与化石成因实证",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-steno-stratigraphy",
+      "title": "地层叠加律与近代地质学开端",
+      "english_title": "Steno's Laws of Stratigraphy & Birth of Geology",
+      "node_kind": "breakthrough",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1669,
+      "end_year": 1669,
+      "year_display": "1669",
+      "region": "western",
+      "branches": [
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "将地球外壳从“创世以来永恒静止的布景”改写为“按时间先后层层书写的历史档案”，确立地层叠加、原始水平与切割关系三大相对地质年代法则。",
+      "popular_layer": {
+        "background": "只要无法区分岩石形成的先后次序，人类就无法理解山脉隆起、海洋退却与古生物灭绝的漫长演化史。",
+        "core_insight": "斯坦诺指出沉积岩一层压一层的顺序对应时间箭头，而化石则是曾活在古代海洋中的真实生物遗骸经矿化保存而成。",
+        "evolution_chain": "这套相对定年原则经 18 世纪末威廉·史密斯化石层序律与哈顿均变论扩展，演变为现代地质年代表。",
+        "external_impact": "为后来石油煤炭勘探、地下水层划分与古生物演化树重建提供了根本的空间—时间读取法则。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据斯坦诺 1669 年原著及 Oldroyd（1996）地质思想史。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-009",
+            "citation": "Steno, N. De solido intra solidum naturaliter contento dissertationis prodromus (1669); Winter, J. G. (trans.), Macmillan, 1916.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "地质突破",
+        "时间箭头"
+      ],
+      "keywords": [
+        "地层叠加律",
+        "原始水平律",
+        "相对定年",
+        "化石实证"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era02-heliocentric-earth.svg",
+          "caption": "地层下老上新叠加律与岩石时间读取",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-cassini",
+      "title": "乔瓦尼·多梅尼科·卡西尼",
+      "english_title": "Giovanni Domenico Cassini",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1671,
+      "end_year": 1684,
+      "year_display": "1625–1712（巴黎天文台台长）",
+      "region": "western",
+      "branches": [
+        "planetary_solar_system",
+        "ancient_astronomy_cartography"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "意裔法国天文学家、巴黎天文台首任台长，1672 年联合里歇在南美卡宴同步三角测出火星视差从而首次接近现代值地算出“日地天文单位（AU）”，并发现土星四颗卫星及土星光环著名的“卡西尼缝”。",
+      "popular_layer": {
+        "background": "开普勒三定律只给出了各行星轨道半径之间的“相对比例”，太阳系究竟有多宽阔，当时误差仍高达数倍。",
+        "core_insight": "卡西尼（Cassini）利用巴黎与法属圭亚那的跨洋基线同步测量火星位置偏移，算出日地距离约 1.4 亿公里（与现代值 1.496 亿公里仅差 7%！），一举把太阳系真实尺度放大至前所未有的宏阔规模。",
+        "evolution_chain": "他的长焦望远镜行星观测传统延续到太阳系深空探测时代；1997 年发射的土星探测器便以“卡西尼号”命名。",
+        "external_impact": "他还主持绘制了基于木星卫星食精密定时的新法国精准地图，缩水校正了法国疆域版图。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据卡西尼 1672–1673 年巴黎科学院太阳视差与土星卫星报告。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-011",
+            "citation": "Cassini, G. D. Découverte de deux nouvelles planètes autour de Saturne (1673) & solar parallax determination with Richer (1672).",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "太阳视差",
+        "土星环缝",
+        "人物"
+      ],
+      "keywords": [
+        "卡西尼",
+        "天文单位",
+        "卡西尼缝",
+        "巴黎天文台"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-cassini.jpg",
+          "caption": "乔瓦尼·多梅尼科·卡西尼历史肖像",
+          "credit": "乔瓦尼·卡西尼历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era02-heliocentric-earth.svg",
+          "caption": "卡西尼跨洋视差测定太阳系真实尺度",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-flamsteed",
+      "title": "约翰·弗拉姆斯蒂德",
+      "english_title": "John Flamsteed",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1675,
+      "end_year": 1687,
+      "year_display": "1646–1719（首任英国皇家天文学家 1675）",
+      "region": "western",
+      "branches": [
+        "ancient_astronomy_cartography",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "首任英国皇家天文学家与格林尼治皇家天文台创立台长，率先将望远镜十字丝测微器引入全天系统编表，绘成精度远超第谷的近三千颗恒星现代星表《不列颠星表》。",
+      "popular_layer": {
+        "background": "17 世纪远洋航海急需通过“月距法”测定海上经度，但当时第谷肉眼星表精度不足以支撑航海定位。",
+        "core_insight": "弗拉姆斯蒂德（Flamsteed）在格林尼治用带光学刻度的六分仪与墙象限仪展开长达四十余年精密测量，把恒星位置误差压缩至十角秒级别，同时也是早期意外记录到天王星（误当恒星）的观测者。",
+        "evolution_chain": "他提供的高精度月球与彗星观测数据直接助推牛顿验证《自然哲学的数学原理》引力计算（尽管二人围绕星表出版权限曾发生激烈冲突）。",
+        "external_impact": "格林尼治天文台后来成为全球本初子午线（经度 0°）与格林尼治标准时间（GMT）的发源地。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据弗拉姆斯蒂德《不列颠天体史》（Historia Coelestis Britannica）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-013",
+            "citation": "Flamsteed, J. Historia Coelestis Britannica (1725; Greenwich observations 1675–1719).",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "格林尼治",
+        "光学星表",
+        "人物"
+      ],
+      "keywords": [
+        "弗拉姆斯蒂德",
+        "格林尼治天文台",
+        "不列颠星表",
+        "本初子午线"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-flamsteed.jpg",
+          "caption": "约翰·弗拉姆斯蒂德历史肖像",
+          "credit": "约翰·弗拉姆斯蒂德历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era02-heliocentric-earth.svg",
+          "caption": "弗拉姆斯蒂德与格林尼治精密光学星表",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-halley",
+      "title": "埃德蒙·哈雷",
+      "english_title": "Edmond Halley",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1678,
+      "end_year": 1687,
+      "year_display": "1656–1742（南天星表 1678 / 催生《原理》1684）",
+      "region": "western",
+      "branches": [
+        "planetary_solar_system",
+        "stellar_galactic_astronomy",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "physics",
+        "mathematics"
+      ],
+      "summary": "英国全才天文学家与地球物理先驱，22 岁赴南大西洋圣赫勒拿岛测绘首个望远镜南天星表，绘制世界首张海洋信风图与等磁偏线图，慧眼促成牛顿撰写《原理》，并借此证明 1531、1607 与 1682 年大彗星实为同一颗周期回归彗星（哈雷彗星）。",
+      "popular_layer": {
+        "background": "彗星自古被视为毫无规律的天降凶兆，且地球海洋风带与地磁偏角也缺乏全球尺度可视化地图。",
+        "core_insight": "哈雷（Halley）自费资助出版牛顿《原理》后，用牛顿万有引力计算二十余颗彗星抛物/长椭圆轨道，大胆预言 1682 年彗星将于 1758 年底再度归来，结果在他逝世十六年后如期应验！",
+        "evolution_chain": "他还对比喜帕恰斯与当代星表，首次发现“恒星并非固定不动”，而是存在极其微小的“恒星自行（Proper Motion）”。",
+        "external_impact": "哈雷开创的等值线专题制图法（等磁偏线、信风图）与生命表精算模型深刻影响了近代气象、航海与保险科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据哈雷 1705 年《彗星天文学概要》及 Hoskin（1999）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-012",
+            "citation": "Halley, E. Astronomiae Cometicae Synopsis. Philosophical Transactions of the Royal Society, 1705, 24: 1882–1899.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "哈雷彗星",
+        "恒星自行",
+        "人物"
+      ],
+      "keywords": [
+        "埃德蒙哈雷",
+        "哈雷彗星",
+        "恒星自行",
+        "信风图"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-halley.jpg",
+          "caption": "埃德蒙·哈雷历史肖像",
+          "credit": "埃德蒙·哈雷历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era02-heliocentric-earth.svg",
+          "caption": "哈雷彗星周期回归与恒星自行发现",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-solar-parallax-halley-comet",
+      "title": "太阳视差测距与哈雷彗星周期轨道验证",
+      "english_title": "Solar Parallax Distance & Halley's Periodic Comet Orbit",
+      "node_kind": "breakthrough",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1672,
+      "end_year": 1687,
+      "year_display": "1672–1687（彗星预测发表 1705）",
+      "region": "western",
+      "branches": [
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "卡西尼首次接近实测出日地天文单位（AU）撑开太阳系真实三维尺度，哈雷则用引力定律把昔日“灾异凶兆”彗星驯服为可精确预报回归日期的周期天体。",
+      "popular_layer": {
+        "background": "在 17 世纪中叶之前，人类既不知道地球到太阳究竟隔着多远，也无法解释彗星为何来去无踪。",
+        "core_insight": "跨洋三角视差法将地球直径化作太空量尺，算出太阳系尺度约为此前托勒密估计的近二十倍；哈雷彗星周期律则成为万有引力定律最富戏剧性的预测胜利。",
+        "evolution_chain": "1761 与 1769 年哈雷生前倡议的全球“金星凌日”国际联合观测进一步将天文单位精度推向新高。",
+        "external_impact": "彻底驱散了围绕彗星的千年末日恐慌迷信，标志太阳系天体力学进入精确预报时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据卡西尼（1672）与哈雷（1705）原文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-011",
+            "citation": "Cassini, G. D. Découverte de deux nouvelles planètes autour de Saturne (1673) & solar parallax determination with Richer (1672).",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-012",
+            "citation": "Halley, E. Astronomiae Cometicae Synopsis. Philosophical Transactions of the Royal Society, 1705, 24: 1882–1899.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "天文测距",
+        "引力验证"
+      ],
+      "keywords": [
+        "太阳视差",
+        "天文单位",
+        "哈雷彗星",
+        "金星凌日倡议"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era02-heliocentric-earth.svg",
+          "caption": "跨洋视差量尺与哈雷彗星椭圆轨道验证",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-astro-paris-greenwich-observatories",
+      "title": "巴黎天文台与格林尼治皇家天文台建制",
+      "english_title": "Founding of Paris & Royal Greenwich Observatories",
+      "node_kind": "milestone",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1667,
+      "end_year": 1675,
+      "year_display": "1667–1675",
+      "region": "western",
+      "branches": [
+        "ancient_astronomy_cartography",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "engineering_materials"
+      ],
+      "summary": "法王路易十四于 1667 年设立巴黎天文台、英王查理二世于 1675 年设立格林尼治皇家天文台，标志近代欧洲国家级专业实测天文研究机构正式诞生。",
+      "popular_layer": {
+        "background": "大航海时代的海上经度竞争频频导致船队触礁失事，迫切需要国家长期资助连续精密星表与天体表。",
+        "core_insight": "两大国家级天文台将专业望远镜测微、摆钟守时与跨洋协同观测常态化，培养出卡西尼家族、弗拉姆斯蒂德与哈雷等几代台长。",
+        "evolution_chain": "格林尼治天文台在 1884 年国际子午线会议上被公认为地球零度经线与世界标准时原点。",
+        "external_impact": "开启了现代国家科研基础设施支撑全球导航、制图与基础科学发现的长期模式。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Hoskin（1999）与 North（2008）关于近代皇家天文台创立的史料。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "机构建制",
+        "天文台"
+      ],
+      "keywords": [
+        "巴黎天文台",
+        "格林尼治天文台",
+        "经度竞赛",
+        "本初子午线"
+      ]
+    },
+    {
+      "id": "con-astro-heliocentric-stratigraphic-time",
+      "title": "日心太阳系实证尺度与岩层时间箭头",
+      "english_title": "Heliocentric Solar System Scale & Stratigraphic Time Arrow",
+      "node_kind": "concept",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1669,
+      "end_year": 1687,
+      "year_display": "17世纪下半叶",
+      "region": "western",
+      "branches": [
+        "planetary_solar_system",
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "17 世纪科学革命不仅在空间上把人类宇宙拓展至亿公里级日心太阳系，也在时间上借由斯坦诺地层叠加律打开了地球岩石层层记录过去历史的时间之窗。",
+      "popular_layer": {
+        "background": "传统观念把宇宙看作紧贴地球的紧凑天球、把地球看作创世以来面貌不变的短暂舞台。",
+        "core_insight": "望远镜视差测量与引力周期计算确立了宏阔有序的行星空间图景；地层学与喀斯特野外考察则证明地球表面与岩石圈一直在流水、沉积与构造运动中不断重塑。",
+        "evolution_chain": "空间尺度向宇宙深处扩展、时间尺度向地球历史深处延伸，成为 18 世纪“银河结构”与“地球深时”双爆发的直接前奏。",
+        "external_impact": "深刻冲击了人类中心主义时空观，建立起基于仪器实证与野外剖面的天地史观。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Oldroyd（1996）与 Hoskin（1999）科学革命期天文地学思想史综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "科学概念",
+        "时空尺度"
+      ],
+      "keywords": [
+        "太阳系尺度",
+        "地层时间",
+        "实证天文",
+        "地质历史"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era02-heliocentric-earth.svg",
+          "caption": "太阳系空间拓展与地层时间箭头双重构",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-astro-navigation-longitude-mapping",
+      "title": "精密星表、海图测绘与全球经度航海革命",
+      "english_title": "Precision Star Catalogs, Cartography & Oceanic Longitude Revolution",
+      "node_kind": "impact",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1675,
+      "end_year": 1687,
+      "year_display": "17世纪末",
+      "region": "western",
+      "branches": [
+        "ancient_astronomy_cartography",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "engineering_materials"
+      ],
+      "summary": "巴黎与格林尼治天文台的精密星表、木星卫星食定时法与哈雷信风等磁偏图，彻底革新了欧洲陆地测绘精确度与远洋航海安全。",
+      "popular_layer": {
+        "background": "17 世纪以前的海图与大陆轮廓往往存在数百公里经度偏移，远洋船员只能凭经验盲测航程。",
+        "core_insight": "利用木卫食世界同步时间重测海岸经度，路易十四惊呼天文学家“割走的法国领土比他打仗失去的还多”；信风与地磁偏角等值线图则成为远洋帆船航线规划指南。",
+        "evolution_chain": "这一需求在 18 世纪直接催生哈里森航海天文钟与《航海历》，实现全球大洋精准定位。",
+        "external_impact": "重塑了近代全球海洋贸易网络、地缘海权格局与现代制图学标准。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 North（2008）与 Hoskin（1999）关于天文观测服务航海测绘的综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "跨领域影响",
+        "航海制图"
+      ],
+      "keywords": [
+        "经度定位",
+        "木卫食测经度",
+        "信风海图",
+        "等磁偏线"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ea02-01",
+      "source": "sci-astro-xu-xiake",
+      "target": "con-astro-heliocentric-stratigraphic-time",
+      "relation_type": "authored_or_led",
+      "label": "实地考证流水溶蚀塑形喀斯特地貌",
+      "note": "徐霞客历时近三十年徒步实测，证明地表岩溶地貌源自流水长期雕琢。"
+    },
+    {
+      "id": "ea02-02",
+      "source": "sci-astro-steno",
+      "target": "brk-astro-steno-stratigraphy",
+      "relation_type": "authored_or_led",
+      "label": "确立叠加律、水平律与化石生物成因",
+      "note": "斯坦诺 1669 年专著开启现代地层学与相对地质定年方法。"
+    },
+    {
+      "id": "ea02-03",
+      "source": "brk-astro-steno-stratigraphy",
+      "target": "con-astro-heliocentric-stratigraphic-time",
+      "relation_type": "authored_or_led",
+      "label": "打开岩石记录地球历史的时间箭头",
+      "note": "地层叠加律使岩石圈从静止布景转化为可按层序读取的历史档案。"
+    },
+    {
+      "id": "ea02-04",
+      "source": "mil-astro-paris-greenwich-observatories",
+      "target": "sci-astro-cassini",
+      "relation_type": "catalyzed",
+      "label": "巴黎天文台支撑跨洋太阳视差实测",
+      "note": "卡西尼担任巴黎天文台首任台长，联合南美观测首次接近实测日地距离。"
+    },
+    {
+      "id": "ea02-05",
+      "source": "sci-astro-cassini",
+      "target": "brk-astro-solar-parallax-halley-comet",
+      "relation_type": "authored_or_led",
+      "label": "实测太阳视差撑开太阳系真实尺度",
+      "note": "火星跨洋视差测量将太阳系尺寸扩大至近现代值 1.4 亿公里级。"
+    },
+    {
+      "id": "ea02-06",
+      "source": "mil-astro-paris-greenwich-observatories",
+      "target": "sci-astro-flamsteed",
+      "relation_type": "catalyzed",
+      "label": "格林尼治天文台开启光学测微编表时代",
+      "note": "弗拉姆斯蒂德在格林尼治建立高精度望远镜恒星坐标档案。"
+    },
+    {
+      "id": "ea02-07",
+      "source": "sci-astro-flamsteed",
+      "target": "sci-astro-halley",
+      "relation_type": "built_on",
+      "label": "高精度星表数据支撑彗星轨道与自行研究",
+      "note": "弗拉姆斯蒂德与格林尼治观测数据为牛顿和哈雷的轨道计算提供实证依据。"
+    },
+    {
+      "id": "ea02-08",
+      "source": "sci-astro-halley",
+      "target": "brk-astro-solar-parallax-halley-comet",
+      "relation_type": "authored_or_led",
+      "label": "以万有引力预测哈雷彗星周期回归",
+      "note": "哈雷把彗星纳入可计算周期轨道，并首次发现恒星并非永恒不动。"
+    },
+    {
+      "id": "ea02-09",
+      "source": "brk-astro-solar-parallax-halley-comet",
+      "target": "con-astro-heliocentric-stratigraphic-time",
+      "relation_type": "authored_or_led",
+      "label": "确立宏阔有序的日心太阳系实证图景",
+      "note": "太阳视差与彗星轨道验证使日心引力体系获得坚实定量支撑。"
+    },
+    {
+      "id": "ea02-10",
+      "source": "sci-astro-cassini",
+      "target": "imp-astro-navigation-longitude-mapping",
+      "relation_type": "impacted",
+      "label": "木卫食定时法大幅修正陆地海岸经度",
+      "note": "巴黎天文台木星卫星食测经度法革新了世界陆海地图绘制精度。"
+    },
+    {
+      "id": "ea02-11",
+      "source": "sci-astro-halley",
+      "target": "imp-astro-navigation-longitude-mapping",
+      "relation_type": "impacted",
+      "label": "信风与等磁偏线图服务全球远洋航行",
+      "note": "哈雷首创的海洋气象与地磁专题图直接改善大洋航线安全。"
+    },
+    {
+      "id": "ea02-12",
+      "source": "con-astro-heliocentric-stratigraphic-time",
+      "target": "imp-astro-navigation-longitude-mapping",
+      "relation_type": "impacted",
+      "label": "精密天文建制推动全球经度测量竞赛",
+      "note": "国家级天文台与星表体系成为大航海与现代测绘的基础设施。"
+    },
+    {
+      "id": "ea02-13",
+      "source": "sci-astro-xu-xiake",
+      "target": "brk-astro-steno-stratigraphy",
+      "relation_type": "parallel_with",
+      "label": "东西方野外岩石地貌实证并行突破",
+      "note": "徐霞客溶洞岩溶考察与斯坦诺地层叠加律在 17 世纪东西方同步开启野外地学。"
+    },
+    {
+      "id": "ea02-14",
+      "source": "sci-astro-steno",
+      "target": "con-astro-heliocentric-stratigraphic-time",
+      "relation_type": "authored_or_led",
+      "label": "确立沉积岩层相对时间先后秩序",
+      "note": "斯坦诺证明岩层与化石保存着地球演化的时间序列。"
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "astronomy_earth",
+  "era_id": "era-08",
+  "title": "JWST 深空前沿、月球背面采样与行星防御",
+  "description": "2000 年至今，涵盖 WMAP 与普朗克精密宇宙学、开普勒与盖亚十亿恒星三维图谱、好奇号与毅力号火星古湖泊实证、NASA DART 首次行星防御偏转小行星、JWST 深空观测及嫦娥六号人类首次月球背面采样返回。",
+  "nodes": [
+    {
+      "id": "brk-astro-planck-lcdm",
+      "title": "WMAP 与普朗克卫星精密测量 ΛCDM 宇宙参数",
+      "english_title": "WMAP & Planck Precision Measurement of ΛCDM Cosmology",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "astronomy_earth",
+      "year": 2003,
+      "end_year": 2018,
+      "year_display": "2003–2018（普朗克最终结果 2018/2020）",
+      "region": "global",
+      "branches": [
+        "cosmology_dark_universe",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "继 COBE 之后，NASA WMAP（2003）与欧空局普朗克（Planck）卫星在日地 L2 拉格朗日点绘出极高分辨率全天 CMB 温度与偏振图谱，以百分之一级精度锁死宇宙年龄为 137.97 亿年、几何空间近乎完全平坦，普通物质占 4.9%、暗物质占 26.8%、暗能量占 68.3%。",
+      "popular_layer": {
+        "background": "在 2000 年以前，宇宙年龄估计误差仍高达数十亿年（一度甚至闹出比最老恒星还年轻的悖论），各类宇宙模型众说纷纭。",
+        "core_insight": "普朗克卫星通过解析 CMB 角功率谱中的声学振荡峰，确立了以冷暗物质（CDM）和宇宙学常数暗能量（Λ）为骨架的 ΛCDM 标准宇宙学模型，精密到连早期宇宙微弱引力透镜效应都能直接测出。",
+        "evolution_chain": "然而近年极高精度的近邻造父变星/超新星哈勃常数测量（~73 km/s/Mpc）与普朗克早期宇宙推算值（~67.4 km/s/Mpc）之间出现逾 5σ 的“哈勃张力（Hubble Tension）”，正促使天文学家检验是否隐藏着新物理。",
+        "external_impact": "确立了人类迄今最精确的宇宙基本参数清单。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据普朗克合作组 2018/2020 年《天文学与天体物理学》最终宇宙学参数原论文。",
+        "controversies": [
+          {
+            "topic": "当代宇宙学头号悬案：“哈勃张力（Hubble Tension）”",
+            "positions": [
+              "基于普朗克 CMB 早期宇宙声学尺度推算出的当前宇宙膨胀速率 H₀ 约为 67.4 km/s/Mpc。",
+              "基于哈勃与 JWST 观测近邻造父变星和 Ia 型超新星的直接距离阶梯测量给出 H₀ 约为 73.0 km/s/Mpc，两者统计偏离超过 5σ。"
+            ],
+            "takeaway": "若非尚未察觉的系统测量偏差，“哈勃张力”可能预示着早期暗能量或超越标准 ΛCDM 模型的新宇宙学物理。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-051",
+            "citation": "Planck Collaboration. Planck 2018 results. VI. Cosmological parameters. Astronomy & Astrophysics, 2020, 641: A6.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "精密宇宙学",
+        "普朗克卫星"
+      ],
+      "keywords": [
+        "普朗克卫星",
+        "WMAP",
+        "ΛCDM模型",
+        "宇宙年龄138亿年"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era08-jwst-change6-climate.svg",
+          "caption": "WMAP 与普朗克卫星精密锁定 ΛCDM 宇宙参数",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-kepler-gaia-surveys",
+      "title": "开普勒系外普查与盖亚十亿恒星三维银河图谱",
+      "english_title": "Kepler Exoplanet Census & Gaia 3D Milky Way Map",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "astronomy_earth",
+      "year": 2009,
+      "end_year": 2023,
+      "year_display": "2009–2023（Gaia DR3 2022–2023）",
+      "region": "global",
+      "branches": [
+        "space_exploration_exoplanets",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "mathematics"
+      ],
+      "summary": "NASA 开普勒（2009）与 TESS 卫星用“凌星法”盯梢数十万颗恒星，一举证实银河系中行星数量甚至多于恒星；欧空局盖亚（Gaia）空间天体测量卫星则以微角秒精度绘就近二十亿颗恒星的三维位置、距离与自行速度图谱，重现银河系百亿年并合成长史。",
+      "popular_layer": {
+        "background": "在 2009 年之前人类仅知少数几百颗系外行星（且多为偏畸的热木星），而我们对银河系自身恒星三维动力学运动也长期局限在太阳附近小圈子。",
+        "core_insight": "开普勒揭示小尺寸岩石行星与“超级地球”在宇宙中极为普遍；盖亚 DR3 数据则让天文学家倒放银河系演化电影，发现约一百亿年前银河系曾吞并名为“盖亚—恩克拉多斯”的矮星系并激发出大批银盘恒星。",
+        "evolution_chain": "开普勒与盖亚产出的 PB 级高精度星表已成为当代所有地面大型望远镜与 JWST 选源观测的通用数字底座。",
+        "external_impact": "深刻回答了“行星在宇宙中是否普遍”以及“银河系从何而来”两大根本问题。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据盖亚合作组 2016 年任务论文及 2023 年 DR3 公报。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-052",
+            "citation": "Gaia Collaboration (Prusti, T., et al.). The Gaia mission. Astronomy & Astrophysics, 2016, 595: A1; & Gaia DR3, 2023.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "系外行星普查",
+        "银河考古学"
+      ],
+      "keywords": [
+        "开普勒望远镜",
+        "盖亚卫星",
+        "十亿恒星图谱",
+        "超级地球"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era08-jwst-change6-climate.svg",
+          "caption": "开普勒凌星普查与盖亚三维银河考古图谱",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-mars-paleolake-habitability",
+      "title": "好奇号与毅力号实证火星远古湖泊宜居环境",
+      "english_title": "Curiosity & Perseverance Confirming Ancient Martian Habitable Lakes",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "astronomy_earth",
+      "year": 2012,
+      "end_year": 2024,
+      "year_display": "2012–2024",
+      "region": "western",
+      "branches": [
+        "planetary_solar_system",
+        "space_exploration_exoplanets"
+      ],
+      "impact_domains": [
+        "biology",
+        "chemistry"
+      ],
+      "summary": "NASA 好奇号（2012 着陆盖尔撞击坑）与毅力号（2021 着陆耶泽罗三角洲）火星车结合中国祝融号（2021）巡视，通过原位钻孔岩芯与光谱分析，首次无可辩驳地证实约 35–38 亿年前的火星曾长期存在中性液态淡水湖泊、三角洲河道以及生命所需的碳氢氧氮磷硫与有机分子。",
+      "popular_layer": {
+        "background": "早期轨道器虽拍到类似干涸河床的纹理，但长期争论那是瞬间洪水冲刷还是曾长期维持温和稳定的液态水湖泊。",
+        "core_insight": "好奇号在黄刀湾泥岩中检测出黏土矿物与低盐中性湖相沉积，证明当时盖尔湖泊完全具备支持地球化能自养微生物生存的“宜居环境”；毅力号则在耶泽罗古三角洲钻取密封数十管岩芯，等待未来火星采样返回检验是否存在远古微体生命遗迹。",
+        "evolution_chain": "把人类搜寻太阳系地外宜居环境与远古生命化石的努力推向最接近突破的门槛。",
+        "external_impact": "推动了自主行星车导航、深空激光诱导击穿光谱与跨国火星采样工程技术发展。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据格罗青格等 2014 年《科学》好奇号盖尔撞击坑宜居湖泊环境原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-053",
+            "citation": "Grotzinger, J. P., et al. A Habitable Fluvio-Lacustrine Environment at Yellowknife Bay, Gale Crater, Mars. Science, 2014, 343(6169): 1242777.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "火星探测",
+        "宜居环境"
+      ],
+      "keywords": [
+        "好奇号",
+        "毅力号",
+        "祝融号",
+        "火星古湖泊"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era08-jwst-change6-climate.svg",
+          "caption": "好奇号与毅力号原位实证火星远古淡水湖泊",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-dart-planetary-defense",
+      "title": "NASA DART 动能撞击人类首次行星防御偏转小行星",
+      "english_title": "NASA DART Mission: First Planetary Defense Asteroid Deflection (2022)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "astronomy_earth",
+      "year": 2022,
+      "end_year": 2026,
+      "year_display": "2022（撞击 2022-09 / Hera 抵近核查 2026）",
+      "region": "global",
+      "branches": [
+        "space_exploration_exoplanets",
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "2022 年 9 月 26 日，NASA 双小行星重定向测试（DART）航天器以每秒 6.1 公里的速度精准动能撞击双小行星迪迪莫斯的小卫星“迪莫弗斯（Dimorphos）”，成功将其公转周期缩短 33 分钟（远超预期 73 秒最低目标），并于 2026 年底由欧空局 Hera 号抵近传回清晰撞击变形实景。",
+      "popular_layer": {
+        "background": "自 K–Pg 小行星灭绝实证确立以来，人类一直只能被动预警潜在威胁近地天体，从未在太空中真刀真枪检验过“人类能否动手改变一颗天体的运行轨道”。",
+        "core_insight": "DART 撞击不仅通过动能传递、更借高速喷射出的巨量碎石羽流产生强烈反冲动量（动量增强因子 β > 3），首次证明人类已具备在数年前预警前提下偏转危险小行星的现实工程能力（2026 年研究更显示该撞击甚至微调了双星系统绕太阳的公转轨道）。",
+        "evolution_chain": "与正在建设中的近地天体红外太空望远镜、中国小行星防御演示计划共同构筑起人类首个行星级安全防线。",
+        "external_impact": "标志人类文明从“被动承受天外来客命运的物种”正式迈入“拥有主动行星防御能力”的新阶段。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Daly 等 2023 年《自然》DART 撞击结果原论文及 NASA/ESA 2026 任务公报。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-054",
+            "citation": "Daly, R. T., et al. Successful kinetic impact into an asteroid for planetary defence (NASA DART Mission). Nature, 2023, 616: 443–447.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "行星防御",
+        "小行星偏转"
+      ],
+      "keywords": [
+        "DART任务",
+        "迪莫弗斯",
+        "动能撞击",
+        "Hera探测器"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era08-jwst-change6-climate.svg",
+          "caption": "DART 动能撞击偏转小行星开启主动行星防御",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-jwst-early-galaxies-exoplanets",
+      "title": "詹姆斯·韦伯空间望远镜（JWST）深空早期星系与系外大气光谱",
+      "english_title": "JWST Deep-Field Early Galaxies & Exoplanet Atmospheres (2022–2026)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "astronomy_earth",
+      "year": 2022,
+      "end_year": 2026,
+      "year_display": "2022–2026（2021-12 发射）",
+      "region": "global",
+      "branches": [
+        "observational_astrophysics",
+        "cosmology_dark_universe",
+        "space_exploration_exoplanets"
+      ],
+      "impact_domains": [
+        "physics",
+        "chemistry"
+      ],
+      "summary": "人类史上最强大的 6.5 米镀金拼接红外空间望远镜 JWST 在 L2 点持续服役，首次穿透宇宙尘埃直视大爆炸后仅两三亿年的“宇宙黎明”早期星系与超大质量黑洞，并利用透射光谱在系外行星大气中精确检出二氧化碳、甲烷与水蒸气分子指纹。",
+      "popular_layer": {
+        "background": "因宇宙膨胀红移，极早期星系发出的紫外可见光被拉长到红外波段，哈勃望远镜在红外观测口径与灵敏度上已触及天花板。",
+        "core_insight": "JWST（Rigby et al. 2023）意外发现大爆炸后不到五亿年的极早期宇宙中竟已存在比传统星系形成模型预测更明亮、更富集碳氧硅重元素的星系；同时在 WASP-39b、K2-18b 等系外行星上实现了分子级别大气化学成分解析。",
+        "evolution_chain": "JWST 正在倒逼天体物理学修正早期恒星形成效率与超大质量黑洞种子成长理论，并为后续寻找系外宜居生物标志物铺路。",
+        "external_impact": "展现了折叠展开超精密太空光学工程与跨国大科学合作的巅峰水准。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Rigby 等 2023 年 PASP JWST 性能定标原论文及早期深场公报。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-055",
+            "citation": "Rigby, J., et al. The Science Performance of JWST as Characterized in Commissioning. PASP, 2023, 135: 048001.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "JWST",
+        "宇宙黎明"
+      ],
+      "keywords": [
+        "韦伯望远镜",
+        "JWST",
+        "早期星系",
+        "系外行星大气"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era08-jwst-change6-climate.svg",
+          "caption": "JWST 红外深眼直视宇宙黎明与系外大气光谱",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-change6-lunar-farside",
+      "title": "嫦娥六号实现人类首次月球背面南极—艾特肯盆地采样返回",
+      "english_title": "Chang'e-6: First Sample Return from the Lunar Far Side (2024)",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "astronomy_earth",
+      "year": 2024,
+      "end_year": 2026,
+      "year_display": "2024（2024-06 返回 / 2024-11 首批《科学》《自然》成果）",
+      "region": "chinese",
+      "branches": [
+        "planetary_solar_system",
+        "space_exploration_exoplanets"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "chemistry"
+      ],
+      "summary": "2024 年 6 月中国嫦娥六号任务在鹊桥二号中继星支持下，于月球背面最古老深邃的南极—艾特肯盆地（阿波罗盆地南缘）成功采回 1,935.3 克月壤，实现人类航天史上首次月球背面采样返回；同年底中国科学家测出月背存在 28.3 亿年前的年轻玄武岩及 42 亿年前火山岩碎屑。",
+      "popular_layer": {
+        "background": "此前美国阿波罗、苏联月球号与中国嫦娥五号全部采样均位于月球正面（月海覆盖 ~30%），而月壳更厚、几乎没有月海（仅 ~2%）的月球背面成因一直是行星科学著名的“月球二分性”之谜。",
+        "core_insight": "中国科学院徐义刚、李献华等团队通过铅—铅与铷—锶同位素定年，证实嫦娥六号月背样品竟在约 28 亿年前仍有来自极度亏损 KREEP 元素的地幔火山喷发，一举填补了月球背面撞击坑绝对定年曲线的空白。",
+        "evolution_chain": "连同嫦娥五号（20 亿年正面最年轻玄武岩），中国探月采样正系统重写月球岩浆冷却史与地球—月球早期撞击历史。",
+        "external_impact": "标志着人类深空探测正式跨越地月通信遮挡盲区，迈向月球南极水冰开发与深空原位资源利用。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据崔泽贤、徐义刚等 2024 年《科学》及张谦等 2024 年《自然》嫦娥六号月背玄武岩定年原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-056",
+            "citation": "Cui, Z., Yang, Q., Zhang, Y.-Q., Xu, Y.-G., et al. A sample of the Moon's far side retrieved by Chang'e-6 contains 2.83-billion-year-old basalt. Science, 2024, 386(6728); & Zhang, Q. W. L., et al., Nature, 2024.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "中国传统",
+        "嫦娥六号",
+        "月球背面"
+      ],
+      "keywords": [
+        "嫦娥六号",
+        "月球背面",
+        "南极艾特肯",
+        "28.3亿年玄武岩"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era08-jwst-change6-climate.svg",
+          "caption": "嫦娥六号首次月背采样改写月球二分性演化史",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-astro-multi-messenger-digital-earth",
+      "title": "多信使宇宙学、比较行星采样与地球系统数字孪生",
+      "english_title": "Multi-Messenger Cosmology, Planetary Sample Return & Digital Earth Twin",
+      "node_kind": "concept",
+      "era_id": "era-08",
+      "primary_discipline": "astronomy_earth",
+      "year": 2022,
+      "end_year": 2026,
+      "year_display": "2000–2026",
+      "region": "global",
+      "branches": [
+        "cosmology_dark_universe",
+        "space_exploration_exoplanets",
+        "atmospheric_climate_science"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "physics"
+      ],
+      "summary": "21 世纪前四分之一勾勒出天文与地球科学的融合新高度：在宏观深空依靠全波段太空望远镜 + 引力波实现“多信使精密宇宙学”；在太阳系依靠原位采样与动能偏转迈向“主动行星科学”；在地球家园则借助高分辨率卫星与 AI 气象大模型构建实时“地球数字孪生”。",
+      "popular_layer": {
+        "background": "当代科学面临着暗能量/哈勃张力悖论、地外生命指纹搜寻以及全球极端气候临界点预警三大超级挑战。",
+        "core_insight": "JWST、盖亚与欧几里得空间望远镜正在绘制三维暗宇宙图谱，火星与月背采样让行星地质学走向直接实验室同位素分析，而新一代 AI 物理地球模式正把气象与碳监测精度推进到公里级实时推演。",
+        "evolution_chain": "天文学与地球科学正前所未有地汇聚为统一的“宜居行星与宇宙演化科学”。",
+        "external_impact": "为人类应对气候临界点、保障太空资产安全与探索第二家园提供最坚实的科学指南。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Planck（2020）、Gaia DR3（2023）、Rigby（2023）与 Cui et al.（2024）综合综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-051",
+            "citation": "Planck Collaboration. Planck 2018 results. VI. Cosmological parameters. Astronomy & Astrophysics, 2020, 641: A6.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-055",
+            "citation": "Rigby, J., et al. The Science Performance of JWST as Characterized in Commissioning. PASP, 2023, 135: 048001.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-056",
+            "citation": "Cui, Z., Yang, Q., Zhang, Y.-Q., Xu, Y.-G., et al. A sample of the Moon's far side retrieved by Chang'e-6 contains 2.83-billion-year-old basalt. Science, 2024, 386(6728); & Zhang, Q. W. L., et al., Nature, 2024.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "科学概念",
+        "多信使与数字地球"
+      ],
+      "keywords": [
+        "多信使天文学",
+        "比较行星采样",
+        "地球数字孪生",
+        "哈勃张力"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era08-jwst-change6-climate.svg",
+          "caption": "多信使宇宙、太阳系采样与地球数字孪生三轴",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-astro-climate-ai-space-economy",
+      "title": "全球碳中和监测、AI 气象预警与地月空间经济",
+      "english_title": "Global Carbon Tracking, AI Weather Forecasting & Cislunar Space Economy",
+      "node_kind": "impact",
+      "era_id": "era-08",
+      "primary_discipline": "astronomy_earth",
+      "year": 2024,
+      "end_year": 2026,
+      "year_display": "2020–2026",
+      "region": "global",
+      "branches": [
+        "atmospheric_climate_science",
+        "space_exploration_exoplanets",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "engineering_materials"
+      ],
+      "summary": "卫星高光谱甲烷/碳排放实时追踪正压实全球碳中和核查，基于百年气象再分析数据训练的 AI 全球中期天气大模型将台风路径与极端暴雨预报提速数千倍，而高频可重复发射火箭、低轨星座与月球采样则正在开启“地月空间经济”时代。",
+      "popular_layer": {
+        "background": "气候变化引发的极端热浪暴雨与人类重返月球、建立近地轨道通信网的浪潮，对实时地球预测与深空工程提出极高要求。",
+        "core_insight": "气象卫星、浮标海温网与机器学习的结合，使地球科学成为 AI 落地最成功的自然科学领域之一；行星防御演练与月背资源勘探则为人类长期太空驻留铺平技术与科学道路。",
+        "evolution_chain": "天文学与地球科学正从“观察记录世界”全面走向“主动守护地球与拓展行星疆域”。",
+        "external_impact": "直接服务于防灾减灾、全球绿色能源转型与新一代空天信息产业。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 IPCC AR6（2021）及 NASA/CAS 2024–2026 深空与对地观测前沿综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-050",
+            "citation": "IPCC. Climate Change: The IPCC Scientific Assessment (1990) & AR6 Climate Change 2021: The Physical Science Basis.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-054",
+            "citation": "Daly, R. T., et al. Successful kinetic impact into an asteroid for planetary defence (NASA DART Mission). Nature, 2023, 616: 443–447.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-056",
+            "citation": "Cui, Z., Yang, Q., Zhang, Y.-Q., Xu, Y.-G., et al. A sample of the Moon's far side retrieved by Chang'e-6 contains 2.83-billion-year-old basalt. Science, 2024, 386(6728); & Zhang, Q. W. L., et al., Nature, 2024.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "21世纪前沿",
+        "跨领域影响",
+        "AI气象与地月经济"
+      ],
+      "keywords": [
+        "碳监测卫星",
+        "AI气象模型",
+        "地月经济",
+        "空天信息"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ea08-01",
+      "source": "brk-astro-cobe-cmb-anisotropy",
+      "target": "brk-astro-planck-lcdm",
+      "relation_type": "built_on",
+      "label": "分辨率跃升百倍精密锁死 ΛCDM 参数",
+      "note": "WMAP 与普朗克卫星接力 COBE，精确测定宇宙年龄 138 亿年与能量配比。"
+    },
+    {
+      "id": "ea08-02",
+      "source": "brk-astro-dark-energy-acceleration",
+      "target": "brk-astro-planck-lcdm",
+      "relation_type": "verified_or_enabled",
+      "label": "超新星加速膨胀与 CMB 共同确立暗能量比例",
+      "note": "两类独立观测共同锁定 Ω_Λ ≈ 68%，并意外引出当代“哈勃张力”悬案。"
+    },
+    {
+      "id": "ea08-03",
+      "source": "brk-astro-planck-lcdm",
+      "target": "con-astro-multi-messenger-digital-earth",
+      "relation_type": "authored_or_led",
+      "label": "奠定 21 世纪精密宇宙学参数底座",
+      "note": "ΛCDM 精密参数与哈勃张力推动欧几里得、JWST 协同探测暗宇宙。"
+    },
+    {
+      "id": "ea08-04",
+      "source": "brk-astro-exoplanet-51pegb",
+      "target": "brk-astro-kepler-gaia-surveys",
+      "relation_type": "built_on",
+      "label": "由单颗发现跃升至数千系外行星与十亿银河图",
+      "note": "开普勒与盖亚卫星将系外行星与银河系三维测量推进到大数据时代。"
+    },
+    {
+      "id": "ea08-05",
+      "source": "brk-astro-kepler-gaia-surveys",
+      "target": "brk-astro-jwst-early-galaxies-exoplanets",
+      "relation_type": "verified_or_enabled",
+      "label": "精确星表与目标清单赋能 JWST 深度光谱追踪",
+      "note": "开普勒与 TESS 筛选出的典型系外行星成为 JWST 解析大气分子的首选靶标。"
+    },
+    {
+      "id": "ea08-06",
+      "source": "brk-astro-jwst-early-galaxies-exoplanets",
+      "target": "con-astro-multi-messenger-digital-earth",
+      "relation_type": "authored_or_led",
+      "label": "红外深眼贯通宇宙黎明与系外大气化学",
+      "note": "JWST 同时推动早期星系演化修正与地外生命分子指纹搜寻。"
+    },
+    {
+      "id": "ea08-07",
+      "source": "mil-astro-sputnik-apollo11",
+      "target": "brk-astro-mars-paleolake-habitability",
+      "relation_type": "built_on",
+      "label": "行星遥感与登月传统延伸至火星古湖泊钻探",
+      "note": "好奇号与毅力号在火星原位证实曾长期存在淡水湖泊宜居环境。"
+    },
+    {
+      "id": "ea08-08",
+      "source": "mil-astro-sputnik-apollo11",
+      "target": "brk-astro-change6-lunar-farside",
+      "relation_type": "built_on",
+      "label": "时隔半世纪将月球采样首次推进至月球背面",
+      "note": "嫦娥六号克服通信遮挡带回 1,935 克月背样本，揭示 28.3 亿年玄武岩。"
+    },
+    {
+      "id": "ea08-09",
+      "source": "brk-astro-mars-paleolake-habitability",
+      "target": "con-astro-multi-messenger-digital-earth",
+      "relation_type": "authored_or_led",
+      "label": "原位钻探与采样返回拓展比较行星宜居认知",
+      "note": "火星古湖泊实证推动即将到来的跨国火星采样返回工程。"
+    },
+    {
+      "id": "ea08-10",
+      "source": "brk-astro-change6-lunar-farside",
+      "target": "con-astro-multi-messenger-digital-earth",
+      "relation_type": "authored_or_led",
+      "label": "月背同位素定年重写地球—月球早期演化史",
+      "note": "嫦娥六号与嫦娥五号共同补全月球正背面火山与撞击年代标尺。"
+    },
+    {
+      "id": "ea08-11",
+      "source": "brk-astro-kpg-impact-extinction",
+      "target": "brk-astro-dart-planetary-defense",
+      "relation_type": "catalyzed",
+      "label": "从被动反思恐龙灭绝跃升至主动偏转小行星",
+      "note": "NASA DART 任务成功动能改变迪莫弗斯轨道，验证人类行星防御能力。"
+    },
+    {
+      "id": "ea08-12",
+      "source": "brk-astro-dart-planetary-defense",
+      "target": "imp-astro-climate-ai-space-economy",
+      "relation_type": "impacted",
+      "label": "行星防御演练与深空测控赋能地月安全生态",
+      "note": "动能偏转实证为人类长期应对近地天体威胁建立工程信心。"
+    },
+    {
+      "id": "ea08-13",
+      "source": "mil-astro-ipcc-earth-system-models",
+      "target": "con-astro-multi-messenger-digital-earth",
+      "relation_type": "built_on",
+      "label": "耦合气候模式叠加卫星与 AI 迈向地球数字孪生",
+      "note": "全球碳监测卫星与物理大模型正实现公里级气候与灾害实时推演。"
+    },
+    {
+      "id": "ea08-14",
+      "source": "con-astro-multi-messenger-digital-earth",
+      "target": "imp-astro-climate-ai-space-economy",
+      "relation_type": "impacted",
+      "label": "空间观测与数字孪生驱动 AI 气象与地月经济",
+      "note": "碳核查、AI 暴雨台风预警与深空开发构成当代空天科学核心产出。"
+    },
+    {
+      "id": "ea08-15",
+      "source": "brk-astro-change6-lunar-farside",
+      "target": "imp-astro-climate-ai-space-economy",
+      "relation_type": "impacted",
+      "label": "鹊桥中继与月背采样开辟地月空间探索新纪元",
+      "note": "月球背面工程突破正加速国际月球科研站与深空经济布局。"
+    },
+    {
+      "id": "ea08-16",
+      "source": "brk-astro-jwst-early-galaxies-exoplanets",
+      "target": "imp-astro-climate-ai-space-economy",
+      "relation_type": "impacted",
+      "label": "超精密太空折叠光学与探测技术外溢产业",
+      "note": "JWST 低温红外传感与精密展开结构持续带动高端航天光学制造。"
+    }
+  ]
+}

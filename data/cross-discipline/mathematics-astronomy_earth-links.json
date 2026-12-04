@@ -1,0 +1,56 @@
+{
+  "pack_kind": "cross_links",
+  "title": "数学与天文学及地球科学跨学科演化关联包",
+  "description": "串联从埃拉托色尼日影几何、郭守敬球面三角内插、高斯最小二乘与莫佩尔蒂弧度测量，到勒威耶三体摄动预言海王星、勒维特对数周光关系与盖亚/数值气候超级计算的天文地学—数学双向赋能脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xma-01",
+      "source": "brk-math-elements",
+      "target": "sci-astro-eratosthenes",
+      "relation_type": "verified_or_enabled",
+      "label": "欧氏几何平行线内错角支撑地球周长首次测算",
+      "note": "埃拉托色尼借两条平行太阳光线与球心角几何关系一举量出地球周长。"
+    },
+    {
+      "id": "xma-02",
+      "source": "sci-astro-guo-shoujing",
+      "target": "sci-math-qin-jiushao",
+      "relation_type": "parallel_with",
+      "label": "宋元高次插值与球面三角术将《授时历》推至巅峰",
+      "note": "郭守敬“弧矢割圆术”与招差法延续了宋元中国代数学服务精密历算的传统。"
+    },
+    {
+      "id": "xma-03",
+      "source": "sci-math-gauss",
+      "target": "sci-astro-le-verrier-adams",
+      "relation_type": "verified_or_enabled",
+      "label": "谷神星定轨法与摄动理论铺平海王星计算之路",
+      "note": "高斯最小二乘轨道定轨术与拉格朗日摄动方程构成 19 世纪计算发现海王星的数学引擎。"
+    },
+    {
+      "id": "xma-04",
+      "source": "sci-math-legendre",
+      "target": "sci-astro-maupertuis",
+      "relation_type": "built_on",
+      "label": "最小二乘误差与球谐函数完善地球扁率重力场测定",
+      "note": "子午线弧度实测误差拟合直接催生勒让德多项式与现代大地重力测量。"
+    },
+    {
+      "id": "xma-05",
+      "source": "sci-math-fourier",
+      "target": "sci-astro-milankovitch",
+      "relation_type": "verified_or_enabled",
+      "label": "傅里叶频谱分析证实深海氧同位素三大米兰科维奇周期",
+      "note": "现代时间序列谱分析从海底有孔虫岩芯中精准提取出 10 万、4.1 万与 2.3 万年轨道峰。"
+    },
+    {
+      "id": "xma-06",
+      "source": "sci-math-von-neumann",
+      "target": "mil-astro-ipcc-earth-system-models",
+      "relation_type": "verified_or_enabled",
+      "label": "电子计算机数值流体力学开创现代气象与气候预测",
+      "note": "冯·诺依曼 1950 年主持全球首次计算机数值天气预报，直接演化为 IPCC 气候耦合模式。"
+    }
+  ]
+}

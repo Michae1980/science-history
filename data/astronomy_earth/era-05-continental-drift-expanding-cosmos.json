@@ -1,0 +1,986 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "astronomy_earth",
+  "era_id": "era-05",
+  "title": "大陆漂移假说、河外星系与宇宙膨胀",
+  "description": "1895–1932 年，涵盖莫霍洛维奇发现莫霍面、勒维特造父变星周光关系、魏格纳大陆漂移说、坎农与佩恩恒星光谱与氢氦成分、哈勃河外星系与宇宙膨胀、勒梅特大爆炸假说、米兰科维奇冰期旋回及竺可桢中国气象学。",
+  "nodes": [
+    {
+      "id": "sci-astro-mohorovicic",
+      "title": "安德里亚·莫霍洛维奇",
+      "english_title": "Andrija Mohorovičić",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1909,
+      "end_year": 1910,
+      "year_display": "1857–1936（莫霍面发现 1909）",
+      "region": "western",
+      "branches": [
+        "plate_tectonics_geophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "克罗地亚气象与地震学家，1909 年在分析萨格勒布附近一次浅源地震波形时，敏锐发现距离震中两百公里外出现两组速度截然不同的纵横波，从而推导出地表下方约 30–50 公里处存在岩石密度跃升的“莫霍洛维奇不连续面（莫霍面）”——地壳与地幔的分界。",
+      "popular_layer": {
+        "background": "19 世纪末人类对地球内部究竟是均一岩石、空心还是熔融态全无实证依据，深井钻探仅及地下两公里。",
+        "core_insight": "莫霍洛维奇（Mohorovičić）像医生用超声波一样解读地震折射波，证明地表轻质花岗岩/玄武岩地壳之下紧贴着地震波速骤增至 8 km/s 的致密地幔。",
+        "evolution_chain": "莫霍面的发现开启了用地震波精准划定地球内部圈层的黄金时代，随后古登堡（1914 核幔边界）与英格·莱曼（1936 固态内核）陆续补全了地球四层结构图。",
+        "external_impact": "至今“钻穿莫霍面”仍是国际大洋钻探计划的终极深地工程梦想之一。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据莫霍洛维奇 1910 年萨格勒布地震台年鉴原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-025",
+            "citation": "Mohorovičić, A. Das Beben vom 8. X. 1909. Jahrbuch des Meteorologischen Observatoriums in Zagreb, 1910, 9(4): 1–63.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "莫霍面",
+        "地球圈层",
+        "人物"
+      ],
+      "keywords": [
+        "莫霍洛维奇",
+        "莫霍面",
+        "地壳地幔",
+        "地震折射"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-mohorovicic.jpg",
+          "caption": "安德里亚·莫霍洛维奇历史肖像",
+          "credit": "安德里亚·莫霍洛维奇历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "莫霍洛维奇地震折射揭示地壳—地幔分界面",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-leavitt",
+      "title": "亨丽埃塔·斯旺·勒维特",
+      "english_title": "Henrietta Swan Leavitt",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1912,
+      "end_year": 1921,
+      "year_display": "1868–1921（周光关系 1912）",
+      "region": "western",
+      "branches": [
+        "stellar_galactic_astronomy",
+        "cosmology_dark_universe"
+      ],
+      "impact_domains": [
+        "physics",
+        "mathematics"
+      ],
+      "summary": "美国哈佛大学天文台“女性计算员”杰出代表，在检视数千张麦哲伦云玻璃照相底片时，于 1912 年发现造父变星的光变周期与真实绝对亮度之间存在严格正相关（勒维特周光关系），为人类献上了丈量河外星系距离的“宇宙标准烛光”。",
+      "popular_layer": {
+        "background": "贝塞尔三角视差仅能测出太阳附近数百光年内恒星的距离，面对银河深处与神秘“旋涡星云”的浩瀚尺度完全失效。",
+        "core_insight": "勒维特（Leavitt）意识到小麦哲伦云中所有造父变星距地球几乎等远，因此其表观亮度差即真实光度差，证明变光越慢的造父变星本身越明亮——从此天文学家只要测出光变周期，就能推算该星系距地球几百万乃至几千万光年。",
+        "evolution_chain": "沙普利立即用周光关系量出银河系真实直径并把太阳迁出银河中心；1923 年哈勃更借此一举锁定仙女座星系位于银河系之外。",
+        "external_impact": "造父变星量天尺至今仍是校准哈勃常数 H₀ 精密测量（以及当代“哈勃张力”争议）的第一级重要阶梯。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据勒维特与皮克林 1912 年哈佛天文台通告第 173 号原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-026",
+            "citation": "Leavitt, H. S., & Pickering, E. C. Periods of 25 Variable Stars in the Small Magellanic Cloud. Harvard College Observatory Circular, 1912, 173: 1–3.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "周光关系",
+        "量天尺",
+        "人物"
+      ],
+      "keywords": [
+        "勒维特",
+        "造父变星",
+        "周光关系",
+        "标准烛光"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-leavitt.jpg",
+          "caption": "亨丽埃塔·斯旺·勒维特历史肖像",
+          "credit": "亨丽埃塔·斯旺·勒维特历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "勒维特造父变星周光关系打造宇宙量天尺",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-wegener",
+      "title": "阿尔弗雷德·魏格纳",
+      "english_title": "Alfred Wegener",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1912,
+      "end_year": 1930,
+      "year_display": "1880–1930（《海陆的起源》1915）",
+      "region": "western",
+      "branches": [
+        "plate_tectonics_geophysics",
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "德国气象与地球物理学家，1912 年正式提出震撼地质学界的“大陆漂移说”，依据大西洋两岸海岸线吻合、跨洋同一古生物化石（中龙）与古冰川擦痕，论证所有大陆在二叠纪曾连为一体“泛大陆（Pangaea）”，后分裂漂移至今日位置。",
+      "popular_layer": {
+        "background": "传统“固定论”地质学把相同化石跨越大洋分布归因于“已沉没海底的陆桥”，却解释不了为何山脉与地震集中于狭窄带状区域。",
+        "core_insight": "魏格纳（Wegener）大胆主张轻质硅铝质大陆块如同冰山般漂浮并犁过致密大洋基底；他本人还三度深入格陵兰冰盖极地考察并最终以身殉职。",
+        "evolution_chain": "因未能给出足够强大的物理驱动力，大陆漂移说在 1920–1950 年代遭北美主流地质学界猛烈拒绝；直到 1960 年代海底扩张与地幔对流机制确立，魏格纳才获平反并升华为“板块构造理论”。",
+        "external_impact": "成为科学史上“正确假说因缺乏动力学机制而一度遭拒、最终经新证据凯旋”的经典范例。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据魏格纳 1912 年论文及 1915 年《海陆的起源》原著。",
+        "controversies": [
+          {
+            "topic": "1920–1950 年代关于“大陆漂移说”动力学机制的长期论战",
+            "positions": [
+              "哈罗德·杰弗里斯等地球物理学家算出魏格纳设想的地球自转离心力与潮汐力比推动大陆犁过坚硬洋底所需力量弱了百万倍，据此全盘否定漂移说。",
+              "亚瑟·霍姆斯等少数支持者提出地幔放射性热对流可缓慢拖曳地壳，但当时缺乏海底地形与古地磁直接观测。"
+            ],
+            "takeaway": "后来证实大陆并非“自己犁开静止洋底”，而是随同刚性岩石圈板块在软流圈对流与俯冲拖拽下整体运动。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-027",
+            "citation": "Wegener, A. Die Entstehung der Kontinente. Petermanns Geographische Mitteilungen, 1912, 58: 185–195, 253–256, 305–309.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "大陆漂移",
+        "泛大陆",
+        "人物"
+      ],
+      "keywords": [
+        "魏格纳",
+        "大陆漂移",
+        "泛大陆",
+        "Pangaea"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-wegener.jpg",
+          "caption": "阿尔弗雷德·魏格纳历史肖像",
+          "credit": "阿尔弗雷德·魏格纳历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "魏格纳大陆漂移说与泛大陆拼合证据",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-continental-drift",
+      "title": "大陆漂移说与泛大陆假说",
+      "english_title": "Continental Drift & Pangaea Hypothesis",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1912,
+      "end_year": 1915,
+      "year_display": "1912–1915",
+      "region": "western",
+      "branches": [
+        "plate_tectonics_geophysics",
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "首次彻底挑战地质学“海陆位置永恒固定”教条，把南美、非洲、印度与南极洲拼合为古代超级大陆“泛大陆”，为现代板块构造革命埋下最关键的思想火种。",
+      "popular_layer": {
+        "background": "跨越大西洋与印度洋的相似古植物舌羊齿化石与古老山脉走向，在大陆固定框架下显得难以自圆其说。",
+        "core_insight": "魏格纳综合地理几何拼合、古生物化石、古气候煤层与冰碛岩四大独立证据链，论证地球表面在水平方向上同样经历着剧烈的分合重构。",
+        "evolution_chain": "虽在生前因机制缺陷被压制三十年，却是 1960 年代板块构造理论不可绕过的直接前史。",
+        "external_impact": "深刻改变了古生物地理分布与地球海陆演化史的思考范式。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据魏格纳 1912 年原论文与 Oldroyd（1996）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-027",
+            "citation": "Wegener, A. Die Entstehung der Kontinente. Petermanns Geographische Mitteilungen, 1912, 58: 185–195, 253–256, 305–309.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "地质假说",
+        "活动论先声"
+      ],
+      "keywords": [
+        "大陆漂移说",
+        "泛大陆",
+        "古生物证据",
+        "地质活动论"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "泛大陆分裂与跨洋化石冰川证据链",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-cannon-payne",
+      "title": "安妮·詹普·坎农与塞西莉亚·佩恩-加波施金",
+      "english_title": "Annie Jump Cannon & Cecilia Payne-Gaposchkin",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1918,
+      "end_year": 1925,
+      "year_display": "1918–1925（HD 星表 / 恒星成分论文 1925）",
+      "region": "western",
+      "branches": [
+        "stellar_galactic_astronomy",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "chemistry"
+      ],
+      "summary": "哈佛天文台两位划时代女性天体物理学家：坎农以惊人效率分类逾三十五万颗恒星，确立沿用至今的 O-B-A-F-G-K-M 光谱温度序列；佩恩在 1925 年博士论文中运用量子电离理论首次证明恒星主要由氢和氦构成（而非曾以为的与地球相同的重金属）。",
+      "popular_layer": {
+        "background": "20 世纪初学界一直以为太阳和恒星的化学元素比例应该与地球岩石差不多，只是表面温度不同。",
+        "core_insight": "坎农（Cannon）把零乱的恒星光谱梳理成平滑的温度序列（与赫茨普龙—罗素共同铸就赫罗图）；佩恩（Payne-Gaposchkin）借萨哈电离方程揭示出不同恒星光谱差异主因是温度而非成分，宇宙中氢和氦占绝对主导（逾 98%）。",
+        "evolution_chain": "佩恩最初因权威罗素反对而在论文中谨慎保留结论，几年后罗素本人独立验证并公开承认她是完全正确的——这一发现直接奠定了恒星核聚变与大爆炸原初核合成的物质比例基础。",
+        "external_impact": "确立了人类关于“宇宙可见物质主要由氢氦构成”的现代基本宇宙认知。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据坎农《亨利·德雷珀星表》（1918–1924）与佩恩 1925 年哈佛博士论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-028",
+            "citation": "Cannon, A. J., & Pickering, E. C. The Henry Draper Catalogue. Annals of Harvard College Observatory, 1918–1924, Vols. 91–99.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-029",
+            "citation": "Payne, C. H. Stellar Atmospheres: A Contribution to the Observational Study of High Temperature in the Reversing Layers of Stars. Harvard Observatory Monographs No. 1, 1925.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "恒星光谱",
+        "宇宙元素丰度",
+        "人物"
+      ],
+      "keywords": [
+        "坎农",
+        "佩恩加波施金",
+        "OBAFGKM",
+        "恒星氢氦成分"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-cannon-payne.jpg",
+          "caption": "塞西莉亚·佩恩-加波施金历史照片",
+          "credit": "塞西莉亚·佩恩-加波施金历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "哈佛光谱序列与佩恩证实恒星氢氦主导",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-hubble",
+      "title": "爱德温·哈勃",
+      "english_title": "Edwin Hubble",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1923,
+      "end_year": 1929,
+      "year_display": "1889–1953（仙女座测距 1923 / 哈勃定律 1929）",
+      "region": "western",
+      "branches": [
+        "cosmology_dark_universe",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "20 世纪观测宇宙学奠基人，1923 年用威尔逊山 100 英寸望远镜在仙女座“星云”中分辨出造父变星，证明它远在银河系之外；1929 年结合斯里弗红移数据发现星系退行速度与距离成正比（哈勃—勒梅特定律），宣告静态宇宙观终结。",
+      "popular_layer": {
+        "background": "1920 年“沙普利—柯蒂斯大辩论”曾围绕神秘旋涡星云究竟是银河系内部气体云还是遥远独立“宇宙岛”激辩不止。",
+        "core_insight": "哈勃（Hubble）借勒维特周光关系一举算出仙女座星系距离约百万光年（现代测定约 254 万光年），瞬间把已知宇宙扩大千万倍；六年后的距离—红移线性关系更实证出整个空间正在均匀膨胀。",
+        "evolution_chain": "这一发现迫使爱因斯坦放弃自己广义相对论方程中人为添加的“宇宙学常数”，并与勒梅特大爆炸假说合流。",
+        "external_impact": "1990 年发射升空、彻底改写当代天文学的太空望远镜即以哈勃命名。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据哈勃 1929 年 PNAS 原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-030",
+            "citation": "Hubble, E. P. A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae. PNAS, 1929, 15(3): 168–173.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "河外星系",
+        "宇宙膨胀",
+        "人物"
+      ],
+      "keywords": [
+        "爱德温哈勃",
+        "仙女座星系",
+        "哈勃定律",
+        "宇宙膨胀"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-hubble.jpg",
+          "caption": "爱德温·哈勃历史肖像",
+          "credit": "爱德温·哈勃历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "哈勃锁定河外星系与宇宙膨胀线性律",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-lemaitre",
+      "title": "乔治·勒梅特",
+      "english_title": "Georges Lemaître",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1927,
+      "end_year": 1931,
+      "year_display": "1894–1966（膨胀宇宙 1927 / 原生原子 1931）",
+      "region": "western",
+      "branches": [
+        "cosmology_dark_universe"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "比利时物理学家、天主教神父与“大爆炸理论之父”，1927 年在爱因斯坦仍坚信静态宇宙时独立求解广义相对论得出膨胀宇宙解并提前推导出哈勃—勒梅特定律，1931 年更提出宇宙起源于极高密度“原生原子（Primeval Atom）”爆发。",
+      "popular_layer": {
+        "background": "广义相对论场方程天然倾向于膨胀或收缩，但爱因斯坦与大多数物理学家当时本能抗拒“宇宙有开端”。",
+        "core_insight": "勒梅特（Lemaître）率先把相对论数学解与斯里弗星系红移观测对接，随后大胆追溯时间反演：既然宇宙今日正在膨胀，那么过去某一刻所有物质必曾压缩于一个极热极密的量子起点（“没有昨天的那一天”）。",
+        "evolution_chain": "最初遭爱丁顿、霍伊尔等人嘲讽并被霍伊尔戏称为“Big Bang（大爆炸）”，直到 1965 年 2.7K 宇宙微波背景辐射发现才赢得压倒性胜利；2018 年国际天文学联合会正式投票将膨胀定律更名为“哈勃—勒梅特定律”。",
+        "external_impact": "确立了现代物理宇宙学关于宇宙演化历史的核心叙事框架。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据勒梅特 1927 年布鲁塞尔科学会论文与 1931 年《自然》短文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-031",
+            "citation": "Lemaître, G. Un univers homogène de masse constante et de rayon croissant. Annales de la Société Scientifique de Bruxelles, 1927, 47A: 49–59; & Nature, 1931, 127: 706.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "大爆炸之父",
+        "原生原子",
+        "人物"
+      ],
+      "keywords": [
+        "勒梅特",
+        "原生原子",
+        "哈勃勒梅特定律",
+        "大爆炸起源"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-lemaitre.jpg",
+          "caption": "乔治·勒梅特历史肖像",
+          "credit": "乔治·勒梅特历史照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "勒梅特原生原子与相对论膨胀宇宙解",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-galaxies-expanding-universe",
+      "title": "河外星系证实与哈勃—勒梅特宇宙膨胀定律",
+      "english_title": "Extra-Galactic Universe & Hubble–Lemaître Expansion Law",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1923,
+      "end_year": 1929,
+      "year_display": "1923–1929",
+      "region": "western",
+      "branches": [
+        "cosmology_dark_universe",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "先后打破人类宇宙观的最后两道边界：空间上证实银河系只是数千亿星系中的普通一员，时间与动力学上证实整个宇宙空间正在持续膨胀演化。",
+      "popular_layer": {
+        "background": "世纪初的“大辩论”中尚有学者坚信整个宇宙就等于直径几十万光年的单一大银河系且永恒静止。",
+        "core_insight": "造父变星标准烛光与星系光谱红移强强联手，绘制出第一张大尺度宇宙膨胀速度—距离关系图（v = H₀·d），让人类首次拥有估算宇宙年龄的数量级工具。",
+        "evolution_chain": "这一实证突破直接催生了伽莫夫大爆炸核合成理论、宇宙微波背景搜寻以及当代暗能量加速膨胀观测。",
+        "external_impact": "被公认为 20 世纪改变人类哲学世界观最深远的科学突破之一。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据哈勃（1929）与勒梅特（1927）原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-030",
+            "citation": "Hubble, E. P. A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae. PNAS, 1929, 15(3): 168–173.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-031",
+            "citation": "Lemaître, G. Un univers homogène de masse constante et de rayon croissant. Annales de la Société Scientifique de Bruxelles, 1927, 47A: 49–59; & Nature, 1931, 127: 706.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "宇宙膨胀",
+        "范式革命"
+      ],
+      "keywords": [
+        "河外星系",
+        "宇宙岛",
+        "哈勃勒梅特定律",
+        "星系红移"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "河外星系确立与宇宙膨胀红移—距离律",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-milankovitch",
+      "title": "米卢廷·米兰科维奇",
+      "english_title": "Milutin Milankovitch",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1920,
+      "end_year": 1930,
+      "year_display": "1879–1958（《气候数学理论》1930）",
+      "region": "western",
+      "branches": [
+        "atmospheric_climate_science",
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "biology"
+      ],
+      "summary": "塞尔维亚土木工程师与地球物理学家，历经一战战俘营仍坚持手工完成庞大天体力学积分，在 1920–1930 年间精确算出地球轨道偏心率（10 万年）、地轴倾角（4.1 万年）与岁差（2.6 万年）三大周期变化对北半球高纬夏季日照的长期调幅，创立“米兰科维奇冰期旋回理论”。",
+      "popular_layer": {
+        "background": "詹姆斯·克罗尔的早期冰期理论在 19 世纪末因缺乏精确天文摄动计算和地质定年验证而一度遭冷落。",
+        "core_insight": "米兰科维奇（Milankovitch）敏锐指出决定冰盖消长的关键不在冬季有多冷，而在“北半球 65°N 夏季日照是否足够强到融化积雪”，据此绘出过去六十万年的日照与冰期曲线。",
+        "evolution_chain": "虽然地质界争论了数十年，1976 年海斯、英布里与沙克尔顿通过深海有孔虫氧同位素岩芯在“《科学》里程碑论文”中精确测出 10 万、4.1 万与 2.3 万年三大天文频谱峰，令米兰科维奇旋回大获全胜。",
+        "external_impact": "成为古气候学解读过去数百万年冰川进退与海平面升降的通用天文节拍器。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据米兰科维奇 1930 年《气候数学理论》原著。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-032",
+            "citation": "Milankovitch, M. Mathematische Klimalehre und astronomische Theorie der Klimaschwankungen. Berlin: Borntraeger, 1930.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "米兰科维奇旋回",
+        "古气候",
+        "人物"
+      ],
+      "keywords": [
+        "米兰科维奇",
+        "轨道周期",
+        "冰期旋回",
+        "65度N日照"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-milankovitch.jpg",
+          "caption": "米卢廷·米兰科维奇历史肖像",
+          "credit": "米卢廷·米兰科维奇历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "米兰科维奇三周期叠加驱动地球冰期旋回",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-zhu-kezhen",
+      "title": "竺可桢",
+      "english_title": "Zhu Kezhen (Coching Chu)",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1928,
+      "end_year": 1932,
+      "year_display": "1890–1974（创立中研院气象研究所 1928）",
+      "region": "chinese",
+      "branches": [
+        "atmospheric_climate_science"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "中国近代地理学与气象学主要奠基人，1928 年在南京北极阁创立中央研究院气象研究所，建设中国自主现代气象观测台网与高空探测，开创现代物候学，并凭历代史书、地方志与考古物候记录重建出“中国近五千年气候变迁曲线”。",
+      "popular_layer": {
+        "background": "20 世纪初中国气象观测长期由外籍海关机构把持，本土科学气象研究与长尺度东亚季风历史档案几乎空白。",
+        "core_insight": "竺可桢（Zhu Kezhen）从《诗经》、竹简、梅橘种植北界与宫廷晴雨录中提取高分辨率气候信息，把东亚长达五千年的冷暖干湿波动与欧洲冰芯气候记录精准接轨，提出东亚夏季风与台风路径演变规律。",
+        "evolution_chain": "他培养出赵九章、叶笃正、涂长望等中国气象与地球物理两代领军人物，晚年主导全国物候观测网。",
+        "external_impact": "其五千年历史气候重建至今仍是国际古气候研究对比东亚季风变化的重要标杆文献。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据竺可桢 1928 年气象台网创建史料及《中国近五千年来气候变迁的初步研究》。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-033",
+            "citation": "竺可桢《中国近五千年来气候变迁的初步研究》，《考古学报》1972 年第 1 期；中国近代气象台网创建史料（1928）。",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-005",
+            "citation": "Needham, J. Science and Civilisation in China, Vol. 3: Mathematics and the Sciences of the Heavens and the Earth. Cambridge University Press, 1959.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "中国传统",
+        "气象与物候",
+        "人物"
+      ],
+      "keywords": [
+        "竺可桢",
+        "中国气象学",
+        "五千年气候",
+        "物候学"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-zhu-kezhen.jpg",
+          "caption": "竺可桢历史肖像",
+          "credit": "竺可桢历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "竺可桢中国近代气象台网与五千年气候重建",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "con-astro-dynamic-earth-expanding-cosmos",
+      "title": "膨胀演化宇宙与动态圈层地球观初现",
+      "english_title": "Expanding Evolutionary Universe & Dynamic Layered Earth",
+      "node_kind": "concept",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1925,
+      "end_year": 1932,
+      "year_display": "1912–1932",
+      "region": "global",
+      "branches": [
+        "cosmology_dark_universe",
+        "plate_tectonics_geophysics",
+        "atmospheric_climate_science"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "physics"
+      ],
+      "summary": "19 世纪末至 1930 年代初彻底颠覆了两大“静态稳态”旧图景：头顶的宇宙被证实正在膨胀且主要由氢氦构成，脚下的大地则在地震波透视下显露圈层结构、并在大陆漂移与天文冰期假说中开始跃动。",
+      "popular_layer": {
+        "background": "“静态稳态银河”与“海陆位置永恒固定”曾是 19 世纪末科学界深信不疑的两大背景假设。",
+        "core_insight": "短短二十余年，勒维特—哈勃—勒梅特与佩恩重绘了宏大演化的宇宙；莫霍洛维奇、魏格纳与米兰科维奇则把地球塑造成内部分层、表层漂移且受轨道节律调控的动态行星。",
+        "evolution_chain": "其中宇宙膨胀线在下一时代迅速接通核物理恒星核合成与微波背景辐射，而大陆漂移线则静待二战后海洋声呐测绘引爆板块构造大革命。",
+        "external_impact": "奠定了当代天文学与地球科学“万物皆在演化”的核心世界观。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 North（2008）与 Oldroyd（1996）关于 20 世纪初天文地学范式转折的综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "科学概念",
+        "演化图景"
+      ],
+      "keywords": [
+        "膨胀宇宙",
+        "氢氦丰度",
+        "地球圈层",
+        "动态行星"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "膨胀演化宇宙与动态圈层地球观双转向",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-astro-aviation-weather-cosmic-view",
+      "title": "航空气象预报、全球地质勘探与宇宙观巨变",
+      "english_title": "Aviation Meteorology, Deep Exploration & Cosmic Worldview Shift",
+      "node_kind": "impact",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1928,
+      "end_year": 1932,
+      "year_display": "1920s–1932",
+      "region": "global",
+      "branches": [
+        "atmospheric_climate_science",
+        "plate_tectonics_geophysics",
+        "cosmology_dark_universe"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "现代气象台网与探空技术直接护航跨洋航空安全与东亚农业防灾，地震折射波法化身全球石油天然气勘探主力工具，而“大爆炸膨胀宇宙”则激荡全球哲学与宗教对话。",
+      "popular_layer": {
+        "background": "20 世纪初民用航空跨洲起飞与现代工业对地下油气资源的渴求，推动气象与地震技术加速实用化。",
+        "core_insight": "莫霍洛维奇开创的人工地震折射探测迅速被地球物理勘探公司用于寻找地下背斜储油构造；竺可桢等建成的国家气象站网则将地面观测推向高空无线电探空。",
+        "evolution_chain": "人类既获得了透视地下与预报高空天气的工程能力，也第一次在理性上直面“宇宙拥有百亿年演化开端”的震撼图景。",
+        "external_impact": "标志天文地学深度融入现代航空、能源工业与当代哲学。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 Oldroyd（1996）与 North（2008）关于 20 世纪初地球物理与宇宙学影响的综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "跨领域影响",
+        "航空与勘探"
+      ],
+      "keywords": [
+        "航空气象",
+        "地震找油",
+        "宇宙演化观",
+        "高空探空"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ea05-01",
+      "source": "sci-astro-milne",
+      "target": "sci-astro-mohorovicic",
+      "relation_type": "built_on",
+      "label": "由地震仪记录跃升至地球圈层透视",
+      "note": "莫霍洛维奇借地震波折射首发现地壳与地幔分界的莫霍面。"
+    },
+    {
+      "id": "ea05-02",
+      "source": "sci-astro-mohorovicic",
+      "target": "con-astro-dynamic-earth-expanding-cosmos",
+      "relation_type": "authored_or_led",
+      "label": "揭开地球内部多层结构实证序幕",
+      "note": "莫霍面打破地球均一结构旧想象，奠基现代地球内部物理学。"
+    },
+    {
+      "id": "ea05-03",
+      "source": "sci-astro-bessel",
+      "target": "sci-astro-leavitt",
+      "relation_type": "built_on",
+      "label": "从百光年视差接力到百万光年标准烛光",
+      "note": "勒维特发现造父变星周光关系，将宇宙距离阶梯延伸出银河系。"
+    },
+    {
+      "id": "ea05-04",
+      "source": "sci-astro-leavitt",
+      "target": "sci-astro-hubble",
+      "relation_type": "verified_or_enabled",
+      "label": "造父变星量天尺助哈勃测出仙女座距离",
+      "note": "哈勃利用勒维特周光关系实证仙女座星系位于银河系之外。"
+    },
+    {
+      "id": "ea05-05",
+      "source": "sci-astro-secchi-angstrom",
+      "target": "sci-astro-cannon-payne",
+      "relation_type": "built_on",
+      "label": "由早期光谱分类升级为量子恒星成分测定",
+      "note": "坎农确立 OBAFGKM 序列，佩恩证实恒星由氢和氦主导。"
+    },
+    {
+      "id": "ea05-06",
+      "source": "sci-astro-cannon-payne",
+      "target": "con-astro-dynamic-earth-expanding-cosmos",
+      "relation_type": "authored_or_led",
+      "label": "确立宇宙可见物质氢氦主导基本丰度",
+      "note": "佩恩的恒星大气发现成为恒星演化与大爆炸核合成理论基石。"
+    },
+    {
+      "id": "ea05-07",
+      "source": "sci-astro-hubble",
+      "target": "brk-astro-galaxies-expanding-universe",
+      "relation_type": "authored_or_led",
+      "label": "观测确立河外星系与星系红移膨胀律",
+      "note": "哈勃将空间边界拓展至数千亿星系海洋并发现宇宙正在膨胀。"
+    },
+    {
+      "id": "ea05-08",
+      "source": "sci-astro-lemaitre",
+      "target": "brk-astro-galaxies-expanding-universe",
+      "relation_type": "authored_or_led",
+      "label": "独立导出膨胀宇宙解并提出原生原子假说",
+      "note": "勒梅特在广义相对论框架下提出大爆炸宇宙起源雏形。"
+    },
+    {
+      "id": "ea05-09",
+      "source": "brk-astro-galaxies-expanding-universe",
+      "target": "con-astro-dynamic-earth-expanding-cosmos",
+      "relation_type": "authored_or_led",
+      "label": "宣告静态稳态宇宙观彻底终结",
+      "note": "人类从此确立“宇宙拥有起点并处于持续膨胀演化中”的现代观念。"
+    },
+    {
+      "id": "ea05-10",
+      "source": "brk-astro-uniformitarian-geology",
+      "target": "sci-astro-wegener",
+      "relation_type": "challenged_or_overturned",
+      "label": "打破海陆位置永恒固定教条提出漂移说",
+      "note": "魏格纳综合海岸线、化石与古冰川证据论证曾存在统一泛大陆。"
+    },
+    {
+      "id": "ea05-11",
+      "source": "sci-astro-wegener",
+      "target": "brk-astro-continental-drift",
+      "relation_type": "authored_or_led",
+      "label": "发表《海陆的起源》掀起全球大陆漂移大争论",
+      "note": "虽因缺乏动力学机制曾遭拒三十年，却直接孕育了现代板块构造。"
+    },
+    {
+      "id": "ea05-12",
+      "source": "brk-astro-continental-drift",
+      "target": "con-astro-dynamic-earth-expanding-cosmos",
+      "relation_type": "authored_or_led",
+      "label": "把水平运动引入地球海陆演化视野",
+      "note": "泛大陆假说与莫霍面共同塑形动态演化的地球观念。"
+    },
+    {
+      "id": "ea05-13",
+      "source": "sci-astro-croll",
+      "target": "sci-astro-milankovitch",
+      "relation_type": "built_on",
+      "label": "精确计算三大轨道周期完善冰期天文理论",
+      "note": "米兰科维奇算出 65°N 夏季日照变化曲线，确立冰期天文节拍器。"
+    },
+    {
+      "id": "ea05-14",
+      "source": "sci-astro-milankovitch",
+      "target": "sci-astro-zhu-kezhen",
+      "relation_type": "parallel_with",
+      "label": "轨道冰期旋回与东亚五千年气候重建呼应",
+      "note": "二者从不同时间尺度揭示地球气候并非恒定不变。"
+    },
+    {
+      "id": "ea05-15",
+      "source": "sci-astro-zhu-kezhen",
+      "target": "imp-astro-aviation-weather-cosmic-view",
+      "relation_type": "impacted",
+      "label": "创建中国现代气象台网服务航空与防灾",
+      "note": "自主气象探测与物候研究推动现代气象预报在东亚落地。"
+    },
+    {
+      "id": "ea05-16",
+      "source": "sci-astro-mohorovicic",
+      "target": "imp-astro-aviation-weather-cosmic-view",
+      "relation_type": "impacted",
+      "label": "地震折射波法迅速转化为油气勘探利器",
+      "note": "人工地震勘探成为 20 世纪寻找深层能源矿产的核心地球物理手段。"
+    },
+    {
+      "id": "ea05-17",
+      "source": "con-astro-dynamic-earth-expanding-cosmos",
+      "target": "imp-astro-aviation-weather-cosmic-view",
+      "relation_type": "impacted",
+      "label": "动态宇宙与地球感知重塑科技与哲学",
+      "note": "航空气象、深部勘探与大爆炸宇宙观同步深刻改变现代社会。"
+    },
+    {
+      "id": "ea05-18",
+      "source": "sci-astro-lemaitre",
+      "target": "sci-astro-hubble",
+      "relation_type": "parallel_with",
+      "label": "相对论理论预言与威尔逊山红移观测交汇",
+      "note": "勒梅特 1927 年理论推导与哈勃 1929 年观测共同确立哈勃—勒梅特定律。"
+    }
+  ]
+}

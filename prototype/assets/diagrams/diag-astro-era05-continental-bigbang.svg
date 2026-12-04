@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect x="0" y="0" width="640" height="360" rx="14" fill="#faf9f5" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="24" y="18" width="592" height="46" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.2"/>
+  <text x="320" y="39" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">大陆漂移假说、河外星系与膨胀宇宙（1895–1932）</text>
+  <text x="320" y="56" text-anchor="middle" font-size="11.5" fill="#3730a3">Continental Drift, Galaxies &amp; Expanding Universe</text>
+
+  <rect x="28" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+  <rect x="42" y="92" width="248" height="28" rx="7" fill="#e0e7ff"/>
+  <text x="166" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4f46e5">大尺度宇宙观革命</text>
+    <text x="50" y="142" font-size="13.5" fill="#334155">• 勒维特 1912：造父变星周光关系量天尺</text>
+    <text x="50" y="174" font-size="13.5" fill="#334155">• 哈勃 1923/1929：仙女座河外星系与膨胀律</text>
+    <text x="50" y="206" font-size="13.5" fill="#334155">• 勒梅特 1927/1931：原生原子大爆炸假说</text>
+    <text x="50" y="238" font-size="13.5" fill="#334155">• 佩恩 1925：证实恒星主要由氢和氦构成</text>
+
+  <rect x="336" y="80" width="276" height="224" rx="12" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+  <rect x="350" y="92" width="248" height="28" rx="7" fill="#ffe4e6"/>
+  <text x="474" y="111" text-anchor="middle" font-size="13.5" font-weight="700" fill="#be123c">地球圈层与大陆漂移</text>
+    <text x="352" y="142" font-size="13.5" fill="#334155">• 莫霍洛维奇 1909：地震折射揭示地壳—地幔界面</text>
+    <text x="352" y="174" font-size="13.5" fill="#334155">• 魏格纳 1912：大陆漂移与“泛大陆”假说</text>
+    <text x="352" y="206" font-size="13.5" fill="#334155">• 米兰科维奇：地球轨道三要素冰期旋回</text>
+    <text x="352" y="238" font-size="13.5" fill="#334155">• 竺可桢：奠基中国近代气象与物候学</text>
+  <text x="166" y="281" text-anchor="middle" font-size="14" font-weight="700" fill="#4f46e5">v = H₀ · d   |   Cepheid P–L</text>
+  <text x="474" y="281" text-anchor="middle" font-size="14" font-weight="700" fill="#be123c">Pangaea → Continents Drift</text>
+  <line x1="306" y1="192" x2="334" y2="192" stroke="#4f46e5" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <polygon points="334,192 326,187 326,197" fill="#4f46e5"/>
+
+  <rect x="24" y="316" width="592" height="30" rx="8" fill="#f1f5f9"/>
+  <text x="320" y="336" text-anchor="middle" font-size="12" fill="#475569">宇宙从静态银河扩展为膨胀的河外星系海洋，凝固的大陆也在假说中开始“漂移”</text>
+</svg>

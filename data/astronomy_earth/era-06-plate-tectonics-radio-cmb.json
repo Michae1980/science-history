@@ -1,0 +1,1031 @@
+{
+  "pack_kind": "discipline_era",
+  "discipline": "astronomy_earth",
+  "era_id": "era-06",
+  "title": "板块构造革命、射电天文与宇宙微波背景",
+  "description": "1933–1969 年，涵盖央斯基与雷伯射电天文学、里克特震级、英格·莱曼发现地球固态内核、B²FH 恒星核合成、基林曲线大气 CO₂ 监测、赫斯与萨普海底扩张、板块构造大综合、彭齐亚斯与威尔逊发现 CMB 及阿波罗登月采样。",
+  "nodes": [
+    {
+      "id": "sci-astro-jansky-reber",
+      "title": "卡尔·央斯基与格罗特·雷伯",
+      "english_title": "Karl Jansky & Grote Reber",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1933,
+      "end_year": 1940,
+      "year_display": "1933–1940",
+      "region": "western",
+      "branches": [
+        "observational_astrophysics",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "射电天文学双先驱：贝尔实验室工程师央斯基 1933 年追查跨大西洋短波噪声时意外发现源自银河系中心方向的宇宙无线电波；业余无线电爱好者雷伯随后在自家后院自建 9.5 米抛物面天线绘出人类首张全天射电分布图。",
+      "popular_layer": {
+        "background": "四百年来天文学全部信息都挤在狭窄的“可见光”波段，对无法穿透尘埃遮挡的银河核心与宇宙冷气体一筹莫展。",
+        "core_insight": "央斯基（Jansky）排除雷暴与太阳干扰，锁定恒定在 23 时 56 分（恒星日）重复出现的神秘射电嘶嘶声；雷伯（Reber）则是整整十年全球唯一接棒深耕的射电观测者。",
+        "evolution_chain": "二战军用雷达技术在战后大批转向射电望远镜，在 1960 年代一举接连发现类星体、脉冲星、宇宙分子云与宇宙微波背景辐射四大天文学奇迹。",
+        "external_impact": "彻底打破可见光垄断，开启“全电磁波段多窗口天文学”新纪元。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据央斯基 1933 年 IRE 期刊原论文与雷伯早期射电巡天文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-035",
+            "citation": "Jansky, K. G. Electrical Disturbances Apparently of Extraterrestrial Origin. Proceedings of the IRE, 1933, 21(10): 1387–1398.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "射电天文",
+        "多波段",
+        "人物"
+      ],
+      "keywords": [
+        "卡尔央斯基",
+        "格罗特雷伯",
+        "射电天文学",
+        "抛物面天线"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-jansky-reber.jpg",
+          "caption": "卡尔·央斯基历史照片",
+          "credit": "卡尔·央斯基历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "央斯基与雷伯开启射电天文学多波段窗口",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-richter",
+      "title": "查尔斯·里克特",
+      "english_title": "Charles Francis Richter",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1935,
+      "end_year": 1958,
+      "year_display": "1900–1985（里氏震级 1935）",
+      "region": "western",
+      "branches": [
+        "plate_tectonics_geophysics"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "美国加州理工学院地震学家，1935 年受恒星“星等”对数标度启发，创立基于地震仪记录最大振幅的对数震级标度——“里氏震级（Richter Scale）”，首次让全球能够客观定量比较不同地震释放的物理能量大小。",
+      "popular_layer": {
+        "background": "在 1935 年之前，地震只能用各地房屋倒塌与人体感受的“烈度”主观评定，海底或无人区大地震往往无从衡量真实规模。",
+        "core_insight": "里克特（Richter）与古登堡共同校准出震级公式：震级每增加 1 级，地震波振幅放大 10 倍、释放能量约增大 31.6 倍，将庞大能量跨越压缩在简明数字之内。",
+        "evolution_chain": "后续金森博雄在 1970 年代将其升级为避免超大地震饱和的“矩震级（Mw）”，但“里氏震级”已成为公众与工程界最家喻户晓的地球物理尺度。",
+        "external_impact": "为全球建筑抗震设防等级、地震海啸预警与保险灾害定价提供了统一物理标尺。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据里克特 1935 年《美国地震学会会刊》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-036",
+            "citation": "Richter, C. F. An Instrumental Earthquake Magnitude Scale. Bulletin of the Seismological Society of America, 1935, 25(1): 1–32.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "里氏震级",
+        "地震定量",
+        "人物"
+      ],
+      "keywords": [
+        "里克特",
+        "里氏震级",
+        "古登堡",
+        "地震能量"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-richter.jpg",
+          "caption": "查尔斯·里克特历史肖像",
+          "credit": "查尔斯·里克特历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "里克特对数震级量化全球地震能量尺度",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-lehmann",
+      "title": "英格·莱曼",
+      "english_title": "Inge Lehmann",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1936,
+      "end_year": 1936,
+      "year_display": "1888–1993（发现地球固态内核 1936）",
+      "region": "western",
+      "branches": [
+        "plate_tectonics_geophysics"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "丹麦女性地震学家，以极少人手工逐张比对全球地震纸带记录，1936 年在一篇标题仅由两个字母“P′”构成的划时代论文中，通过解读太平洋地震穿过地心后的微弱折射 P 波，首次证实地球液态外核深处竟包裹着一颗半径约 1,220 公里的“固态金属内核”。",
+      "popular_layer": {
+        "background": "此前古登堡已发现地下 2,900 公里存在液态地核造成“地震波影区”，学界普遍以为整个地核都是均一液态。",
+        "core_insight": "莱曼（Lehmann）敏锐捕捉到本应一片死寂的影区中心竟神秘出现了微弱而早到的 P′ 地震波，逻辑严密地推导出地核深处存在高波速固态内核将其反射折射出来。",
+        "evolution_chain": "她的发现补齐了地球“地壳—地幔—液态外核—固态内核”四层结构拼图；现代研究进一步揭示正是固态内核结晶释热驱动液态外核对流，从而维持保护地球生命免受太阳风剥蚀的地磁场。",
+        "external_impact": "成为 20 世纪地震层析成像（Earth Tomography）与地球深部动力学最伟大的发现之一。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据英格·莱曼 1936 年国际地震中心《P′》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-037",
+            "citation": "Lehmann, I. P'. Publications du Bureau Central Séismologique International, Série A, Travaux Scientifiques, 1936, 14: 87–115.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "地球内核",
+        "女性科学先驱",
+        "人物"
+      ],
+      "keywords": [
+        "英格莱曼",
+        "固态内核",
+        "地核结构",
+        "P撇波"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-lehmann.jpg",
+          "caption": "英格·莱曼历史肖像",
+          "credit": "英格·莱曼历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "英格·莱曼解读 P′ 地震波发现地球固态内核",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-b2fh-nucleosynthesis",
+      "title": "B²FH 恒星元素核合成理论",
+      "english_title": "B²FH Theory of Stellar Nucleosynthesis (1957)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1957,
+      "end_year": 1957,
+      "year_display": "1957",
+      "region": "western",
+      "branches": [
+        "stellar_galactic_astronomy",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "chemistry"
+      ],
+      "summary": "由玛格丽特·伯比奇、杰弗里·伯比奇、威廉·福勒与弗雷德·霍伊尔（简称 B²FH）于 1957 年联名发表的百页经典巨著，系统阐明氢氦以外几乎全部化学元素——从呼吸的氧、骨骼的钙到血液里的铁和戒指上的金——皆在恒星内部核聚变与超新星爆发中锻造而成。",
+      "popular_layer": {
+        "background": "大爆炸后最初几分钟宇宙只生成了氢、氦与极微量锂，元素周期表上其余九十余种重元素究竟从何而来曾是未解之谜。",
+        "core_insight": "B²FH 团队精密勾勒出恒星主序聚变、红巨星碳氧合成（3α 过程碳共振态预言）、慢中子俘获（s-过程）与超新星爆发快中子俘获（r-过程）等八条核反应通道，完美解释了宇宙元素丰度曲线。",
+        "evolution_chain": "该理论把核物理实验室与恒星内部熔炉彻底打通（福勒获 1983 年诺贝尔物理学奖），后来双中子星并合引力波千新星观测更进一步实证了黄金等 r-过程重元素的宇宙工坊。",
+        "external_impact": "“我们都是星尘”从此成为有严密核物理实证支撑的现代科学诗篇。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据伯比奇夫妇、福勒与霍伊尔 1957 年《现代物理评论》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-038",
+            "citation": "Burbidge, E. M., Burbidge, G. R., Fowler, W. A., & Hoyle, F. Synthesis of the Elements in Stars. Reviews of Modern Physics, 1957, 29(4): 547–650.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "恒星核合成",
+        "元素起源"
+      ],
+      "keywords": [
+        "B2FH理论",
+        "恒星核合成",
+        "超新星",
+        "星尘起源"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "B²FH 恒星熔炉锻造宇宙元素周期表",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-keeling",
+      "title": "查尔斯·戴维·基林",
+      "english_title": "Charles David Keeling",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1958,
+      "end_year": 1969,
+      "year_display": "1928–2005（冒纳罗亚观测 1958 起）",
+      "region": "western",
+      "branches": [
+        "atmospheric_climate_science",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "biology"
+      ],
+      "summary": "美国地球化学与气候科学家，1958 年在夏威夷冒纳罗亚火山海拔 3,400 米观测站架设高精度气体分析仪，开启人类史上最长久、最精确的全球大气二氧化碳（CO₂）浓度逐日连续监测，绘出举世闻名的“基林曲线（Keeling Curve）”。",
+      "popular_layer": {
+        "background": "阿伦尼乌斯早在 1896 年就预言燃煤排放 CO₂ 会致全球变暖，但 1950 年代前学界一直缺乏不受城市局地污染干扰的背景大气精确长序列数据。",
+        "core_insight": "基林（Keeling）第一年便捕捉到地球“呼吸”的季节锯齿波形（北半球春夏植物吸收下降、秋冬落叶呼吸上升），仅仅数年便清晰显现出叠在锯齿之上的逐年稳步攀升铁证（从 1958 年 315 ppm 持续升至当代逾 420 ppm）。",
+        "evolution_chain": "基林曲线成为全球气候变化科学最无可辩驳的基准数据图标，直接推动全球碳循环监测与 IPCC 气候评估建立。",
+        "external_impact": "唤醒人类首次以精密地球化学仪器实时目睹工业文明正在改变行星大气组成。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据基林 1960 年《Tellus》期刊首篇大气 CO₂ 浓度原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-039",
+            "citation": "Keeling, C. D. The Concentration and Isotopic Abundances of Carbon Dioxide in the Atmosphere. Tellus, 1960, 12(2): 200–203.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-050",
+            "citation": "IPCC. Climate Change: The IPCC Scientific Assessment (1990) & AR6 Climate Change 2021: The Physical Science Basis.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "基林曲线",
+        "气候监测",
+        "人物"
+      ],
+      "keywords": [
+        "查尔斯基林",
+        "基林曲线",
+        "二氧化碳",
+        "冒纳罗亚"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-keeling.jpg",
+          "caption": "查尔斯·戴维·基林历史肖像",
+          "credit": "查尔斯·基林公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "基林曲线：地球季节呼吸与 CO₂ 持续攀升",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-keeling-curve",
+      "title": "基林曲线与全球大气二氧化碳连续监测",
+      "english_title": "The Keeling Curve & Continuous Atmospheric CO₂ Monitoring",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1958,
+      "end_year": 1969,
+      "year_display": "1958 年起延续至今",
+      "region": "global",
+      "branches": [
+        "atmospheric_climate_science",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "philosophy_worldview"
+      ],
+      "summary": "自 1958 年国际地球物理年（IGY）起在夏威夷冒纳罗亚持续至今的大气 CO₂ 测量记录，同时定格了地球生物圈季节脉动与人类化石燃料排放引发的百年尺度碳库失衡。",
+      "popular_layer": {
+        "background": "此前海洋学家雷维尔曾警告海洋缓冲吸收能力有限，人类正对地球大气进行一场“无法逆转的大型地球物理实验”。",
+        "core_insight": "基林曲线用无可置疑的精密仪器曲线证明，工业革命释放的 CO₂ 并非全部被海洋与森林吸收，约有一半直接留存在大气层中逐年累加。",
+        "evolution_chain": "结合南极冰芯气泡古大气重建，基林曲线成为当代气候危机与“人类世”地球系统科学最核心的定量实证支柱。",
+        "external_impact": "直接促成了全球碳中和政策议程与《巴黎协定》温控目标设定。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据基林 1960 年原论文与 IPCC 评估报告基线文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-039",
+            "citation": "Keeling, C. D. The Concentration and Isotopic Abundances of Carbon Dioxide in the Atmosphere. Tellus, 1960, 12(2): 200–203.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-050",
+            "citation": "IPCC. Climate Change: The IPCC Scientific Assessment (1990) & AR6 Climate Change 2021: The Physical Science Basis.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "气候实证",
+        "碳循环"
+      ],
+      "keywords": [
+        "基林曲线",
+        "温室气体",
+        "国际地球物理年",
+        "气候变化"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "基林曲线连续监测与地球碳循环失衡实证",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-hess-tharp",
+      "title": "哈里·赫斯与玛丽·萨普",
+      "english_title": "Harry Hess & Marie Tharp",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1952,
+      "end_year": 1968,
+      "year_display": "1952–1968（海底扩张 1962）",
+      "region": "western",
+      "branches": [
+        "oceanography_earth_system",
+        "plate_tectonics_geophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "揭开占地球表面七成海底真相的两位巨匠：海洋制图先驱玛丽·萨普（Marie Tharp）依据声呐测深数据绘出全球大洋中脊及其中央惊人的“大裂谷”；地质学家哈里·赫斯（Harry Hess）据此于 1962 年提出“海底扩张说”，为半世纪前魏格纳大陆漂移补上了缺失的海洋引擎。",
+      "popular_layer": {
+        "background": "二战前人类对深海底部几乎一无所知，普遍以为深海只是一片平坦死寂、堆满泥沙的古老盆地。",
+        "core_insight": "因当时女性被禁止登上科考船，萨普留在哥伦比亚大学实验室将枯燥的声呐剖面手绘成立体海底地形图，首次看清一条长达六万多公里的全球海底山脉中央竟撕开着一条连续裂谷（被同事一度轻蔑笑称“女人的臆想”）；赫斯整合声呐与海军船长记忆提出“岩浆自大洋中脊涌出造新洋壳并向两侧推开”的海底扩张模型。",
+        "evolution_chain": "1963 年瓦因与马修斯发现大洋中脊两侧对称正反地磁条带（如同磁带录音机记录地球磁场倒转），彻底一锤定音证实海底扩张，直接引爆 1967–1968 年现代板块构造理论大综合。",
+        "external_impact": "彻底改写了人类对地球海洋盆地年龄（最老不过两亿年，远年轻于四十亿年大陆！）与火山地震带分布的认知。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据赫斯 1962 年《海洋盆地的历史》原论文及 Oldroyd（1996）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-040",
+            "citation": "Hess, H. H. History of Ocean Basins. In Petrologic Studies: A Volume in Honor of A. F. Buddington, Geological Society of America, 1962: 599–620.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "海底扩张",
+        "大洋中脊",
+        "人物"
+      ],
+      "keywords": [
+        "哈里赫斯",
+        "玛丽萨普",
+        "海底扩张",
+        "大洋中脊"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-hess-tharp.jpg",
+          "caption": "玛丽·萨普公开照片",
+          "credit": "玛丽·萨普公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "玛丽·萨普海底裂谷图与赫斯海底扩张模型",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-plate-tectonics",
+      "title": "海底扩张与现代板块构造理论大综合",
+      "english_title": "Seafloor Spreading & Modern Plate Tectonics Synthesis",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1962,
+      "end_year": 1968,
+      "year_display": "1962–1968",
+      "region": "global",
+      "branches": [
+        "plate_tectonics_geophysics",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "1960 年代地球科学史上最伟大的“地学革命”：综合海底扩张、海底对称地磁条带、图佐·威尔逊转换断层与热点理论，由杰森·摩根、麦肯齐与勒皮雄于 1967–1968 年正式确立刚性岩石圈“板块构造理论”。",
+      "popular_layer": {
+        "background": "此前大陆漂移、深海沟地震带、造山运动与火山分布被视为互不相关的孤立现象。",
+        "core_insight": "板块构造理论揭示地球外壳分裂为太平洋、欧亚、美洲等七大主板块与若干小板块，在大洋中脊新生张裂、沿转换断层水平错动、在深海沟俯冲消亡，如同一部严丝合缝的全球球面几何传送带。",
+        "evolution_chain": "这一理论以与牛顿力学、达尔文演化论比肩的统一力，完美解释了喜马拉雅造山、环太平洋火山地震带、深海热液喷口及矿产成矿规律。",
+        "external_impact": "至今指导着全球地震海啸防灾、地热与深海矿产勘查以及大型跨海隧道与核电站选址。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据赫斯（1962）与摩根 1968 年 JGR 板块构造奠基原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-040",
+            "citation": "Hess, H. H. History of Ocean Basins. In Petrologic Studies: A Volume in Honor of A. F. Buddington, Geological Society of America, 1962: 599–620.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-041",
+            "citation": "Morgan, W. J. Rises, Trenches, Great Faults, and Crustal Blocks. Journal of Geophysical Research, 1968, 73(6): 1959–1982.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "板块构造",
+        "地学革命"
+      ],
+      "keywords": [
+        "板块构造",
+        "地磁条带",
+        "转换断层",
+        "俯冲带"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "大洋中脊新生、地磁条带与俯冲带板块传送带",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-penzias-wilson",
+      "title": "阿诺·彭齐亚斯与罗伯特·威尔逊",
+      "english_title": "Arno Penzias & Robert Wilson",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1964,
+      "end_year": 1965,
+      "year_display": "1964–1965（1978 诺贝尔物理学奖）",
+      "region": "western",
+      "branches": [
+        "cosmology_dark_universe",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "美国贝尔实验室两位射电工程师，1964 年校准霍姆德尔号角形微波天线准备卫星通信时，意外捕捉到一种来自宇宙四面八方、昼夜四季永不消失的 2.7K 微波噪声，经普林斯顿迪克—皮布尔斯团队解读，正是大爆炸后三十八万年留下的“宇宙微波背景辐射（CMB）”。",
+      "popular_layer": {
+        "background": "当时弗雷德·霍伊尔倡导的“稳恒态宇宙论”正与勒梅特—伽莫夫“大爆炸理论”激烈交锋，亟待决定性观测判决。",
+        "core_insight": "彭齐亚斯（Penzias）与威尔逊（Wilson）反复排查设备故障甚至清理天线里筑巢的鸽子粪便后，确认这种绝对温度约 3K 的热辐射信号真实源自宇宙本身，一举成为大爆炸理论最硬核的化石余晖铁证。",
+        "evolution_chain": "这一发现让稳恒态模型彻底退出主流舞台，开启了用 COBE、WMAP 与普朗克卫星精细解码宇宙婴儿期照片的“精密宇宙学时代”。",
+        "external_impact": "有趣的是，人类接收到的模拟电视空频道雪花噪点中，约有 1% 正是来自 138 亿年前的大爆炸余晖。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据彭齐亚斯与威尔逊 1965 年《天体物理学报》原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-042",
+            "citation": "Penzias, A. A., & Wilson, R. W. A Measurement of Excess Antenna Temperature at 4080 Mc/s. Astrophysical Journal, 1965, 142: 419–421.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-001",
+            "citation": "Hoskin, M. (ed.). The Cambridge Concise History of Astronomy. Cambridge University Press, 1999.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "微波背景",
+        "大爆炸铁证",
+        "人物"
+      ],
+      "keywords": [
+        "彭齐亚斯",
+        "威尔逊",
+        "宇宙微波背景",
+        "2.7K余晖"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-penzias-wilson.jpg",
+          "caption": "阿诺·彭齐亚斯公开照片",
+          "credit": "阿诺·彭齐亚斯公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "彭齐亚斯—威尔逊号角天线捕获大爆炸余晖",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-cmb-discovery",
+      "title": "宇宙微波背景辐射（CMB）发现",
+      "english_title": "Discovery of Cosmic Microwave Background (CMB)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1965,
+      "end_year": 1965,
+      "year_display": "1965",
+      "region": "western",
+      "branches": [
+        "cosmology_dark_universe"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "探测到弥漫全宇宙、高度各向同性的 2.725 K 黑体热辐射余晖，证实宇宙确实曾经历高温高密度的炽热大爆炸早期阶段并伴随膨胀冷却至今。",
+      "popular_layer": {
+        "background": "如果宇宙自古以来就像今天一样稳恒不变，空间中绝无可能充满如此均匀完美、对应极早期热平衡等离子体退耦的微波黑体辐射。",
+        "core_insight": "CMB 相当于宇宙在大爆炸后约 38 万年首次变得透明时拍下的一张“全天婴儿照”，确立了热大爆炸宇宙学标准模型不可动摇的实证地位。",
+        "evolution_chain": "1992 年 COBE 卫星进一步在这均匀背景中测出十万分之一的微弱温度涨落，揭示出日后长成所有星系的原初密度种子。",
+        "external_impact": "把宇宙学从昔日的哲学思辨彻底推进到高精度实测物理科学行列。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据彭齐亚斯与威尔逊 1965 年原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-042",
+            "citation": "Penzias, A. A., & Wilson, R. W. A Measurement of Excess Antenna Temperature at 4080 Mc/s. Astrophysical Journal, 1965, 142: 419–421.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "宇宙学铁证",
+        "微波背景"
+      ],
+      "keywords": [
+        "CMB",
+        "宇宙微波背景",
+        "大爆炸余晖",
+        "黑体谱"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "2.7K 宇宙微波背景辐射确立热大爆炸模型",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "mil-astro-sputnik-apollo11",
+      "title": "斯普特尼克与阿波罗 11 号登月采样",
+      "english_title": "Sputnik 1 (1957) & Apollo 11 Lunar Sample Return (1969)",
+      "node_kind": "milestone",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1957,
+      "end_year": 1969,
+      "year_display": "1957–1969",
+      "region": "global",
+      "branches": [
+        "space_exploration_exoplanets",
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "1957 年苏联发射人类首颗人造地球卫星“斯普特尼克 1 号”开启太空时代；1969 年 7 月美国阿波罗 11 号将宇航员送上月球并带回首批 21.5 公斤月岩样本，人类首次亲手采集地球以外天体的实体地质标本。",
+      "popular_layer": {
+        "background": "在此之前，天文学家只能被动接收穿过大气层的电磁波，地质学家则受限于地球本身板块俯冲抹去了最早期行星演化历史。",
+        "core_insight": "人造卫星把气象、遥感、地球重力场测绘与空间望远镜送出大气层干扰；阿波罗系列登月带回共 382 公斤月岩，通过同位素定年揭示月球年龄约 45 亿年并催生“大碰撞起源说（忒伊亚撞击原始地球）”。",
+        "evolution_chain": "阿波罗带回的“地球升起”照片深刻激发了现代全球环保意识，其深空探测传统延续至旅行者号、火星车与当代嫦娥五号/六号月背采样。",
+        "external_impact": "直接孵化了全球卫星通信、GPS 导航、对地遥感卫星与比较行星地质学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1969 年 NASA 阿波罗 11 号初步科学报告（NASA SP-214）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-043",
+            "citation": "NASA Apollo 11 Preliminary Science Report (NASA SP-214, 1969).",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "太空时代",
+        "阿波罗登月"
+      ],
+      "keywords": [
+        "斯普特尼克",
+        "阿波罗11号",
+        "月岩采样",
+        "大碰撞假说"
+      ]
+    },
+    {
+      "id": "con-astro-plate-tectonics-bigbang-standard",
+      "title": "板块构造地球观与热大爆炸宇宙标准模型",
+      "english_title": "Plate Tectonics Earth & Hot Big Bang Cosmology",
+      "node_kind": "concept",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1965,
+      "end_year": 1969,
+      "year_display": "1957–1969",
+      "region": "global",
+      "branches": [
+        "plate_tectonics_geophysics",
+        "cosmology_dark_universe",
+        "atmospheric_climate_science"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "1960 年代短短十年间，天文学与地球科学同时完成各自学科史上的大一统综合：大爆炸（CMB + 恒星核合成）成为宇宙标准模型，板块构造成为地球科学标准模型，而基林曲线与登月回眸则让人类首次把地球视为脆弱的太空孤岛。",
+      "popular_layer": {
+        "background": "此前地学困于固定论与漂移论分裂，宇宙学困于稳恒态与大爆炸对立，气候学则缺乏全球大气连续本底记录。",
+        "core_insight": "多波段射电观测、深海声呐测绘、同位素地球化学与太空火箭技术合力打通了所有关键实证环节，确立起沿用至今的现代宇宙演化与地球动力双大范式。",
+        "evolution_chain": "这一稳固双底座在随后几十年演化出暗物质/暗能量精密宇宙学、系外行星普查与地球系统耦合气候模拟。",
+        "external_impact": "重塑了全人类对行星家园脆弱性与宇宙浩瀚起源的整体认知。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 North（2008）与 Oldroyd（1996）关于 1960 年代地学与宇宙学双革命的综述。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-002",
+            "citation": "North, J. Cosmos: An Illustrated History of Astronomy and Cosmology. University of Chicago Press, 2008.",
+            "level": "B"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "科学概念",
+        "双大综合"
+      ],
+      "keywords": [
+        "板块构造范式",
+        "热大爆炸模型",
+        "地球系统意识",
+        "太空遥感"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "1960 年代板块构造与热大爆炸双范式大综合",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "imp-astro-satellite-earth-obs-hazard",
+      "title": "气象遥感卫星、地震海啸设防与全球碳监测",
+      "english_title": "Earth Observation Satellites, Seismic Hazard & Carbon Monitoring",
+      "node_kind": "impact",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1966,
+      "end_year": 1969,
+      "year_display": "1960s",
+      "region": "global",
+      "branches": [
+        "space_exploration_exoplanets",
+        "plate_tectonics_geophysics",
+        "atmospheric_climate_science"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "military_geopolitics"
+      ],
+      "summary": "太空卫星与板块构造、震级标度及基林曲线迅速汇流为当代人类防灾与环境监测体系：第一代气象卫星让台风飓风无所遁形，板块俯冲带认知重订全球城市与核设施抗震规范，大气 CO₂ 观测则敲响工业碳排放警钟。",
+      "popular_layer": {
+        "background": "战后全球城市化与跨洋基础设施建设需要全天候台风追踪、精准地震区划与长期环境安全评估。",
+        "core_insight": "从 1960 年首颗气象卫星 TIROS-1 传回云图，到深海压力计与地震台网联动发布海啸预警，地球科学第一次站上“太空俯瞰 + 全球联网”的高度。",
+        "evolution_chain": "这套空天地一体化监测架构在 21 世纪演进为极轨气候卫星群与高分辨率地球数字孪生系统。",
+        "external_impact": "大幅降低了极端气象与强震海啸造成的人员伤亡，奠基了现代气候治理科学证据链。"
+      },
+      "scholarly_layer": {
+        "confidence": "B",
+        "confidence_note": "依据 IPCC 基线历史文献与 Oldroyd（1996）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "ASTRO-BIB-050",
+            "citation": "IPCC. Climate Change: The IPCC Scientific Assessment (1990) & AR6 Climate Change 2021: The Physical Science Basis.",
+            "level": "A"
+          },
+          {
+            "id": "ASTRO-BIB-034",
+            "citation": "Oldroyd, D. R. Thinking about the Earth: A History of Ideas in Geology. Harvard University Press, 1996.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "跨领域影响",
+        "卫星遥感"
+      ],
+      "keywords": [
+        "气象卫星",
+        "海啸预警",
+        "抗震设防",
+        "碳排放警钟"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ea06-01",
+      "source": "sci-astro-jansky-reber",
+      "target": "sci-astro-penzias-wilson",
+      "relation_type": "catalyzed",
+      "label": "射电天线技术直通宇宙微波背景捕获",
+      "note": "央斯基与雷伯开创的射电天文学为彭齐亚斯—威尔逊探测 2.7K 微波背景奠基。"
+    },
+    {
+      "id": "ea06-02",
+      "source": "sci-astro-jansky-reber",
+      "target": "brk-astro-b2fh-nucleosynthesis",
+      "relation_type": "parallel_with",
+      "label": "战后射电与核天体物理同步拓展宇宙视野",
+      "note": "全波段射电观测与恒星核合成共同揭示宇宙动态演化机制。"
+    },
+    {
+      "id": "ea06-03",
+      "source": "sci-astro-milne",
+      "target": "sci-astro-richter",
+      "relation_type": "built_on",
+      "label": "机械地震波形记录升级为对数震级标尺",
+      "note": "里克特借鉴星等对数概念，让全球地震能量首次得以统一量化比较。"
+    },
+    {
+      "id": "ea06-04",
+      "source": "sci-astro-mohorovicic",
+      "target": "sci-astro-lehmann",
+      "relation_type": "built_on",
+      "label": "地震折射波透视从莫霍面深入地球核心",
+      "note": "莱曼继莫霍面与古登堡面之后，证实液态外核深处包裹固态金属内核。"
+    },
+    {
+      "id": "ea06-05",
+      "source": "sci-astro-lehmann",
+      "target": "brk-astro-plate-tectonics",
+      "relation_type": "catalyzed",
+      "label": "地核地幔圈层结构支撑热对流动力图景",
+      "note": "完整地球圈层模型为理解地幔对流与地球磁场倒转条带提供了物理舞台。"
+    },
+    {
+      "id": "ea06-06",
+      "source": "sci-astro-cannon-payne",
+      "target": "brk-astro-b2fh-nucleosynthesis",
+      "relation_type": "built_on",
+      "label": "氢氦丰度之谜在恒星核聚变熔炉中揭晓",
+      "note": "B²FH 理论解释了宇宙如何从氢氦出发在恒星内部与超新星中合成全部重元素。"
+    },
+    {
+      "id": "ea06-07",
+      "source": "sci-astro-keeling",
+      "target": "brk-astro-keeling-curve",
+      "relation_type": "authored_or_led",
+      "label": "在冒纳罗亚架设高精度仪器开启基林曲线",
+      "note": "基林用逐日连续观测实证地球大气 CO₂ 浓度随工业排放稳步攀升。"
+    },
+    {
+      "id": "ea06-08",
+      "source": "brk-astro-keeling-curve",
+      "target": "imp-astro-satellite-earth-obs-hazard",
+      "relation_type": "impacted",
+      "label": "全球大气碳监测奠基现代气候治理证据链",
+      "note": "基林曲线成为国际气候科学评估与碳排放政策最核心的基准曲线。"
+    },
+    {
+      "id": "ea06-09",
+      "source": "brk-astro-continental-drift",
+      "target": "sci-astro-hess-tharp",
+      "relation_type": "built_on",
+      "label": "海底地形与扩张模型破解漂移动力学困境",
+      "note": "萨普绘出大洋中脊裂谷、赫斯提出海底扩张，令魏格纳假说重获新生。"
+    },
+    {
+      "id": "ea06-10",
+      "source": "sci-astro-hess-tharp",
+      "target": "brk-astro-plate-tectonics",
+      "relation_type": "authored_or_led",
+      "label": "海底扩张与对称地磁条带催生板块构造",
+      "note": "1960 年代地磁倒转条带与转换断层彻底完成现代板块构造大综合。"
+    },
+    {
+      "id": "ea06-11",
+      "source": "brk-astro-plate-tectonics",
+      "target": "con-astro-plate-tectonics-bigbang-standard",
+      "relation_type": "authored_or_led",
+      "label": "确立现代地球科学统一核心范式",
+      "note": "板块构造统一解释了地震、火山、造山与大洋盆地演化。"
+    },
+    {
+      "id": "ea06-12",
+      "source": "sci-astro-penzias-wilson",
+      "target": "brk-astro-cmb-discovery",
+      "relation_type": "authored_or_led",
+      "label": "号角天线捕获 2.7K 宇宙微波背景辐射",
+      "note": "大爆炸化石余晖的发现终结稳恒态宇宙论争论。"
+    },
+    {
+      "id": "ea06-13",
+      "source": "brk-astro-galaxies-expanding-universe",
+      "target": "brk-astro-cmb-discovery",
+      "relation_type": "verified_or_enabled",
+      "label": "膨胀宇宙预言的热大爆炸余晖终获实证",
+      "note": "CMB 验证了勒梅特原生原子与热大爆炸模型的关键核心预言。"
+    },
+    {
+      "id": "ea06-14",
+      "source": "brk-astro-cmb-discovery",
+      "target": "con-astro-plate-tectonics-bigbang-standard",
+      "relation_type": "authored_or_led",
+      "label": "确立热大爆炸现代宇宙学标准模型",
+      "note": "CMB、宇宙膨胀与恒星核合成共同铸就现代物理宇宙学大厦。"
+    },
+    {
+      "id": "ea06-15",
+      "source": "mil-astro-sputnik-apollo11",
+      "target": "con-astro-plate-tectonics-bigbang-standard",
+      "relation_type": "catalyzed",
+      "label": "太空卫星与阿波罗月岩开启比较行星学",
+      "note": "人造卫星摆脱大气遮挡，登月采样则让地质学迈向太阳系其他天体。"
+    },
+    {
+      "id": "ea06-16",
+      "source": "mil-astro-sputnik-apollo11",
+      "target": "imp-astro-satellite-earth-obs-hazard",
+      "relation_type": "impacted",
+      "label": "对地气象遥感卫星革新全球防灾预报",
+      "note": "卫星俯瞰地球云图与海温极大提升了台风与极端气候预警能力。"
+    },
+    {
+      "id": "ea06-17",
+      "source": "sci-astro-richter",
+      "target": "imp-astro-satellite-earth-obs-hazard",
+      "relation_type": "impacted",
+      "label": "定量震级与板块带认知重订全球抗震规范",
+      "note": "震级标尺与俯冲带机理支撑起现代城市抗震设防与海啸预警系统。"
+    },
+    {
+      "id": "ea06-18",
+      "source": "con-astro-plate-tectonics-bigbang-standard",
+      "target": "imp-astro-satellite-earth-obs-hazard",
+      "relation_type": "impacted",
+      "label": "双大范式与太空遥感重塑现代人类地球观",
+      "note": "科学界开始从全球耦合尺度监测保护脆弱的蓝色行星家园。"
+    },
+    {
+      "id": "ea06-19",
+      "source": "brk-astro-b2fh-nucleosynthesis",
+      "target": "con-astro-plate-tectonics-bigbang-standard",
+      "relation_type": "authored_or_led",
+      "label": "核合成理论打通微观核物理与宏观宇宙史",
+      "note": "B²FH 理论完备解释了从原初氢氦到地球岩石与生命重元素的演化链。"
+    },
+    {
+      "id": "ea06-20",
+      "source": "sci-astro-keeling",
+      "target": "con-astro-plate-tectonics-bigbang-standard",
+      "relation_type": "authored_or_led",
+      "label": "长期碳监测揭示人类改变行星大气组成",
+      "note": "基林曲线成为理解地球大气—海洋—生物圈耦合失衡的基准标尺。"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "pack_kind": "cross_links",
+  "title": "生物学与天文学及地球科学跨学科演化关联包",
+  "description": "串联从布封地球冷却深时、居维叶化石灭绝实证、赖尔均变论启发进化论，到大陆漂移解释跨洋物种分布、K–Pg 小行星撞击灭绝、盖亚生物圈耦合与火星古湖泊生命搜寻的生命—地球—宇宙交叉脉络。",
+  "nodes": [],
+  "edges": [
+    {
+      "id": "xba-01",
+      "source": "sci-bio-buffon",
+      "target": "brk-astro-deep-time-uniformitarianism",
+      "relation_type": "parallel_with",
+      "label": "铁球冷却实验与地球《自然纪元》同步拓展地球深时",
+      "note": "布封推算地球至少七万五千年以上，与哈顿从地质岩层揭示亿万年深时先后呼应。"
+    },
+    {
+      "id": "xba-02",
+      "source": "sci-bio-cuvier",
+      "target": "brk-astro-uniformitarian-geology",
+      "relation_type": "debated_or_competed",
+      "label": "化石灾变灭绝记录与赖尔均变论激辩共塑地质史",
+      "note": "居维叶确立生物大灭绝事实，与赖尔均变论经过百年碰撞最终在板块与撞击实证中统一。"
+    },
+    {
+      "id": "xba-03",
+      "source": "sci-astro-lyell",
+      "target": "sci-bio-darwin",
+      "relation_type": "catalyzed",
+      "label": "《地质学原理》深时均变观直接滋养达尔文自然选择",
+      "note": "达尔文在小猎犬号上精读赖尔著作，借地质缓慢累积时间观提出生物演化论。"
+    },
+    {
+      "id": "xba-04",
+      "source": "brk-astro-continental-drift",
+      "target": "con-bio-natural-selection-evolution",
+      "relation_type": "catalyzed",
+      "label": "泛大陆分合完美解释跨大洋相似化石与物种隔离演化",
+      "note": "魏格纳拼合的大陆板块揭示南美与非洲同源古生物并非靠海底陆桥迁徙。"
+    },
+    {
+      "id": "xba-05",
+      "source": "brk-astro-kpg-impact-extinction",
+      "target": "con-bio-natural-selection-evolution",
+      "relation_type": "impacted",
+      "label": "6,600 万年前小行星撞击重塑地球演化树生态位",
+      "note": "非鸟恐龙在撞击冬天中灭绝，直接为哺乳动物与人类祖先的辐射演化打开历史窗口。"
+    },
+    {
+      "id": "xba-06",
+      "source": "sci-astro-lovelock",
+      "target": "sci-bio-carson",
+      "relation_type": "built_on",
+      "label": "从《寂静的春天》生态警示升华为盖亚生物圈耦合观",
+      "note": "洛夫洛克与马古利斯揭示生物圈主动参与调节地球大气氧含量与全球气候稳态。"
+    },
+    {
+      "id": "xba-07",
+      "source": "brk-astro-mars-paleolake-habitability",
+      "target": "brk-bio-sanger-sequencing-archaea",
+      "relation_type": "parallel_with",
+      "label": "地球极端微生物研究指引火星古湖泊生命搜寻",
+      "note": "地球深海热液与嗜极古菌三域认知成为毅力号与 JWST 寻找地外生命标志物的生物学参照。"
+    }
+  ]
+}
