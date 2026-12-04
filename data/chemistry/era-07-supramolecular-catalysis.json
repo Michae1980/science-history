@@ -42,7 +42,16 @@
       "scholarly_layer": {
         "confidence": "A",
         "confidence_note": "依据诺贝尔奖官方档案（2015 年诺贝尔生理学或医学奖）及青蒿素结构研究协作组论文（1977）。",
-        "controversies": [],
+        "controversies": [
+          {
+            "topic": "“523 任务”大协作背景下青蒿素发现的个人与团队贡献界定",
+            "positions": [
+              "青蒿素后续临床试验、晶体结构测定及衍生物开发汇聚了全国数十家科研与医药机构长期集体力量。",
+              "诺奖委员会依据最早提出引入青蒿、突破低温乙醚中性提取流程并首先开展人体试药的关键原始突破，独立授予屠呦呦本人。"
+            ],
+            "takeaway": "青蒿素既体现了大协作科研组织的高效攻关，也印证了原始创意与关键提取实验节点在科学评价中的决定权重。"
+          }
+        ],
         "sources": [
           {
             "id": "CHEM-BIB-037",
@@ -67,7 +76,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-tu-youyou.jpg",
-          "caption": "屠呦呦历史肖像",
+          "caption": "屠呦呦公开照片",
           "credit": "屠呦呦公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -201,7 +210,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-goodenough.jpg",
-          "caption": "约翰·古迪纳夫历史肖像",
+          "caption": "约翰·古迪纳夫公开照片",
           "credit": "约翰·古迪纳夫公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -246,7 +255,7 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-038",
+            "id": "CHEM-BIB-038B",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2019: Popular Information.",
             "level": "A"
           }
@@ -327,7 +336,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-kroto-smalley.jpg",
-          "caption": "哈罗德·克罗托与理查德·斯莫利历史肖像",
+          "caption": "哈罗德·克罗托公开照片（代表 C₆₀ 发现团队）",
           "credit": "哈罗德·克罗托公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -372,7 +381,7 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-039",
+            "id": "CHEM-BIB-039B",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 1996: Advanced Information.",
             "level": "A"
           }
@@ -453,7 +462,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-lehn.jpg",
-          "caption": "让-马里·莱恩历史肖像",
+          "caption": "让-马里·莱恩公开照片",
           "credit": "让-马里·莱恩公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -497,7 +506,7 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-040",
+            "id": "CHEM-BIB-040B",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 1987: Press Release.",
             "level": "A"
           }
@@ -616,12 +625,12 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-038",
+            "id": "CHEM-BIB-038B",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2019: Popular Information.",
             "level": "A"
           },
           {
-            "id": "CHEM-BIB-037",
+            "id": "CHEM-BIB-037B",
             "citation": "NobelPrize.org. The Nobel Prize in Physiology or Medicine 2015: Press Release.",
             "level": "A"
           }
@@ -694,6 +703,130 @@
           "type": "diagram",
           "src": "assets/diagrams/diag-chem-era07-c60-liion-supra.svg",
           "caption": "超分子温和自组装与绿色化学源头减排范式",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-chem-palladium-cross-coupling",
+      "title": "钯催化交叉偶联反应（Heck / Negishi / Suzuki）",
+      "english_title": "Palladium-Catalyzed Cross-Coupling Reactions (1972–1979)",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "chemistry",
+      "year": 1979,
+      "end_year": 2010,
+      "year_display": "1972–1979（2010 诺奖）",
+      "region": "western",
+      "branches": [
+        "organic_synthesis",
+        "catalysis_supramolecular"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "engineering_materials",
+        "computer_info"
+      ],
+      "summary": "利用金属钯配合物作为分子媒人精准偶联两个碳原子的交叉偶联家族，极大简化复杂芳香环与共轭药物分子构建，被誉为当代有机合成的基石反应。",
+      "popular_layer": {
+        "background": "传统格氏试剂虽能形成碳—碳键，但化学活性过于猛烈，容易误伤分子中敏感官能团，且难以精准对接两个芳香 sp² 碳原子。",
+        "core_insight": "赫克（Richard Heck）、根岸英一（Ei-ichi Negishi）与铃木章（Akira Suzuki，1979 年引入极其温和耐水的有机硼酸试剂）发现过渡金属钯能够经历“氧化加成—转金属—还原消除”催化循环，在温和条件下让两块芳香烃或烯烃像精准焊接般接成整体。",
+        "evolution_chain": "以钯交叉偶联为核心的金属有机均相催化在 1980–2000 年迅速与手性配体结合，并直接为下一代点击化学与双碳精炼工艺提供分子积木。",
+        "external_impact": "广泛用于抗癌、降压靶向药以及智能手机 OLED 发光材料与高分子共轭半导体量产。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔奖官方档案（2010 年诺贝尔化学奖）与 Suzuki 1979 年原论文。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-080",
+            "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2010: Richard F. Heck, Ei-ichi Negishi and Akira Suzuki.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "实验突破",
+        "交叉偶联",
+        "催化"
+      ],
+      "keywords": [
+        "钯催化",
+        "Suzuki",
+        "Heck",
+        "Negishi",
+        "交叉偶联"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era07-c60-liion-supra.svg",
+          "caption": "20 世纪末精密过渡金属催化与分子组装体系示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-chem-olefin-metathesis",
+      "title": "烯烃复分解反应与 Grubbs / Schrock 催化体系",
+      "english_title": "Olefin Metathesis & Grubbs-Schrock Catalysts (1990–2005)",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "chemistry",
+      "year": 1990,
+      "end_year": 2005,
+      "year_display": "1971–1995（2005 诺奖）",
+      "region": "western",
+      "branches": [
+        "catalysis_supramolecular",
+        "organic_synthesis",
+        "polymer_materials"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "medicine_health",
+        "biology"
+      ],
+      "summary": "肖万阐明四元金属卡宾环机制，施罗克与格拉布斯研制出高耐受金属催化剂，让两条烯烃双键像“交换舞伴”般高效重组碳骨架。",
+      "popular_layer": {
+        "background": "烯烃双键是化工和药物中常见的化学砌块，但此前切断与重排双键几乎不可避免地产生繁杂副产物与巨大能耗。",
+        "core_insight": "肖万（Yves Chauvin）1971 年揭示金属碳双键“卡宾中间体”通过四元环过渡态交换取代基的优雅舞步；1990 年代施罗克（Richard Schrock）合成高效钼催化体系、格拉布斯（Robert Grubbs）发明能耐受空气与水分的钌卡宾催化剂，使“关环复分解”成为制备大环药物的标准工序。",
+        "evolution_chain": "不仅承接齐格勒—纳塔金属配位聚合路线并促成全新环状高分子，也完美契合 1998 年兴起的“原子经济性”绿色化学准则。",
+        "external_impact": "显著缩短了丙肝抗病毒大环药物、生物基润滑剂及特种环状共聚物合成步骤，大幅减少工业废液。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔奖官方档案（2005 年诺贝尔化学奖）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-081",
+            "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2005: Yves Chauvin, Robert H. Grubbs and Richard R. Schrock.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "实验突破",
+        "烯烃复分解",
+        "绿色催化"
+      ],
+      "keywords": [
+        "烯烃复分解",
+        "Grubbs",
+        "Schrock",
+        "催化"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era07-c60-liion-supra.svg",
+          "caption": "金属卡宾“交换舞伴”复分解与绿色催化网络示意",
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
@@ -828,6 +961,70 @@
       "relation_type": "catalyzed",
       "label": "合成化学品规模化引发全球环境治理",
       "note": "氟利昂等人工合成稳定化学品的大规模排放促使大气化学预警与全球环保立法。"
+    },
+    {
+      "id": "ec07-17",
+      "source": "brk-chem-woodward-hoffmann-rules",
+      "target": "brk-chem-palladium-cross-coupling",
+      "relation_type": "built_on",
+      "label": "现代结构与轨道理论托举精准偶联",
+      "note": "分子轨道对称认知与配体立体控制经验推动过渡金属钯偶联实现原子级精准选择性。"
+    },
+    {
+      "id": "ec07-18",
+      "source": "brk-chem-nmr-mass-spec-chromatography",
+      "target": "brk-chem-artemisinin-discovery",
+      "relation_type": "verified_or_enabled",
+      "label": "红外/质谱与 X 射线确定过氧桥结构",
+      "note": "分离青蒿素晶体后，波谱与单晶 X 射线衍射迅速揭示其独特的倍半萜内酯过氧桥抗疟基团。"
+    },
+    {
+      "id": "ec07-19",
+      "source": "brk-chem-nylon-ziegler-natta",
+      "target": "brk-chem-olefin-metathesis",
+      "relation_type": "built_on",
+      "label": "金属碳配位机制演化为卡宾复分解",
+      "note": "齐格勒—纳塔探索烯烃聚合时催生的早期卡宾观测直接启发肖万揭示烯烃复分解机理。"
+    },
+    {
+      "id": "ec07-20",
+      "source": "brk-chem-palladium-cross-coupling",
+      "target": "brk-chem-olefin-metathesis",
+      "relation_type": "parallel_with",
+      "label": "两大金属催化里程碑重塑合成",
+      "note": "钯催化交叉偶联与钌/钼烯烃复分解双峰并峙，彻底改变 20 世纪末至 21 世纪药物分子设计方式。"
+    },
+    {
+      "id": "ec07-21",
+      "source": "brk-chem-olefin-metathesis",
+      "target": "con-chem-supramolecular-green",
+      "relation_type": "catalyzed",
+      "label": "高原子经济性示范绿色化学原则",
+      "note": "复分解反应几乎只副产气态小分子乙烯，成为 1998 年《绿色化学十二原则》的核心示范。"
+    },
+    {
+      "id": "ec07-22",
+      "source": "brk-chem-nmr-mass-spec-chromatography",
+      "target": "brk-chem-supramolecular-self-assembly",
+      "relation_type": "verified_or_enabled",
+      "label": "核磁共振实时表征主客体非共价组装",
+      "note": "多核核磁化学位移变化使化学家得以直接测量冠醚、穴醚与客体分子的溶液动态结合常数。"
+    },
+    {
+      "id": "ec07-23",
+      "source": "brk-chem-palladium-cross-coupling",
+      "target": "brk-chem-click-bioorthogonal",
+      "relation_type": "catalyzed",
+      "label": "模块化成键思想延续至点击化学",
+      "note": "钯偶联积累的高耐受模块化拼装理念促使夏普莱斯等进一步寻求零金属或生物兼容连接反应。"
+    },
+    {
+      "id": "ec07-24",
+      "source": "brk-chem-palladium-cross-coupling",
+      "target": "brk-chem-mof-reticular",
+      "relation_type": "verified_or_enabled",
+      "label": "偶联合成提供长链共轭有机配体",
+      "note": "Suzuki 偶联大量制备刚性多羧酸芳香连杆分子，为 MOF 网状多孔结构可编程设计提供原料。"
     }
   ]
 }

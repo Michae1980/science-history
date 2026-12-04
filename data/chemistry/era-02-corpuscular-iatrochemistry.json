@@ -312,6 +312,11 @@
         "controversies": [],
         "sources": [
           {
+            "id": "CHEM-BIB-050",
+            "citation": "van Helmont, J. B. Ortus Medicinae. Amsterdam: Elzevir, 1648.",
+            "level": "A"
+          },
+          {
             "id": "CHEM-BIB-002",
             "citation": "Brock, W. H. The Norton History of Chemistry. W. W. Norton, 1992.",
             "level": "B"
@@ -383,6 +388,11 @@
         "confidence_note": "依据《医学源流》（1648）原文记载及 Brock（1992）解析。",
         "controversies": [],
         "sources": [
+          {
+            "id": "CHEM-BIB-050",
+            "citation": "van Helmont, J. B. Ortus Medicinae. Amsterdam: Elzevir, 1648.",
+            "level": "A"
+          },
           {
             "id": "CHEM-BIB-002",
             "citation": "Brock, W. H. The Norton History of Chemistry. W. W. Norton, 1992.",
@@ -505,8 +515,8 @@
         "external_impact": "把力学微粒图景引入物质转化研究，成为科学革命机械论自然观在化学领域的标志性确立。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据波义耳《怀疑的化学家》（1661）及 Principe、Brock 科学史专著。",
+        "confidence": "B",
+        "confidence_note": "依据 Brock 与 Principe 等化学史权威专著综述微粒元素转向。",
         "controversies": [],
         "sources": [
           {
@@ -570,8 +580,8 @@
         "external_impact": "白磷研究后来直接促成安全火柴工业、磷肥农业以及 DNA 与能量分子 ATP 中磷酸骨架的生物化学认知。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 Emsley 磷元素史专著与 Brock（1992）。",
+        "confidence": "B",
+        "confidence_note": "依据 Brock《Norton 化学史》与早期化学实验史研究。",
         "controversies": [],
         "sources": [
           {

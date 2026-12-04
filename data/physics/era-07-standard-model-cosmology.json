@@ -37,12 +37,12 @@
         "sources": [
           {
             "id": "PHY-BIB-915",
-            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1979 (Steven Weinberg, Abdus Salam, Sheldon Glashow). nobelprize.org.",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1979 (Glashow, Salam, Weinberg). nobelprize.org.",
             "level": "A"
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -111,8 +111,13 @@
         ],
         "sources": [
           {
+            "id": "PHY-BIB-939",
+            "citation": "Hawking, S. W. Black Hole Explosions? Nature, 1974, 248: 30–31.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -188,6 +193,11 @@
         ],
         "sources": [
           {
+            "id": "PHY-BIB-940",
+            "citation": "Rubin, V. C., & Ford, W. K., Jr. Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions. Astrophysical Journal, 1970, 159: 379–403.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-121",
             "citation": "中国大百科全书·物理学. 北京: 中国大百科全书出版社.",
             "level": "B"
@@ -258,12 +268,12 @@
         "sources": [
           {
             "id": "PHY-BIB-915",
-            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1979. nobelprize.org.",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1979 (Glashow, Salam, Weinberg). nobelprize.org.",
             "level": "A"
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -447,13 +457,13 @@
         "external_impact": "构成人类对物质微观结构认识的最高抽象成果，成为现代核天体物理与高能大装置建设的共同语言。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据粒子物理学史与 CERN 公开标准教材综述。",
+        "confidence": "B",
+        "confidence_note": "依据物理学史学术专著综合评述标准模型历史演进。",
         "controversies": [],
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -513,7 +523,7 @@
         "sources": [
           {
             "id": "PHY-BIB-916",
-            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 2011. nobelprize.org.",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 2011 (Perlmutter, Schmidt, Riess). nobelprize.org.",
             "level": "A"
           }
         ]

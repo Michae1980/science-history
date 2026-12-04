@@ -60,7 +60,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-sharpless-bertozzi.jpg",
-          "caption": "巴里·夏普莱斯与卡罗琳·贝尔托齐历史肖像",
+          "caption": "卡罗琳·贝尔托齐公开照片（代表 2022 诺奖团队）",
           "credit": "卡罗琳·贝尔托齐公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -106,7 +106,7 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-043",
+            "id": "CHEM-BIB-043B",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2022: Popular Information.",
             "level": "A"
           }
@@ -188,7 +188,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-yaghi.jpg",
-          "caption": "奥马尔·亚吉历史肖像",
+          "caption": "奥马尔·亚吉公开照片（代表 MOF 网状化学团队）",
           "credit": "奥马尔·亚吉公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -233,7 +233,7 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-044",
+            "id": "CHEM-BIB-044C",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2025: Popular Information.",
             "level": "A"
           }
@@ -322,7 +322,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-doudna-charpentier.jpg",
-          "caption": "珍妮弗·杜德纳与埃玛纽埃勒·沙尔庞捷历史肖像",
+          "caption": "珍妮弗·杜德纳公开照片（代表 CRISPR 合作团队）",
           "credit": "珍妮弗·杜德纳公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -372,10 +372,19 @@
       "scholarly_layer": {
         "confidence": "A",
         "confidence_note": "依据 2020 年诺贝尔化学奖官方科学背景资料。",
-        "controversies": [],
+        "controversies": [
+          {
+            "topic": "CRISPR-Cas9 基因编辑专利归属与生物医学伦理边界",
+            "positions": [
+              "伯克利—维也纳团队于 2012 年率先在体外证实 Cas9 可被设计用于切割任意目标 DNA 并获 2020 年诺贝尔化学奖。",
+              "博德研究所团队在 2013 年初发表了真核人类细胞成功编辑研究并在美国专利局赢得关键真核专利裁决；此外 2018 年生殖系基因编辑事件也促使全球学界重申严格禁止临床胚胎改造。"
+            ],
+            "takeaway": "基础科学原始发现与转化应用专利评价标准各有侧重，而人类遗传干预伦理底线则需全球科研界共同维护。"
+          }
+        ],
         "sources": [
           {
-            "id": "CHEM-BIB-045",
+            "id": "CHEM-BIB-045B",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2020: Scientific Background.",
             "level": "A"
           }
@@ -468,7 +477,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-baker-jumper.jpg",
-          "caption": "戴维·贝克与约翰·江珀历史肖像",
+          "caption": "戴维·贝克公开照片（代表 2024 蛋白质设计团队）",
           "credit": "戴维·贝克公开照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -520,10 +529,19 @@
       "scholarly_layer": {
         "confidence": "A",
         "confidence_note": "依据 Jumper et al.（Nature, 2021）及 2024 年诺贝尔化学奖官方科学背景报告。",
-        "controversies": [],
+        "controversies": [
+          {
+            "topic": "深度学习“黑箱”结构预测是否真正解决了蛋白质物理折叠机制",
+            "positions": [
+              "工程与结构生物学界指出 AlphaFold2 将五十年未决的序列到静态结构预测精度推进到原子级别，极大地解放了实验研究。",
+              "理论生物物理学家认为网络依赖进化共变序列统计，对于构象动态变化、无序蛋白及热力学折叠中间路径仍缺乏第一性原理解释。"
+            ],
+            "takeaway": "AI 预测已重塑结构化学工作流，但揭示分子动态自由能面与动力学机理仍需物理化学深入接力。"
+          }
+        ],
         "sources": [
           {
-            "id": "CHEM-BIB-046",
+            "id": "CHEM-BIB-046C",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2024: Scientific Background.",
             "level": "A"
           }
@@ -632,7 +650,7 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-046",
+            "id": "CHEM-BIB-046B",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2024: Popular Information.",
             "level": "A"
           }
@@ -683,12 +701,12 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-046",
+            "id": "CHEM-BIB-046B",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2024: Popular Information.",
             "level": "A"
           },
           {
-            "id": "CHEM-BIB-044",
+            "id": "CHEM-BIB-044B",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2025: Press Release.",
             "level": "A"
           }
@@ -748,7 +766,7 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-044",
+            "id": "CHEM-BIB-044C",
             "citation": "NobelPrize.org. The Nobel Prize in Chemistry 2025: Popular Information.",
             "level": "A"
           }

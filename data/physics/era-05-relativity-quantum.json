@@ -38,7 +38,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -103,7 +103,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -185,7 +185,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -261,7 +261,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -326,7 +326,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -399,7 +399,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -464,7 +464,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -536,7 +536,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -600,8 +600,13 @@
         "controversies": [],
         "sources": [
           {
+            "id": "PHY-BIB-930",
+            "citation": "Röntgen, W. C. Über eine neue Art von Strahlen. Sitzungsberichte der Physikalisch-Medizinischen Gesellschaft zu Würzburg, 1895.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -660,8 +665,13 @@
         "controversies": [],
         "sources": [
           {
+            "id": "PHY-BIB-931",
+            "citation": "Planck, M. Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum. Verhandlungen der Deutschen Physikalischen Gesellschaft, 1900, 2: 237–245.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -725,7 +735,7 @@
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -786,8 +796,13 @@
         "controversies": [],
         "sources": [
           {
+            "id": "PHY-BIB-932",
+            "citation": "Einstein, A. Zur Elektrodynamik bewegter Körper & Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig? Annalen der Physik, 1905.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -845,8 +860,13 @@
         "controversies": [],
         "sources": [
           {
+            "id": "PHY-BIB-933",
+            "citation": "Rutherford, E. The Scattering of α and β Particles by Matter and the Structure of the Atom. Philosophical Magazine, 1911, 21: 669–688.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -907,8 +927,13 @@
         "controversies": [],
         "sources": [
           {
+            "id": "PHY-BIB-934",
+            "citation": "Einstein, A. Die Feldgleichungen der Gravitation. Sitzungsberichte der Preussischen Akademie der Wissenschaften, 1915, 844–847.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -968,8 +993,13 @@
         "controversies": [],
         "sources": [
           {
+            "id": "PHY-BIB-935",
+            "citation": "Schrödinger, E. Quantisierung als Eigenwertproblem. Annalen der Physik, 1926; Chadwick, J. Possible Existence of a Neutron. Nature, 1932.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -1030,7 +1060,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -1089,7 +1119,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -1141,13 +1171,13 @@
         "external_impact": "成为国际大科学协作会议与“通过建设性学术交锋澄清根本哲学问题”的永恒典范。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 1927 年索尔维会议档案记录及物理学史专著（PHY-BIB-119）。",
+        "confidence": "B",
+        "confidence_note": "依据郭奕玲《物理学史》与第五届索尔维会议史学研究文献。",
         "controversies": [],
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -1209,7 +1239,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]

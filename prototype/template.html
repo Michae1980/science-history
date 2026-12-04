@@ -2052,6 +2052,17 @@
         return (era.discipline_titles && era.discipline_titles[discId]) || era.global_title || era.title;
       }
 
+      function getEraBoundaryNoteForDisc(era, discId) {
+        if (!era) return "";
+        const key = discId || "all";
+        return (
+          (era.discipline_boundary_notes && era.discipline_boundary_notes[key]) ||
+          (era.discipline_boundary_notes && era.discipline_boundary_notes.all) ||
+          era.boundary_note ||
+          ""
+        );
+      }
+
       function getFilteredNodes() {
         return IDX.nodes.filter((n) => {
           if (!nodeInDiscipline(n, state.disciplineId)) return false;
@@ -2259,6 +2270,9 @@
 
       function shortEraLabel(era, discId) {
         if (!era) return "";
+        const key = discId || "all";
+        if (era.short_titles && era.short_titles[key]) return era.short_titles[key];
+        if (era.short_titles && era.short_titles.all) return era.short_titles.all;
         if (discId && discId !== "physics" && discId !== "all" && era.discipline_titles && era.discipline_titles[discId]) {
           return era.discipline_titles[discId];
         }
@@ -2269,7 +2283,7 @@
         const el = document.getElementById("eraRibbon");
         const discNodes = getDisciplineNodes();
         const activeCount = TAX.eras.filter((e) => e.status === "active").length;
-        const allChip = `<button class="era-chip ${state.eraId === "all" ? "active" : ""}" data-era="all" title="全史全景（前 6 世纪–2025 · 串联 ${activeCount} 时代 · 共 ${discNodes.length} 实体）">
+        const allChip = `<button class="era-chip ${state.eraId === "all" ? "active" : ""}" data-era="all" title="全史全景（远古–2025 · 串联 ${activeCount} 时代 · 共 ${discNodes.length} 实体）">
           <span>全史全景</span>
         </button>`;
         const eraChips = TAX.eras
@@ -2278,9 +2292,10 @@
             const isPlanned = e.status !== "active";
             const cnt = discNodes.filter((n) => n.era_id === e.id).length;
             const eraTitle = getEraTitleForDisc(e, state.disciplineId);
+            const eraNote = getEraBoundaryNoteForDisc(e, state.disciplineId);
             const tip = isPlanned
               ? `${eraTitle}（${e.range_label} · 规划中）`
-              : `${eraTitle}（${e.range_label} · ${cnt} 实体）\n${e.boundary_note}`;
+              : `${eraTitle}（${e.range_label} · ${cnt} 实体）\n${eraNote}`;
             return `<button class="era-chip ${active ? "active" : ""} ${isPlanned ? "planned" : ""}" data-era="${e.id}" title="${escapeHtml(tip)}">
               <span>${escapeHtml(shortEraLabel(e, state.disciplineId))}</span>
             </button>`;
@@ -4239,7 +4254,7 @@
               <td><strong>${escapeHtml(getEraTitleForDisc(e, state.disciplineId))}</strong></td>
               <td style="white-space:nowrap;">${escapeHtml(e.range_label)}</td>
               <td>${e.status === "active" ? '<span class="conf-badge conf-A">已上线</span>' : '<span class="conf-badge conf-C">规划中</span>'}</td>
-              <td style="font-size:12px;color:var(--text-muted);">${escapeHtml(e.boundary_note)}</td>
+              <td style="font-size:12px;color:var(--text-muted);">${escapeHtml(getEraBoundaryNoteForDisc(e, state.disciplineId))}</td>
             </tr>`
           )
           .join("");
@@ -4253,9 +4268,10 @@
             </tr>`
           )
           .join("");
+        const activeDiscNames = ACTIVE_DISCIPLINES.map((d) => d.label).join("、") || "物理学";
         body.innerHTML = `
           <div class="summary-callout">
-            本工作台面向具备高中至大学通识理科背景的深度科普读者，现已贯通物理学八大历史时代，并完成向「全科学史（History of Science）」的多学科分目录与桥接架构升级：重点讲清问题背景、实验逻辑与思想跃迁，省略繁琐公式推导，显式串联跨学科演化网络。
+            本工作台面向具备高中至大学通识理科背景的深度科普读者，现已上线「${escapeHtml(activeDiscNames)}」八大历史时代（全库共 ${IDX.stats.node_count} 个实体、${IDX.stats.edge_count} 条关联边），并支持在「全科学史（History of Science）」视图中联动浏览跨学科演化网络：重点讲清问题背景、实验逻辑与思想跃迁，省略繁琐公式推导。
           </div>
           <h4>一、分层数据口径（B 类分层）</h4>
           <ul>

@@ -36,6 +36,11 @@
         "controversies": [],
         "sources": [
           {
+            "id": "CHEM-BIB-066",
+            "citation": "Carothers, W. H. Polymerization. Chemical Reviews, 1931, 8(3): 353–426.",
+            "level": "A"
+          },
+          {
             "id": "CHEM-BIB-026",
             "citation": "Furukawa, Y. Inventing Polymer Science: Staudinger, Carothers, and the Emergence of Macromolecular Chemistry. University of Pennsylvania Press, 1998.",
             "level": "B"
@@ -109,7 +114,16 @@
       "scholarly_layer": {
         "confidence": "A",
         "confidence_note": "依据诺贝尔奖官方档案（1954 化学奖、1962 和平奖）及鲍林《化学键的本质》（1939）。",
-        "controversies": [],
+        "controversies": [
+          {
+            "topic": "1953 年 DNA 三螺旋模型失误与结构生物学竞赛",
+            "positions": [
+              "鲍林仅凭早期模糊 X 光照片与理论类推于 1953 年初提出磷酸骨架朝内的 DNA 三螺旋模型，忽视了阴离子静电排斥。",
+              "富兰克林 51 号照片的高清衍射数据与查伽夫碱基当量比帮助沃森、克里克准确确立双螺旋结构。"
+            ],
+            "takeaway": "即便顶级化学键宗师也会在缺少关键实验衍射数据时失手，凸显实验测量与理论建构互补的重要性。"
+          }
+        ],
         "sources": [
           {
             "id": "CHEM-BIB-030",
@@ -314,8 +328,8 @@
         "external_impact": "使轻质耐用消费品、医疗一次性耗材、电线电缆绝缘层与现代包装进入全球千家万户。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 Brock（1992）与 Aftalion 国际化学工业史专著。",
+        "confidence": "B",
+        "confidence_note": "依据 Brock 化学史与战后石化工业史研究综合梳理。",
         "controversies": [],
         "sources": [
           {
@@ -390,7 +404,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-ziegler-natta.jpg",
-          "caption": "卡尔·齐格勒与朱利奥·纳塔历史肖像",
+          "caption": "卡尔·齐格勒（20 世纪中叶公开照片，代表齐格勒—纳塔团队）",
           "credit": "卡尔·齐格勒历史照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -468,7 +482,7 @@
       "node_kind": "impact",
       "era_id": "era-06",
       "primary_discipline": "chemistry",
-      "year": 1955,
+      "year": 1965,
       "end_year": 1969,
       "year_display": "1945–1969",
       "region": "global",
@@ -488,8 +502,8 @@
         "external_impact": "把细菌感染致死率推向历史低位，同时成为战后全球消费社会与现代医院无菌体系的物质基础。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 Brock（1992）及 1964 年诺贝尔化学奖背景资料。",
+        "confidence": "B",
+        "confidence_note": "依据化学史权威专著综合评估战后高分子与制药工业外溢影响。",
         "controversies": [],
         "sources": [
           {
@@ -625,7 +639,7 @@
         {
           "type": "portrait",
           "src": "assets/media/sci-chem-woodward.jpg",
-          "caption": "罗伯特·伯恩斯·伍德沃德历史肖像",
+          "caption": "罗伯特·伍德沃德公开照片",
           "credit": "罗伯特·伍德沃德历史照片，开放许可（Wikimedia Commons）",
           "aspect": "portrait"
         },
@@ -636,7 +650,15 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "disciplines": [
+        "chemistry",
+        "biology"
+      ],
+      "discipline_roles": {
+        "chemistry": "完成胆固醇、奎宁、叶绿素及维生素 B12 等复杂全合成，并共创伍德沃德—霍夫曼轨道对称守恒律",
+        "biology": "以精准人工合成还原天然活性生物分子，验证天然产物结构与生源合成假说"
+      }
     },
     {
       "id": "brk-chem-woodward-hoffmann-rules",
@@ -734,7 +756,16 @@
       "scholarly_layer": {
         "confidence": "A",
         "confidence_note": "依据《科学通报》（1965）与 Scientia Sinica（1966）原始论文及中国现代科学史档案。",
-        "controversies": [],
+        "controversies": [
+          {
+            "topic": "中国人工全合成牛胰岛素项目为何当年未能获颁诺贝尔奖",
+            "positions": [
+              "学术与大众讨论常关注 1965 年团队率先取得结晶活性产物但集体署名的体制差异与当时国际学术交流环境。",
+              "诺贝尔基金会章程明确限定单项获奖人数不超过三人，而该项目核心贡献者涉及京沪多家单位多位骨干科学家，单一三人提名难度极高。"
+            ],
+            "takeaway": "无论获奖与否，国际生化界公认 1965 年结晶牛胰岛素是世界上首次人工合成具有完整生物活性的蛋白质分子。"
+          }
+        ],
         "sources": [
           {
             "id": "CHEM-BIB-036",
@@ -793,8 +824,8 @@
         "external_impact": "统一了材料工程、有机合成与分子生物学三大领域的方法论语言。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 Pauling（1939）、Woodward & Hoffmann（1969）及 Brock（1992）综合梳理。",
+        "confidence": "B",
+        "confidence_note": "依据现代有机与结构化学史专著综合提炼。",
         "controversies": [],
         "sources": [
           {
@@ -820,6 +851,169 @@
           "type": "diagram",
           "src": "assets/diagrams/diag-chem-era06-hybrid-polymer.svg",
           "caption": "三维空间构型与轨道对称性决定分子与材料功能",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-chem-nmr-mass-spec-chromatography",
+      "title": "核磁共振（NMR）、质谱与色谱仪器分析革命",
+      "english_title": "NMR, Mass Spectrometry & Chromatography Analytical Revolution (1945–1960)",
+      "node_kind": "breakthrough",
+      "era_id": "era-06",
+      "primary_discipline": "chemistry",
+      "disciplines": [
+        "chemistry",
+        "physics"
+      ],
+      "discipline_roles": {
+        "chemistry": "用微克级样品几分钟即可测定完整分子量与氢碳连接拓扑，彻底重塑有机结构鉴定工作流",
+        "physics": "布洛赫与珀塞尔（1952 诺奖）发现原子核在磁场中的射频共振吸收及化学位移现象"
+      },
+      "year": 1951,
+      "end_year": 1966,
+      "year_display": "1945–1966",
+      "region": "western",
+      "branches": [
+        "analytical_quantitative",
+        "organic_synthesis",
+        "biochemistry_medicinal"
+      ],
+      "impact_domains": [
+        "physics",
+        "medicine_health",
+        "biology"
+      ],
+      "summary": "20 世纪中叶核磁共振化学位移（1950–1951）、气液分配色谱（马丁与辛格 1952 诺奖）与高分辨质谱联合进入化学实验室，将动辄耗费数年的经典化学降解定构转为小时级非破坏测定。",
+      "popular_layer": {
+        "background": "20 世纪上半叶确认一种新发现植物碱或抗生素分子结构，化学家往往需要几十克纯净样本并进行十余步化学拆解推断，耗时数年且极易误判。",
+        "core_insight": "物理学家发现原子核自旋在强磁场中的共振频率对所处化学键电子云极其敏感（即“化学位移”）；配合高灵敏度质谱准确称出分子量，以及气相/液相色谱高效分离痕量混合物，科学家从此拥有透视分子骨骼和氢原子邻近关系的电子显微镜。",
+        "evolution_chain": "后续发展的脉冲傅里叶变换（FT-NMR）与二维核磁更进一步走入水溶液动态蛋白质三维结构测定以及医院核磁共振成像（MRI）。",
+        "external_impact": "成为药物研发、新材料表征、兴奋剂与农药残留检测及临床医学影像不可或缺的核心技术。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔奖官方档案（1952 物理奖 Bloch/Purcell、1952 化学奖 Martin/Synge、1991 化学奖 Ernst）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-077",
+            "citation": "NobelPrize.org. The Nobel Prize in Physics 1952 (Felix Bloch, Edward M. Purcell) & Chemistry 1952 (Archer J. P. Martin, Richard L. M. Synge).",
+            "level": "A"
+          },
+          {
+            "id": "CHEM-BIB-002",
+            "citation": "Brock, W. H. The Norton History of Chemistry. W. W. Norton, 1992.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学时期",
+        "实验突破",
+        "仪器分析",
+        "核磁共振"
+      ],
+      "keywords": [
+        "核磁共振",
+        "NMR",
+        "质谱",
+        "色谱",
+        "化学位移"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era06-hybrid-polymer.svg",
+          "caption": "20 世纪中叶结构测定仪器（XRD、NMR、质谱）联合革命示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-chem-franklin",
+      "title": "罗莎琳德·富兰克林",
+      "english_title": "Rosalind Franklin",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "chemistry",
+      "disciplines": [
+        "chemistry",
+        "biology",
+        "physics"
+      ],
+      "discipline_roles": {
+        "chemistry": "完成煤炭多孔碳微结构与 DNA/烟草花叶病毒高精度 X 射线纤维衍射定量解析",
+        "biology": "拍摄决定性的 DNA B 构型“第 51 号照片”，测定螺旋螺距与糖磷酸外置结构参数",
+        "physics": "推进低湿度可控微束 X 射线生物大分子衍射实验方法"
+      },
+      "year": 1952,
+      "end_year": 1958,
+      "year_display": "1920–1958（1952 拍摄第 51 号照片）",
+      "region": "western",
+      "branches": [
+        "analytical_quantitative",
+        "biochemistry_medicinal",
+        "quantum_structural"
+      ],
+      "impact_domains": [
+        "biology",
+        "medicine_health",
+        "physics"
+      ],
+      "summary": "英国物理化学家与 X 射线晶体学家，在伦敦国王学院拍摄出决定性的 DNA 纤维衍射“第 51 号照片”并测算螺距半径参数，生前又率先解析烟草花叶病毒 RNA 螺旋外壳。",
+      "popular_layer": {
+        "background": "20 世纪 50 年代初科学家尚未确定遗传载体 DNA 是单链、双链还是三链，且其湿/干两态混合使早先衍射图十分模糊。",
+        "core_insight": "富兰克林在巴黎精通煤炭微孔物理化学与 X 射线散射后回到伦敦，通过精细控制样品湿度成功分离出高水合 B 型 DNA，在 1952 年拍出清晰呈现“X 形”交叉条纹的第 51 号照片，用定量帕特森函数直接指出双螺旋参数与亲水磷酸骨架朝外方向。",
+        "evolution_chain": "第 51 号照片与内部进度报告成为沃森和克里克 1953 年 4 月确立精准 DNA 双螺旋模型的关键实证检验，她随后转往伯贝克学院开创病毒结构学。",
+        "external_impact": "富兰克林的工作推动结构化学与分子生物学交汇，此后科研界也围绕合作署名与女性科学家贡献认可度展开深刻反思。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Franklin & Gosling 1953 年 Nature 原论文及 Maddox 传记考证。",
+        "controversies": [
+          {
+            "topic": "“第 51 号照片”使用授权与 1962 年诺贝尔奖归属争议",
+            "positions": [
+              "沃森在 1968 年《双螺旋》自传中公开承认未经富兰克林本人同意即由威尔金斯展示第 51 号照片，并借剑桥科研报告获知其单胞晶格参数。",
+              "另一方面，富兰克林 1958 年因卵巢癌英年早逝（年仅 37 岁），而诺贝尔奖章程规定不授予已故人士，因此 1962 年奖项仅授予沃森、克里克与威尔金斯。"
+            ],
+            "takeaway": "当代物理学与化学史一致将富兰克林列为发现 DNA 双螺旋结构不可或缺的四位核心共同贡献者之一。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "CHEM-BIB-078",
+            "citation": "Franklin, R. E., & Gosling, R. G. Molecular Configuration in Sodium Thymonucleate. Nature, 1953, 171: 740–741.",
+            "level": "A"
+          },
+          {
+            "id": "CHEM-BIB-079",
+            "citation": "Maddox, B. Rosalind Franklin: The Dark Lady of DNA. HarperCollins, 2002.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "大科学时期",
+        "结构化学",
+        "DNA",
+        "人物"
+      ],
+      "keywords": [
+        "富兰克林",
+        "Rosalind Franklin",
+        "51号照片",
+        "DNA",
+        "X射线衍射"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era06-hybrid-polymer.svg",
+          "caption": "X 射线纤维衍射、生物大分子结构测定与化学键理论示意",
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
@@ -970,6 +1164,38 @@
       "relation_type": "impacted",
       "label": "人工合成活性蛋白拓展生物制药视野",
       "note": "结晶牛胰岛素全合成证明人工化学合成可精确复现复杂蛋白质激素的完整生物活性。"
+    },
+    {
+      "id": "ec06-19",
+      "source": "brk-chem-nature-chemical-bond",
+      "target": "sci-chem-franklin",
+      "relation_type": "built_on",
+      "label": "键长氢键参数指引 DNA 衍射解析",
+      "note": "鲍林建构的化学键长键角与螺旋几何知识成为富兰克林与剑桥团队解读 DNA X 射线图谱的共同尺子。"
+    },
+    {
+      "id": "ec06-20",
+      "source": "sci-chem-franklin",
+      "target": "brk-chem-xray-biomolecules",
+      "relation_type": "parallel_with",
+      "label": "英伦学派共推生物大分子 X 射线晶体学",
+      "note": "富兰克林在核酸与病毒外壳上的衍射解析与霍奇金在青霉素、B12 上的成果同属战后结构生物学高潮。"
+    },
+    {
+      "id": "ec06-21",
+      "source": "sci-chem-woodward",
+      "target": "brk-chem-nmr-mass-spec-chromatography",
+      "relation_type": "catalyzed",
+      "label": "复杂全合成推动波谱仪器快速普及",
+      "note": "伍德沃德在番木鳖碱、利血平等全合成中率先重度应用红外、紫外与早期核磁波谱，带动有机化学仪器化。"
+    },
+    {
+      "id": "ec06-22",
+      "source": "brk-chem-nmr-mass-spec-chromatography",
+      "target": "brk-chem-woodward-hoffmann-rules",
+      "relation_type": "verified_or_enabled",
+      "label": "高分辨波谱精确追踪周环立体专一性",
+      "note": "核磁共振与色谱分离让合成家得以毫秒或微克级测定热/光周环产物的精确顺反立体构型。"
     }
   ]
 }

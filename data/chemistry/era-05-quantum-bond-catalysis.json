@@ -192,6 +192,11 @@
         "controversies": [],
         "sources": [
           {
+            "id": "CHEM-BIB-065",
+            "citation": "NobelPrize.org. The Nobel Prize in Chemistry 1918 (Fritz Haber) & 1931 (Carl Bosch).",
+            "level": "A"
+          },
+          {
             "id": "CHEM-BIB-021",
             "citation": "Smil, V. Enriching the Earth: Fritz Haber, Carl Bosch, and the Transformation of World Food Production. MIT Press, 2001.",
             "level": "B"
@@ -289,7 +294,15 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "disciplines": [
+        "chemistry",
+        "physics"
+      ],
+      "discipline_roles": {
+        "chemistry": "提出电子对共价键与八隅体规则，创立路易斯酸碱电子对理论",
+        "physics": "与兰德尔合著现代化学热力学经典并推广“光子”术语"
+      }
     },
     {
       "id": "brk-chem-lewis-covalent-bond",
@@ -378,9 +391,18 @@
         "external_impact": "深刻重塑了 20 世纪全球粮食地缘安全、战争国际法以及科学家社会责任伦理规范。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 Smil（2001）及 1925 年《日内瓦议定书》国际法档案。",
-        "controversies": [],
+        "confidence": "B",
+        "confidence_note": "依据 Smil 等环境与化工史专著综合评述人口供养与伦理警示。",
+        "controversies": [
+          {
+            "topic": "哈伯—博施技术双面性与科学家战时伦理责任",
+            "positions": [
+              "合成氨技术使地球农田氮肥产量倍增，养活当今全球约半数人口，功勋卓著。",
+              "一战期间硝酸盐原料转为炸药生产延长战事，且哈伯亲自主持氯气战剂实战引发科学界长期道德抵制。"
+            ],
+            "takeaway": "该事件成为现代化工史上技术造福民生与武器化伦理张力最鲜明的警示案例。"
+          }
+        ],
         "sources": [
           {
             "id": "CHEM-BIB-021",
@@ -481,7 +503,16 @@
       "scholarly_layer": {
         "confidence": "A",
         "confidence_note": "依据诺贝尔奖官方档案（1953 年诺贝尔化学奖）及 Furukawa 高分子史专著。",
-        "controversies": [],
+        "controversies": [
+          {
+            "topic": "20 世纪 20 年代“胶体聚集体”与“共价大分子长链”之争",
+            "positions": [
+              "以奥斯特瓦尔德与迈耶为代表的胶体学派主张橡胶与纤维素只是小分子靠次级作用力粘合的胶束。",
+              "施陶丁格通过氢化天然橡胶粘度和渗透压实验证明主链被化学反应后仍维持极高分子量，确证共价长链真实存在。"
+            ],
+            "takeaway": "直到 1930 年代超速离心机与尼龙合成问世，大分子概念才在学术与工业界双双立足。"
+          }
+        ],
         "sources": [
           {
             "id": "CHEM-BIB-025",
@@ -522,7 +553,15 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "disciplines": [
+        "chemistry",
+        "biology"
+      ],
+      "discipline_roles": {
+        "chemistry": "提出共价长链大分子假说，开创高分子科学",
+        "biology": "指出天然橡胶、纤维素与蛋白质均为大分子聚合物，为生化大分子奠基"
+      }
     },
     {
       "id": "brk-chem-macromolecule-hypothesis",
@@ -550,8 +589,8 @@
         "external_impact": "为现代塑料、弹性体、复合材料以及生物大分子（多肽、核酸）物理化学提供了统一理论框架。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 Staudinger（1920）原论文及 Furukawa（1998）。",
+        "confidence": "B",
+        "confidence_note": "依据 Furukawa 高分子科学史专著综合梳理大分子争论与确立。",
         "controversies": [],
         "sources": [
           {
@@ -740,8 +779,8 @@
         "external_impact": "为半导体能带工程、有机发光二极管（OLED）与计算机辅助药物设计提供了核心理论工具。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 Gavroglu & Simões（2012）量子化学史专著及 Brock（1992）。",
+        "confidence": "B",
+        "confidence_note": "依据 Gavroglu & Simões 量子化学史权威专著综合提炼。",
         "controversies": [],
         "sources": [
           {
@@ -767,6 +806,211 @@
           "type": "diagram",
           "src": "assets/diagrams/diag-chem-era05-covalent-haber.svg",
           "caption": "路易斯电子对与量子波函数汇流为现代化学键图景",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-chem-grignard-diels-alder",
+      "title": "格氏试剂与狄尔斯—阿尔德环加成合成法",
+      "english_title": "Grignard Reagent & Diels-Alder Cycloaddition (1900–1928)",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "primary_discipline": "chemistry",
+      "year": 1900,
+      "end_year": 1928,
+      "year_display": "1900–1928（1912 / 1950 诺奖）",
+      "region": "western",
+      "branches": [
+        "organic_synthesis",
+        "catalysis_supramolecular"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "engineering_materials",
+        "biology"
+      ],
+      "summary": "20 世纪上半叶两大碳—碳成键支柱反应，分别从亲核金属有机碳负离子与双烯一步环合两个维度彻底扩充了人工构建复杂有机分子的工具箱。",
+      "popular_layer": {
+        "background": "19 世纪后期尽管能测定苯环与简单分子式，但想按图施工高效延长碳链或构筑六元环状天然产物骨架仍然困难重重。",
+        "core_insight": "1900 年法国化学家格林尼亚（Victor Grignard）发现金属镁插入卤代烃生成的有机镁试剂，让带部分负电荷的碳原子温和进攻羰基生成各种醇与酸；1928 年狄尔斯（Otto Diels）与阿尔德（Kurt Alder）发现共轭双烯与亲双烯体无需金属催化剂即可一步协同环合为六元环，立体构型完全可控。",
+        "evolution_chain": "格氏与 D-A 反应共同成为近代合成化学通用乐高模块，并在 1965 年由伍德沃德与霍夫曼揭示出背后的前线轨道对称守恒物理原理。",
+        "external_impact": "为可的松等甾体激素药物、香料、农药及高精度特种单体的规模化合成奠定了基石。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔奖官方档案（1912 年格林尼亚、1950 年狄尔斯与阿尔德）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-073",
+            "citation": "NobelPrize.org. The Nobel Prize in Chemistry 1912 (Victor Grignard) & 1950 (Otto Diels, Kurt Alder).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "20世纪前期",
+        "实验突破",
+        "有机合成",
+        "成键反应"
+      ],
+      "keywords": [
+        "格氏试剂",
+        "Grignard",
+        "狄尔斯—阿尔德",
+        "Diels-Alder",
+        "有机合成"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era05-covalent-haber.svg",
+          "caption": "20 世纪前期碳—碳构筑工具与成键催化突破示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-chem-moseley-atomic-number",
+      "title": "莫塞莱 X 射线光谱定律与原子序数定型",
+      "english_title": "Moseley's Law of X-Ray Spectra & Atomic Number (1913–1914)",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "primary_discipline": "chemistry",
+      "disciplines": [
+        "chemistry",
+        "physics"
+      ],
+      "discipline_roles": {
+        "chemistry": "证明周期表排序本质上是核电荷数（原子序数 Z），彻底解决钴镍、碲碘倒置疑团并精确查明仅剩七处元素空位",
+        "physics": "以特征 Kα X 射线频率直接定量验证玻尔原子核模型，确立原子物理学实验基石"
+      },
+      "year": 1913,
+      "end_year": 1914,
+      "year_display": "1913–1914",
+      "region": "western",
+      "branches": [
+        "inorganic_periodic",
+        "physical_electrochemistry",
+        "analytical_quantitative"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "英国青年物理化学家莫塞莱在卢瑟福实验室测定多元素特征 X 射线频率，发现原子根本排序依据是整数量原子核电荷数而非相对原子质量，为门捷列夫周期表给出物理定音。",
+      "popular_layer": {
+        "background": "门捷列夫虽然伟大，但他被迫按化学性质把碲排在碘之前、把钴排在镍之前，无法解释为什么原子质量在此失灵。",
+        "core_insight": "1913 年莫塞莱（Henry Moseley）系统测量各金属靶材 X 射线 Kα 线波长，发现频率平方根与元素在周期表中的序数呈现极其笔直的线性阶梯——揭示每个元素都有独一无二的整数质子数 Z（43、61、72、75 号缺位立即可见）。",
+        "evolution_chain": "不仅一举化解同位素原子量带来的周期表排列困惑，也与玻尔原子量子模型互为表里，促成后续铪、铼、锝等元素发现。",
+        "external_impact": "莫塞莱不幸在 1915 年加里波利战役阵亡（年仅 27 岁），直接促使英国制定禁令避免一线顶尖科学家上前线，其 X 射线荧光光谱法亦演化为现代无损材料元素检测主流技术。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据莫塞莱 1913–1914 年 Philosophical Magazine 原论文与 Scerri《元素周期表》研究。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-074",
+            "citation": "Moseley, H. G. J. The High-Frequency Spectra of the Elements. Philosophical Magazine, 1913, 26: 1024–1034; 1914, 27: 703–713.",
+            "level": "A"
+          },
+          {
+            "id": "CHEM-BIB-017",
+            "citation": "Scerri, E. R. The Periodic Table: Its Story and Its Significance. Oxford University Press, 2007.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "20世纪前期",
+        "实验突破",
+        "原子序数",
+        "跨学科"
+      ],
+      "keywords": [
+        "莫塞莱",
+        "Moseley",
+        "原子序数",
+        "X射线光谱",
+        "周期表"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era05-covalent-haber.svg",
+          "caption": "特征 X 射线频率与原子序数线性阶梯定型周期表示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-chem-bronsted-lowry-acid-base",
+      "title": "布朗斯特—劳里质子酸碱与路易斯电子对酸碱论",
+      "english_title": "Brønsted-Lowry Proton & Lewis Electron-Pair Acid-Base Theories (1923)",
+      "node_kind": "breakthrough",
+      "era_id": "era-05",
+      "primary_discipline": "chemistry",
+      "year": 1923,
+      "end_year": 1938,
+      "year_display": "1923",
+      "region": "western",
+      "branches": [
+        "physical_electrochemistry",
+        "inorganic_periodic",
+        "organic_synthesis"
+      ],
+      "impact_domains": [
+        "biology",
+        "engineering_materials",
+        "medicine_health"
+      ],
+      "summary": "同年由丹麦化学家布朗斯特、英国劳里（质子给受体理论）与美国路易斯（电子对受体给体理论）提出，打破水溶液局限并重塑溶液平衡与反应机理语言。",
+      "popular_layer": {
+        "background": "阿伦尼乌斯电离说虽解释了水溶液里的强酸强碱，却无法处理液氨、苯等非水溶剂乃至气相中氨与氯化氢成盐的问题。",
+        "core_insight": "1923 年布朗斯特（Johannes Brønsted）与劳里（Thomas Lowry）独立定义“质子（H⁺）给予体即酸、接受体即碱”，由此确立共轭酸碱对思想；同一年路易斯更进一步将其推广为“电子对接受体即路易斯酸、给予体即路易斯碱”，把无质子参与的三氟化硼催化也统一进来。",
+        "evolution_chain": "由电子结构重新定义的酸碱框架，与共价键理论和反应动力学相互打通，发展出均相酸碱催化与超强酸体系。",
+        "external_impact": "成为理解蛋白质氨基酸电离、酶催化、石油烷基化及工业 Lewis 酸路易斯催化的基石概念。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Brønsted (1923)、Lowry (1923) 与 Lewis (1923) 原著文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-075",
+            "citation": "Brønsted, J. N. Einige Bemerkungen über den Begriff der Säuren und Basen. Recueil des Travaux Chimiques des Pays-Bas, 1923, 42: 718–728.",
+            "level": "A"
+          },
+          {
+            "id": "CHEM-BIB-076",
+            "citation": "Lewis, G. N. Valence and the Structure of Atoms and Molecules. New York: Chemical Catalog Company, 1923.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "20世纪前期",
+        "实验突破",
+        "酸碱理论",
+        "物理化学"
+      ],
+      "keywords": [
+        "布朗斯特",
+        "劳里",
+        "路易斯酸碱",
+        "质子转移"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era05-covalent-haber.svg",
+          "caption": "从阿伦尼乌斯水溶液到质子与电子对广义酸碱演化",
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
@@ -872,11 +1116,11 @@
     },
     {
       "id": "ec05-13",
-      "source": "mil-chem-iupac-founding",
-      "target": "brk-chem-periodic-table",
+      "source": "brk-chem-periodic-table",
+      "target": "mil-chem-iupac-founding",
       "relation_type": "catalyzed",
-      "label": "统一周期表与新元素裁定",
-      "note": "IUPAC 负责审定全球新发现元素命名与标准原子量修订。"
+      "label": "周期表扩展催生国际统一命名机构",
+      "note": "门捷列夫周期表不断填补新元素与同位素原子量，迫切需要 IUPAC 协调全球命名规范与标准原子量修订。"
     },
     {
       "id": "ec05-14",
@@ -917,6 +1161,70 @@
       "relation_type": "built_on",
       "label": "接续制碱工艺演进并破除垄断",
       "note": "从路布兰法、索尔维法到侯德榜《纯碱制造》与联合制碱法，实现纯碱工业高效环保跃迁。"
+    },
+    {
+      "id": "ec05-19",
+      "source": "brk-chem-vant-hoff-le-chatelier",
+      "target": "brk-chem-haber-bosch-ammonia",
+      "relation_type": "verified_or_enabled",
+      "label": "平衡原理定量划定高压氨合成条件",
+      "note": "勒夏特列与能斯特确立的高压气体平衡规律，直接为哈伯高温高压合成氨反应指明工艺区间。"
+    },
+    {
+      "id": "ec05-20",
+      "source": "sci-chem-kekule",
+      "target": "brk-chem-grignard-diels-alder",
+      "relation_type": "built_on",
+      "label": "结构成键框架发展出经典碳碳成键法",
+      "note": "在凯库勒与范特霍夫构建有机分子三维结构式后，格氏试剂与 D-A 反应使定向搭建碳链与环系成为常规工程。"
+    },
+    {
+      "id": "ec05-21",
+      "source": "brk-chem-grignard-diels-alder",
+      "target": "brk-chem-woodward-hoffmann-rules",
+      "relation_type": "catalyzed",
+      "label": "周环反应谜题启发轨道对称律",
+      "note": "狄尔斯—阿尔德热反应与光化学环加成的严格立体选择性成为 1965 年伍德沃德—霍夫曼规则所要解释的经典核心对象。"
+    },
+    {
+      "id": "ec05-22",
+      "source": "brk-chem-periodic-table",
+      "target": "brk-chem-moseley-atomic-number",
+      "relation_type": "built_on",
+      "label": "周期表倒置谜题等待核电荷物理揭示",
+      "note": "莫塞莱用特征 X 射线频谱证实在元素排序中起根本决定作用的是质子数原子序数，使门捷列夫周期表摆脱原子量例外。"
+    },
+    {
+      "id": "ec05-23",
+      "source": "brk-chem-moseley-atomic-number",
+      "target": "brk-chem-lewis-covalent-bond",
+      "relation_type": "catalyzed",
+      "label": "原子序数揭示核外价电子数分布",
+      "note": "明确原子序数与内层满壳层后，路易斯和柯塞尔得以依据核外最外层价电子数清晰阐释共价键与离子键。"
+    },
+    {
+      "id": "ec05-24",
+      "source": "sci-chem-arrhenius",
+      "target": "brk-chem-bronsted-lowry-acid-base",
+      "relation_type": "built_on",
+      "label": "电离说突破水溶液拓展为质子酸碱",
+      "note": "布朗斯特与劳里继承阿伦尼乌斯电解质定量平衡思路，并突破纯水溶剂边界建立共轭酸碱对理论。"
+    },
+    {
+      "id": "ec05-25",
+      "source": "sci-chem-lewis",
+      "target": "brk-chem-bronsted-lowry-acid-base",
+      "relation_type": "authored_or_led",
+      "label": "电子对受体框架统一广义酸碱",
+      "note": "路易斯 1923 年提出电子对共享与授受框架，将非质子分子配合物反应正式纳入统一酸碱体系。"
+    },
+    {
+      "id": "ec05-26",
+      "source": "brk-chem-moseley-atomic-number",
+      "target": "mil-chem-iupac-founding",
+      "relation_type": "verified_or_enabled",
+      "label": "原子序数定型规范周期表元素认证",
+      "note": "X 射线核电荷测量为 IUPAC 审定元素真伪、厘定空位编号提供了不容争议的物理判据。"
     }
   ]
 }

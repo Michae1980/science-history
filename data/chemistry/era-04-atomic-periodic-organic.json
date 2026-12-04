@@ -37,6 +37,11 @@
         "controversies": [],
         "sources": [
           {
+            "id": "CHEM-BIB-058",
+            "citation": "Davy, H. Electro-Chemical Researches on the Decomposition of the Earths. Philosophical Transactions of the Royal Society, 1808, 98: 333–370.",
+            "level": "A"
+          },
+          {
             "id": "CHEM-BIB-002",
             "citation": "Brock, W. H. The Norton History of Chemistry. W. W. Norton, 1992.",
             "level": "B"
@@ -109,6 +114,11 @@
         "controversies": [],
         "sources": [
           {
+            "id": "CHEM-BIB-058",
+            "citation": "Davy, H. Electro-Chemical Researches on the Decomposition of the Earths. Philosophical Transactions of the Royal Society, 1808, 98: 333–370.",
+            "level": "A"
+          },
+          {
             "id": "CHEM-BIB-013",
             "citation": "Partington, J. R. A History of Chemistry, Vol. 4. Macmillan, 1964.",
             "level": "B"
@@ -173,7 +183,16 @@
       "scholarly_layer": {
         "confidence": "A",
         "confidence_note": "依据道尔顿《化学哲学新体系》（1808）及 Thackray、Brock 专著。",
-        "controversies": [],
+        "controversies": [
+          {
+            "topic": "“化合原子”与水分子式（HO 还是 H2O）之争",
+            "positions": [
+              "道尔顿受最简原则支配假设水分子为 HO，导致他拒不承认盖-吕萨克气体化合体积简整数比定律。",
+              "阿伏伽德罗与贝采利乌斯指出区分原子与双原子分子即可同时兼顾质量比例与气体体积实验事实。"
+            ],
+            "takeaway": "该分歧拖延了近半个世纪的原子量混乱，直至 1860 年卡尔斯鲁厄会议方告解决。"
+          }
+        ],
         "sources": [
           {
             "id": "CHEM-BIB-014",
@@ -310,8 +329,22 @@
       "scholarly_layer": {
         "confidence": "A",
         "confidence_note": "依据阿伏伽德罗 1811 年《物理杂志》论文及 Partington（1964）第四卷。",
-        "controversies": [],
+        "controversies": [
+          {
+            "topic": "1811 年分子假说为何被主流化学界冷遇近五十年",
+            "positions": [
+              "同时代电化学二元论认为相同电性的同类原子（如 H 与 H）互相排斥，不可能结合成双原子分子 H₂。",
+              "1860 年后有机分子蒸气密度积累与坎尼扎罗在卡尔斯鲁厄大会的澄清证明分子假说是统一原子量的唯一自洽途径。"
+            ],
+            "takeaway": "概念与当时电化学预设冲突导致阿伏伽德罗生前未获足够承认，身后成为化学计量核心支柱。"
+          }
+        ],
         "sources": [
+          {
+            "id": "CHEM-BIB-059",
+            "citation": "Avogadro, A. Essai d'une manière de déterminer les masses relatives des molécules élémentaires des corps. Journal de Physique, 1811, 73: 58–76.",
+            "level": "A"
+          },
           {
             "id": "CHEM-BIB-013",
             "citation": "Partington, J. R. A History of Chemistry, Vol. 4. Macmillan, 1964.",
@@ -379,6 +412,11 @@
         "confidence_note": "依据贝采利乌斯年报及 Partington（1964）第四卷、Brock（1992）。",
         "controversies": [],
         "sources": [
+          {
+            "id": "CHEM-BIB-060",
+            "citation": "Berzelius, J. J. Essay on the Cause of Chemical Proportions, and on Some Circumstances Relating to Them. Annals of Philosophy, 1813–1814.",
+            "level": "A"
+          },
           {
             "id": "CHEM-BIB-002",
             "citation": "Brock, W. H. The Norton History of Chemistry. W. W. Norton, 1992.",
@@ -461,6 +499,11 @@
         ],
         "sources": [
           {
+            "id": "CHEM-BIB-061",
+            "citation": "Wöhler, F. Ueber künstliche Bildung des Harnstoffs. Annalen der Physik und Chemie, 1828, 88(2): 253–256.",
+            "level": "A"
+          },
+          {
             "id": "CHEM-BIB-002",
             "citation": "Brock, W. H. The Norton History of Chemistry. W. W. Norton, 1992.",
             "level": "B"
@@ -530,8 +573,22 @@
       "scholarly_layer": {
         "confidence": "A",
         "confidence_note": "依据维勒 1828 年论文及 Ramberg（2000）研究。",
-        "controversies": [],
+        "controversies": [
+          {
+            "topic": "1828 年维勒合成尿素是否一次性彻底推翻“生命力论”",
+            "positions": [
+              "教科书经典叙事常将 1828 年由氰酸铵制备尿素视为瞬间终结有机物需要生命力论的标志点。",
+              "科学史考证显示维勒所用原料仍取自含碳动物制品，生命力论在德国学界真正消退是经过科尔贝 1845 年全合成乙酸与贝特洛系统合成后的渐进过程。"
+            ],
+            "takeaway": "合成尿素打响了打破无机与有机物质鸿沟的第一枪，后续二三十年系统有机合成最终消解了生命力假说。"
+          }
+        ],
         "sources": [
+          {
+            "id": "CHEM-BIB-061",
+            "citation": "Wöhler, F. Ueber künstliche Bildung des Harnstoffs. Annalen der Physik und Chemie, 1828, 88(2): 253–256.",
+            "level": "A"
+          },
           {
             "id": "CHEM-BIB-015",
             "citation": "Ramberg, P. J. The Death of Vitalism and the Birth of Organic Chemistry. Ambix, 2000, 47(3): 170–195.",
@@ -600,6 +657,11 @@
         "controversies": [],
         "sources": [
           {
+            "id": "CHEM-BIB-062",
+            "citation": "Pasteur, L. Mémoire sur la relation qui peut exister entre la forme cristalline et la composition chimique, et sur la cause de la polarisation rotatoire. Comptes Rendus, 1848, 26: 535–538.",
+            "level": "A"
+          },
+          {
             "id": "CHEM-BIB-002",
             "citation": "Brock, W. H. The Norton History of Chemistry. W. W. Norton, 1992.",
             "level": "B"
@@ -662,8 +724,8 @@
         "external_impact": "开创了以国际学术大会协同制定全球科学标准的现代科学共同体治理模式。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 1860 年卡尔斯鲁厄大会纪要及 Brock（1992）、Ihde（1964）。",
+        "confidence": "B",
+        "confidence_note": "依据 Brock 与 Ihde 等权威化学史专著综合记述大会进程。",
         "controversies": [],
         "sources": [
           {
@@ -731,6 +793,11 @@
         ],
         "sources": [
           {
+            "id": "CHEM-BIB-063",
+            "citation": "Kekulé, A. Sur la constitution des substances aromatiques. Bulletin de la Société Chimique de Paris, 1865, 3: 98–110.",
+            "level": "A"
+          },
+          {
             "id": "CHEM-BIB-016",
             "citation": "Rocke, A. J. Image and Reality: Kekulé, Kopp, and the Scientific Imagination. University of Chicago Press, 2010.",
             "level": "B"
@@ -796,6 +863,11 @@
         "confidence_note": "依据凯库勒 1858、1865 年论文及 Rocke（2010）。",
         "controversies": [],
         "sources": [
+          {
+            "id": "CHEM-BIB-063",
+            "citation": "Kekulé, A. Sur la constitution des substances aromatiques. Bulletin de la Société Chimique de Paris, 1865, 3: 98–110.",
+            "level": "A"
+          },
           {
             "id": "CHEM-BIB-016",
             "citation": "Rocke, A. J. Image and Reality: Kekulé, Kopp, and the Scientific Imagination. University of Chicago Press, 2010.",
@@ -866,6 +938,11 @@
         ],
         "sources": [
           {
+            "id": "CHEM-BIB-064",
+            "citation": "Mendeleev, D. I. Sootnoshenie svoistv s atomnym vesom elementov (On the Relationship of the Properties of the Elements to Their Atomic Weights). Zhurnal Russkogo Khimicheskogo Obshchestva, 1869, 1: 60–77.",
+            "level": "A"
+          },
+          {
             "id": "CHEM-BIB-017",
             "citation": "Scerri, E. R. The Periodic Table: Its Story and Its Significance. Oxford University Press, 2007.",
             "level": "B"
@@ -904,7 +981,15 @@
           "credit": "工作台原创矢量概念图（CC BY 4.0）",
           "aspect": "landscape"
         }
-      ]
+      ],
+      "disciplines": [
+        "chemistry",
+        "physics"
+      ],
+      "discipline_roles": {
+        "chemistry": "提出元素周期律并精准留白预言镓、钪、锗等未发现元素",
+        "physics": "周期律揭示原子性质的周期性本质，促使原子物理与量子壳层理论求解元素排布根源"
+      }
     },
     {
       "id": "brk-chem-periodic-table",
@@ -936,6 +1021,11 @@
         "confidence_note": "依据门捷列夫 1869 年俄国化学会初稿及 Scerri（2007）。",
         "controversies": [],
         "sources": [
+          {
+            "id": "CHEM-BIB-064",
+            "citation": "Mendeleev, D. I. Sootnoshenie svoistv s atomnym vesom elementov (On the Relationship of the Properties of the Elements to Their Atomic Weights). Zhurnal Russkogo Khimicheskogo Obshchestva, 1869, 1: 60–77.",
+            "level": "A"
+          },
           {
             "id": "CHEM-BIB-017",
             "citation": "Scerri, E. R. The Periodic Table: Its Story and Its Significance. Oxford University Press, 2007.",
@@ -991,8 +1081,8 @@
         "external_impact": "彻底改写了全球纺织色彩经济，同时标志着现代化学制药工业与研发型跨国公司的诞生。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据 Brock（1992）与 Ihde（1964）关于 19 世纪染料与制药工业史的记载。",
+        "confidence": "B",
+        "confidence_note": "依据化学工业史与有机化工权威专著综合评述。",
         "controversies": [],
         "sources": [
           {
@@ -1042,8 +1132,8 @@
         "external_impact": "推动药物化学进入手性精准识别时代，深刻影响现代药理学与生命科学。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据范特霍夫 1874 年论文（1901 年获首届诺贝尔化学奖）及 Brock（1992）。",
+        "confidence": "B",
+        "confidence_note": "依据 19 世纪结构化学史专著综合提炼。",
         "controversies": [],
         "sources": [
           {
@@ -1180,8 +1270,8 @@
         "external_impact": "成为现代石油炼制、电池电压计算、生物新陈代谢能量耦合与气候化学建模的统一数学语言。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据吉布斯《论非均相物质的平衡》（1876–1878）与 Brock（1992）。",
+        "confidence": "B",
+        "confidence_note": "依据物理化学史权威专著综合梳理自由能与动力学演化。",
         "controversies": [],
         "sources": [
           {
@@ -1211,17 +1301,371 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-chem-liebig",
+      "title": "尤斯图斯·冯·李比希",
+      "english_title": "Justus von Liebig",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "chemistry",
+      "disciplines": [
+        "chemistry",
+        "biology"
+      ],
+      "discipline_roles": {
+        "chemistry": "建立吉森现代化学教学实验室与五球仪燃烧分析法，开创有机定量元素分析标准",
+        "biology": "提出植物矿质营养与最小养分律，奠基农业化学与生物代谢定量研究"
+      },
+      "year": 1840,
+      "end_year": 1873,
+      "year_display": "1803–1873（1840 出版《农业化学》）",
+      "region": "western",
+      "branches": [
+        "organic_synthesis",
+        "analytical_quantitative",
+        "biochemistry_medicinal"
+      ],
+      "impact_domains": [
+        "biology",
+        "engineering_materials",
+        "medicine_health"
+      ],
+      "summary": "德国有机化学与农业化学奠基人，发明高精度有机燃烧分析装置，创立以实验室训练为核心的吉森化学学派并提出植物矿质营养理论。",
+      "popular_layer": {
+        "background": "19 世纪初有机化合物元素分析既慢又误差巨大，且化学教育长期依附于药房作坊或纯课堂讲授。",
+        "core_insight": "李比希发明“五球吸收仪”将碳氢元素分析精度提高到可快速日常化，并阐明植物生长所需的氮、磷、钾来自土壤无机矿物，否定了盛行一时的“腐殖质生命力论”；更重要的是他在吉森大学首创“研究型教学实验室”，培养出霍夫曼、凯库勒等一代宗师。",
+        "evolution_chain": "有机定量分析与农业化学直接推动化肥工业萌芽，而吉森实验室建制成为全球现代理科大学的制度模板。",
+        "external_impact": "开创了无机矿质肥料工业以缓解近代人口粮食压力，并重塑全球化学科研人才培养机制。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据李比希 1840 年《化学在农业和生理学中的应用》原著及 Brock《Norton 化学史》。",
+        "controversies": [
+          {
+            "topic": "李比希同分异构体优先权之争与有机理论派系分化",
+            "positions": [
+              "1820 年代李比希研究雷酸银与维勒研究氰酸银发现组成相同而性质迥异，两人一度互相质疑实验失误，经盖-吕萨克仲裁后成为同分异构现象基石。",
+              "李比希晚期虽坚持基团论而部分低估微生物发酵机制（与巴斯德爆发学术论战），但其实验室方法论仍全面主导欧洲化学界。"
+            ],
+            "takeaway": "从雷酸与氰酸的竞争化作一生挚友合作，体现了精密定量分析仲裁科学分歧的力量。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "CHEM-BIB-067",
+            "citation": "Liebig, J. Die organische Chemie in ihrer Anwendung auf Agricultur und Physiologie. Braunschweig: Vieweg, 1840.",
+            "level": "A"
+          },
+          {
+            "id": "CHEM-BIB-002",
+            "citation": "Brock, W. H. The Norton History of Chemistry. W. W. Norton, 1992.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "有机化学",
+        "农业化学",
+        "人物"
+      ],
+      "keywords": [
+        "李比希",
+        "Liebig",
+        "农业化学",
+        "最小养分律",
+        "吉森实验室"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era04-periodic-benzene.svg",
+          "caption": "19 世纪有机定量分析与结构化学实验室谱系示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-chem-bunsen-kirchhoff-spectroscopy",
+      "title": "本生—基尔霍夫光谱分析与新元素发现",
+      "english_title": "Bunsen-Kirchhoff Flame Spectroscopy & Element Discovery (1859–1860)",
+      "node_kind": "breakthrough",
+      "era_id": "era-04",
+      "primary_discipline": "chemistry",
+      "disciplines": [
+        "chemistry",
+        "physics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "chemistry": "建立超灵敏发射光谱分析法，借特征谱线连续发现铯、铷、铊、铟、氦等新元素",
+        "physics": "确立发射线与暗吸收线对应关系以及热辐射基尔霍夫定律",
+        "astronomy_earth": "首次通过日光与恒星光谱判定天体化学元素组成，开启天体物理学"
+      },
+      "year": 1860,
+      "end_year": 1868,
+      "year_display": "1859–1868",
+      "region": "western",
+      "branches": [
+        "analytical_quantitative",
+        "inorganic_periodic",
+        "physical_electrochemistry"
+      ],
+      "impact_domains": [
+        "physics",
+        "astronomy_earth",
+        "engineering_materials"
+      ],
+      "summary": "化学家本生与物理学家基尔霍夫联手发明无色本生灯与三棱镜分光仪，将原子发光光谱转化为元素“光学指纹”，一次性打通分析化学、热辐射物理与天体成分观测。",
+      "popular_layer": {
+        "background": "此前识别痕量元素需要极繁琐的湿法沉淀分离，对矿泉水中百万分之一级别的未知金属几乎无能为力。",
+        "core_insight": "本生（Robert Bunsen）提供纯净高温无色火焰，基尔霍夫（Gustav Kirchhoff）用棱镜将火焰色散为锐利分立亮线，发现每种元素都有独一无二的谱线“条形码”。两人据此在 1860–1861 年迅速发现铯（Cs）和铷（Rb），并顺势破解太阳夫琅禾费暗线即地球已知元素蒸汽吸收之谜。",
+        "evolution_chain": "不仅大幅扩充了门捷列夫周期表元素版图，1868 年人们还在日珥光谱中先于地球发现氦元素。",
+        "external_impact": "开创了现代仪器分析时代与天体化学，而基尔霍夫空腔辐射规律更是四十年前后普朗克提出量子假说的直接起点。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 Kirchhoff 与 Bunsen 1860 年原论文及物理学/化学光谱史权威文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-068",
+            "citation": "Kirchhoff, G., & Bunsen, R. Chemische Analyse durch Spectralbeobachtungen. Annalen der Physik und Chemie, 1860, 186(6): 161–189.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "实验突破",
+        "光谱分析",
+        "跨学科"
+      ],
+      "keywords": [
+        "本生",
+        "基尔霍夫",
+        "光谱分析",
+        "铯",
+        "铷",
+        "天体化学"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era04-periodic-benzene.svg",
+          "caption": "特征原子光谱与 19 世纪元素发现体系示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-chem-xu-shou-huaxue-jianyuan",
+      "title": "徐寿《化学鉴原》与中文元素命名体系",
+      "english_title": "Xu Shou's Huaxue Jianyuan & Chinese Chemical Nomenclature (1871)",
+      "node_kind": "breakthrough",
+      "era_id": "era-04",
+      "primary_discipline": "chemistry",
+      "year": 1871,
+      "end_year": 1875,
+      "year_display": "1871（清同治十年）",
+      "region": "chinese",
+      "branches": [
+        "inorganic_periodic",
+        "analytical_quantitative"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "中国近代化学先驱徐寿与傅兰雅合译出版《化学鉴原》，首创“取西音首音加偏旁部首区分物态”的汉字化学元素命名原则，一直沿用至今。",
+      "popular_layer": {
+        "background": "鸦片战争后近代化学著作开始传入中国，但元素名称多用冗长音译或随意意译，无法对应化合物组成与周期规律。",
+        "core_insight": "徐寿在江南制造局译书馆制定了一套简洁自洽的汉字造字规范：以金、石、气、水等偏旁分别标示固态金属、非金属、气体与液态单质，右半部分取元素拉丁或英文名第一音节谐音，如锌、锰、镁、钠、钾、硅等一字定音定性。",
+        "evolution_chain": "与西方拉瓦锡《化学命名法》相呼应，完成了近代化学知识体系在东亚中文语境的本土化系统转译。",
+        "external_impact": "徐寿确立的元素命名框架历经百余年扩充至 118 号元素仍高度适用，奠定了大中华区化学教育与学术交流的语言基石。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据 1871 年江南制造局初刻本《化学鉴原》及中国近代化学史权威研究。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-069",
+            "citation": "徐寿 译述, 傅兰雅 口译. 化学鉴原. 上海: 江南制造局, 1871.",
+            "level": "A"
+          },
+          {
+            "id": "CHEM-BIB-070",
+            "citation": "张澔. 迟到的现代科学：近代中国化学史研究. 台北: 中央研究院, 2001.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "实验突破",
+        "中国化学史",
+        "元素命名"
+      ],
+      "keywords": [
+        "徐寿",
+        "化学鉴原",
+        "元素命名",
+        "江南制造局"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era04-periodic-benzene.svg",
+          "caption": "元素周期体系与《化学鉴原》汉字分类命名对应示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-chem-gibbs",
+      "title": "约西亚·威拉德·吉布斯",
+      "english_title": "Josiah Willard Gibbs",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "chemistry",
+      "disciplines": [
+        "chemistry",
+        "physics",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "chemistry": "提出化学势、吉布斯自由能与相律，将经典热力学转化为化学反应方向与相平衡精确判据",
+        "physics": "与玻尔兹曼共同创立统计力学正则系综理论",
+        "mathematics": "创立现代三维矢量微积分符号体系（点乘、叉乘与梯度算子）"
+      },
+      "year": 1876,
+      "end_year": 1903,
+      "year_display": "1839–1903（《非均相物质平衡》1876–1878）",
+      "region": "western",
+      "branches": [
+        "physical_electrochemistry"
+      ],
+      "impact_domains": [
+        "physics",
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "美国理论物理化学与统计力学巨擘，提出化学势、吉布斯自由能与相律，建立预测一切化学反应与多相平衡自发方向的严密数学热力学架构。",
+      "popular_layer": {
+        "background": "卡诺、克劳修斯与开尔文建立的热力学多用于蒸汽机循环，化学家尚无通用公式直接算出混合物反应会走到哪个终点。",
+        "core_insight": "吉布斯在康涅狄格科学院晦涩期刊上发表 300 页长文，首次把“成分变化”当作独立状态变量，定义化学势（μ）与恒温恒压下的自由能判据 ΔG = ΔH − TΔS，并推导出简洁普适的吉布斯相律 F = C − P + 2。",
+        "evolution_chain": "奥斯特瓦尔德将其译为德文后立即引爆欧洲物理化学革命，成为阿伦尼乌斯、能斯特和工业催化工艺的设计指针。",
+        "external_impact": "吉布斯热力学成为冶金相图、化工反应工程、电池电动势计算和现代计算材料相稳定性预测的共同母语。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据吉布斯 1876–1878 年原著论文及 Brock《Norton 化学史》。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-071",
+            "citation": "Gibbs, J. W. On the Equilibrium of Heterogeneous Substances. Transactions of the Connecticut Academy of Arts and Sciences, 1876–1878, 3: 108–248, 343–524.",
+            "level": "A"
+          },
+          {
+            "id": "CHEM-BIB-002",
+            "citation": "Brock, W. H. The Norton History of Chemistry. W. W. Norton, 1992.",
+            "level": "B"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "物理化学",
+        "吉布斯自由能",
+        "人物"
+      ],
+      "keywords": [
+        "吉布斯",
+        "Gibbs",
+        "自由能",
+        "化学势",
+        "相律"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "吉布斯自由能、相律与物理化学热力学体系示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-chem-vant-hoff-le-chatelier",
+      "title": "范特霍夫立体化学、勒夏特列原理与能斯特方程",
+      "english_title": "Van 't Hoff Stereochemistry, Le Chatelier Principle & Nernst Equation (1874–1889)",
+      "node_kind": "breakthrough",
+      "era_id": "era-04",
+      "primary_discipline": "chemistry",
+      "year": 1884,
+      "end_year": 1889,
+      "year_display": "1874–1889",
+      "region": "western",
+      "branches": [
+        "physical_electrochemistry",
+        "organic_synthesis"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials",
+        "medicine_health"
+      ],
+      "summary": "范特霍夫（首届诺贝尔化学奖得主）、勒夏特列与能斯特共同奠定三维分子立体化学与化学平衡热力学动力学定律，为现代化工反应条件优化提供定量法则。",
+      "popular_layer": {
+        "background": "即使写出了平面结构式和化学方程式，化学家仍无法解释为什么某些碳化合物会旋光，也难以预判升高温度或加压会把可逆反应推向哪边。",
+        "core_insight": "范特霍夫与勒贝尔 1874 年独立提出碳的四面体三维构型，解释了巴斯德发现的光学手性起源；随后范特霍夫、勒夏特列与能斯特（1889 年提出电极电势方程，1906 年提出热力学第三定律热定理）系统建立化学平衡随温度、压力与浓度迁移的精确规律。",
+        "evolution_chain": "“向减弱外界改变的方向移动平衡”的勒夏特列原理与范特霍夫等压方程，很快直接指导出哈伯—博施高压低温合成氨工艺窗口。",
+        "external_impact": "把化学从定性反应配方推入可定量调控温度、压强和电势参数的现代物理化学与电化学电池设计时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据诺贝尔奖官方档案（1901 年范特霍夫、1920 年能斯特）与原发表文献。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "CHEM-BIB-072",
+            "citation": "NobelPrize.org. The Nobel Prize in Chemistry 1901 (Jacobus H. van 't Hoff) & 1920 (Walther Nernst).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "实验突破",
+        "物理化学",
+        "立体化学"
+      ],
+      "keywords": [
+        "范特霍夫",
+        "勒夏特列",
+        "能斯特",
+        "四面体碳",
+        "化学平衡"
+      ],
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era04-periodic-benzene.svg",
+          "caption": "四面体碳三维立体化学与热力学平衡调控示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
-    {
-      "id": "ec04-01",
-      "source": "brk-galvani-volta-battery",
-      "target": "brk-chem-electrolysis-alkali",
-      "relation_type": "verified_or_enabled",
-      "label": "持续直流赋能熔融电解",
-      "note": "伏打电堆提供的强直流电源让戴维得以电解熔融碱制取钾、钠等活泼金属。"
-    },
     {
       "id": "ec04-02",
       "source": "sci-chem-davy",
@@ -1392,11 +1836,11 @@
     },
     {
       "id": "ec04-23",
-      "source": "sci-chem-mendeleev",
-      "target": "mil-chem-karlsruhe-congress",
-      "relation_type": "built_on",
-      "label": "参会领悟精准原子量标准",
-      "note": "年轻的门捷列夫在卡尔斯鲁厄大会聆听坎尼扎罗演讲，为其九年后排布周期表扫清障碍。"
+      "source": "mil-chem-karlsruhe-congress",
+      "target": "sci-chem-mendeleev",
+      "relation_type": "catalyzed",
+      "label": "统一原子量直接启发周期律发现",
+      "note": "年轻的门捷列夫在卡尔斯鲁厄大会聆听坎尼扎罗演讲，统一后的原子量标准成为九年后发现元素周期律的关键前提。"
     },
     {
       "id": "ec04-24",
@@ -1405,6 +1849,110 @@
       "relation_type": "impacted",
       "label": "人工有机合成打开染料制药之门",
       "note": "打破生命力论后，有机合成迅速走向煤焦油染料与小分子解热镇痛药工业化。"
+    },
+    {
+      "id": "ec04-25",
+      "source": "brk-chem-urea-synthesis",
+      "target": "sci-chem-liebig",
+      "relation_type": "catalyzed",
+      "label": "异构合作催生有机分析学派",
+      "note": "维勒与李比希因氰酸与雷酸异构相识合作，共同推动李比希完善五球燃烧分析与吉森学派崛起。"
+    },
+    {
+      "id": "ec04-26",
+      "source": "sci-chem-liebig",
+      "target": "sci-chem-kekule",
+      "relation_type": "catalyzed",
+      "label": "吉森学派直接培养凯库勒",
+      "note": "凯库勒在吉森大学追随李比希攻读化学，承袭严格结构定量分析传统并在其后提出碳四价与苯环模型。"
+    },
+    {
+      "id": "ec04-27",
+      "source": "sci-chem-liebig",
+      "target": "imp-chem-synthetic-dyes-pharma",
+      "relation_type": "impacted",
+      "label": "门生与矿质肥料启发化工兴起",
+      "note": "李比希学生霍夫曼主导苯胺染料崛起，其矿质营养学则奠基近代化学肥料制造业。"
+    },
+    {
+      "id": "ec04-28",
+      "source": "sci-chem-berzelius",
+      "target": "brk-chem-bunsen-kirchhoff-spectroscopy",
+      "relation_type": "built_on",
+      "label": "元素分析传统延伸至光学指纹",
+      "note": "本生早年系统钻研无机定量分析方法，与基尔霍夫结合三棱镜分光仪开辟超灵敏光谱元素检测。"
+    },
+    {
+      "id": "ec04-29",
+      "source": "brk-chem-bunsen-kirchhoff-spectroscopy",
+      "target": "brk-chem-periodic-table",
+      "relation_type": "verified_or_enabled",
+      "label": "光谱新元素迅速验证周期空位",
+      "note": "本生与基尔霍夫光谱法相继助力发现铯、铷以及后续镓、钪等门捷列夫预言元素，强力巩固周期律。"
+    },
+    {
+      "id": "ec04-30",
+      "source": "brk-chem-nomenclature",
+      "target": "brk-chem-xu-shou-huaxue-jianyuan",
+      "relation_type": "built_on",
+      "label": "西方系统化学命名在中文落地",
+      "note": "徐寿吸收近代化学符号与系统化合物分类理念，为汉译化学文献创制单字音意元素命名法。"
+    },
+    {
+      "id": "ec04-31",
+      "source": "brk-chem-periodic-table",
+      "target": "brk-chem-xu-shou-huaxue-jianyuan",
+      "relation_type": "parallel_with",
+      "label": "同时期元素系统整理在东西方并行",
+      "note": "门捷列夫发表周期律与徐寿出版《化学鉴原》几乎处于同一时期，分别奠定西文周期表框架与中文元素词表。"
+    },
+    {
+      "id": "ec04-32",
+      "source": "sci-chem-lavoisier",
+      "target": "sci-chem-dalton",
+      "relation_type": "built_on",
+      "label": "元素表与定比规律催生原子论",
+      "note": "拉瓦锡《化学基础论》确立的定量元素观念与普鲁斯特倍比/定比规律直接引导道尔顿建构化学原子论。"
+    },
+    {
+      "id": "ec04-34",
+      "source": "sci-chem-black",
+      "target": "sci-chem-gibbs",
+      "relation_type": "built_on",
+      "label": "量热概念演进为精密化学热力学",
+      "note": "从布莱克提出比热与潜热定量测量出发，热力学在一百年后由吉布斯完成化学势与自由能严格公理化。"
+    },
+    {
+      "id": "ec04-35",
+      "source": "sci-chem-gibbs",
+      "target": "con-chem-thermodynamics-kinetics",
+      "relation_type": "authored_or_led",
+      "label": "吉布斯自由能确立反应自发判据",
+      "note": "化学势、相律与 ΔG 判据构成了物理化学热力学与相平衡核心数学骨架。"
+    },
+    {
+      "id": "ec04-36",
+      "source": "sci-chem-pasteur",
+      "target": "brk-chem-vant-hoff-le-chatelier",
+      "relation_type": "built_on",
+      "label": "晶体手性现象获得四面体碳解释",
+      "note": "巴斯德发现的酒石酸镜像旋光在 1874 年被范特霍夫与勒贝尔用碳四面体不对称中心完美阐明。"
+    },
+    {
+      "id": "ec04-37",
+      "source": "sci-chem-gibbs",
+      "target": "brk-chem-vant-hoff-le-chatelier",
+      "relation_type": "catalyzed",
+      "label": "相平衡热力学落地为勒夏特列定律",
+      "note": "范特霍夫、勒夏特列与能斯特将一般热力学判据转化为化学平衡移动定则与电极电势定量方程。"
+    },
+    {
+      "id": "ec04-38",
+      "source": "brk-chem-vant-hoff-le-chatelier",
+      "target": "con-chem-molecular-structure-chirality",
+      "relation_type": "authored_or_led",
+      "label": "四面体碳确立三维立体化学",
+      "note": "碳的四面体成键几何把平面结构式推进到三维立体空间构型。"
     }
   ]
 }

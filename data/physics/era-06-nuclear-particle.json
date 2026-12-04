@@ -44,8 +44,13 @@
         ],
         "sources": [
           {
+            "id": "PHY-BIB-936",
+            "citation": "Meitner, L., & Frisch, O. R. Disintegration of Uranium by Neutrons: a New Type of Nuclear Reaction. Nature, 1939, 143: 239–240.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -105,7 +110,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -172,12 +177,12 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-911",
-            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1965 (Richard P. Feynman). nobelprize.org.",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1965 (Tomonaga, Schwinger, Feynman). nobelprize.org.",
             "level": "A"
           }
         ]
@@ -252,7 +257,7 @@
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -326,7 +331,7 @@
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -395,8 +400,13 @@
         ],
         "sources": [
           {
+            "id": "PHY-BIB-937",
+            "citation": "Wu, C. S., Ambler, E., Hayward, R. W., Hoppes, D. D., & Hudson, R. P. Experimental Test of Parity Conservation in Beta Decay. Physical Review, 1957, 105: 1413–1415.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -459,7 +469,7 @@
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -517,8 +527,13 @@
         "controversies": [],
         "sources": [
           {
+            "id": "PHY-BIB-938",
+            "citation": "Hahn, O., & Strassmann, F. Über den Nachweis und das Verhalten der bei der Bestrahlung des Urans mittels Neutronen entstehenden Erdalkalimetalle. Naturwissenschaften, 1939, 27: 11–15.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -576,12 +591,12 @@
         "sources": [
           {
             "id": "PHY-BIB-911",
-            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1965. nobelprize.org.",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1965 (Tomonaga, Schwinger, Feynman). nobelprize.org.",
             "level": "A"
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -648,7 +663,7 @@
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -713,12 +728,12 @@
         "sources": [
           {
             "id": "PHY-BIB-913",
-            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1957. nobelprize.org.",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1957 (Chen Ning Yang & Tsung-Dao Lee). nobelprize.org.",
             "level": "A"
           },
           {
-            "id": "PHY-BIB-914",
-            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1969. nobelprize.org.",
+            "id": "PHY-BIB-913",
+            "citation": "Nobel Prize Outreach. Nobel Prize in Physics 1957 (Chen Ning Yang & Tsung-Dao Lee). nobelprize.org.",
             "level": "A"
           }
         ]
@@ -772,13 +787,13 @@
         "external_impact": "揭示出“底层规律高度统一对称，表象世界多样纷繁只因对称破缺”的深刻自然哲学观。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据诺贝尔物理学奖档案（2008 南部阳一郎，2013 希格斯—恩格勒）。",
+        "confidence": "B",
+        "confidence_note": "依据物理学史学术专著综合评述，保持二级学术口径。",
         "controversies": [],
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -837,7 +852,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -896,7 +911,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -948,7 +963,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -1010,7 +1025,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]

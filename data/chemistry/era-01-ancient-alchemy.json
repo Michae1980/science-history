@@ -76,7 +76,7 @@
       "node_kind": "concept",
       "era_id": "era-01",
       "primary_discipline": "chemistry",
-      "year": -350,
+      "year": -330,
       "end_year": 1542,
       "year_display": "前4世纪–16世纪",
       "region": "global",
@@ -409,7 +409,7 @@
     },
     {
       "id": "sci-chem-al-razi",
-      "title": "拉齐与实验仪器分类",
+      "title": "拉齐",
       "english_title": "Muhammad ibn Zakariya al-Razi (Rhazes)",
       "node_kind": "scientist",
       "era_id": "era-01",
@@ -511,9 +511,14 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-004",
-            "citation": "Needham, J. Science and Civilisation in China, Vol. 5, Part 7: Military Technology: The Gunpowder Epic. Cambridge University Press, 1986.",
+            "id": "CHEM-BIB-004A",
+            "citation": "曾公亮, 丁度 等. 武经总要·前集·火攻. 北宋, 1044.",
             "level": "A"
+          },
+          {
+            "id": "CHEM-BIB-004B",
+            "citation": "Needham, J. Science and Civilisation in China, Vol. 5, Part 7: Military Technology: The Gunpowder Epic. Cambridge University Press, 1986.",
+            "level": "B"
           },
           {
             "id": "CHEM-BIB-005",
@@ -674,7 +679,7 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-004",
+            "id": "CHEM-BIB-004B",
             "citation": "Needham, J. Science and Civilisation in China, Vol. 5, Part 7: Military Technology: The Gunpowder Epic. Cambridge University Press, 1986.",
             "level": "B"
           }
@@ -724,7 +729,7 @@
         "controversies": [],
         "sources": [
           {
-            "id": "CHEM-BIB-004",
+            "id": "CHEM-BIB-004B",
             "citation": "Needham, J. Science and Civilisation in China, Vol. 5, Part 7: Military Technology: The Gunpowder Epic. Cambridge University Press, 1986.",
             "level": "B"
           },
@@ -768,11 +773,11 @@
     },
     {
       "id": "ec01-03",
-      "source": "sci-chem-gehong",
-      "target": "con-chem-alchemical-transmutation",
-      "relation_type": "authored_or_led",
-      "label": "确立中国外丹实验典范",
-      "note": "葛洪在《抱朴子》中系统记录丹砂可逆变化与矿物配伍试验。"
+      "source": "con-chem-alchemical-transmutation",
+      "target": "sci-chem-gehong",
+      "relation_type": "catalyzed",
+      "label": "外丹传统在葛洪手定型",
+      "note": "秦汉以来的长生与金属点化传统在葛洪《抱朴子》中系统化为可记录的矿物可逆实验。"
     },
     {
       "id": "ec01-04",
@@ -792,11 +797,11 @@
     },
     {
       "id": "ec01-06",
-      "source": "sci-chem-al-razi",
-      "target": "brk-chem-alembic-mineral-acids",
+      "source": "brk-chem-alembic-mineral-acids",
+      "target": "sci-chem-al-razi",
       "relation_type": "built_on",
-      "label": "系统分类物质与器皿",
-      "note": "拉齐在《秘中之秘》中摒弃神秘暗号，逐项规范化学物质三分法与实验器具。"
+      "label": "器具与强酸促成体系化分类",
+      "note": "在蒸馏器具与矿物试剂经验积累基础上，拉齐在《秘中之秘》中摒弃神秘暗号并建立物质与器具三分法。"
     },
     {
       "id": "ec01-07",

@@ -130,7 +130,7 @@
         "sources": [
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
@@ -208,7 +208,7 @@
           },
           {
             "id": "PHY-BIB-102",
-            "citation": "Westfall, R. S. The Construction of Modern Science. Cambridge University Press, 1971.",
+            "citation": "Westfall, R. S. The Construction of Modern Science: Mechanisms and Mechanics. Cambridge University Press, 1971.",
             "level": "B"
           }
         ]
@@ -280,12 +280,12 @@
           },
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -455,7 +455,7 @@
           },
           {
             "id": "PHY-BIB-102",
-            "citation": "Westfall, R. S. The Construction of Modern Science. Cambridge University Press, 1971.",
+            "citation": "Westfall, R. S. The Construction of Modern Science: Mechanisms and Mechanics. Cambridge University Press, 1971.",
             "level": "B"
           }
         ]
@@ -515,7 +515,7 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
@@ -601,7 +601,7 @@
         "sources": [
           {
             "id": "PHY-BIB-114",
-            "citation": "Dugas, R. A History of Mechanics. Éditions du Griffon, 1955.",
+            "citation": "Dugas, R. A History of Mechanics. Neuchâtel: Éditions du Griffon, 1955.",
             "level": "B"
           },
           {
@@ -611,7 +611,7 @@
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -696,7 +696,7 @@
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -962,7 +962,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社（待核实具体版次与页码）.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -1033,7 +1033,7 @@
           },
           {
             "id": "PHY-BIB-109",
-            "citation": "Drake, S. Galileo at Work. Chicago: University of Chicago Press, 1978.",
+            "citation": "Drake, S. Galileo at Work: His Scientific Biography. Chicago: University of Chicago Press, 1978.",
             "level": "B"
           },
           {
@@ -1087,12 +1087,12 @@
         "sources": [
           {
             "id": "PHY-BIB-116",
-            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump. Princeton University Press, 1985.",
+            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life. Princeton University Press, 1985.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -1135,8 +1135,8 @@
         "external_impact": "既成就了经典力学巅峰文献的问世，也埋下了胡克与牛顿之间关于科学发现优先权分配的长期争议。"
       },
       "scholarly_layer": {
-        "confidence": "A",
-        "confidence_note": "依据现存牛顿—胡克通信档案、Westfall（1967, 1980）与 Cohen（1980）研究。",
+        "confidence": "B",
+        "confidence_note": "依据 Westfall、Cohen 等科学史权威专著与通讯档案研究。",
         "controversies": [
           {
             "topic": "牛顿与胡克的引力平方反比优先权争议",
@@ -1155,7 +1155,7 @@
           },
           {
             "id": "PHY-BIB-101",
-            "citation": "Westfall, R. S. Never at Rest. Cambridge University Press, 1980.",
+            "citation": "Westfall, R. S. Never at Rest: A Biography of Isaac Newton. Cambridge University Press, 1980.",
             "level": "B"
           },
           {
@@ -1224,12 +1224,12 @@
           },
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-117",
-            "citation": "Westman, R. S. The Copernican Question. University of California Press, 2011.",
+            "citation": "Westman, R. S. The Copernican Question. Berkeley: University of California Press, 2011.",
             "level": "B"
           }
         ]
@@ -1288,12 +1288,12 @@
         "sources": [
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -1353,12 +1353,12 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-102",
-            "citation": "Westfall, R. S. The Construction of Modern Science. Cambridge University Press, 1971.",
+            "citation": "Westfall, R. S. The Construction of Modern Science: Mechanisms and Mechanics. Cambridge University Press, 1971.",
             "level": "B"
           }
         ]
@@ -1421,12 +1421,12 @@
           },
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -1508,12 +1508,12 @@
           },
           {
             "id": "PHY-BIB-109",
-            "citation": "Drake, S. Galileo at Work. Chicago: University of Chicago Press, 1978.",
+            "citation": "Drake, S. Galileo at Work: His Scientific Biography. Chicago: University of Chicago Press, 1978.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-111",
-            "citation": "Biagioli, M. Galileo, Courtier. University of Chicago Press, 1993.",
+            "citation": "Biagioli, M. Galileo, Courtier: The Practice of Science in the Culture of Absolutism. University of Chicago Press, 1993.",
             "level": "B"
           }
         ]
@@ -1592,7 +1592,7 @@
           },
           {
             "id": "PHY-BIB-109",
-            "citation": "Drake, S. Galileo at Work. University of Chicago Press, 1978.",
+            "citation": "Drake, S. Galileo at Work: His Scientific Biography. Chicago: University of Chicago Press, 1978.",
             "level": "B"
           }
         ]
@@ -1668,12 +1668,12 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-116",
-            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump. Princeton University Press, 1985.",
+            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life. Princeton University Press, 1985.",
             "level": "B"
           }
         ]
@@ -1741,12 +1741,12 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-114",
-            "citation": "Dugas, R. A History of Mechanics. Éditions du Griffon, 1955.",
+            "citation": "Dugas, R. A History of Mechanics. Neuchâtel: Éditions du Griffon, 1955.",
             "level": "B"
           }
         ]
@@ -1815,12 +1815,12 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-116",
-            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump. Princeton University Press, 1985.",
+            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life. Princeton University Press, 1985.",
             "level": "B"
           }
         ]
@@ -1901,12 +1901,12 @@
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-101",
-            "citation": "Westfall, R. S. Never at Rest. Cambridge University Press, 1980.",
+            "citation": "Westfall, R. S. Never at Rest: A Biography of Isaac Newton. Cambridge University Press, 1980.",
             "level": "B"
           }
         ]
@@ -1983,12 +1983,12 @@
           },
           {
             "id": "PHY-BIB-101",
-            "citation": "Westfall, R. S. Never at Rest. Cambridge University Press, 1980.",
+            "citation": "Westfall, R. S. Never at Rest: A Biography of Isaac Newton. Cambridge University Press, 1980.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -2138,7 +2138,7 @@
         "sources": [
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
@@ -2215,7 +2215,7 @@
           },
           {
             "id": "PHY-BIB-107",
-            "citation": "Koyré, A. Études galiléennes. Hermann, 1939.",
+            "citation": "Koyré, A. Études galiléennes. Paris: Hermann, 1939.",
             "level": "B"
           },
           {
@@ -2288,12 +2288,12 @@
         "sources": [
           {
             "id": "PHY-BIB-116",
-            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump. Princeton University Press, 1985.",
+            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life. Princeton University Press, 1985.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -2367,7 +2367,7 @@
           },
           {
             "id": "PHY-BIB-116",
-            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump. Princeton University Press, 1985.",
+            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life. Princeton University Press, 1985.",
             "level": "B"
           },
           {
@@ -2438,7 +2438,7 @@
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -2516,7 +2516,7 @@
           },
           {
             "id": "PHY-BIB-101",
-            "citation": "Westfall, R. S. Never at Rest. Cambridge University Press, 1980.",
+            "citation": "Westfall, R. S. Never at Rest: A Biography of Isaac Newton. Cambridge University Press, 1980.",
             "level": "B"
           }
         ]
@@ -2640,12 +2640,12 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社（版次待核实）.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -2715,7 +2715,7 @@
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -2766,12 +2766,12 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-102",
-            "citation": "Westfall, R. S. The Construction of Modern Science. Cambridge University Press, 1971.",
+            "citation": "Westfall, R. S. The Construction of Modern Science: Mechanisms and Mechanics. Cambridge University Press, 1971.",
             "level": "B"
           }
         ]
@@ -2831,12 +2831,12 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-116",
-            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump. Princeton University Press, 1985.",
+            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life. Princeton University Press, 1985.",
             "level": "B"
           }
         ]
@@ -2893,7 +2893,7 @@
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -2950,7 +2950,7 @@
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -2999,12 +2999,12 @@
         "sources": [
           {
             "id": "PHY-BIB-116",
-            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump. Princeton University Press, 1985.",
+            "citation": "Shapin, S., Schaffer, S. Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life. Princeton University Press, 1985.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-118",
-            "citation": "Dear, P. Discipline and Experience. University of Chicago Press, 1995.",
+            "citation": "Dear, P. Discipline and Experience: The Mathematical Way in the Scientific Revolution. Chicago: University of Chicago Press, 1995.",
             "level": "B"
           },
           {

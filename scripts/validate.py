@@ -49,6 +49,7 @@ def validate() -> tuple[list[str], list[str]]:
     _schema = load_json(SCHEMA_DIR / "science-history.v2.schema.json")
 
     valid_eras = {e["id"] for e in taxonomy["eras"]}
+    era_bounds = {e["id"]: (e["start_year"], e["end_year"]) for e in taxonomy["eras"]}
     valid_disciplines = {d["id"] for d in taxonomy.get("disciplines", [])}
     valid_kinds = {k["id"] for k in taxonomy["node_kinds"]}
     valid_impacts = {d["id"] for d in taxonomy["impact_domains"]}
@@ -64,6 +65,9 @@ def validate() -> tuple[list[str], list[str]]:
 
     node_map: dict[str, dict] = {}
     edge_map: dict[str, dict] = {}
+    edge_pack_meta: dict[str, tuple[str, str]] = {}
+    edge_pairs: dict[tuple[str, str], list[str]] = {}
+    citation_registry: dict[str, tuple[str, str]] = {}
     adj: dict[str, set[str]] = {}
     kind_counter: Counter[str] = Counter()
     impact_counter: Counter[str] = Counter()
@@ -103,6 +107,10 @@ def validate() -> tuple[list[str], list[str]]:
 
             if pack_era and n.get("era_id") != pack_era:
                 errors.append(f"节点 {nid}: era_id '{n.get('era_id')}' 与分册 '{pack_era}' 不一致")
+            if isinstance(n.get("year"), int) and n.get("era_id") in era_bounds:
+                lo, hi = era_bounds[n["era_id"]]
+                if not (lo <= n["year"] <= hi):
+                    errors.append(f"节点 {nid}: year ({n['year']}) 超出 {n['era_id']} 范围 [{lo}, {hi}]")
             if n.get("node_kind") not in valid_kinds:
                 errors.append(f"节点 {nid}: 非法 node_kind '{n.get('node_kind')}'")
             else:
@@ -143,8 +151,22 @@ def validate() -> tuple[list[str], list[str]]:
             sch = n.get("scholarly_layer", {})
             if sch.get("confidence") not in {"A", "B", "C"}:
                 errors.append(f"节点 {nid}: 非法 confidence '{sch.get('confidence')}'")
-            if not sch.get("sources"):
+            sources = sch.get("sources") or []
+            if not sources:
                 errors.append(f"节点 {nid}: scholarly_layer.sources 不能为空")
+            else:
+                if sch.get("confidence") == "A" and not any(s.get("level") == "A" for s in sources):
+                    errors.append(f"节点 {nid}: confidence='A' 但缺少 level='A' 一手文献出处")
+                for s in sources:
+                    sid = s.get("id", "")
+                    cit = s.get("citation", "")
+                    lvl = s.get("level", "")
+                    if sid:
+                        sig = (cit, lvl)
+                        if sid in citation_registry and citation_registry[sid] != sig:
+                            errors.append(f"参考文献 ID 冲突 '{sid}': 存在不一致文献内容或级别")
+                        else:
+                            citation_registry[sid] = sig
 
             media_items = n.get("media", [])
             if n.get("node_kind") in {"scientist", "breakthrough", "concept"} and not media_items:
@@ -174,9 +196,12 @@ def validate() -> tuple[list[str], list[str]]:
             if eid in edge_map:
                 errors.append(f"重复边 ID: '{eid}'")
             edge_map[eid] = e
+            edge_pack_meta[eid] = (pack_kind, pack_disc)
 
             src = e.get("source")
             tgt = e.get("target")
+            if src and tgt:
+                edge_pairs.setdefault((src, tgt), []).append(eid)
             if e.get("relation_type") not in valid_relations:
                 errors.append(f"边 {eid}: 非法 relation_type '{e.get('relation_type')}'")
             if src == tgt:
@@ -194,7 +219,11 @@ def validate() -> tuple[list[str], list[str]]:
     if missing_eras:
         errors.append(f"尚有未覆盖时代分册: {sorted(missing_eras)}")
 
-    # Check dangling edges & connectivity
+    # Check dangling edges, duplicate edge pairs, pack discipline bounds & connectivity
+    for pair, eids in edge_pairs.items():
+        if len(eids) > 1:
+            errors.append(f"存在重复有向边 {pair[0]} -> {pair[1]}: {eids}")
+
     for eid, e in edge_map.items():
         src, tgt = e["source"], e["target"]
         if src not in node_map:
@@ -203,6 +232,17 @@ def validate() -> tuple[list[str], list[str]]:
         if tgt not in node_map:
             errors.append(f"边 {eid}: 悬空终点 '{tgt}'")
             continue
+        src_disc = node_map[src].get("primary_discipline") or "physics"
+        tgt_disc = node_map[tgt].get("primary_discipline") or "physics"
+        pk_kind, pk_disc = edge_pack_meta.get(eid, ("discipline_era", "physics"))
+        if pk_kind == "cross_links":
+            if src_disc == tgt_disc:
+                errors.append(f"跨学科关联边 {eid}: 起终点主学科相同 '{src_disc}'")
+        else:
+            if src_disc != pk_disc or tgt_disc != pk_disc:
+                errors.append(
+                    f"学科分册边 {eid} ({pk_disc}): 存在跨学科端点 {src}({src_disc}) -> {tgt}({tgt_disc})"
+                )
         adj[src].add(tgt)
         adj[tgt].add(src)
 

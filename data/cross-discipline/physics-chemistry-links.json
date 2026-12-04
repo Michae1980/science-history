@@ -15,10 +15,10 @@
     {
       "id": "xpc-02",
       "source": "mil-house-of-wisdom",
-      "target": "sci-chem-jabir",
+      "target": "brk-chem-alembic-mineral-acids",
       "relation_type": "catalyzed",
-      "label": "巴格达学术翻译滋养阿拉伯实验化学",
-      "note": "阿拔斯王朝翻译与实验环境支撑了贾比尔与拉齐的蒸馏器具与试剂分类体系。"
+      "label": "巴格达翻译运动催生阿拉伯实验化学典籍",
+      "note": "阿拔斯王朝翻译与学术网络整理前代典籍，直接支撑阿拉伯蒸馏器具与强酸制备体系的兴起。"
     },
     {
       "id": "xpc-03",
@@ -46,43 +46,43 @@
     },
     {
       "id": "xpc-06",
-      "source": "sci-cavendish",
-      "target": "brk-chem-fixed-air-pneumatic",
-      "relation_type": "authored_or_led",
-      "label": "发现可燃空气并测定水组成",
-      "note": "卡文迪许于 1766 年分离氢气并证明氢气在氧中燃烧生成纯水，推翻“水为元素”古训。"
+      "source": "brk-chem-fixed-air-pneumatic",
+      "target": "sci-cavendish",
+      "relation_type": "catalyzed",
+      "label": "固定空气定量法启发氢气与水组成实验",
+      "note": "布莱克气动化学定量收集气体的范式直接启发卡文迪许在 1766 年分离可燃空气并测定水为氢氧化物。"
     },
     {
       "id": "xpc-07",
-      "source": "sci-cavendish",
-      "target": "brk-chem-oxygen-discovery",
-      "relation_type": "verified_or_enabled",
-      "label": "水合成实验为氧化说补全关键证据",
-      "note": "拉瓦锡结合卡文迪许水合成数据阐明水的氢氧组成，彻底巩固氧化燃烧理论。"
+      "source": "brk-chem-oxygen-discovery",
+      "target": "sci-cavendish",
+      "relation_type": "catalyzed",
+      "label": "氧气发现促成氢氧合成水定量实验",
+      "note": "舍勒与普里斯特利分离氧气后，卡文迪许通过电火花引爆氢氧混合物首次确证水的组成，使“水”退出元素行列。"
     },
     {
       "id": "xpc-08",
-      "source": "mil-metric-system",
-      "target": "sci-chem-lavoisier",
-      "relation_type": "catalyzed",
+      "source": "sci-chem-lavoisier",
+      "target": "mil-metric-system",
+      "relation_type": "authored_or_led",
       "label": "拉瓦锡参与奠基公制质量标准",
-      "note": "拉瓦锡的精密天平计量理念直接融入法国大革命公制千克与米制基准制定。"
+      "note": "拉瓦锡的精密天平计量传统直接融入法国大革命公制千克与米制基准制定。"
     },
     {
       "id": "xpc-09",
-      "source": "brk-galvani-volta-battery",
-      "target": "brk-faraday-induction",
-      "relation_type": "verified_or_enabled",
-      "label": "化学电池提供稳恒直流电源",
-      "note": "伏打电堆提供的持续电流不仅开启电化学电解，也使奥斯特与法拉第得以发现电流磁效应与电磁感应。"
+      "source": "sci-chem-volta",
+      "target": "brk-galvani-volta-battery",
+      "relation_type": "authored_or_led",
+      "label": "发明持续直流伏打电堆",
+      "note": "伏打以锌铜盐水叠堆建成首台化学电池，立即开启电解化学时代。"
     },
     {
       "id": "xpc-10",
-      "source": "sci-faraday",
-      "target": "brk-chem-electrolysis-alkali",
-      "relation_type": "authored_or_led",
-      "label": "确立电解两大定量定律",
-      "note": "法拉第继承导师戴维衣钵，定量揭示析出物质质量与通过电量的普适比例关系。"
+      "source": "brk-chem-electrolysis-alkali",
+      "target": "sci-faraday",
+      "relation_type": "built_on",
+      "label": "戴维电解传统演化为法拉第定量定律",
+      "note": "法拉第在戴维熔融盐电解开拓工作基础上，定量揭示电解析出物质质量与通过电量的普适比例关系。"
     },
     {
       "id": "xpc-11",
@@ -110,11 +110,11 @@
     },
     {
       "id": "xpc-14",
-      "source": "sci-curie",
-      "target": "brk-chem-periodic-table",
+      "source": "brk-chem-periodic-table",
+      "target": "sci-curie",
       "relation_type": "verified_or_enabled",
-      "label": "分离钋与镭充实放射性元素位",
-      "note": "玛丽·居里以艰苦的放射化学分级结晶分离出钋与镭，验证并扩展了门捷列夫周期表重元素区。"
+      "label": "周期表化学族规律指导钋与镭分离",
+      "note": "玛丽·居里依据周期表同族元素共沉淀与化学分离规律，从沥青铀矿渣中逐级分离出钋与镭，验证重元素空位。"
     },
     {
       "id": "xpc-15",
@@ -187,6 +187,62 @@
       "relation_type": "catalyzed",
       "label": "皇家研究院师徒传承",
       "note": "戴维发掘并提拔装订工学徒法拉第进入伦敦皇家研究院，开启电磁与电化学双重传奇。"
+    },
+    {
+      "id": "xpc-24",
+      "source": "brk-galvani-volta-battery",
+      "target": "brk-chem-electrolysis-alkali",
+      "relation_type": "verified_or_enabled",
+      "label": "持续直流赋能熔融电解",
+      "note": "伏打电堆提供的强直流电源让戴维得以电解熔融碱制取钾、钠等活泼金属。"
+    },
+    {
+      "id": "xpc-25",
+      "source": "brk-young-double-slit",
+      "target": "brk-chem-bunsen-kirchhoff-spectroscopy",
+      "relation_type": "built_on",
+      "label": "波动光学与色散理论支撑光谱分析",
+      "note": "19 世纪波动光学与光栅/棱镜分辨率提升为本生和基尔霍夫精密识别元素特征线谱打下基础。"
+    },
+    {
+      "id": "xpc-26",
+      "source": "brk-chem-bunsen-kirchhoff-spectroscopy",
+      "target": "brk-planck-quantum",
+      "relation_type": "catalyzed",
+      "label": "基尔霍夫辐射定律开启黑体量子难题",
+      "note": "基尔霍夫提出绝对黑体辐射普适函数之问，直接引导维恩、实验家与普朗克在四十年后走向能量量子假说。"
+    },
+    {
+      "id": "xpc-27",
+      "source": "sci-chem-gibbs",
+      "target": "sci-boltzmann",
+      "relation_type": "parallel_with",
+      "label": "系综统计力学与化学热力学同源合流",
+      "note": "吉布斯的宏观化学势及统计系综理论与玻尔兹曼微观概率熵公式在大西洋两岸彼此印证。"
+    },
+    {
+      "id": "xpc-28",
+      "source": "brk-rutherford-nucleus",
+      "target": "brk-chem-moseley-atomic-number",
+      "relation_type": "catalyzed",
+      "label": "核式原子与玻尔模型指引 X 射线定序",
+      "note": "莫塞莱在卢瑟福曼彻斯特实验室紧跟玻尔原子理论，用特征 X 射线波长直接测出原子核整数电荷。"
+    },
+    {
+      "id": "xpc-29",
+      "source": "brk-quantum-mechanics-1926",
+      "target": "brk-chem-nmr-mass-spec-chromatography",
+      "relation_type": "verified_or_enabled",
+      "label": "核自旋量子理论催生核磁共振仪",
+      "note": "泡利与拉比确立核自旋磁矩量子力学描述后，物理与化学波谱联手开创现代 NMR 结构剖析。"
+    },
+    {
+      "id": "xpc-30",
+      "source": "sci-chem-franklin",
+      "target": "imp-dna-molecular-biology",
+      "relation_type": "authored_or_led",
+      "label": "第51号 X 射线照片直证 DNA 双螺旋",
+      "note": "富兰克林与高斯林拍摄的高精度 B 型 DNA 衍射照片提供螺旋间距、直径及磷酸外置的关键硬证据。"
     }
   ]
 }

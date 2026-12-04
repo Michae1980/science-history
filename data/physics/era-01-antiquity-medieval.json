@@ -111,13 +111,18 @@
         ],
         "sources": [
           {
+            "id": "PHY-BIB-210",
+            "citation": "Aristotle. Physics (ed. W. D. Ross). Oxford: Clarendon Press, 1936.",
+            "level": "A"
+          },
+          {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-113",
-            "citation": "Butterfield, H. The Origins of Modern Science. G. Bell, 1949.",
+            "citation": "Butterfield, H. The Origins of Modern Science. London: G. Bell, 1949.",
             "level": "B"
           }
         ]
@@ -184,7 +189,7 @@
         "sources": [
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
@@ -258,12 +263,12 @@
         "sources": [
           {
             "id": "PHY-BIB-114",
-            "citation": "Dugas, R. A History of Mechanics. Éditions du Griffon, 1955.",
+            "citation": "Dugas, R. A History of Mechanics. Neuchâtel: Éditions du Griffon, 1955.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -329,7 +334,7 @@
         "sources": [
           {
             "id": "PHY-BIB-114",
-            "citation": "Dugas, R. A History of Mechanics. Éditions du Griffon, 1955.",
+            "citation": "Dugas, R. A History of Mechanics. Neuchâtel: Éditions du Griffon, 1955.",
             "level": "B"
           }
         ]
@@ -387,7 +392,7 @@
         "sources": [
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           }
         ]
@@ -446,7 +451,7 @@
         "sources": [
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           }
         ]
@@ -516,12 +521,12 @@
         "sources": [
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -573,12 +578,12 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-118",
-            "citation": "Dear, P. Discipline and Experience. University of Chicago Press, 1995.",
+            "citation": "Dear, P. Discipline and Experience: The Mathematical Way in the Scientific Revolution. Chicago: University of Chicago Press, 1995.",
             "level": "B"
           }
         ]
@@ -638,12 +643,12 @@
         "sources": [
           {
             "id": "PHY-BIB-114",
-            "citation": "Dugas, R. A History of Mechanics. Éditions du Griffon, 1955.",
+            "citation": "Dugas, R. A History of Mechanics. Neuchâtel: Éditions du Griffon, 1955.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           }
         ]
@@ -703,12 +708,12 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-118",
-            "citation": "Dear, P. Discipline and Experience. University of Chicago Press, 1995.",
+            "citation": "Dear, P. Discipline and Experience: The Mathematical Way in the Scientific Revolution. Chicago: University of Chicago Press, 1995.",
             "level": "B"
           }
         ]
@@ -778,7 +783,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -854,7 +859,7 @@
         "sources": [
           {
             "id": "PHY-BIB-119",
-            "citation": "郭奕玲, 沈慧君. 物理学史. 北京: 清华大学出版社.",
+            "citation": "郭奕玲, 沈慧君. 物理学史（第 2 版）. 北京: 清华大学出版社, 2005.",
             "level": "B"
           },
           {
@@ -911,7 +916,7 @@
         "sources": [
           {
             "id": "PHY-BIB-112",
-            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. Longmans, 1954.",
+            "citation": "Hall, A. R. The Scientific Revolution 1500–1800. London: Longmans, 1954.",
             "level": "B"
           }
         ]
@@ -962,12 +967,12 @@
         "sources": [
           {
             "id": "PHY-BIB-105",
-            "citation": "Kuhn, T. S. The Copernican Revolution. Harvard University Press, 1957.",
+            "citation": "Kuhn, T. S. The Copernican Revolution. Cambridge, MA: Harvard University Press, 1957.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-113",
-            "citation": "Butterfield, H. The Origins of Modern Science. G. Bell, 1949.",
+            "citation": "Butterfield, H. The Origins of Modern Science. London: G. Bell, 1949.",
             "level": "B"
           }
         ]
@@ -1017,12 +1022,12 @@
         "sources": [
           {
             "id": "PHY-BIB-113",
-            "citation": "Butterfield, H. The Origins of Modern Science. G. Bell, 1949.",
+            "citation": "Butterfield, H. The Origins of Modern Science. London: G. Bell, 1949.",
             "level": "B"
           },
           {
             "id": "PHY-BIB-114",
-            "citation": "Dugas, R. A History of Mechanics. Éditions du Griffon, 1955.",
+            "citation": "Dugas, R. A History of Mechanics. Neuchâtel: Éditions du Griffon, 1955.",
             "level": "B"
           }
         ]

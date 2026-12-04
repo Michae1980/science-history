@@ -29,4 +29,4 @@
 ## 规范约定
 
 1. **单一权威节点 ID（通才不重造节点）**：跨学科人物（如麦克斯韦、居里夫人、鲍林、图灵）只在主学科目录保存 1 份实体记录；另一学科需要呈现时，只需在该节点上添加 `disciplines: ["physics", "chemistry"]` 与 `discipline_roles` 说明即可。
-2. **严格遵守关联边契约**：`edges` 中的 `source` 和 `target` 均须指向已存在的节点 ID，避免自环与悬空边；运行 `python3 scripts/build_site.py && python3 scripts/validate.py` 时会自动纳入全局单连通性与路径追溯计算。
+2. **严格遵守关联边契约**：`edges` 中的 `source` 和 `target` 均须指向主学科不同且已存在的节点 ID，避免同科重复边、自环或悬空边；目前已上线 `physics-chemistry-links.json`（29 条物理—化学桥接边），运行 `python3 scripts/build_site.py && python3 scripts/validate.py` 会自动验证并纳入全局连通与路径追溯计算。
