@@ -4472,7 +4472,7 @@
             <canvas class="cosmos-canvas" id="cosmosCanvas"></canvas>
             <div class="cosmos-hud cosmos-hint">
               <span>✨ <strong>3D 银河时间星柱</strong></span>
-              <span>左古代 → 右现代 · 同环即同时代 · 上下翻滚星柱 · 左右调斜角 · 悬停预览</span>
+              <span>左古代 → 右现代 · ${state.disciplineId === "all" && ACTIVE_DISCIPLINES.length >= 2 ? "六大学科 360° 旋臂分布" : "科学家外环 360° 立体星壳"} · 上下翻滚 · 左右调斜角</span>
             </div>
             <div class="cosmos-hud cosmos-era-rail" id="cosmosEraRail">${eraRailBtns}</div>
             <div class="cosmos-hud cosmos-legend">${kindLegend}</div>
@@ -4506,8 +4506,9 @@
           impact: "#fb7185",
         };
         const PHI = 2.399963229728653;
-        const CYL_R = 232;
-        const CYL_L = 1140;
+        const GOLD_FRAC = 0.6180339887498949;
+        const CYL_R = 250;
+        const CYL_L = 1240;
 
         // Horizontal era bands along X: antiquity at -L/2 (left) -> 21c at +L/2 (right)
         const eraWeights = erasUse.map((e) => Math.sqrt(nodes.filter((n) => n.era_id === e.id).length + 3));
@@ -4551,13 +4552,22 @@
           return band.leftX + pad + r * Math.max(10, band.spanW - pad * 2);
         }
 
-        // Circumference angle around horizontal cylinder
+        // Circumference angle around horizontal cylinder:
+        // - All-Science mode: 6 evenly-spaced helical spiral arms across full 360 deg
+        // - Single-Discipline mode: full 360 deg golden-angle phyllotaxis with concentric radial depth
         const sortedNodes = [...nodes].sort((a, b) => a.year - b.year || a.id.localeCompare(b.id));
-        const kindSector = { scientist: 0, breakthrough: 1.3, concept: 2.6, milestone: 3.9, impact: 5.1 };
         const discAllMode = state.disciplineId === "all" && ACTIVE_DISCIPLINES.length >= 2;
+        const activeDiscIds = ACTIVE_DISCIPLINES.map((d) => d.id);
+        const discIndexMap = new Map(activeDiscIds.map((id, i) => [id, i]));
+        const discSectorSpan = (Math.PI * 2) / Math.max(1, activeDiscIds.length);
+        const kindPhase = { scientist: 0.0, breakthrough: 1.25, concept: 2.51, milestone: 3.77, impact: 5.03 };
+
         const stars = [];
         const starById = new Map();
         const yearBucketSeen = new Map();
+        const discSeen = new Map();
+        const kindSeen = new Map();
+        let polySeen = 0;
 
         sortedNodes.forEach((n, idx) => {
           const x = starXForNode(n);
@@ -4565,33 +4575,53 @@
           const slot = yearBucketSeen.get(xKey) || 0;
           yearBucketSeen.set(xKey, slot + 1);
 
-          let theta;
+          const xNorm = Math.max(0, Math.min(1, (x + CYL_L / 2) / CYL_L));
+          const helicalTwist = xNorm * Math.PI * 1.15;
           const isPoly = (n.disciplines && n.disciplines.length > 1) || false;
+          const discKey = n.primary_discipline || activeDiscIds[0] || "physics";
+          const dIdx = discSeen.get(discKey) || 0;
+          discSeen.set(discKey, dIdx + 1);
+          const kIdx = kindSeen.get(n.node_kind) || 0;
+          kindSeen.set(n.node_kind, kIdx + 1);
+
+          let theta;
           if (discAllMode) {
+            const bandIdx = discIndexMap.has(discKey) ? discIndexMap.get(discKey) : (idx % Math.max(1, activeDiscIds.length));
+            const armCenter = bandIdx * discSectorSpan + helicalTwist;
             if (isPoly) {
-              const side = slot % 2 === 0 ? 1 : -1;
-              theta = side * (Math.PI * 0.48) + ((slot * 0.37 + idx * 0.11) % 0.28) - 0.14;
-            } else if (n.primary_discipline === "chemistry") {
-              theta = Math.PI + (((idx * PHI + slot * 0.95) % (Math.PI * 0.84)) - Math.PI * 0.42);
+              const pFrac = ((polySeen * GOLD_FRAC) % 1) - 0.5;
+              polySeen += 1;
+              theta = armCenter + discSectorSpan * 0.5 + pFrac * (discSectorSpan * 0.36);
             } else {
-              theta = ((idx * PHI + slot * 0.95) % (Math.PI * 0.84)) - Math.PI * 0.42;
+              const frac = ((dIdx * GOLD_FRAC + slot * 0.17) % 1) - 0.5;
+              theta = armCenter + frac * (discSectorSpan * 0.86);
             }
           } else {
-            const baseSec = kindSector[n.node_kind] || 0;
-            theta = baseSec + ((slot * 0.64 + idx * PHI * 0.38) % 1.15);
+            const basePhase = kindPhase[n.node_kind] || 0;
+            theta = basePhase + kIdx * PHI + helicalTwist * 0.65 + (slot % 3) * 0.09;
           }
+          theta = ((theta % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2);
 
           const tier = n.importance_tier || 3;
           const isSci = n.node_kind === "scientist";
           const isAux = n.node_kind === "milestone" || n.node_kind === "impact";
-          const radOffset = isSci ? 6 : tier === 1 ? 2 : -4;
+          const radialBreath = (((idx * 7) % 5) - 2) * 1.8;
+          const radOffset = isPoly
+            ? 20 + radialBreath * 0.5
+            : isSci
+              ? (tier === 1 ? 16 : tier === 2 ? 10 : 4) + radialBreath
+              : isAux
+                ? (tier <= 2 ? -14 : -20) + radialBreath * 0.7
+                : (tier === 1 ? 1 : -5) + radialBreath * 0.8;
           const R = CYL_R + radOffset;
           const color = STAR_COLORS[n.node_kind] || "#93c5fd";
+          const discMeta = DISC_MAP.get(discKey);
+          const haloTint = discAllMode && discMeta?.color ? discMeta.color : "#60a5fa";
           const baseRadius = isSci
-            ? (tier === 1 ? 8.6 : tier === 2 ? 6.1 : 4.4)
+            ? (tier === 1 ? 6.8 : tier === 2 ? 4.8 : 3.4)
             : isAux
-              ? (tier <= 2 ? 3.2 : 2.1)
-              : (tier === 1 ? 4.8 : tier === 2 ? 3.5 : 2.5);
+              ? (tier <= 2 ? 2.9 : 1.9)
+              : (tier === 1 ? 4.5 : tier === 2 ? 3.3 : 2.3);
 
           const star = {
             node: n,
@@ -4599,6 +4629,7 @@
             theta,
             R,
             color,
+            haloTint,
             tier,
             isSci,
             isAux,
@@ -5221,8 +5252,8 @@
             ctx.save();
             ctx.globalAlpha = focusAlpha;
 
-            // Volumetric multi-stop star bloom (stronger & warmer core for Scientists)
-            const haloMult = isFocus ? 4.8 : s.isSci ? (s.tier === 1 ? 5.2 : 4.2) : 2.9;
+            // Volumetric multi-stop star bloom (balanced corona + subtle discipline hue for Scientists)
+            const haloMult = isFocus ? 4.4 : s.isSci ? (s.tier === 1 ? 3.6 : s.tier === 2 ? 2.8 : 2.3) : 2.4;
             const haloR = r * haloMult;
             if (!Number.isFinite(s.sx) || !Number.isFinite(s.sy) || !Number.isFinite(haloR) || haloR <= 0.25) {
               ctx.restore();
@@ -5231,12 +5262,12 @@
             const g = ctx.createRadialGradient(s.sx, s.sy, 0.2, s.sx, s.sy, haloR);
             if (s.isSci) {
               g.addColorStop(0, "#ffffff");
-              g.addColorStop(0.24, "#e0f2fe");
-              g.addColorStop(0.55, "#60a5fa66");
+              g.addColorStop(0.22, "rgba(224, 242, 254, 0.86)");
+              g.addColorStop(0.52, (s.haloTint || "#60a5fa") + "42");
               g.addColorStop(1, "rgba(0,0,0,0)");
             } else {
               g.addColorStop(0, s.color);
-              g.addColorStop(0.38, s.color + "66");
+              g.addColorStop(0.38, s.color + "55");
               g.addColorStop(1, "rgba(0,0,0,0)");
             }
             ctx.fillStyle = g;
@@ -5244,12 +5275,15 @@
             ctx.arc(s.sx, s.sy, haloR, 0, Math.PI * 2);
             ctx.fill();
 
-            // Diffraction spikes: prominent starburst on L1/L2 Scientists and focused stars
-            if (s.isSci && s.tier <= 2 || isFocus) {
+            // Diffraction spikes: 8-point starburst for focus & front-facing L1 scientists, subtle 4-point glint for front L2
+            const showL1Spike = s.isSci && s.tier === 1 && s.zDepth < 40;
+            const showL2Spike = s.isSci && s.tier === 2 && s.zDepth < -10;
+            if (isFocus || showL1Spike || showL2Spike) {
               const pulse = 0.92 + 0.08 * Math.sin(t * 2.1 + s.twinklePhase);
-              const spikeLen = r * (isFocus ? 5.0 : s.tier === 1 ? 4.4 : 2.8) * pulse;
+              const spikeLen = r * (isFocus ? 4.4 : showL1Spike ? 3.4 : 2.1) * pulse;
+              ctx.globalAlpha = focusAlpha * (isFocus ? 0.95 : showL1Spike ? 0.80 : 0.52);
               ctx.strokeStyle = s.isSci ? "#e0f2fe" : s.color;
-              ctx.lineWidth = isFocus ? 1.6 : (s.tier === 1 ? 1.35 : 0.9);
+              ctx.lineWidth = isFocus ? 1.5 : (showL1Spike ? 1.15 : 0.8);
               ctx.beginPath();
               ctx.moveTo(s.sx - spikeLen, s.sy);
               ctx.lineTo(s.sx + spikeLen, s.sy);
@@ -5257,19 +5291,19 @@
               ctx.lineTo(s.sx, s.sy + spikeLen);
               ctx.stroke();
 
-              // Diagonal secondary diffraction rays for L1 primary scientist beacons
-              if (s.isSci && (s.tier === 1 || isFocus)) {
-                const diag = spikeLen * 0.56;
-                ctx.globalAlpha = focusAlpha * 0.72;
-                ctx.lineWidth = 0.95;
+              // Diagonal secondary diffraction rays for focused & front-facing L1 scientist beacons
+              if (isFocus || showL1Spike) {
+                const diag = spikeLen * 0.54;
+                ctx.globalAlpha = focusAlpha * 0.58;
+                ctx.lineWidth = 0.85;
                 ctx.beginPath();
                 ctx.moveTo(s.sx - diag, s.sy - diag);
                 ctx.lineTo(s.sx + diag, s.sy + diag);
                 ctx.moveTo(s.sx - diag, s.sy + diag);
                 ctx.lineTo(s.sx + diag, s.sy - diag);
                 ctx.stroke();
-                ctx.globalAlpha = focusAlpha;
               }
+              ctx.globalAlpha = focusAlpha;
             }
 
             // Polymath orbital ring
