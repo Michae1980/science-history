@@ -1061,6 +1061,71 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-astro-urey",
+      "title": "哈罗德·尤里",
+      "english_title": "Harold C. Urey",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1953,
+      "end_year": 1968,
+      "year_display": "1893–1981（宇宙化学与米勒—尤里实验 / 1934 诺奖）",
+      "region": "western",
+      "branches": [
+        "planetary_solar_system",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "biology"
+      ],
+      "summary": "美国物理化学家与现代行星科学、宇宙化学奠基人，1931 年发现氢重同位素氘获诺奖，战后首创氧同位素古海洋测温法，1953 年指导米勒完成模拟原始地球合成氨基酸的里程碑实验。",
+      "popular_layer": {
+        "background": "20 世纪中叶行星起源、远古气候温度与地球早期生命有机分子来源仍停留在定性猜想阶段，缺乏同位素地球化学与实验室模拟证据。",
+        "core_insight": "尤里利用碳酸盐贝壳中 ¹⁸O/¹⁶O 比值精确重建亿年前古海洋温度，并与研究生米勒以甲烷、氨气、氢气与电火花合成多种生命必需氨基酸。",
+        "evolution_chain": "他的同位素古气候测温法成为现代冰芯与深海钻探气候学的基石，月球成因与陨石化学研究亦直接服务于阿波罗登月样本分析。",
+        "external_impact": "奠定现代行星地质学、同位素古气候学与前生命天体生物学三大前沿交叉领域。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-049）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-049",
+            "citation": "Urey, H. C. The Planets: Their Origin and Development. New Haven: Yale University Press, 1952; Miller, S. L. Science, 1953, 117(3046): 528–529.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "哈罗德·尤里"
+      ],
+      "keywords": [
+        "哈罗德尤里",
+        "Harold C. Urey",
+        "哈罗德·尤里"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-urey.jpg",
+          "caption": "哈罗德·尤里历史肖像",
+          "credit": "哈罗德·尤里历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "哈罗德·尤里与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1263,6 +1328,22 @@
       "relation_type": "authored_or_led",
       "label": "转换断层与威尔逊旋回补齐板块构造最后拼图",
       "note": "威尔逊的刚性块体边界分类直接促成 1967–1968 板块构造理论定型。"
+    },
+    {
+      "id": "e-supp2-049-1",
+      "source": "sci-astro-urey",
+      "target": "sci-astro-keeling",
+      "relation_type": "verified_or_enabled",
+      "label": "共筑定量地球化学",
+      "note": "同位素古海洋测温与基林大气碳监测共同奠基现代气候地球化学"
+    },
+    {
+      "id": "e-supp2-049-2",
+      "source": "sci-astro-urey",
+      "target": "sci-astro-sagan",
+      "relation_type": "catalyzed",
+      "label": "开创天体生物学先河",
+      "note": "米勒—尤里前生命合成实验直接启发萨根行星生命探索"
     }
   ]
 }

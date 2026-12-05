@@ -664,6 +664,71 @@
         "信风海图",
         "等磁偏线"
       ]
+    },
+    {
+      "id": "sci-astro-romer",
+      "title": "奥勒·罗默",
+      "english_title": "Ole Rømer",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "astronomy_earth",
+      "year": 1676,
+      "end_year": 1686,
+      "year_display": "1644–1710（木卫食测光速有限 1676）",
+      "region": "western",
+      "branches": [
+        "planetary_solar_system",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "丹麦天文学家，1676 年在巴黎天文台长期追踪木卫一（艾奥）掩食周期变化，发现地球远离木星时掩食持续推迟约 22 分钟，人类历史上首次定量证明光速是有限的。",
+      "popular_layer": {
+        "background": "从亚里士多德到笛卡尔，欧洲学界普遍相信光的传播瞬间即达、速度无穷大，伽利略曾尝试山头提灯测光速亦因距离太短而无果。",
+        "core_insight": "罗默借助天体尺度的天然时钟——木卫一规律绕木星公转，敏锐察觉掩食时刻随地木距离周期性盈亏，据此推算出光跨越地球轨道直径需时约 22 分钟。",
+        "evolution_chain": "惠更斯结合当时天文单位估算给出光速约 21 万公里/秒，打破了光瞬时传播的千年迷思，为现代光学与相对论奠定宇宙尺度的第一块基石。",
+        "external_impact": "此外他还发明了子午仪并参与制定华氏温标早期原型，推动精密天文与气象计量。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-046）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-046",
+            "citation": "Rømer, O. Démonstration touchant le mouvement de la lumière trouvé par M. Römer de l'Académie Royale des Sciences. Journal des Sçavans, 7 December 1676: 233–236.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "科学家",
+        "奥勒·罗默"
+      ],
+      "keywords": [
+        "奥勒罗默",
+        "Ole Rømer",
+        "奥勒·罗默"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-romer.jpg",
+          "caption": "奥勒·罗默历史肖像",
+          "credit": "奥勒·罗默历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era02-heliocentric-earth.svg",
+          "caption": "奥勒·罗默与科学革命核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -778,6 +843,22 @@
       "relation_type": "authored_or_led",
       "label": "确立沉积岩层相对时间先后秩序",
       "note": "斯坦诺证明岩层与化石保存着地球演化的时间序列。"
+    },
+    {
+      "id": "e-supp2-046-1",
+      "source": "sci-astro-romer",
+      "target": "sci-astro-cassini",
+      "relation_type": "built_on",
+      "label": "木卫食精密观测合作",
+      "note": "在卡西尼巴黎天文台木卫观测表基础上发现光行时差"
+    },
+    {
+      "id": "e-supp2-046-2",
+      "source": "sci-astro-romer",
+      "target": "sci-astro-halley",
+      "relation_type": "verified_or_enabled",
+      "label": "推进太阳系尺度测算",
+      "note": "光速有限确立后直接服务于太阳系天体测距与光行差研究"
     }
   ]
 }

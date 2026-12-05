@@ -1098,6 +1098,136 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-bio-mayr",
+      "title": "恩斯特·迈尔",
+      "english_title": "Ernst Mayr",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1942,
+      "end_year": 1968,
+      "year_display": "1904–2005（《系统学与物种起源》 1942）",
+      "region": "western",
+      "branches": [
+        "evolution_ecology",
+        "natural_history_anatomy"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "astronomy_earth"
+      ],
+      "summary": "德裔美国进化生物学泰斗，“20 世纪的达尔文”，1942 年提出沿用至今的“生物学物种概念”与地理隔离成种机制，与费舍尔、杜布赞斯基等人共同铸就现代进化综合。",
+      "popular_layer": {
+        "background": "达尔文虽命名了《物种起源》，但究竟何为“物种”以及单一祖先如何分裂成彼此生殖隔离的新物种，长期缺乏统一可操作标准。",
+        "core_insight": "迈尔凭早年深入新几内亚与太平洋群岛考察鸟类的丰富经验，将物种定义为能够相互交配且与其他群体生殖隔离的自然种群，揭示异域地理隔离是成种主引擎。",
+        "evolution_chain": "其《系统学与物种起源》把野外博物学、分类学与群体遗传学熔为一炉，百岁高龄仍以科学史名著《生物学思想发展的历史》确立生命科学自主哲学地位。",
+        "external_impact": "生物学物种概念成为全球濒危物种保护名录、生物多样性评估与生态立法的核心判据。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-037）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-037",
+            "citation": "Mayr, E. Systematics and the Origin of Species, from the Viewpoint of a Zoologist. New York: Columbia University Press, 1942.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "恩斯特·迈尔"
+      ],
+      "keywords": [
+        "恩斯特迈尔",
+        "Ernst Mayr",
+        "恩斯特·迈尔"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-mayr.jpg",
+          "caption": "恩斯特·迈尔历史肖像",
+          "credit": "恩斯特·迈尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "恩斯特·迈尔与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-levi-montalcini",
+      "title": "丽塔·莱维-蒙塔尔奇尼",
+      "english_title": "Rita Levi-Montalcini",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1952,
+      "end_year": 1969,
+      "year_display": "1909–2012（神经生长因子 NGF 1952 / 1986 诺奖）",
+      "region": "western",
+      "branches": [
+        "neuroscience_behavior",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "chemistry"
+      ],
+      "summary": "意大利神经生物学家，二战期间被迫在卧室自建简易实验室起步，战后赴美与科恩合作发现首个细胞生长因子——神经生长因子（NGF），彻底揭开细胞间化学信号调控生长与存活的奥秘。",
+      "popular_layer": {
+        "background": "20 世纪中叶发育生物学困惑于一个核心谜题：胚胎中数以亿计的神经元究竟如何得知该向何处延伸轴突，以及哪些细胞应当存活或凋亡。",
+        "core_insight": "蒙塔尔奇尼敏锐观察到小鼠肉瘤分泌的未知可溶物质能诱导鸡胚神经纤维疯狂放射状生长，并与斯坦利·科恩成功纯化出蛋白质信号分子 NGF。",
+        "evolution_chain": "NGF 的发现直接打开表皮生长因子 EGF 与整个细胞因子家族的大门，重塑了神经发育、组织修复与肿瘤信号通路研究版图。",
+        "external_impact": "生长因子及其受体靶向机制催生了现代抗癌靶向药物、神经退行性疾病研究与再生医学疗法。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-038）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-038",
+            "citation": "Levi-Montalcini, R.; Hamburger, V. Selective growth stimulating effects of mouse sarcoma on the sensory and sympathetic nervous system of the chick embryo. Journal of Experimental Zoology, 1951, 116(2): 321–361.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "丽塔·莱维-蒙塔尔奇尼"
+      ],
+      "keywords": [
+        "丽塔莱维-蒙塔尔奇尼",
+        "Rita Levi-Montalcini",
+        "丽塔·莱维-蒙塔尔奇尼"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-levi-montalcini.jpg",
+          "caption": "丽塔·莱维-蒙塔尔奇尼历史肖像",
+          "credit": "丽塔·莱维-蒙塔尔奇尼历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "丽塔·莱维-蒙塔尔奇尼与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1300,6 +1430,38 @@
       "relation_type": "verified_or_enabled",
       "label": "DNA 聚合酶落地中心法则“DNA 复制”核心环",
       "note": "发现聚合酶为后来重组 DNA、桑格测序与 PCR 提供不可替代的酶学利器。"
+    },
+    {
+      "id": "e-supp2-037-1",
+      "source": "sci-bio-mayr",
+      "target": "sci-bio-fisher",
+      "relation_type": "built_on",
+      "label": "贯通遗传与博物进化",
+      "note": "将费舍尔群体遗传学与野外鸟类地理隔离结合完成现代综合"
+    },
+    {
+      "id": "e-supp2-037-2",
+      "source": "sci-bio-mayr",
+      "target": "sci-bio-wilson",
+      "relation_type": "catalyzed",
+      "label": "启发岛屿生物地理学",
+      "note": "太平洋群岛成种研究直接启发威尔逊等人的生物多样性理论"
+    },
+    {
+      "id": "e-supp2-038-1",
+      "source": "sci-bio-levi-montalcini",
+      "target": "sci-bio-cajal",
+      "relation_type": "built_on",
+      "label": "破译神经元生长信号",
+      "note": "回答了卡哈尔神经元学说留下的轴突导向与存活调控谜题"
+    },
+    {
+      "id": "e-supp2-038-2",
+      "source": "sci-bio-levi-montalcini",
+      "target": "sci-bio-hodgkin-huxley",
+      "relation_type": "parallel_with",
+      "label": "共拓现代神经生物学",
+      "note": "与动作电位电生理研究并进，揭示神经系统化学营养调控"
     }
   ]
 }

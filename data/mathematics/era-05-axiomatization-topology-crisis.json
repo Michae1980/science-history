@@ -953,6 +953,71 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-math-hardy-littlewood",
+      "title": "戈弗雷·哈罗德·哈代与约翰·利特尔伍德",
+      "english_title": "G. H. Hardy & J. E. Littlewood",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1914,
+      "end_year": 1932,
+      "year_display": "1877–1947 / 1885–1977（圆法与解析数论合作 1914–1932）",
+      "region": "western",
+      "branches": [
+        "arithmetic_number_theory",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "biology",
+        "computer_info"
+      ],
+      "summary": "英国数学史上最传奇的合作搭档，创立解析数论“圆法”攻克华林问题与哥德巴赫猜想弱形式，发掘并携手印度奇才拉马努金，并提出群体遗传学哈代—温伯格平衡定律。",
+      "popular_layer": {
+        "background": "19 世纪末英国纯数学因过度偏重应用考试而落后于欧陆严格分析传统，华林问题与素数加性分解亦缺乏系统解析工具。",
+        "core_insight": "哈代与利特尔伍德合作发表近百篇论文，用复平面单位圆积分奇点分析（圆法）精准估算整数分拆与素数表出数，引领剑桥分析学派复兴。",
+        "evolution_chain": "哈代慧眼识珠邀拉马努金赴剑桥成就千古佳话，其《一个数学家的辩白》更成为传世数学文化经典；圆法至今仍是解析数论核心武器。",
+        "external_impact": "哈代顺手推导的哈代—温伯格定律成为现代群体遗传学与医学基因频率分析的基础方程。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-029）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-029",
+            "citation": "Hardy, G. H.; Littlewood, J. E. Some Problems of 'Partitio Numerorum'; III: On the Expression of a Number as a Sum of Primes. Acta Mathematica, 1923, 44: 1–70.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "戈弗雷·哈罗德·哈代"
+      ],
+      "keywords": [
+        "戈弗雷哈罗德哈代与约翰利特尔伍德",
+        "G. H. Hardy & J. E. Littlewood",
+        "戈弗雷·哈罗德·哈代与约翰·利特尔伍德"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-hardy-littlewood.jpg",
+          "caption": "戈弗雷·哈罗德·哈代与约翰·利特尔伍德历史肖像",
+          "credit": "戈弗雷·哈罗德·哈代与约翰·利特尔伍德历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "戈弗雷·哈罗德·哈代与约翰·利特尔伍德与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1131,6 +1196,22 @@
       "relation_type": "parallel_with",
       "label": "巴拿赫空间与希尔伯特空间共筑现代泛函分析",
       "note": "两大无穷维空间框架统一了 20 世纪偏微分方程与量子算符分析。"
+    },
+    {
+      "id": "e-supp2-029-1",
+      "source": "sci-math-hardy-littlewood",
+      "target": "sci-math-ramanujan",
+      "relation_type": "parallel_with",
+      "label": "共创圆法与分拆公式",
+      "note": "发掘拉马努金并合作开创解析数论圆法"
+    },
+    {
+      "id": "e-supp2-029-2",
+      "source": "sci-math-hardy-littlewood",
+      "target": "sci-math-hua-luogeng",
+      "relation_type": "catalyzed",
+      "label": "启发堆垒素数论",
+      "note": "圆法与三角和估计直接引领华罗庚与现代解析数论"
     }
   ]
 }

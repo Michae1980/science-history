@@ -1677,6 +1677,136 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-chem-cannizzaro",
+      "title": "斯坦尼斯劳·坎尼扎罗",
+      "english_title": "Stanislao Cannizzaro",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "chemistry",
+      "year": 1860,
+      "end_year": 1875,
+      "year_display": "1826–1910（卡尔斯鲁厄大会统一原子量 1860）",
+      "region": "western",
+      "branches": [
+        "inorganic_periodic",
+        "analytical_quantitative"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "意大利化学家，1860 年在首届国际化学家卡尔斯鲁厄大会上力挽狂澜，清晰厘清“原子”与“分子”区别并复兴阿伏伽德罗假说，一举终结半个世纪的原子量混乱，直接催生元素周期表。",
+      "popular_layer": {
+        "background": "1850 年代化学界陷入严重危机：水究竟写作 HO 还是 H₂O、碳原子量是 6 还是 12 莫衷一是，仅乙酸就有近二十种互不兼容的化学式。",
+        "core_insight": "坎尼扎罗散发经典纲要小册子，以气体密度直接推算分子量，再从同元素系列化合物中取最大公约数锁定精确原子量，同时发现著名的有机坎尼扎罗歧化反应。",
+        "evolution_chain": "与会的年轻化学家门捷列夫与迈耶尔在返程列车上读完该册子如醍醐灌顶，九年后门捷列夫即凭这套统一原子量排出元素周期表。",
+        "external_impact": "确立国际通用化学计量与分子式书写规范，使现代化学工业与学术交流拥有共同语言。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-040）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-040",
+            "citation": "Cannizzaro, S. Sunto di un corso di filosofia chimica. Il Nuovo Cimento, 1858, 7: 321–366 (distributed at Karlsruhe Congress, 1860).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "斯坦尼斯劳·坎尼扎罗"
+      ],
+      "keywords": [
+        "斯坦尼斯劳坎尼扎罗",
+        "Stanislao Cannizzaro",
+        "斯坦尼斯劳·坎尼扎罗"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-cannizzaro.jpg",
+          "caption": "斯坦尼斯劳·坎尼扎罗历史肖像",
+          "credit": "斯坦尼斯劳·坎尼扎罗历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era04-periodic-benzene.svg",
+          "caption": "斯坦尼斯劳·坎尼扎罗与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-chem-bunsen",
+      "title": "罗伯特·本生",
+      "english_title": "Robert Bunsen",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "chemistry",
+      "year": 1860,
+      "end_year": 1885,
+      "year_display": "1811–1899（光谱分析与发现铯铷 1860）",
+      "region": "western",
+      "branches": [
+        "analytical_quantitative",
+        "inorganic_periodic"
+      ],
+      "impact_domains": [
+        "physics",
+        "astronomy_earth"
+      ],
+      "summary": "德国实验化学大师，改良无烟高温本生灯，1859–1860 年与物理学家基尔霍夫联手创立原子发射光谱分析法，凭特征谱线一举发现全新碱金属元素铯与铷。",
+      "popular_layer": {
+        "background": "传统湿法化学分析面对矿泉水中百万分之一的微量未知元素几乎无能为力，化学家迫切需要更高灵敏度的元素鉴别手段。",
+        "core_insight": "本生将纯净火焰与三棱镜分光仪结合，证明每种化学元素灼烧时都发射独一无二的明线光谱指纹，并借此从迪克海姆矿泉水中捕获蓝色谱线的铯与深红色谱线的铷。",
+        "evolution_chain": "光谱分析法不仅在随后几十年接连助人发现铊、铟、镓与氦，更让人类首次跨越亿万公里读懂太阳与遥远恒星的化学成分。",
+        "external_impact": "成为现代原子发射光谱仪、质检分析仪器与天体光谱化学的共同鼻祖。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-041）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-041",
+            "citation": "Kirchhoff, G.; Bunsen, R. Chemische Analyse durch Spectralbeobachtungen. Annalen der Physik und Chemie, 1860, 186(6): 161–189.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "罗伯特·本生"
+      ],
+      "keywords": [
+        "罗伯特本生",
+        "Robert Bunsen",
+        "罗伯特·本生"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-bunsen.jpg",
+          "caption": "罗伯特·本生历史肖像",
+          "credit": "罗伯特·本生历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era04-periodic-benzene.svg",
+          "caption": "罗伯特·本生与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1967,6 +2097,38 @@
       "relation_type": "authored_or_led",
       "label": "四面体碳确立三维立体化学",
       "note": "碳的四面体成键几何把平面结构式推进到三维立体空间构型。"
+    },
+    {
+      "id": "e-supp2-040-1",
+      "source": "sci-chem-cannizzaro",
+      "target": "sci-chem-avogadro",
+      "relation_type": "verified_or_enabled",
+      "label": "复兴阿伏伽德罗分子论",
+      "note": "在卡尔斯鲁厄大会令尘封近半世纪的阿伏伽德罗假说获全球公认"
+    },
+    {
+      "id": "e-supp2-040-2",
+      "source": "sci-chem-cannizzaro",
+      "target": "sci-chem-mendeleev",
+      "relation_type": "catalyzed",
+      "label": "直接催生元素周期表",
+      "note": "统一原子量体系为门捷列夫排列元素周期律扫清最后障碍"
+    },
+    {
+      "id": "e-supp2-041-1",
+      "source": "sci-chem-bunsen",
+      "target": "sci-chem-berzelius",
+      "relation_type": "built_on",
+      "label": "革新元素精密分析",
+      "note": "把贝采利乌斯经典定量分析推进到光波长指纹鉴定时代"
+    },
+    {
+      "id": "e-supp2-041-2",
+      "source": "sci-chem-bunsen",
+      "target": "sci-chem-mendeleev",
+      "relation_type": "catalyzed",
+      "label": "助证周期表新元素",
+      "note": "光谱分析法成为发现门捷列夫预言的镓、钪、锗等元素的利器"
     }
   ]
 }

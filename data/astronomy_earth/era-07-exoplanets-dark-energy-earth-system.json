@@ -729,6 +729,71 @@
         "近地天体监测",
         "InSAR形变"
       ]
+    },
+    {
+      "id": "sci-astro-manabe",
+      "title": "真锅淑郎",
+      "english_title": "Syukuro Manabe",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "astronomy_earth",
+      "year": 1975,
+      "end_year": 1995,
+      "year_display": "1931–（大气环流与温室变暖定量模型 1967–1975 / 2021 诺奖）",
+      "region": "global",
+      "branches": [
+        "atmospheric_climate_science",
+        "oceanography_earth_system"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "日裔美国气象与气候物理学家，率先将辐射传输、对流热交换与三维海气耦合引入计算机模拟，1967–1975 年首次定量准确预言大气二氧化碳翻倍将导致全球升温约 2–3 °C。",
+      "popular_layer": {
+        "background": "尽管阿伦尼乌斯早在 1896 年粗估过温室变暖，但地球大气伴随垂直对流、水汽反馈与海洋热吸收，长期无人能用物理方程组可靠算出全球气候响应。",
+        "core_insight": "真锅淑郎与韦瑟尔德构建首个一维辐射—对流模型，继而发展三维全球大气—海洋环流模型，清晰揭示温室气体增温与平流层变冷的独特“气候指纹”。",
+        "evolution_chain": "其半个世纪前的计算机预测与随后五十年的卫星和地面实测气候曲线高度吻合，荣获 2021 年诺贝尔物理学奖。",
+        "external_impact": "直接奠定联合国政府间气候变化专门委员会 IPCC 评估报告与全球碳中和政策建模的物理基石。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-050）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-050",
+            "citation": "Manabe, S.; Wetherald, R. T. The Effects of Doubling the CO2 Concentration on the Climate of a General Circulation Model. Journal of the Atmospheric Sciences, 1975, 32(1): 3–15.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型与宇宙",
+        "科学家",
+        "真锅淑郎"
+      ],
+      "keywords": [
+        "真锅淑郎",
+        "Syukuro Manabe",
+        "真锅淑郎"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-manabe.jpg",
+          "caption": "真锅淑郎历史肖像",
+          "credit": "真锅淑郎历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era07-exoplanets-earth-system.svg",
+          "caption": "真锅淑郎与标准模型与宇宙核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -867,6 +932,22 @@
       "relation_type": "catalyzed",
       "label": "地外行星探索浪潮迎来首颗系外行星实证",
       "note": "萨根推动的行星科学探索在 1995 年随着飞马座 51b 发现迈出太阳系。"
+    },
+    {
+      "id": "e-supp2-050-1",
+      "source": "sci-astro-manabe",
+      "target": "sci-astro-keeling",
+      "relation_type": "built_on",
+      "label": "将碳观测化为气候预测",
+      "note": "结合基林二氧化碳递增曲线定量算出全球增温幅度"
+    },
+    {
+      "id": "e-supp2-050-2",
+      "source": "sci-astro-manabe",
+      "target": "sci-astro-lovelock",
+      "relation_type": "parallel_with",
+      "label": "共塑地球系统科学",
+      "note": "以海气耦合数值模型与地球系统反馈观共同深化气候认知"
     }
   ]
 }

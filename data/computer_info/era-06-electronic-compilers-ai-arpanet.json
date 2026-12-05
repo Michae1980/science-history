@@ -996,6 +996,136 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-cs-hamming",
+      "title": "理查德·汉明",
+      "english_title": "Richard W. Hamming",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1950,
+      "end_year": 1968,
+      "year_display": "1915–1998（汉明纠错码 1950 / 1968 图灵奖）",
+      "region": "western",
+      "branches": [
+        "algorithms_data_structures",
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "美国数学家与计算机先驱，在贝尔实验室因早期继电器计算机频繁出错停机而受挫，1950 年发明能自动定位并纠正单比特错误的“汉明码”与“汉明距离”，奠基现代编码理论。",
+      "popular_layer": {
+        "background": "香农虽在 1948 年证明噪声信道存在可靠通信极限，但当时尚缺乏简洁可工程实现的自动纠错编码构造方法。",
+        "core_insight": "汉明在数据位中巧妙嵌入交叉奇偶校验位，并将编码空间几何化为超立方体上的“汉明距离”，使硬件能在不停机的情况下实时发现并修复翻转比特。",
+        "evolution_chain": "其编码思想与数字滤波“汉明窗”迅速扩展至里德—所罗门码与涡轮码，并留下激励数代科研人员的经典演讲《你和你的研究》。",
+        "external_impact": "广泛内嵌于服务器 ECC 内存、5G 移动通信、深空探测器回传与二维码抗污损识别。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-051）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-051",
+            "citation": "Hamming, R. W. Error Detecting and Error Correcting Codes. Bell System Technical Journal, 1950, 29(2): 147–160.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "理查德·汉明"
+      ],
+      "keywords": [
+        "理查德汉明",
+        "Richard W. Hamming",
+        "理查德·汉明"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-hamming.jpg",
+          "caption": "理查德·汉明历史肖像",
+          "credit": "理查德·汉明历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "理查德·汉明与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-hoare",
+      "title": "托尼·霍尔",
+      "english_title": "C. A. R. Hoare",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1961,
+      "end_year": 1969,
+      "year_display": "1934–（快速排序 1961 / 霍尔逻辑 1969 / 1980 图灵奖）",
+      "region": "western",
+      "branches": [
+        "algorithms_data_structures",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "英国计算机科学大师，1961 年在莫斯科研究机器翻译时发明史上最具影响力的“快速排序（Quicksort）”算法，1969 年创立形式验证基石“霍尔逻辑”，并提出并发通信顺序进程（CSP）。",
+      "popular_layer": {
+        "background": "1960 年代软件规模骤增，排序效率瓶颈突出，同时程序正确性全靠事后试错调试，缺乏严谨的数学证明体系。",
+        "core_insight": "霍尔以分治枢轴划分创造平均复杂度 O(n log n) 且原位高效的快速排序；又用前置条件、语句与后置条件三元组 {P} S {Q} 为程序正确性建立公理化演绎逻辑。",
+        "evolution_chain": "其 CSP 并发通道模型直接启发 Go 与 Rust 等现代语言的并发通信设计，而霍尔逻辑成为航空航天与芯片形式化验证的标准工具。",
+        "external_impact": "快速排序及其变体内置于几乎所有主流编程语言标准库，支撑全球数据检索与系统软件运行。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-052）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-052",
+            "citation": "Hoare, C. A. R. Quicksort. The Computer Journal, 1962, 5(1): 10–16; An Axiomatic Basis for Computer Programming. Communications of the ACM, 1969, 12(10): 576–580.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "托尼·霍尔"
+      ],
+      "keywords": [
+        "托尼霍尔",
+        "C. A. R. Hoare",
+        "托尼·霍尔"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-hoare.jpg",
+          "caption": "托尼·霍尔历史肖像",
+          "credit": "托尼·霍尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "托尼·霍尔与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1182,6 +1312,38 @@
       "relation_type": "authored_or_led",
       "label": "开创计算机图形学、CAD 与对象模板实例抽象",
       "note": "Sketchpad 首次让人类以可视化图形对象直接与计算机对话。"
+    },
+    {
+      "id": "e-supp2-051-1",
+      "source": "sci-cs-hamming",
+      "target": "sci-cs-nyquist-hartley",
+      "relation_type": "built_on",
+      "label": "夯实数字可靠传输",
+      "note": "在早期通信理论基础上以几何距离构造实用自动纠错码"
+    },
+    {
+      "id": "e-supp2-051-2",
+      "source": "sci-cs-hamming",
+      "target": "sci-cs-cerf-kahn",
+      "relation_type": "verified_or_enabled",
+      "label": "保障分组网络数据完整",
+      "note": "纠错与校验编码成为现代数字网络可靠传输的底层基石"
+    },
+    {
+      "id": "e-supp2-052-1",
+      "source": "sci-cs-hoare",
+      "target": "sci-cs-dijkstra",
+      "relation_type": "parallel_with",
+      "label": "共筑结构化程序验证",
+      "note": "与戴克斯特拉共同开创算法严谨化与程序公理化验证学派"
+    },
+    {
+      "id": "e-supp2-052-2",
+      "source": "sci-cs-hoare",
+      "target": "sci-cs-knuth",
+      "relation_type": "verified_or_enabled",
+      "label": "成为算法分析典范",
+      "note": "快速排序成为高德纳《计算机程序设计艺术》核心剖析案例"
     }
   ]
 }

@@ -1009,6 +1009,71 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-bio-wilson",
+      "title": "爱德华·威尔逊",
+      "english_title": "Edward O. Wilson",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "biology",
+      "year": 1975,
+      "end_year": 1998,
+      "year_display": "1929–2021（《社会生物学》 1975 / 生物多样性之父）",
+      "region": "western",
+      "branches": [
+        "evolution_ecology",
+        "neuroscience_behavior"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "astronomy_earth"
+      ],
+      "summary": "美国博物学家与蚂蚁学泰斗，与麦克阿瑟共创岛屿生物地理学定量理论，1975 年出版《社会生物学》系统研究动物社会行为的演化根源，并普及“生物多样性”理念推动全球生态保护。",
+      "popular_layer": {
+        "background": "20 世纪中叶生态学偏重定性描述，昆虫利他行为与群落物种数量随生境面积变化的机制缺乏统一数学与演化解释。",
+        "core_insight": "威尔逊通过蚂蚁信息素化学通讯研究与佛罗里达红树林小岛清零实验，验证物种迁入与灭绝动态平衡，并把亲缘选择纳入动物社会行为综合框架。",
+        "evolution_chain": "其社会生物学虽在延伸至人类行为时引发激烈学术论争，但岛屿生物地理学与生物多样性倡议已成为现代保护生物学与自然保护区规划的金标准。",
+        "external_impact": "提出“半个地球”保护构想，深刻影响联合国生物多样性公约与全球自然保护地网络建设。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-039）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-039",
+            "citation": "Wilson, E. O. Sociobiology: The New Synthesis. Cambridge, MA: Harvard University Press, 1975; MacArthur, R. H.; Wilson, E. O. The Theory of Island Biogeography, 1967.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型与宇宙",
+        "科学家",
+        "爱德华·威尔逊"
+      ],
+      "keywords": [
+        "爱德华威尔逊",
+        "Edward O. Wilson",
+        "爱德华·威尔逊"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-wilson.jpg",
+          "caption": "爱德华·威尔逊历史肖像",
+          "credit": "爱德华·威尔逊历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era07-recombinant-pcr-genome.svg",
+          "caption": "爱德华·威尔逊与标准模型与宇宙核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1195,6 +1260,22 @@
       "relation_type": "authored_or_led",
       "label": "打通染色体稳定性、细胞衰老与肿瘤分子机制",
       "note": "端粒与端粒酶成为当代抗衰老与肿瘤生物学核心靶点。"
+    },
+    {
+      "id": "e-supp2-039-1",
+      "source": "sci-bio-wilson",
+      "target": "sci-bio-mayr",
+      "relation_type": "built_on",
+      "label": "定量化岛屿生态演化",
+      "note": "在迈尔群岛进化综合基础上建立岛屿生物地理学平衡模型"
+    },
+    {
+      "id": "e-supp2-039-2",
+      "source": "sci-bio-wilson",
+      "target": "sci-bio-carson",
+      "relation_type": "built_on",
+      "label": "推动全球生物多样性保护",
+      "note": "接棒卡逊环保觉醒，将生物多样性推向全球保护科学中心"
     }
   ]
 }

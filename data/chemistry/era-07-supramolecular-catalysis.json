@@ -898,6 +898,71 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-chem-prigogine",
+      "title": "伊利亚·普里戈金",
+      "english_title": "Ilya Prigogine",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "chemistry",
+      "year": 1977,
+      "end_year": 1995,
+      "year_display": "1917–2003（耗散结构理论 1967–1977 / 1977 诺奖）",
+      "region": "western",
+      "branches": [
+        "physical_electrochemistry",
+        "catalysis_supramolecular"
+      ],
+      "impact_domains": [
+        "biology",
+        "philosophy_worldview"
+      ],
+      "summary": "俄裔比利时物理化学家，创立远离平衡态的非平衡热力学与“耗散结构”理论，证明开放系统通过持续与外界交换物质和能量，可在混沌涨落中自发涌现高度有序结构。",
+      "popular_layer": {
+        "background": "经典热力学第二定律断言孤立系统熵增走向无序热寂，长期以来难以解释生命体、化学振荡反应与生态演化为何能越演化越有序。",
+        "core_insight": "普里戈金指出远离平衡态的开放非线性系统在跨越临界分岔点后，微小涨落可被放大并锁定为稳定的时空自组织“耗散结构”，如 BZ 化学振荡波。",
+        "evolution_chain": "耗散结构理论与哈肯协同学、混沌理论合流，成为当代复杂性科学、系统生物学与自组织材料化学的核心基石。",
+        "external_impact": "为理解细胞代谢自组织、气候突变临界点乃至城市与经济复杂演化提供了全新热力学视角。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-045）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-045",
+            "citation": "Prigogine, I.; Nicolis, G. Self-Organization in Nonequilibrium Systems: From Dissipative Structures to Order through Fluctuations. New York: Wiley, 1977.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型与宇宙",
+        "科学家",
+        "伊利亚·普里戈金"
+      ],
+      "keywords": [
+        "伊利亚普里戈金",
+        "Ilya Prigogine",
+        "伊利亚·普里戈金"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-prigogine.jpg",
+          "caption": "伊利亚·普里戈金历史肖像",
+          "credit": "伊利亚·普里戈金历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era07-c60-liion-supra.svg",
+          "caption": "伊利亚·普里戈金与标准模型与宇宙核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1108,6 +1173,22 @@
       "relation_type": "built_on",
       "label": "分子轨道概念落地为 HOMO/LUMO 化学反应预言",
       "note": "福井谦一前线轨道与霍夫曼对称守恒将量子轨道直接交给有机合成家。"
+    },
+    {
+      "id": "e-supp2-045-1",
+      "source": "sci-chem-prigogine",
+      "target": "sci-chem-gibbs",
+      "relation_type": "built_on",
+      "label": "拓展至远离平衡态",
+      "note": "把吉布斯平衡热力学推广至开放非线性自组织体系"
+    },
+    {
+      "id": "e-supp2-045-2",
+      "source": "sci-chem-prigogine",
+      "target": "sci-chem-lehn",
+      "relation_type": "parallel_with",
+      "label": "呼应分子自组装序",
+      "note": "与超分子化学从非平衡与自组装两条路径揭示有序涌现"
     }
   ]
 }

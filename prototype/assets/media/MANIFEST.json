@@ -220,7 +220,7 @@
     "filename": "sci-coulomb.jpg",
     "source": "Charles-Augustin de Coulomb",
     "credit": "夏尔·库仑历史肖像，公有领域（Wikimedia Commons）",
-    "bytes": 170480,
+    "bytes": 31364,
     "status": "cached"
   },
   {
@@ -458,7 +458,7 @@
     "filename": "brk-lhc-atlas.jpg",
     "source": "Large Hadron Collider",
     "credit": "欧洲核子研究中心大型强子对撞机（CERN），开放许可（Wikimedia Commons）",
-    "bytes": 15090,
+    "bytes": 15004,
     "status": "cached"
   },
   {
@@ -2117,7 +2117,7 @@
     "filename": "sci-hamilton.jpg",
     "source": "William Rowan Hamilton",
     "credit": "哈密顿历史照片，公有领域（Wikimedia Commons）",
-    "bytes": 89902,
+    "bytes": 39507,
     "status": "cached"
   },
   {
@@ -2255,11 +2255,10 @@
   },
   {
     "filename": "sci-math-diophantus.jpg",
-    "source": "commons:Diophantus-cover.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Diophantus-cover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "Diophantus",
     "credit": "丢番图《算术》扉页，公有领域（Wikimedia Commons）",
     "bytes": 72091,
-    "status": "downloaded"
+    "status": "cached"
   },
   {
     "filename": "sci-math-jacobi.jpg",
@@ -2490,6 +2489,385 @@
     "source": "John Hopfield",
     "credit": "约翰·霍普菲尔德公开照片，开放许可（Wikimedia Commons）",
     "bytes": 27215,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-doppler.jpg",
+    "source": "Christian Doppler",
+    "credit": "克里斯蒂安·多普勒历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 44857,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-foucault.jpg",
+    "source": "Léon Foucault",
+    "credit": "莱昂·傅科历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 28390,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-tyndall.jpg",
+    "source": "John Tyndall",
+    "credit": "约翰·丁达尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 31978,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-stefan.jpg",
+    "source": "Josef Stefan",
+    "credit": "约瑟夫·斯忒藩历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 31462,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-mach.jpg",
+    "source": "Ernst Mach",
+    "credit": "恩斯特·马赫历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 38042,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-michelson.jpg",
+    "source": "Albert A. Michelson",
+    "credit": "阿尔伯特·迈克耳孙历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 29354,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-pierre-curie.jpg",
+    "source": "Pierre Curie",
+    "credit": "皮埃尔·居里历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 41728,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-onnes.jpg",
+    "source": "Heike Kamerlingh Onnes",
+    "credit": "海克·卡末林·昂内斯历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 25234,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-laue.jpg",
+    "source": "Max von Laue",
+    "credit": "马克斯·冯·劳厄历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 65973,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-bragg.jpg",
+    "source": "William Lawrence Bragg",
+    "credit": "威廉·亨利·布拉格与威廉·劳伦斯·布拉格历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 61370,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-sommerfeld.jpg",
+    "source": "Arnold Sommerfeld",
+    "credit": "阿诺·索末菲历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 34790,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-compton.jpg",
+    "source": "Arthur Compton",
+    "credit": "阿瑟·康普顿历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 43581,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-carl-anderson.jpg",
+    "source": "Carl David Anderson",
+    "credit": "卡尔·安德森历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 38955,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-yukawa.jpg",
+    "source": "Hideki Yukawa",
+    "credit": "汤川秀树历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 34802,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-wigner.jpg",
+    "source": "Eugene Wigner",
+    "credit": "尤金·维格纳历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 63685,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-td-lee.jpg",
+    "source": "Tsung-Dao Lee",
+    "credit": "李政道历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 56270,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-townes.jpg",
+    "source": "Charles H. Townes",
+    "credit": "查尔斯·汤斯历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 28329,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-kenneth-wilson.jpg",
+    "source": "Kenneth G. Wilson",
+    "credit": "肯尼斯·威尔逊历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 14598,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-thooft.jpg",
+    "source": "Gerard 't Hooft",
+    "credit": "杰拉德·特·胡夫特历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 33420,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-glashow-salam.jpg",
+    "source": "Abdus Salam",
+    "credit": "谢尔登·格拉肖与阿卜杜勒·萨拉姆历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 40010,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-klitzing.jpg",
+    "source": "Klaus von Klitzing",
+    "credit": "克劳斯·冯·克利青历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 32695,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-guth.jpg",
+    "source": "Alan Guth",
+    "credit": "阿兰·古斯历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 47526,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-thales.jpg",
+    "source": "Thales of Miletus",
+    "credit": "米利都的泰勒斯历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 37663,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-eudoxus.jpg",
+    "source": "commons:Eudoxos, Sphärenmodell.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Eudoxos%2C_Sph%C3%A4renmodell.jpg/500px-Eudoxos%2C_Sph%C3%A4renmodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "欧多克索斯同心球天体模型历史图版，公有领域（Wikimedia Commons）",
+    "bytes": 42846,
+    "status": "downloaded"
+  },
+  {
+    "filename": "sci-math-desargues.jpg",
+    "source": "Girard Desargues",
+    "credit": "吉拉德·笛沙格历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 44806,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-germain.jpg",
+    "source": "Sophie Germain",
+    "credit": "索菲·热尔曼历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 25090,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-klein.jpg",
+    "source": "Felix Klein",
+    "credit": "菲利克斯·克莱因历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 696355,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-lie.jpg",
+    "source": "Sophus Lie",
+    "credit": "索菲斯·李历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 37097,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-hardy-littlewood.jpg",
+    "source": "G. H. Hardy",
+    "credit": "戈弗雷·哈罗德·哈代与约翰·利特尔伍德历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 50025,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-weyl.jpg",
+    "source": "Hermann Weyl",
+    "credit": "赫尔曼·外尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 23556,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-weil.jpg",
+    "source": "André Weil",
+    "credit": "安德烈·韦伊历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 7420,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-math-deligne.jpg",
+    "source": "Pierre Deligne",
+    "credit": "皮埃尔·德利涅历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 39057,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-bio-haeckel.jpg",
+    "source": "Ernst Haeckel",
+    "credit": "恩斯特·海克尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 42006,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-bio-weismann.jpg",
+    "source": "August Weismann",
+    "credit": "奥古斯特·魏斯曼历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 34427,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-bio-winogradsky.jpg",
+    "source": "Sergei Winogradsky",
+    "credit": "谢尔盖·维诺格拉茨基历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 35143,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-bio-de-vries.jpg",
+    "source": "Hugo de Vries",
+    "credit": "休戈·德·弗里斯历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 54153,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-bio-mayr.jpg",
+    "source": "Ernst Mayr",
+    "credit": "恩斯特·迈尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 22997,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-bio-levi-montalcini.jpg",
+    "source": "Rita Levi-Montalcini",
+    "credit": "丽塔·莱维-蒙塔尔奇尼历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 88046,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-bio-wilson.jpg",
+    "source": "E. O. Wilson",
+    "credit": "爱德华·威尔逊历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 19125,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-chem-cannizzaro.jpg",
+    "source": "Stanislao Cannizzaro",
+    "credit": "斯坦尼斯劳·坎尼扎罗历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 36579,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-chem-bunsen.jpg",
+    "source": "Robert Bunsen",
+    "credit": "罗伯特·本生历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 21816,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-chem-ostwald.jpg",
+    "source": "Wilhelm Ostwald",
+    "credit": "威廉·奥斯特瓦尔德历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 35941,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-chem-vant-hoff.jpg",
+    "source": "Jacobus Henricus van 't Hoff",
+    "credit": "雅各布斯·范特霍夫历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 35414,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-chem-hahn.jpg",
+    "source": "Otto Hahn",
+    "credit": "奥托·哈恩历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 52446,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-chem-prigogine.jpg",
+    "source": "Ilya Prigogine",
+    "credit": "伊利亚·普里戈金历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 40025,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-romer.jpg",
+    "source": "Ole Rømer",
+    "credit": "奥勒·罗默历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 31445,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-hertzsprung-russell.jpg",
+    "source": "Henry Norris Russell",
+    "credit": "埃纳尔·赫茨普龙与亨利·诺里斯·罗素历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 45777,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-eddington.jpg",
+    "source": "Arthur Eddington",
+    "credit": "阿瑟·爱丁顿历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 35842,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-urey.jpg",
+    "source": "Harold Urey",
+    "credit": "哈罗德·尤里历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 22361,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-astro-manabe.jpg",
+    "source": "Syukuro Manabe",
+    "credit": "真锅淑郎历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 35594,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-cs-hamming.jpg",
+    "source": "Richard Hamming",
+    "credit": "理查德·汉明历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 68230,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-cs-hoare.jpg",
+    "source": "Tony Hoare",
+    "credit": "托尼·霍尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 19416,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-cs-rsa.jpg",
+    "source": "Ron Rivest",
+    "credit": "罗恩·里维斯特、阿迪·沙米尔与伦纳德·阿德曼历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 38330,
+    "status": "cached"
+  },
+  {
+    "filename": "sci-cs-pearl.jpg",
+    "source": "Judea Pearl",
+    "credit": "朱迪亚·珀尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+    "bytes": 27309,
     "status": "cached"
   }
 ]

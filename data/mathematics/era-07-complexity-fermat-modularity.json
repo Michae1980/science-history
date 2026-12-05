@@ -949,6 +949,71 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-math-deligne",
+      "title": "皮埃尔·德利涅",
+      "english_title": "Pierre Deligne",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1974,
+      "end_year": 1995,
+      "year_display": "1944–（攻克韦伊猜想 1974 / 1978 菲尔兹奖 / 2013 阿贝尔奖）",
+      "region": "western",
+      "branches": [
+        "differential_algebraic_geometry",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "比利时代数几何大师，格罗滕迪克最耀眼门生，1974 年凭借精妙绝伦的证明彻底攻克压轴的“韦伊猜想”有限域黎曼假说，并创立混合霍奇理论与德利涅—芒福德紧化。",
+      "popular_layer": {
+        "background": "格罗滕迪克虽为韦伊猜想铸就了宏大的平展上同调武器库，但最核心的“特征值绝对值界”仍受阻于悬而未决的标准猜想。",
+        "core_insight": "德利涅出人意料地绕过标准猜想，结合兰金技巧、莱夫谢茨笔与模形式工具一举攻克最后堡垒，并顺带证明了困扰数论界近六十年的拉马努金猜想。",
+        "evolution_chain": "其混合霍奇结构与权重滤过成为连接算术、拓扑与弦论镜像对称的核心桥梁，囊括菲尔兹奖、沃尔夫奖与阿贝尔奖大满贯。",
+        "external_impact": "推动算术几何、拉马努金图扩展网络与当代理论物理紧化空间研究。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-032）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-032",
+            "citation": "Deligne, P. La conjecture de Weil : I. Publications Mathématiques de l'IHÉS, 1974, 43: 273–307.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型与宇宙",
+        "科学家",
+        "皮埃尔·德利涅"
+      ],
+      "keywords": [
+        "皮埃尔德利涅",
+        "Pierre Deligne",
+        "皮埃尔·德利涅"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-deligne.jpg",
+          "caption": "皮埃尔·德利涅历史肖像",
+          "credit": "皮埃尔·德利涅历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "皮埃尔·德利涅与标准模型与宇宙核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1143,6 +1208,22 @@
       "relation_type": "catalyzed",
       "label": "微分拓扑与复动力系统深刻影响低维流形学派",
       "note": "米尔诺与瑟斯顿共同将低维拓扑与全纯动力系统推向当代几何前沿。"
+    },
+    {
+      "id": "e-supp2-032-1",
+      "source": "sci-math-deligne",
+      "target": "sci-math-grothendieck",
+      "relation_type": "built_on",
+      "label": "完成概形上同调大考",
+      "note": "运用格罗滕迪克平展上同调体系攻克韦伊猜想"
+    },
+    {
+      "id": "e-supp2-032-2",
+      "source": "sci-math-deligne",
+      "target": "sci-math-weil",
+      "relation_type": "verified_or_enabled",
+      "label": "证明韦伊压轴猜想",
+      "note": "彻底解决韦伊 1949 年提出的有限域黎曼假说"
     }
   ]
 }

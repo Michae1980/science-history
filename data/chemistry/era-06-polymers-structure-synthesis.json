@@ -1158,6 +1158,71 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-chem-hahn",
+      "title": "奥托·哈恩",
+      "english_title": "Otto Hahn",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "chemistry",
+      "year": 1938,
+      "end_year": 1955,
+      "year_display": "1879–1968（核裂变化学发现 1938 / 1944 诺奖）",
+      "region": "western",
+      "branches": [
+        "inorganic_periodic",
+        "analytical_quantitative"
+      ],
+      "impact_domains": [
+        "physics",
+        "military_geopolitics"
+      ],
+      "summary": "德国放射化学之父，1938 年底与斯特拉斯曼以超痕量放化分离手段在慢中子轰击铀的产物中确证轻元素钡的存在，意外揭开重核裂变之门并获 1944 年诺贝尔化学奖。",
+      "popular_layer": {
+        "background": "费米中子轰击铀后，全球核科学家普遍以为生成了原子序数大于 92 的“超铀元素”，无人料到坚固的铀原子核会被慢中子一劈为二。",
+        "core_insight": "哈恩凭借三十年放射化学经验，通过反复分步结晶排除镭同位素可能，无可辩驳地证明产物就是原子序数仅 56 的钡元素。",
+        "evolution_chain": "他第一时间致信流亡瑞典的长期搭档莉泽·迈特纳，迈特纳与弗里施随即给出液滴模型核裂变物理解释，直接引爆全球核能与核武器时代。",
+        "external_impact": "放射化学分离技术亦成为核医学同位素制备、乏燃料后处理与环境放射性监测的核心方法。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-044）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-044",
+            "citation": "Hahn, O.; Strassmann, F. Über den Nachweis und das Verhalten der bei der Bestrahlung des Urans mittels Neutronen entstehenden Erdalkalimetalle. Die Naturwissenschaften, 1939, 27(1): 11–15.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "奥托·哈恩"
+      ],
+      "keywords": [
+        "奥托哈恩",
+        "Otto Hahn",
+        "奥托·哈恩"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-hahn.jpg",
+          "caption": "奥托·哈恩历史肖像",
+          "credit": "奥托·哈恩历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era06-hybrid-polymer.svg",
+          "caption": "奥托·哈恩与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1368,6 +1433,22 @@
       "relation_type": "parallel_with",
       "label": "离域分子轨道解释氧气顺磁性与分子激发光谱",
       "note": "分子轨道方法成为现代计算机量子化学仿真最核心的算法框架。"
+    },
+    {
+      "id": "e-supp2-044-1",
+      "source": "sci-chem-hahn",
+      "target": "sci-chem-soddy",
+      "relation_type": "built_on",
+      "label": "深化放射同位素化学",
+      "note": "延续索迪同位素放射化学传统开展重核衰变鉴定"
+    },
+    {
+      "id": "e-supp2-044-2",
+      "source": "sci-chem-hahn",
+      "target": "sci-chem-seaborg",
+      "relation_type": "catalyzed",
+      "label": "开启锕系与核化学时代",
+      "note": "核裂变与超铀鉴别直接推动西博格系统发现锕系元素"
     }
   ]
 }

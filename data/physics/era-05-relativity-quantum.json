@@ -1725,6 +1725,396 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-pierre-curie",
+      "title": "皮埃尔·居里",
+      "english_title": "Pierre Curie",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1895,
+      "end_year": 1906,
+      "year_display": "1859–1906（居里定律 1895 / 1903 诺奖）",
+      "region": "western",
+      "branches": [
+        "magnetism_electricity",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "engineering_materials"
+      ],
+      "summary": "法国物理学家，发现晶体压电效应、顺磁居里定律与铁磁相变居里温度，提出物理对称性居里原理，并与玛丽·居里共同发现钋和镭并开创放射学。",
+      "popular_layer": {
+        "background": "19 世纪末晶体电学与磁性随温度变化的规律尚缺统一法则，铀矿异常辐射的物理本质也等待精密电测仪器揭示。",
+        "core_insight": "皮埃尔发明高灵敏度石英压电静电计，既揭示铁磁体跨越临界温度转为顺磁的相变规律，又定量测出镭元素持续释热与辐射强度。",
+        "evolution_chain": "其对称性原理与磁相变研究成为凝聚态物理基石，与玛丽·居里共创的放射性测量方法开启了原子核物理时代。",
+        "external_impact": "压电晶体广泛应用于石英表、声呐、超声探头与精密微位移致动器。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-007）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-007",
+            "citation": "Curie, P. Propriétés magnétiques des corps à diverses températures. Annales de Chimie et de Physique, 1895, 5: 289–405.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "皮埃尔·居里"
+      ],
+      "keywords": [
+        "皮埃尔居里",
+        "Pierre Curie",
+        "皮埃尔·居里"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-pierre-curie.jpg",
+          "caption": "皮埃尔·居里历史肖像",
+          "credit": "皮埃尔·居里历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "皮埃尔·居里与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-onnes",
+      "title": "海克·卡末林·昂内斯",
+      "english_title": "Heike Kamerlingh Onnes",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1911,
+      "end_year": 1926,
+      "year_display": "1853–1926（发现超导 1911 / 1913 诺奖）",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "thermodynamics_pneumatics"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "medicine_health"
+      ],
+      "summary": "荷兰低温物理奠基人，1908 年率先液化地球最后一种“永久气体”氦气，1911 年在 4.2 K 下观测到固态汞电阻骤降为零，意外开启宏观量子超导新纪元。",
+      "popular_layer": {
+        "background": "19 世纪末氢与氧相继液化后，唯有氦气难以触及液化点，金属在绝对零度附近的电阻行为存在完全相反的理论预言。",
+        "core_insight": "昂内斯在莱顿大学建成工业级低温实验室，将液氦冷却至 4.2 K 时发现水银电阻彻底消失，命名为超导态。",
+        "evolution_chain": "这一无法用经典电子论解释的奇异现象悬案长达 46 年，直至 1957 年巴丁等人的 BCS 微观理论方才彻底破译。",
+        "external_impact": "超导强磁场支撑当代医院核磁共振成像 MRI、大型强子对撞机 LHC 磁体与磁悬浮交通研发。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-008）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-008",
+            "citation": "Kamerlingh Onnes, H. Further experiments with liquid helium. D. On the change of electrical resistance of pure metals at very low temperatures, etc. V. The disappearance of the resistance of mercury. Communications from the Physical Laboratory at the University of Leiden, 1911, 122b.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "海克·卡末林·昂内斯"
+      ],
+      "keywords": [
+        "海克卡末林昂内斯",
+        "Heike Kamerlingh Onnes",
+        "海克·卡末林·昂内斯"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-onnes.jpg",
+          "caption": "海克·卡末林·昂内斯历史肖像",
+          "credit": "海克·卡末林·昂内斯历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "海克·卡末林·昂内斯与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-laue",
+      "title": "马克斯·冯·劳厄",
+      "english_title": "Max von Laue",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1912,
+      "end_year": 1932,
+      "year_display": "1879–1960（晶体 X 射线衍射 1912 / 1914 诺奖）",
+      "region": "western",
+      "branches": [
+        "optics",
+        "condensed_matter"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "biology"
+      ],
+      "summary": "德国理论与实验物理学家，1912 年敏锐构想以晶体规则原子点阵充当三维光栅，成功拍下硫酸铜晶体 X 射线衍射斑点，一举证实 X 射线波动性与晶体周期点阵结构。",
+      "popular_layer": {
+        "background": "伦琴发现 X 射线十余年后，学界仍争论它究竟是极短波长的电磁波还是高速粒子流，晶体内部原子是否规则排列也无直接眼证。",
+        "core_insight": "劳厄意识到晶体原子间距恰好与 X 射线波长同量级，指导助手照射晶体后在底片上呈现对称衍射斑点，一石二鸟破解两大悬案。",
+        "evolution_chain": "该发现立刻点燃布拉格父子的晶体结构解析革命，进而成为物理学、化学与结构生物学洞察微观原子排布的通用眼睛。",
+        "external_impact": "X 射线衍射成为半导体晶圆检测、药物分子构型分析与蛋白质结构测定的核心支柱。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-009）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-009",
+            "citation": "Friedrich, W.; Knipping, P.; Laue, M. Interferenz-Erscheinungen bei Röntgenstrahlen. Sitzungsberichte der Königlich Bayerischen Akademie der Wissenschaften, 1912: 303–322.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "马克斯·冯·劳厄"
+      ],
+      "keywords": [
+        "马克斯冯劳厄",
+        "Max von Laue",
+        "马克斯·冯·劳厄"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-laue.jpg",
+          "caption": "马克斯·冯·劳厄历史肖像",
+          "credit": "马克斯·冯·劳厄历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "马克斯·冯·劳厄与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bragg",
+      "title": "威廉·亨利·布拉格与威廉·劳伦斯·布拉格",
+      "english_title": "William Henry & William Lawrence Bragg",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1913,
+      "end_year": 1932,
+      "year_display": "1862–1942 / 1890–1971（布拉格定律 1913 / 1915 诺奖）",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "measurement_instruments"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "biology"
+      ],
+      "summary": "英国物理学家父子，1913 年提出简洁优美的布拉格衍射定律 2d sinθ = nλ 并研制 X 射线光谱仪，率先测定食盐与金刚石原子坐标，共同奠基现代 X 射线晶体学。",
+      "popular_layer": {
+        "background": "劳厄衍射斑点虽证实晶体周期性，但三维衍射几何极为复杂，尚无法直接反推出具体物质的原子空间坐标。",
+        "core_insight": "年仅 22 岁的儿子劳伦斯将衍射化繁为简为晶面镜面反射相长干涉条件，父亲亨利则打造高精度 X 射线谱仪，联手解出首个晶体原子结构。",
+        "evolution_chain": "劳伦斯后执掌卡文迪许实验室，直接扶持沃森、克里克与佩鲁茨团队用 X 射线衍射解开 DNA 双螺旋与血红蛋白三维结构。",
+        "external_impact": "奠定现代材料科学、矿物学与结构分子生物学的原子级解析方法论。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-010）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-010",
+            "citation": "Bragg, W. H.; Bragg, W. L. The Reflection of X-rays by Crystals. Proceedings of the Royal Society A, 1913, 88(605): 428–438.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "威廉·亨利·布拉格"
+      ],
+      "keywords": [
+        "威廉亨利布拉格与威廉劳伦斯布拉格",
+        "William Henry & William Lawrence Bragg",
+        "威廉·亨利·布拉格与威廉·劳伦斯·布拉格"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bragg.jpg",
+          "caption": "威廉·亨利·布拉格与威廉·劳伦斯·布拉格历史肖像",
+          "credit": "威廉·亨利·布拉格与威廉·劳伦斯·布拉格历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "威廉·亨利·布拉格与威廉·劳伦斯·布拉格与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-sommerfeld",
+      "title": "阿诺·索末菲",
+      "english_title": "Arnold Sommerfeld",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1916,
+      "end_year": 1932,
+      "year_display": "1868–1951（精细结构常数 1916）",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "condensed_matter"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "德国理论物理一代宗师，将相对论与椭圆轨道引入玻尔原子模型并导出无量纲精细结构常数 α ≈ 1/137，同时以慕尼黑学派培养出海森堡、泡利、贝特、德拜等 7 位诺奖得主。",
+      "popular_layer": {
+        "background": "玻尔 1913 年圆形轨道氢原子模型无法解释光谱精细分裂与塞曼效应，旧量子论亟需向多自由度与相对论方向推广。",
+        "core_insight": "索末菲引入角量子数与磁量子数及相对论质量修正，精确复现氢原子光谱精细结构，晚年又用费米统计重塑金属自由电子论。",
+        "evolution_chain": "虽获 84 次诺奖提名却终身未获奖，但他以严密数学物理风格与卓越育人体系塑造了整整一代量子力学核心奠基人。",
+        "external_impact": "其金属自由电子论与无线电波传播理论深刻影响半导体物理与现代天线工程。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-011）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-011",
+            "citation": "Sommerfeld, A. Zur Quantentheorie der Spektrallinien. Annalen der Physik, 1916, 356(17): 1–94.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "阿诺·索末菲"
+      ],
+      "keywords": [
+        "阿诺索末菲",
+        "Arnold Sommerfeld",
+        "阿诺·索末菲"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-sommerfeld.jpg",
+          "caption": "阿诺·索末菲历史肖像",
+          "credit": "阿诺·索末菲历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "阿诺·索末菲与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-compton",
+      "title": "阿瑟·康普顿",
+      "english_title": "Arthur Holly Compton",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1923,
+      "end_year": 1932,
+      "year_display": "1892–1962（康普顿散射 1923 / 1927 诺奖）",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "optics"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "astronomy_earth"
+      ],
+      "summary": "美国实验物理学家，1923 年发现 X 射线经石墨电子散射后波长变长，并以光子与电子台球式弹性碰撞精确解释，给予爱因斯坦光量子假说决定性实证。",
+      "popular_layer": {
+        "background": "尽管光电效应支持光能量量子化，但在 1920 年代初包括玻尔在内的众多物理学家仍怀疑自由传播的光是否真正具有粒子动量。",
+        "core_insight": "康普顿测出散射 X 射线波长增量仅取决于散射角，证明单个光子不仅携带能量 hν，也像实体微粒般携带动量 h/λ。",
+        "evolution_chain": "康普顿散射彻底打消学界对光量子实在性的最后疑虑，并推动德布罗意大胆提出电子等实物粒子亦具波动性的对称构想。",
+        "external_impact": "成为高能天体物理观测、核医学放射剂量计算与辐射防护设计的基本散射过程。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-012）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-012",
+            "citation": "Compton, A. H. A Quantum Theory of the Scattering of X-rays by Light Elements. Physical Review, 1923, 21(5): 483–502.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "阿瑟·康普顿"
+      ],
+      "keywords": [
+        "阿瑟康普顿",
+        "Arthur Holly Compton",
+        "阿瑟·康普顿"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-compton.jpg",
+          "caption": "阿瑟·康普顿历史肖像",
+          "credit": "阿瑟·康普顿历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "阿瑟·康普顿与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -2135,6 +2525,102 @@
       "relation_type": "built_on",
       "label": "综合不相容原理与自旋共创费米—狄拉克统计",
       "note": "狄拉克与费米独立导出半整数自旋粒子统计规律，与玻色统计并立。"
+    },
+    {
+      "id": "e-supp2-007-1",
+      "source": "sci-pierre-curie",
+      "target": "sci-curie",
+      "relation_type": "parallel_with",
+      "label": "共创放射性物理",
+      "note": "与玛丽·居里合作发现钋和镭并同获 1903 诺奖"
+    },
+    {
+      "id": "e-supp2-007-2",
+      "source": "sci-pierre-curie",
+      "target": "sci-becquerel",
+      "relation_type": "built_on",
+      "label": "定量深化放射研究",
+      "note": "自制压电静电计把贝克勒尔的偶然发现推向定量科学"
+    },
+    {
+      "id": "e-supp2-008-1",
+      "source": "sci-onnes",
+      "target": "sci-kelvin",
+      "relation_type": "built_on",
+      "label": "冲击绝对零度极限",
+      "note": "延续开尔文绝对温标与低温热力学路线实现氦液化"
+    },
+    {
+      "id": "e-supp2-008-2",
+      "source": "sci-onnes",
+      "target": "sci-bardeen",
+      "relation_type": "catalyzed",
+      "label": "催生 BCS 超导理论",
+      "note": "零电阻谜题最终促成巴丁等人提出电子配对 BCS 理论"
+    },
+    {
+      "id": "e-supp2-009-1",
+      "source": "sci-laue",
+      "target": "sci-roentgen",
+      "relation_type": "built_on",
+      "label": "揭示 X 射线波动本质",
+      "note": "用晶体衍射证实伦琴发现的 X 射线属于短波电磁波"
+    },
+    {
+      "id": "e-supp2-009-2",
+      "source": "sci-laue",
+      "target": "sci-bragg",
+      "relation_type": "catalyzed",
+      "label": "点燃 X 射线晶体学",
+      "note": "劳厄斑点直接激发布拉格父子导出布拉格衍射公式"
+    },
+    {
+      "id": "e-supp2-010-1",
+      "source": "sci-bragg",
+      "target": "sci-laue",
+      "relation_type": "built_on",
+      "label": "化繁为简解析晶体",
+      "note": "将劳厄三维衍射简化为可反演原子坐标的布拉格定律"
+    },
+    {
+      "id": "e-supp2-010-2",
+      "source": "sci-bragg",
+      "target": "sci-pauli",
+      "relation_type": "verified_or_enabled",
+      "label": "支撑固体结构与能带",
+      "note": "原子晶格测定为现代固体量子理论提供实验基础"
+    },
+    {
+      "id": "e-supp2-011-1",
+      "source": "sci-sommerfeld",
+      "target": "sci-bohr",
+      "relation_type": "built_on",
+      "label": "推广玻尔原子模型",
+      "note": "引入椭圆轨道与相对论修正解释光谱精细结构"
+    },
+    {
+      "id": "e-supp2-011-2",
+      "source": "sci-sommerfeld",
+      "target": "sci-heisenberg",
+      "relation_type": "catalyzed",
+      "label": "培育量子核心学派",
+      "note": "在慕尼黑门下培养出海森堡、泡利与贝特等量子巨匠"
+    },
+    {
+      "id": "e-supp2-012-1",
+      "source": "sci-compton",
+      "target": "sci-einstein",
+      "relation_type": "verified_or_enabled",
+      "label": "实证光量子动量",
+      "note": "X 射线散射波长位移确证光子兼具能量与动量"
+    },
+    {
+      "id": "e-supp2-012-2",
+      "source": "sci-compton",
+      "target": "sci-de-broglie",
+      "relation_type": "catalyzed",
+      "label": "助推波粒二象性",
+      "note": "光粒子性坐实后激发德布罗意提出物质波假说"
     }
   ]
 }

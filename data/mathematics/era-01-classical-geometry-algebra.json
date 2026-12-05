@@ -1090,6 +1090,136 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-math-thales",
+      "title": "米利都的泰勒斯",
+      "english_title": "Thales of Miletus",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": -585,
+      "end_year": -546,
+      "year_display": "约前 624–前 546（泰勒斯定理）",
+      "region": "western",
+      "branches": [
+        "classical_geometry",
+        "mathematical_logic_foundations"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "astronomy_earth"
+      ],
+      "summary": "古希腊“七贤”之首与西方科学哲学源头，率先把古埃及与巴比伦经验丈量术升华为逻辑演绎证明，以直径所对圆周角为直角等泰勒斯定理开启公理几何传统。",
+      "popular_layer": {
+        "background": "古埃及尼罗河丈量土地与美索不达米亚天文泥板积累了丰富经验公式，但均停留在实用食谱层面而未追问“为何必然成立”。",
+        "core_insight": "泰勒斯提出几何命题必须经由一般性逻辑论证加以确立，并试图用自然本原而非神话意志解释日食与天地现象。",
+        "evolution_chain": "其演绎精神直接传授给毕达哥拉斯学派，最终在三百年后欧几里得《几何原本》中臻于完备。",
+        "external_impact": "标志人类理性从神话与经验技艺迈向普遍科学证明的文明转折点。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-023）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-023",
+            "citation": "Proclus. A Commentary on the First Book of Euclid's Elements (trans. G. R. Morrow). Princeton University Press, 1970 (preserving Eudemus's History of Geometry on Thales).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "古代与中世纪",
+        "科学家",
+        "米利都的泰勒斯"
+      ],
+      "keywords": [
+        "米利都的泰勒斯",
+        "Thales of Miletus",
+        "米利都的泰勒斯"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-thales.jpg",
+          "caption": "米利都的泰勒斯历史肖像",
+          "credit": "米利都的泰勒斯历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "米利都的泰勒斯与古代与中世纪核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-eudoxus",
+      "title": "欧多克索斯",
+      "english_title": "Eudoxus of Cnidus",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": -370,
+      "end_year": -355,
+      "year_display": "约前 408–前 355（穷竭法与比例论）",
+      "region": "western",
+      "branches": [
+        "classical_geometry",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "physics"
+      ],
+      "summary": "古希腊伯拉图学园最伟大的数学家与天文学家，创立包容无理数的普遍比例论并发明“穷竭法”严格求出圆锥与棱锥体积，堪称两千年前实数完备性与微积分的先驱。",
+      "popular_layer": {
+        "background": "无理数 √2 的发现引发第一次数学危机，毕达哥拉斯派基于整数之比的比例理论彻底崩塌，几何相似与面积证明陷入停滞。",
+        "core_insight": "欧多克索斯用不等式分割巧妙绕开无穷小悖论，构造出适用于一切可公度与不可公度量的比例定义，并用不断逼近的穷竭法严格计算曲边图形体积。",
+        "evolution_chain": "其比例论完整收录于《几何原本》第五卷，阿基米德则借其穷竭法将古代求积推向巅峰，直到 19 世纪戴德金分割才以现代实数论与之遥相呼应。",
+        "external_impact": "他提出的同心球天体运动模型亦是西方数理天文学首个几何化行星理论。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-024）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-024",
+            "citation": "Euclid. Elements, Book V & Book XII (incorporating Eudoxus's theory of proportion and method of exhaustion; trans. T. L. Heath). Cambridge University Press, 1908.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "古代与中世纪",
+        "科学家",
+        "欧多克索斯"
+      ],
+      "keywords": [
+        "欧多克索斯",
+        "Eudoxus of Cnidus",
+        "欧多克索斯"
+      ],
+      "media": [
+        {
+          "type": "plate",
+          "src": "assets/media/sci-math-eudoxus.jpg",
+          "caption": "欧多克索斯同心球天体模型历史图版",
+          "credit": "欧多克索斯同心球天体模型历史图版，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "欧多克索斯与古代与中世纪核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1260,6 +1390,38 @@
       "relation_type": "catalyzed",
       "label": "《算术》页边空白直接触发费马大定理诞生",
       "note": "费马研读丢番图平方和问题时写下 xⁿ+yⁿ≠zⁿ 的百年悬案。"
+    },
+    {
+      "id": "e-supp2-023-1",
+      "source": "sci-math-thales",
+      "target": "sci-math-pythagoras",
+      "relation_type": "catalyzed",
+      "label": "开启古希腊演绎数学",
+      "note": "以逻辑证明传统直接启发毕达哥拉斯学派"
+    },
+    {
+      "id": "e-supp2-023-2",
+      "source": "sci-math-thales",
+      "target": "sci-math-euclid",
+      "relation_type": "catalyzed",
+      "label": "奠基几何公理源流",
+      "note": "泰勒斯几何定理被完整纳入欧几里得《几何原本》"
+    },
+    {
+      "id": "e-supp2-024-1",
+      "source": "sci-math-eudoxus",
+      "target": "sci-math-pythagoras",
+      "relation_type": "built_on",
+      "label": "化解第一次数学危机",
+      "note": "以普遍比例论包容无理数，挽救古希腊几何体系"
+    },
+    {
+      "id": "e-supp2-024-2",
+      "source": "sci-math-eudoxus",
+      "target": "sci-math-euclid",
+      "relation_type": "verified_or_enabled",
+      "label": "铸就《几何原本》第五卷",
+      "note": "欧几里得直接采纳其比例论与穷竭法编入经典体系"
     }
   ]
 }

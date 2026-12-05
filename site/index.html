@@ -4471,13 +4471,13 @@
           <div class="cosmos-stage" id="cosmosStage">
             <canvas class="cosmos-canvas" id="cosmosCanvas"></canvas>
             <div class="cosmos-hud cosmos-hint">
-              <span>✨ <strong>3D 银河时间星柱</strong></span>
-              <span>左古代 → 右现代 · ${state.disciplineId === "all" && ACTIVE_DISCIPLINES.length >= 2 ? "六大学科 360° 旋臂分布" : "科学家外环 360° 立体星壳"} · 上下翻滚 · 左右调斜角</span>
+              <span>✨ <strong>3D 历史星河</strong></span>
+              <span>左古代 → 右现代 · ${state.disciplineId === "all" && ACTIVE_DISCIPLINES.length >= 2 ? "六大学科蜿蜒星流" : "立体星河长流"} · 上下翻滚 · 左右调视角</span>
             </div>
             <div class="cosmos-hud cosmos-era-rail" id="cosmosEraRail">${eraRailBtns}</div>
             <div class="cosmos-hud cosmos-legend">${kindLegend}</div>
             <div class="cosmos-hud cosmos-controls">
-              <button class="cosmos-ctrl-btn ${state.cosmosAutoRotate ? "active" : ""}" id="btnCosmosOrbit" title="开启或暂停星柱自转巡航">巡航</button>
+              <button class="cosmos-ctrl-btn ${state.cosmosAutoRotate ? "active" : ""}" id="btnCosmosOrbit" title="开启或暂停星河自转巡航">巡航</button>
               <button class="cosmos-ctrl-btn ${state.cosmosShowEdges ? "active" : ""}" id="btnCosmosEdges" title="显示或隐藏星座演进连线">星轨</button>
               <button class="cosmos-ctrl-btn active" id="btnCosmosLabels" title="切换星辰名称显示密度">标签: 精简</button>
               <button class="cosmos-ctrl-btn" id="btnCosmosReset" title="重置默认斜向全景视角">复位</button>
@@ -4507,8 +4507,31 @@
         };
         const PHI = 2.399963229728653;
         const GOLD_FRAC = 0.6180339887498949;
-        const CYL_R = 250;
-        const CYL_L = 1240;
+        const CYL_R = 236;
+        const CYL_L = 2160;
+
+        // Organic meandering "River of History" spine & variable elliptical channel
+        function riverStateAt(x, tSec) {
+          const u = Math.max(0, Math.min(1, (x + CYL_L / 2) / CYL_L));
+          const breatheY = tSec ? Math.sin(tSec * 0.45 - u * 5.2) * 5.6 : 0;
+          const breatheZ = tSec ? Math.cos(tSec * 0.36 - u * 4.4) * 4.5 : 0;
+          const cy =
+            Math.sin(u * Math.PI * 2.35 + 0.35) * 82 +
+            Math.cos(u * Math.PI * 4.5 - 0.55) * 26 +
+            breatheY;
+          const cz =
+            Math.cos(u * Math.PI * 2.05 - 0.45) * 74 +
+            Math.sin(u * Math.PI * 3.8 + 0.65) * 22 +
+            breatheZ;
+          // Narrower ancient headwaters -> swelling broad modern delta + organic local swells
+          const widthScale =
+            0.54 +
+            0.58 * Math.pow(u, 0.76) +
+            0.11 * Math.sin(u * Math.PI * 5.6 + 0.3);
+          const ry = CYL_R * widthScale * 0.76;
+          const rz = CYL_R * widthScale * 1.12;
+          return { u, cy, cz, ry, rz, widthScale };
+        }
 
         // Horizontal era bands along X: antiquity at -L/2 (left) -> 21c at +L/2 (right)
         const eraWeights = erasUse.map((e) => Math.sqrt(nodes.filter((n) => n.era_id === e.id).length + 3));
@@ -4552,9 +4575,9 @@
           return band.leftX + pad + r * Math.max(10, band.spanW - pad * 2);
         }
 
-        // Circumference angle around horizontal cylinder:
-        // - All-Science mode: 6 evenly-spaced helical spiral arms across full 360 deg
-        // - Single-Discipline mode: full 360 deg golden-angle phyllotaxis with concentric radial depth
+        // Organic 3D river distribution:
+        // - All-Science mode: 6 interwoven helical currents across full 360 deg
+        // - Single-Discipline mode: full 360 deg golden-angle phyllotaxis with organic volumetric depth
         const sortedNodes = [...nodes].sort((a, b) => a.year - b.year || a.id.localeCompare(b.id));
         const discAllMode = state.disciplineId === "all" && ACTIVE_DISCIPLINES.length >= 2;
         const activeDiscIds = ACTIVE_DISCIPLINES.map((d) => d.id);
@@ -4570,13 +4593,22 @@
         let polySeen = 0;
 
         sortedNodes.forEach((n, idx) => {
-          const x = starXForNode(n);
+          const rawX = starXForNode(n);
+          const h1 = Math.sin((idx + 1) * 19.31 + 3.7) * 43758.5453;
+          const noise1 = h1 - Math.floor(h1);
+          const h2 = Math.sin((idx + 1) * 47.17 + 11.3) * 24634.6345;
+          const noise2 = h2 - Math.floor(h2);
+          const band = eraBands.get(n.era_id);
+          const x = band
+            ? Math.max(band.leftX + 6, Math.min(band.rightX - 6, rawX + (noise2 - 0.5) * 12))
+            : rawX;
+
           const xKey = `${n.era_id}:${Math.round(x / 16)}`;
           const slot = yearBucketSeen.get(xKey) || 0;
           yearBucketSeen.set(xKey, slot + 1);
 
           const xNorm = Math.max(0, Math.min(1, (x + CYL_L / 2) / CYL_L));
-          const helicalTwist = xNorm * Math.PI * 1.15;
+          const helicalTwist = xNorm * Math.PI * 1.25;
           const isPoly = (n.disciplines && n.disciplines.length > 1) || false;
           const discKey = n.primary_discipline || activeDiscIds[0] || "physics";
           const dIdx = discSeen.get(discKey) || 0;
@@ -4591,29 +4623,29 @@
             if (isPoly) {
               const pFrac = ((polySeen * GOLD_FRAC) % 1) - 0.5;
               polySeen += 1;
-              theta = armCenter + discSectorSpan * 0.5 + pFrac * (discSectorSpan * 0.36);
+              theta = armCenter + discSectorSpan * 0.5 + pFrac * (discSectorSpan * 0.42);
             } else {
               const frac = ((dIdx * GOLD_FRAC + slot * 0.17) % 1) - 0.5;
-              theta = armCenter + frac * (discSectorSpan * 0.86);
+              theta = armCenter + frac * (discSectorSpan * 0.92);
             }
           } else {
             const basePhase = kindPhase[n.node_kind] || 0;
-            theta = basePhase + kIdx * PHI + helicalTwist * 0.65 + (slot % 3) * 0.09;
+            theta = basePhase + kIdx * PHI + helicalTwist * 0.72 + (slot % 3) * 0.11;
           }
+          theta += (noise2 - 0.5) * 0.16;
           theta = ((theta % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2);
 
           const tier = n.importance_tier || 3;
           const isSci = n.node_kind === "scientist";
           const isAux = n.node_kind === "milestone" || n.node_kind === "impact";
-          const radialBreath = (((idx * 7) % 5) - 2) * 1.8;
-          const radOffset = isPoly
-            ? 20 + radialBreath * 0.5
+          // Organic volumetric depth inside the river channel (no hard cylindrical boundary wall)
+          const radialFrac = isPoly
+            ? 0.92 + noise1 * 0.24
             : isSci
-              ? (tier === 1 ? 16 : tier === 2 ? 10 : 4) + radialBreath
+              ? (tier === 1 ? 0.74 + noise1 * 0.34 : tier === 2 ? 0.56 + noise1 * 0.38 : 0.42 + noise1 * 0.40)
               : isAux
-                ? (tier <= 2 ? -14 : -20) + radialBreath * 0.7
-                : (tier === 1 ? 1 : -5) + radialBreath * 0.8;
-          const R = CYL_R + radOffset;
+                ? 0.22 + noise1 * 0.46
+                : 0.36 + noise1 * 0.46;
           const color = STAR_COLORS[n.node_kind] || "#93c5fd";
           const discMeta = DISC_MAP.get(discKey);
           const haloTint = discAllMode && discMeta?.color ? discMeta.color : "#60a5fa";
@@ -4627,7 +4659,7 @@
             node: n,
             x,
             theta,
-            R,
+            radialFrac,
             color,
             haloTint,
             tier,
@@ -4647,6 +4679,22 @@
           };
           stars.push(star);
           starById.set(n.id, star);
+        });
+
+        // Animated flowing stardust motes drifting continuously left -> right along the river current
+        const riverMotes = Array.from({ length: 120 }, (_, i) => {
+          const h1 = (Math.sin((i + 1) * 31.7 + 4.1) * 43758.5453) % 1;
+          const h2 = (Math.sin((i + 1) * 73.1 + 9.2) * 24634.6345) % 1;
+          const h3 = (Math.sin((i + 1) * 53.9 + 1.7) * 19283.4712) % 1;
+          return {
+            u0: h1 - Math.floor(h1),
+            speed: 0.008 + (h2 - Math.floor(h2)) * 0.013,
+            theta: (i * PHI) % (Math.PI * 2),
+            radialFrac: 0.16 + (h3 - Math.floor(h3)) * 0.92,
+            size: i % 6 === 0 ? 1.8 : 1.05,
+            alpha: 0.22 + (i % 5) * 0.07,
+            tint: i % 4 === 0 ? "#7dd3fc" : i % 4 === 1 ? "#c4b5fd" : i % 4 === 2 ? "#fef08a" : "#e0f2fe",
+          };
         });
 
         const starEdges = edges
@@ -4678,8 +4726,8 @@
           };
         });
 
-        // Default oblique horizontal perspective (left ancient -> right 21c, angled for 3D depth)
-        const defaultDist = isMobileLayout() ? 1340 : 1040;
+        // Default oblique horizontal perspective (left ancient -> right 21c, panoramic elongated river)
+        const defaultDist = isMobileLayout() ? 1680 : 1360;
         let cylSpin = 0.25;
         let camYaw = -0.26;
         let camPitch = 0.20;
@@ -4721,13 +4769,18 @@
           return { x: cx + x1 * sc, y: cy + y2 * sc, z2, depth, sc };
         }
 
-        function drawCrossSectionRing3D(xPos, radius, cosY, sinY, cosP, sinP, fov, cx, cy, frontStyle, backStyle, frontLW, backLW) {
-          const segs = 44;
+        function drawCrossSectionRing3D(xPos, tSec, scaleMult, cosY, sinY, cosP, sinP, fov, cx, cy, frontStyle, backStyle, frontLW, backLW) {
+          const rs = riverStateAt(xPos, tSec);
+          const ry = rs.ry * scaleMult;
+          const rz = rs.rz * scaleMult;
+          const segs = 48;
           for (let i = 0; i < segs; i++) {
             const a0 = (i / segs) * Math.PI * 2;
             const a1 = ((i + 1) / segs) * Math.PI * 2;
-            const p0 = projectPoint(xPos, radius * Math.sin(a0), radius * Math.cos(a0), cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
-            const p1 = projectPoint(xPos, radius * Math.sin(a1), radius * Math.cos(a1), cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            const w0 = 1 + 0.045 * Math.sin(a0 * 3 + tSec * 1.2);
+            const w1 = 1 + 0.045 * Math.sin(a1 * 3 + tSec * 1.2);
+            const p0 = projectPoint(xPos, rs.cy + ry * w0 * Math.sin(a0), rs.cz + rz * w0 * Math.cos(a0), cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            const p1 = projectPoint(xPos, rs.cy + ry * w1 * Math.sin(a1), rs.cz + rz * w1 * Math.cos(a1), cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
             if (!p0 || !p1) continue;
             const isFront = (p0.z2 + p1.z2) * 0.5 < 15;
             ctx.beginPath();
@@ -4905,7 +4958,7 @@
             lastPy = ev.clientY;
             dragMoved += Math.hypot(dx, dy);
             if (ev.shiftKey) {
-              camTargetX = Math.max(-CYL_L * 0.45, Math.min(CYL_L * 0.45, camTargetX - dx * 0.9));
+              camTargetX = Math.max(-CYL_L * 0.48, Math.min(CYL_L * 0.48, camTargetX - dx * 1.35));
             } else {
               const dSpin = dy * 0.0062;
               const dYaw = dx * 0.0046;
@@ -4952,9 +5005,9 @@
             flyTarget = null;
             if (ev.shiftKey || Math.abs(ev.deltaX) > Math.abs(ev.deltaY)) {
               const delta = Math.abs(ev.deltaX) > Math.abs(ev.deltaY) ? ev.deltaX : ev.deltaY;
-              camTargetX = Math.max(-CYL_L * 0.45, Math.min(CYL_L * 0.45, camTargetX + delta * 0.55));
+              camTargetX = Math.max(-CYL_L * 0.48, Math.min(CYL_L * 0.48, camTargetX + delta * 0.85));
             } else {
-              camDist = Math.max(430, Math.min(1680, camDist + ev.deltaY * 0.72));
+              camDist = Math.max(400, Math.min(2450, camDist + ev.deltaY * 0.85));
             }
           },
           { passive: false }
@@ -4983,7 +5036,7 @@
                 ev.touches[0].clientY - ev.touches[1].clientY
               );
               if (pinchDist > 0) {
-                camDist = Math.max(430, Math.min(1680, camDist - (d - pinchDist) * 1.4));
+                camDist = Math.max(400, Math.min(2450, camDist - (d - pinchDist) * 1.6));
               }
               pinchDist = d;
             }
@@ -5077,45 +5130,120 @@
           }
           ctx.globalAlpha = 1;
 
-          // 2) Horizontal Cylinder Spine & Rotating Longitudinal Meridian Ribs
-          const leftC = projectPoint(-CYL_L / 2, 0, 0, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
-          const rightC = projectPoint(CYL_L / 2, 0, 0, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
-          if (leftC && rightC) {
+          // 2) Flowing Organic "River of History" Nebula Glow, Streamline Ribbons & Drifting Motes
+          // 2A) Volumetric soft nebula riverbed mist along the meandering centerline
+          const nebulaSteps = 32;
+          for (let i = 0; i <= nebulaSteps; i++) {
+            const u = i / nebulaSteps;
+            const nx = -CYL_L / 2 + u * CYL_L;
+            const rs = riverStateAt(nx, t);
+            const np = projectPoint(nx, rs.cy, rs.cz, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            if (!np) continue;
+            const cloudR = Math.max(24, rs.ry * np.sc * 1.45);
+            if (!Number.isFinite(cloudR) || cloudR > Math.max(width, height) * 1.2) continue;
+            const ng = ctx.createRadialGradient(np.x, np.y, 0, np.x, np.y, cloudR);
+            const warmShift = i % 3 === 0 ? "rgba(99, 102, 241, 0.048)" : i % 3 === 1 ? "rgba(56, 189, 248, 0.044)" : "rgba(139, 92, 246, 0.036)";
+            ng.addColorStop(0, warmShift);
+            ng.addColorStop(0.55, "rgba(30, 58, 138, 0.022)");
+            ng.addColorStop(1, "rgba(0, 0, 0, 0)");
+            ctx.fillStyle = ng;
             ctx.beginPath();
-            ctx.moveTo(leftC.x, leftC.y);
-            ctx.lineTo(rightC.x, rightC.y);
-            ctx.strokeStyle = "rgba(125, 211, 252, 0.16)";
-            ctx.lineWidth = 1;
-            ctx.setLineDash([5, 6]);
-            ctx.stroke();
-            ctx.setLineDash([]);
+            ctx.arc(np.x, np.y, cloudR, 0, Math.PI * 2);
+            ctx.fill();
           }
 
-          for (let m = 0; m < 10; m++) {
-            const ang = (m / 10) * Math.PI * 2 + cylSpin;
-            const ry = CYL_R * Math.sin(ang);
-            const rz = CYL_R * Math.cos(ang);
-            const pL = projectPoint(-CYL_L / 2, ry, rz, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
-            const pR = projectPoint(CYL_L / 2, ry, rz, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
-            if (!pL || !pR) continue;
-            const isFront = (pL.z2 + pR.z2) * 0.5 < 10;
+          // 2B) 7 organic meandering streamline ribbons flowing left (ancient) -> right (modern)
+          const streamSegs = 64;
+          for (let sIdx = 0; sIdx < 7; sIdx++) {
+            const baseAng = (sIdx / 7) * Math.PI * 2;
+            const radFrac = 0.36 + (sIdx % 4) * 0.19;
+            const twistRate = 1.2 + (sIdx % 3) * 0.35;
+            const pts = [];
+            for (let k = 0; k <= streamSegs; k++) {
+              const u = k / streamSegs;
+              const sx3 = -CYL_L / 2 + u * CYL_L;
+              const rs = riverStateAt(sx3, t);
+              const ang = baseAng + u * Math.PI * twistRate + cylSpin + Math.sin(u * Math.PI * 3.5 + sIdx) * 0.22;
+              const sy3 = rs.cy + rs.ry * radFrac * Math.sin(ang);
+              const sz3 = rs.cz + rs.rz * radFrac * Math.cos(ang);
+              const pp = projectPoint(sx3, sy3, sz3, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+              if (pp) pts.push(pp);
+            }
+            if (pts.length < 3) continue;
+            ctx.save();
             ctx.beginPath();
-            ctx.moveTo(pL.x, pL.y);
-            ctx.lineTo(pR.x, pR.y);
-            ctx.strokeStyle = isFront ? "rgba(148, 197, 255, 0.12)" : "rgba(148, 197, 255, 0.04)";
-            ctx.lineWidth = 1;
+            ctx.moveTo(pts[0].x, pts[0].y);
+            for (let k = 1; k < pts.length; k++) {
+              ctx.lineTo(pts[k].x, pts[k].y);
+            }
+            const isPulseRibbon = sIdx % 2 === 0;
+            ctx.strokeStyle = isPulseRibbon ? "rgba(125, 211, 252, 0.11)" : "rgba(167, 139, 250, 0.08)";
+            ctx.lineWidth = isPulseRibbon ? 1.1 : 0.85;
             ctx.stroke();
+
+            // Subtle animated luminous current gliding forward along time
+            if (sIdx < 3) {
+              ctx.strokeStyle = sIdx === 0 ? "rgba(186, 230, 253, 0.24)" : "rgba(196, 181, 253, 0.18)";
+              ctx.lineWidth = 1.3;
+              ctx.setLineDash([24, 96]);
+              ctx.lineDashOffset = -(t * (28 + sIdx * 9) + sIdx * 40);
+              ctx.stroke();
+              ctx.setLineDash([]);
+            }
+            ctx.restore();
           }
 
-          // Vertical Era Cross-Section Rings + Top Crest Era Labels
+          // 2C) Animated drifting stardust motes flowing continuously along the river current
+          for (let i = 0; i < riverMotes.length; i++) {
+            const m = riverMotes[i];
+            const u = (m.u0 + t * m.speed) % 1;
+            const mx3 = -CYL_L / 2 + u * CYL_L;
+            const rs = riverStateAt(mx3, t);
+            const ang = m.theta + u * Math.PI * 1.2 + cylSpin;
+            const my3 = rs.cy + rs.ry * m.radialFrac * Math.sin(ang);
+            const mz3 = rs.cz + rs.rz * m.radialFrac * Math.cos(ang);
+            const mp = projectPoint(mx3, my3, mz3, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            if (!mp || mp.x < -20 || mp.x > width + 20 || mp.y < -20 || mp.y > height + 20) continue;
+
+            const fadeEdge = Math.min(1, u * 10, (1 - u) * 10);
+            const depthFade = mp.z2 < 0 ? 1 : Math.max(0.25, 1 - mp.z2 / (CYL_R * 2.2));
+            const alpha = m.alpha * fadeEdge * depthFade;
+            if (alpha <= 0.02) continue;
+
+            // Delicate trailing streak showing left -> right flow
+            const uPrev = Math.max(0, u - 0.009);
+            const px3 = -CYL_L / 2 + uPrev * CYL_L;
+            const rsPrev = riverStateAt(px3, t);
+            const angPrev = m.theta + uPrev * Math.PI * 1.2 + cylSpin;
+            const pp = projectPoint(
+              px3,
+              rsPrev.cy + rsPrev.ry * m.radialFrac * Math.sin(angPrev),
+              rsPrev.cz + rsPrev.rz * m.radialFrac * Math.cos(angPrev),
+              cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX
+            );
+            ctx.save();
+            ctx.globalAlpha = alpha;
+            if (pp) {
+              ctx.strokeStyle = m.tint;
+              ctx.lineWidth = Math.max(0.6, m.size * mp.sc * 0.7);
+              ctx.beginPath();
+              ctx.moveTo(pp.x, pp.y);
+              ctx.lineTo(mp.x, mp.y);
+              ctx.stroke();
+            }
+            ctx.fillStyle = m.tint;
+            ctx.beginPath();
+            ctx.arc(mp.x, mp.y, Math.max(0.6, m.size * mp.sc), 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          }
+
+          // Floating Organic Era Crest Labels perched gently above the meandering river
           const bandArr = Array.from(eraBands.values());
           let lastEraLabelRight = -Infinity;
-          bandArr.forEach((b, idx) => {
-            drawCrossSectionRing3D(b.leftX, CYL_R, cosY, sinY, cosP, sinP, fov, cx, cy, "rgba(125, 211, 252, 0.28)", "rgba(125, 211, 252, 0.08)", 1.05, 0.75);
-            if (idx === bandArr.length - 1) {
-              drawCrossSectionRing3D(b.rightX, CYL_R, cosY, sinY, cosP, sinP, fov, cx, cy, "rgba(125, 211, 252, 0.34)", "rgba(125, 211, 252, 0.10)", 1.2, 0.8);
-            }
-            const topPos = projectPoint(b.midX, -(CYL_R + 18), -30, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+          bandArr.forEach((b) => {
+            const rsMid = riverStateAt(b.midX, t);
+            const topPos = projectPoint(b.midX, rsMid.cy - rsMid.ry * 0.96 - 22, rsMid.cz - 24, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
             if (topPos && topPos.x > 16 && topPos.x < width - 16) {
               const lblTxt = shortEraLabel(b.era, state.disciplineId);
               ctx.font = "600 10.5px -apple-system, BlinkMacSystemFont, sans-serif";
@@ -5123,7 +5251,7 @@
               const lx = topPos.x - tw * 0.5;
               if (lx >= 16 && topPos.x + tw * 0.5 <= width - 16 && lx >= lastEraLabelRight + 10) {
                 lastEraLabelRight = topPos.x + tw * 0.5;
-                ctx.fillStyle = "rgba(186, 230, 253, 0.74)";
+                ctx.fillStyle = "rgba(186, 230, 253, 0.76)";
                 ctx.textAlign = "center";
                 ctx.textBaseline = "bottom";
                 ctx.fillText(lblTxt, topPos.x, topPos.y);
@@ -5131,12 +5259,13 @@
             }
           });
 
-          // 3) Compute current 3D coords (with barrel spin) and project stars back-to-front
+          // 3) Compute current 3D organic river coords and project stars back-to-front
           const projStars = [];
           stars.forEach((s) => {
+            const rs = riverStateAt(s.x, t);
             const ang = s.theta + cylSpin;
-            s.wy = s.R * Math.sin(ang);
-            s.wz = s.R * Math.cos(ang);
+            s.wy = rs.cy + rs.ry * s.radialFrac * Math.sin(ang);
+            s.wz = rs.cz + rs.rz * s.radialFrac * Math.cos(ang);
             const p = projectPoint(s.wx, s.wy, s.wz, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
             if (!p) {
               s.visible = false;
@@ -5161,11 +5290,13 @@
             });
           }
 
-          // Highlight Active Vertical Cross-Section Time Ring ("同一圈算是一个时间点")
+          // Highlight Active Organic Cross-Section Wave Ring ("同年代星潮")
           if (focusStar) {
+            const rsFoc = riverStateAt(focusStar.x, t);
             drawCrossSectionRing3D(
               focusStar.x,
-              CYL_R + 7,
+              t,
+              1.06,
               cosY,
               sinY,
               cosP,
@@ -5173,14 +5304,14 @@
               fov,
               cx,
               cy,
-              "rgba(251, 191, 36, 0.88)",
-              "rgba(251, 191, 36, 0.26)",
-              2.0,
-              1.1
+              "rgba(251, 191, 36, 0.82)",
+              "rgba(251, 191, 36, 0.22)",
+              1.8,
+              1.0
             );
-            const crest = projectPoint(focusStar.x, -(CYL_R + 46), -20, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
+            const crest = projectPoint(focusStar.x, rsFoc.cy - rsFoc.ry * 1.06 - 30, rsFoc.cz - 20, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
             if (crest) {
-              const yrTxt = `${focusStar.node.year_display.split("（")[0]} · 同年代星环`;
+              const yrTxt = `${focusStar.node.year_display.split("（")[0]} · 同年代星潮`;
               ctx.font = "600 10.5px -apple-system, BlinkMacSystemFont, sans-serif";
               const tw = ctx.measureText(yrTxt).width + 14;
               const bx = Math.max(10, Math.min(width - tw - 10, crest.x - tw / 2));
@@ -5199,7 +5330,7 @@
             }
           }
 
-          // 4) Draw 3D Curved Constellation Filaments
+          // 4) Draw 3D Curved Constellation Filaments following the river flow
           if (state.cosmosShowEdges) {
             starEdges.forEach((item) => {
               const { a, b, rel, isCross } = item;
@@ -5208,11 +5339,13 @@
               if (!focusStar && !isCross && (a.tier > 1 || b.tier > 1)) return;
               if (focusStar && !isFocusEdge && !isCross && (a.tier > 1 || b.tier > 1)) return;
 
-              const midAng = Math.atan2(a.wy + b.wy, a.wz + b.wz);
-              const midR = isCross ? CYL_R * 0.42 : CYL_R * 1.18;
               const mx3 = (a.wx + b.wx) * 0.5;
-              const my3 = midR * Math.sin(midAng);
-              const mz3 = midR * Math.cos(midAng);
+              const rsMid = riverStateAt(mx3, t);
+              const dyMid = (a.wy + b.wy) * 0.5 - rsMid.cy;
+              const dzMid = (a.wz + b.wz) * 0.5 - rsMid.cz;
+              const bow = isCross ? 0.45 : 1.18;
+              const my3 = rsMid.cy + dyMid * bow;
+              const mz3 = rsMid.cz + dzMid * bow;
               const mp = projectPoint(mx3, my3, mz3, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
               if (!mp) return;
 

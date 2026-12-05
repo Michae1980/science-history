@@ -1225,6 +1225,136 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-math-weyl",
+      "title": "赫尔曼·外尔",
+      "english_title": "Hermann Weyl",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "mathematics",
+      "year": 1939,
+      "end_year": 1955,
+      "year_display": "1885–1955（《经典群》 1939 / 规范原理）",
+      "region": "western",
+      "branches": [
+        "algebra_group_theory",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "20 世纪最后一位横跨全数学与理论物理的通才大师，确立紧李群表示论、提出“规范不变性”概念与外尔费米子，以深刻对称观贯通黎曼面、数论与量子场论。",
+      "popular_layer": {
+        "background": "广义相对论与量子力学相继问世后，时空几何、群表示论与基本相互作用之间迫切需要统一的高阶数学桥梁。",
+        "core_insight": "外尔将局部相位变换引入薛定谔与狄拉克方程，揭示电磁场本质上是局域 U(1) 规范对称性的必然产物，并系统建立经典李群特征标与表示论。",
+        "evolution_chain": "其规范不变性思想直接催生杨—米尔斯非阿贝尔规范场论，他预言的无质量手性“外尔费米子”亦在 2015 年于凝聚态拓扑半金属中获实验发现。",
+        "external_impact": "其著作《对称》与数学基础反思持续滋养当代物理、晶体学与计算机科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-030）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-030",
+            "citation": "Weyl, H. The Classical Groups: Their Invariants and Representations. Princeton University Press, 1939.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "赫尔曼·外尔"
+      ],
+      "keywords": [
+        "赫尔曼外尔",
+        "Hermann Weyl",
+        "赫尔曼·外尔"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-weyl.jpg",
+          "caption": "赫尔曼·外尔历史肖像",
+          "credit": "赫尔曼·外尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era06-turing-grothendieck.svg",
+          "caption": "赫尔曼·外尔与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-weil",
+      "title": "安德烈·韦伊",
+      "english_title": "André Weil",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "mathematics",
+      "year": 1949,
+      "end_year": 1969,
+      "year_display": "1906–1998（韦伊猜想 1949 / 布尔巴基核心）",
+      "region": "western",
+      "branches": [
+        "differential_algebraic_geometry",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "法国数学巨擘与布尔巴基学派灵魂人物，1949 年提出沟通有限域数论与代数拓扑的“韦伊猜想”，并重构代数几何抽象基础，深刻主导战后半个世纪纯数学走向。",
+      "popular_layer": {
+        "background": "二战前代数几何依赖意大利学派的几何直觉，面对有限域上的丢番图方程计数缺乏严密代数基础与拓扑类比工具。",
+        "core_insight": "韦伊在战时狱中证明有限域曲线的黎曼猜想，继而大胆预言高维代数簇的 zeta 函数必然受控于某种隐藏的“韦伊上同调”拓扑不变量。",
+        "evolution_chain": "这一伟大猜想直接驱动格罗滕迪克创立概形论与平展上同调，最终由德利涅在 1974 年彻底攻克，并开启现代算术代数几何黄金时代。",
+        "external_impact": "有限域椭圆曲线与代数簇点数计数理论成为当代椭圆曲线密码学 ECC 与纠错码的数学内核。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-031）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-031",
+            "citation": "Weil, A. Numbers of solutions of equations in finite fields. Bulletin of the American Mathematical Society, 1949, 55(5): 497–508.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "安德烈·韦伊"
+      ],
+      "keywords": [
+        "安德烈韦伊",
+        "André Weil",
+        "安德烈·韦伊"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-weil.jpg",
+          "caption": "安德烈·韦伊历史肖像",
+          "credit": "安德烈·韦伊历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era06-turing-grothendieck.svg",
+          "caption": "安德烈·韦伊与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1443,6 +1573,38 @@
       "relation_type": "impacted",
       "label": "伊藤引理奠基现代量化金融与扩散生成模型",
       "note": "随机微分方程广泛驱动金融衍生品定价、航天滤波与当代 AI 扩散模型。"
+    },
+    {
+      "id": "e-supp2-030-1",
+      "source": "sci-math-weyl",
+      "target": "sci-math-hilbert",
+      "relation_type": "built_on",
+      "label": "继承希尔伯特全才衣钵",
+      "note": "作为希尔伯特最杰出门生贯通几何、分析与理论物理"
+    },
+    {
+      "id": "e-supp2-030-2",
+      "source": "sci-math-weyl",
+      "target": "sci-math-lie",
+      "relation_type": "built_on",
+      "label": "确立李群全局表示论",
+      "note": "建立紧李群特征标公式，完成经典群表示体系"
+    },
+    {
+      "id": "e-supp2-031-1",
+      "source": "sci-math-weil",
+      "target": "sci-math-grothendieck",
+      "relation_type": "catalyzed",
+      "label": "点燃概形与上同调革命",
+      "note": "韦伊猜想直接驱动格罗滕迪克重建现代代数几何"
+    },
+    {
+      "id": "e-supp2-031-2",
+      "source": "sci-math-weil",
+      "target": "sci-math-serre",
+      "relation_type": "parallel_with",
+      "label": "共塑布尔巴基算术几何",
+      "note": "与塞尔共同推进抽象代数几何与上同调方法"
     }
   ]
 }

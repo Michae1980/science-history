@@ -823,6 +823,136 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-bio-winogradsky",
+      "title": "谢尔盖·维诺格拉茨基",
+      "english_title": "Sergei Winogradsky",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "biology",
+      "year": 1895,
+      "end_year": 1930,
+      "year_display": "1856–1953（化能自养与氮循环 1887–1895）",
+      "region": "western",
+      "branches": [
+        "microbiology_immunology",
+        "evolution_ecology"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "astronomy_earth"
+      ],
+      "summary": "俄罗斯微生物生态学之父，发现无需阳光即可靠氧化硫、铁或氨合成有机物的“化能自养菌”，阐明土壤硝化与固氮微生物循环，彻底拓展人类对生命能量来源的认知。",
+      "popular_layer": {
+        "background": "19 世纪末学界普遍认为地球上所有初级生产力都依赖植物叶绿素光合作用，微生物研究则主要局限于医学致病菌纯培养。",
+        "core_insight": "维诺格拉茨基拒绝脱离自然环境的单一培养基，发明“维诺格拉茨基柱”模拟原生土壤微生态，揭示化能无机营养这一全新生命代谢王国。",
+        "evolution_chain": "其发现不仅奠基现代微生物生态学与土壤农业科学，也直接为 1977 年深海热液口无光化能生态系统的惊世发现埋下理论伏笔。",
+        "external_impact": "支撑现代农业生物固氮、污水处理脱氮工艺以及天体生物学对外星冰下海洋生命潜力的探索。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-035）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-035",
+            "citation": "Winogradsky, S. Recherches sur les organismes de la nitrification. Annales de l'Institut Pasteur, 1890, 4: 213–231; Microbiologie du sol, Paris: Masson, 1949.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "谢尔盖·维诺格拉茨基"
+      ],
+      "keywords": [
+        "谢尔盖维诺格拉茨基",
+        "Sergei Winogradsky",
+        "谢尔盖·维诺格拉茨基"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-winogradsky.jpg",
+          "caption": "谢尔盖·维诺格拉茨基历史肖像",
+          "credit": "谢尔盖·维诺格拉茨基历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era05-chromosome-penicillin.svg",
+          "caption": "谢尔盖·维诺格拉茨基与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-de-vries",
+      "title": "休戈·德·弗里斯",
+      "english_title": "Hugo de Vries",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "biology",
+      "year": 1900,
+      "end_year": 1920,
+      "year_display": "1848–1935（再发现孟德尔定律与突变论 1900）",
+      "region": "western",
+      "branches": [
+        "genetics_heredity",
+        "evolution_ecology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "engineering_materials"
+      ],
+      "summary": "荷兰植物学家与遗传学先驱，1900 年与科伦斯、切尔马克独立重新发现尘封 35 年的孟德尔遗传定律，并首创“基因（泛生子）”与“突变（Mutation）”核心概念。",
+      "popular_layer": {
+        "background": "19 世纪末达尔文渐变论难以解释新性状如何凭空涌现，而孟德尔 1866 年的豌豆实验论文长期埋没在地方学会期刊中。",
+        "core_insight": "德·弗里斯在对月见草开展十年杂交育种时独立复现 3:1 分离比，并捕捉到可稳定遗传的突发新性状，提出离散遗传因子突变的演化观。",
+        "evolution_chain": "尽管月见草剧变后来被证实源于染色体多倍体与易位，但他确立的“突变”概念与孟德尔定律再发现共同引爆了 20 世纪经典遗传学大爆发。",
+        "external_impact": "推动现代诱变育种、肿瘤基因突变筛查与分子演化遗传学体系建立。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-036）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-036",
+            "citation": "de Vries, H. Sur la loi de disjonction des hybrides. Comptes Rendus de l'Académie des Sciences, 1900, 130: 845–847; Die Mutationstheorie, 1901–1903.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "休戈·德·弗里斯"
+      ],
+      "keywords": [
+        "休戈德弗里斯",
+        "Hugo de Vries",
+        "休戈·德·弗里斯"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-de-vries.jpg",
+          "caption": "休戈·德·弗里斯历史肖像",
+          "credit": "休戈·德·弗里斯历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era05-chromosome-penicillin.svg",
+          "caption": "休戈·德·弗里斯与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -977,6 +1107,38 @@
       "relation_type": "catalyzed",
       "label": "“魔弹”靶向抗菌理念铺垫抗生素医疗时代",
       "note": "撒尔佛散开创化学靶向抗菌先河，与青霉素共同改写人类抗感染史。"
+    },
+    {
+      "id": "e-supp2-035-1",
+      "source": "sci-bio-winogradsky",
+      "target": "sci-bio-beijerinck",
+      "relation_type": "parallel_with",
+      "label": "共创环境微生物学",
+      "note": "与贝杰林克联手将微生物学从医学致病菌拓展至自然生态"
+    },
+    {
+      "id": "e-supp2-035-2",
+      "source": "sci-bio-winogradsky",
+      "target": "sci-bio-koch",
+      "relation_type": "built_on",
+      "label": "超越纯培养开拓生态",
+      "note": "在科赫微生物技术基础上创立模拟自然生境的生态培养法"
+    },
+    {
+      "id": "e-supp2-036-1",
+      "source": "sci-bio-de-vries",
+      "target": "sci-bio-mendel",
+      "relation_type": "verified_or_enabled",
+      "label": "再发现孟德尔定律",
+      "note": "1900 年独立复现杂交分离定律使孟德尔学说重见天日"
+    },
+    {
+      "id": "e-supp2-036-2",
+      "source": "sci-bio-de-vries",
+      "target": "sci-bio-morgan",
+      "relation_type": "catalyzed",
+      "label": "引爆果蝇突变遗传学",
+      "note": "突变概念直接激发摩尔根在果蝇中寻找白眼突变并定位染色体"
     }
   ]
 }

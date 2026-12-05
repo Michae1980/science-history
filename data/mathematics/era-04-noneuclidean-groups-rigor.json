@@ -1359,6 +1359,201 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-math-germain",
+      "title": "索菲·热尔曼",
+      "english_title": "Sophie Germain",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "mathematics",
+      "year": 1816,
+      "end_year": 1831,
+      "year_display": "1776–1831（弹性曲面理论 1816 / 热尔曼素数）",
+      "region": "western",
+      "branches": [
+        "arithmetic_number_theory",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "法国自学成才的杰出女性数学家，顶着时代对女性的制度壁垒与高斯通信交流，1816 年斩获巴黎科学院弹性薄板振动大奖，并在费马大定理第一情形取得历史性突破。",
+      "popular_layer": {
+        "background": "19 世纪初女性被禁止入读巴黎综合理工学院，而克拉尼声学沙纹实验所展现的弹性薄板振动方程更是令拉格朗日等名家束手无策。",
+        "core_insight": "热尔曼借用化名向拉格朗日与高斯呈交论文，建立弹性曲面双调和偏微分方程，并在数论中创立“索菲·热尔曼素数”一次性证明大批指数下的费马大定理第一情形。",
+        "evolution_chain": "高斯盛赞其拥有“最高贵的勇气与非凡天赋”，她的弹性理论成为现代结构力学基石，而其数论策略则引领 19 世纪费马大定理攻关半个世纪。",
+        "external_impact": "热尔曼薄板弹性理论直接支撑埃菲尔铁塔等大型金属薄壳建筑的结构力学分析，她的名字亦在后世补刻入巴黎科学荣誉殿堂。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-026）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-026",
+            "citation": "Germain, S. Recherches sur la théorie des surfaces élastiques. Paris: Courcier, 1821.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "索菲·热尔曼"
+      ],
+      "keywords": [
+        "索菲热尔曼",
+        "Sophie Germain",
+        "索菲·热尔曼"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-germain.jpg",
+          "caption": "索菲·热尔曼历史肖像",
+          "credit": "索菲·热尔曼历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era04-noneuclid-groups.svg",
+          "caption": "索菲·热尔曼与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-klein",
+      "title": "菲利克斯·克莱因",
+      "english_title": "Felix Klein",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "mathematics",
+      "year": 1872,
+      "end_year": 1894,
+      "year_display": "1849–1925（埃尔朗根纲领 1872）",
+      "region": "western",
+      "branches": [
+        "algebra_group_theory",
+        "topology_manifolds"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "德国数学巨匠与哥廷根学派缔造者，1872 年发表《埃尔朗根纲领》以“变换群下的不变量”一举统一欧氏、非欧与射影几何，并构想著名的无定向拓扑曲面“克莱因瓶”。",
+      "popular_layer": {
+        "background": "19 世纪中叶射影几何、双曲几何与黎曼几何百花齐放却各自为战，数学界迫切需要厘清这些几何分支之间的内在层级关系。",
+        "core_insight": "年仅 23 岁的克莱因在就职演说中宣告：每一种几何学本质上都是研究特定变换群作用下的不变量体系，几何学由此与群论深度融合。",
+        "evolution_chain": "作为哥廷根大学数学核心组织者，他延揽希尔伯特、闵可夫斯基与诺特，将该校推上 20 世纪初世界数学与理论物理的巅峰中心。",
+        "external_impact": "变换群不变量思想直接照亮狭义相对论洛伦兹群与现代粒子物理规范对称性框架。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-027）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-027",
+            "citation": "Klein, F. Vergleichende Betrachtungen über neuere geometrische Forschungen (Erlanger Programm). Erlangen: Andreas Deichert, 1872.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "菲利克斯·克莱因"
+      ],
+      "keywords": [
+        "菲利克斯克莱因",
+        "Felix Klein",
+        "菲利克斯·克莱因"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-klein.jpg",
+          "caption": "菲利克斯·克莱因历史肖像",
+          "credit": "菲利克斯·克莱因历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era04-noneuclid-groups.svg",
+          "caption": "菲利克斯·克莱因与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-lie",
+      "title": "索菲斯·李",
+      "english_title": "Sophus Lie",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "mathematics",
+      "year": 1874,
+      "end_year": 1894,
+      "year_display": "1842–1899（李群与李代数 1874）",
+      "region": "western",
+      "branches": [
+        "algebra_group_theory",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "挪威数学大师，受伽罗瓦离散群解代数方程启发，系统创立连续对称变换群（李群）及其切空间无穷小生成元（李代数），铸就现代微分几何与基本粒子物理的核心数学语言。",
+      "popular_layer": {
+        "background": "19 世纪微分方程解法高度依赖零散技巧，数学家渴望找到类似伽罗瓦理论的统一对称性框架来化简和求解微分方程。",
+        "core_insight": "李发现将连续平滑对称群在单位元附近线性化即可得到封闭代数结构（李代数），从而把复杂的非线性几何对称问题转化为可计算的线性代数问题。",
+        "evolution_chain": "经嘉当与外尔完善后，李群与李代数成为 20 世纪几乎所有现代数学分支的公共枢纽，更是粒子物理标准模型 SU(3)×SU(2)×U(1) 的直接骨架。",
+        "external_impact": "广泛应用于机器人运动学控制、航天器刚体姿态插值与计算机视觉三维位姿估计。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-028）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-028",
+            "citation": "Lie, S.; Engel, F. Theorie der Transformationsgruppen (3 vols.). Leipzig: B. G. Teubner, 1888–1893.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "索菲斯·李"
+      ],
+      "keywords": [
+        "索菲斯李",
+        "Sophus Lie",
+        "索菲斯·李"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-lie.jpg",
+          "caption": "索菲斯·李历史肖像",
+          "credit": "索菲斯·李历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era04-noneuclid-groups.svg",
+          "caption": "索菲斯·李与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1593,6 +1788,54 @@
       "relation_type": "parallel_with",
       "label": "戴德金分割与极限算术化共同夯实实数地基",
       "note": "戴德金从有理数严格构造连续统，完成了两千年无理数逻辑闭环。"
+    },
+    {
+      "id": "e-supp2-026-1",
+      "source": "sci-math-germain",
+      "target": "sci-math-gauss",
+      "relation_type": "built_on",
+      "label": "与高斯通信共探数论",
+      "note": "在《算术研究》激励下以热尔曼素数推进费马大定理"
+    },
+    {
+      "id": "e-supp2-026-2",
+      "source": "sci-math-germain",
+      "target": "sci-math-legendre",
+      "relation_type": "built_on",
+      "label": "费马大定理突破协作",
+      "note": "勒让德在数论专著中正式发表并冠名热尔曼定理"
+    },
+    {
+      "id": "e-supp2-027-1",
+      "source": "sci-math-klein",
+      "target": "sci-math-riemann",
+      "relation_type": "built_on",
+      "label": "统一多元几何版图",
+      "note": "以变换群不变量纲领整合非欧几何、射影几何与黎曼几何"
+    },
+    {
+      "id": "e-supp2-027-2",
+      "source": "sci-math-klein",
+      "target": "sci-math-hilbert",
+      "relation_type": "catalyzed",
+      "label": "共铸哥廷根数学圣地",
+      "note": "力邀希尔伯特加盟哥廷根，打造世界数学中心"
+    },
+    {
+      "id": "e-supp2-028-1",
+      "source": "sci-math-lie",
+      "target": "sci-math-galois",
+      "relation_type": "built_on",
+      "label": "从离散群跃向连续群",
+      "note": "将伽罗瓦对称群思想从代数方程推广至连续微分方程"
+    },
+    {
+      "id": "e-supp2-028-2",
+      "source": "sci-math-lie",
+      "target": "sci-math-klein",
+      "relation_type": "parallel_with",
+      "label": "共筑几何群论双璧",
+      "note": "与克莱因早年深度合作，分别开辟离散与连续变换群体系"
     }
   ]
 }

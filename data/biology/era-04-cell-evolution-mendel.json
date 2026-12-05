@@ -1225,6 +1225,136 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-bio-haeckel",
+      "title": "恩斯特·海克尔",
+      "english_title": "Ernst Haeckel",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "biology",
+      "year": 1866,
+      "end_year": 1894,
+      "year_display": "1834–1919（提出生态学 1866）",
+      "region": "western",
+      "branches": [
+        "evolution_ecology",
+        "natural_history_anatomy"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "philosophy_worldview"
+      ],
+      "summary": "德国生物学家、博物画家与达尔文进化论在欧洲大陆最有力的传播者，1866 年首创“生态学（Ecology）”与“系统发育（Phylogeny）”术语，绘制首批生命演化树并留下精美《自然界的艺术形态》。",
+      "popular_layer": {
+        "background": "《物种起源》出版后，学界急需把零散的生物分类、胚胎发育与环境适应整合进统一的演化谱系框架。",
+        "core_insight": "海克尔将生物与无机环境及物种间的复杂互作定义为“生态学”，提出原生生物界并大规模绘制放射虫与水母等海洋微生命形态谱。",
+        "evolution_chain": "尽管其“重演律”在 20 世纪被现代演化发育生物学修正，但他开创的系统发育树思维与生态学概念已成为现代生命科学支柱。",
+        "external_impact": "《自然界的艺术形态》不仅推动公众接受进化论，还深刻影响欧洲新艺术运动建筑与生物仿生设计。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-033）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-033",
+            "citation": "Haeckel, E. Generelle Morphologie der Organismen (2 vols.). Berlin: Georg Reimer, 1866.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "恩斯特·海克尔"
+      ],
+      "keywords": [
+        "恩斯特海克尔",
+        "Ernst Haeckel",
+        "恩斯特·海克尔"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-haeckel.jpg",
+          "caption": "恩斯特·海克尔历史肖像",
+          "credit": "恩斯特·海克尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era04-cell-evolution-mendel.svg",
+          "caption": "恩斯特·海克尔与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-weismann",
+      "title": "奥古斯特·魏斯曼",
+      "english_title": "August Weismann",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "biology",
+      "year": 1885,
+      "end_year": 1894,
+      "year_display": "1834–1914（种质连续学说 1885）",
+      "region": "western",
+      "branches": [
+        "genetics_heredity",
+        "evolution_ecology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "德国演化生物学家，1885 年提出“种质连续学说”并确立魏斯曼屏障，指出遗传信息只从生殖细胞传向体细胞而不可逆流，彻底否定获得性遗传并奠基新达尔文主义。",
+      "popular_layer": {
+        "background": "19 世纪后期拉马克获得性遗传依然盛行，甚至达尔文晚年也曾提出泛生论妥协，进化机制的遗传基础混沌未明。",
+        "core_insight": "魏斯曼敏锐指出多细胞生物分化为永续的“种质”与会衰老死亡的“体质”，并预言生殖细胞分裂必存在染色体减半机制（减数分裂）。",
+        "evolution_chain": "魏斯曼屏障在分子生物学时代与克里克中心法则高度呼应，为 20 世纪现代进化综合扫清了获得性遗传障碍。",
+        "external_impact": "确立生殖系与体细胞系分离的现代遗传学与生殖医学基本原则。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-034）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-034",
+            "citation": "Weismann, A. Das Keimplasma: Eine Theorie der Vererbung. Jena: Gustav Fischer, 1892.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "奥古斯特·魏斯曼"
+      ],
+      "keywords": [
+        "奥古斯特魏斯曼",
+        "August Weismann",
+        "奥古斯特·魏斯曼"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-weismann.jpg",
+          "caption": "奥古斯特·魏斯曼历史肖像",
+          "credit": "奥古斯特·魏斯曼历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era04-cell-evolution-mendel.svg",
+          "caption": "奥古斯特·魏斯曼与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1427,6 +1557,38 @@
       "relation_type": "authored_or_led",
       "label": "揭示细胞核存在独立于蛋白质的独特核酸大分子",
       "note": "1869 年核素分离埋下了 20 世纪 DNA 遗传革命的第一颗种子。"
+    },
+    {
+      "id": "e-supp2-033-1",
+      "source": "sci-bio-haeckel",
+      "target": "sci-bio-darwin",
+      "relation_type": "built_on",
+      "label": "将进化论推向欧陆",
+      "note": "以生态学与系统发育树体系化发展达尔文演化思想"
+    },
+    {
+      "id": "e-supp2-033-2",
+      "source": "sci-bio-haeckel",
+      "target": "sci-bio-carson",
+      "relation_type": "catalyzed",
+      "label": "奠基生态学概念谱系",
+      "note": "首创生态学概念为 20 世纪生态保护思潮奠定学科基石"
+    },
+    {
+      "id": "e-supp2-034-1",
+      "source": "sci-bio-weismann",
+      "target": "sci-bio-lamarck",
+      "relation_type": "challenged_or_overturned",
+      "label": "否定获得性遗传",
+      "note": "确立种质与体质隔离屏障，推翻拉马克后天习得遗传说"
+    },
+    {
+      "id": "e-supp2-034-2",
+      "source": "sci-bio-weismann",
+      "target": "sci-bio-darwin",
+      "relation_type": "built_on",
+      "label": "确立纯自然选择进化",
+      "note": "清除泛生论妥协，推动达尔文理论迈向新达尔文主义"
     }
   ]
 }

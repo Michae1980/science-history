@@ -1215,6 +1215,136 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-chem-ostwald",
+      "title": "威廉·奥斯特瓦尔德",
+      "english_title": "Wilhelm Ostwald",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "chemistry",
+      "year": 1895,
+      "end_year": 1920,
+      "year_display": "1853–1932（催化原理与奥斯特瓦尔德法 1902 / 1909 诺奖）",
+      "region": "western",
+      "branches": [
+        "physical_electrochemistry",
+        "catalysis_supramolecular"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "physics"
+      ],
+      "summary": "德裔波罗的海物理化学奠基三巨头之一，1887 年创办首份《物理化学杂志》，严格阐明催化剂通过改变反应路径降低活化能而非改变化学平衡，并发明氨氧化制硝酸的奥斯特瓦尔德工艺。",
+      "popular_layer": {
+        "background": "19 世纪末催化现象被视为神秘的“接触力”，化学动力学与溶液电离理论尚未获得主流有机化学界认可。",
+        "core_insight": "奥斯特瓦尔德以能量学与动力学定量刻画催化速率，建立弱电解质稀释定律，并将铂网催化氨氧化转化为大规模工业制硝酸流程。",
+        "evolution_chain": "其氨氧化工艺与哈伯—博施合成氨直接衔接，构成现代氮肥与化工产业链核心；晚年面对佩兰布朗运动实证后他坦然放弃反原子论，传为科学求真佳话。",
+        "external_impact": "催化原理如今支撑全球 80% 以上的化学工业合成、汽车尾气净化与清洁能源转化。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-042）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-042",
+            "citation": "Ostwald, W. Über Katalyse (Nobel Lecture, 1909); Lehrbuch der allgemeinen Chemie (2 vols.), Leipzig, 1885–1887.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "威廉·奥斯特瓦尔德"
+      ],
+      "keywords": [
+        "威廉奥斯特瓦尔德",
+        "Wilhelm Ostwald",
+        "威廉·奥斯特瓦尔德"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-ostwald.jpg",
+          "caption": "威廉·奥斯特瓦尔德历史肖像",
+          "credit": "威廉·奥斯特瓦尔德历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era05-covalent-haber.svg",
+          "caption": "威廉·奥斯特瓦尔德与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-chem-vant-hoff",
+      "title": "雅各布斯·范特霍夫",
+      "english_title": "Jacobus Henricus van 't Hoff",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "chemistry",
+      "year": 1895,
+      "end_year": 1911,
+      "year_display": "1852–1911（首届诺贝尔化学奖 1901 / 立体化学与动力学）",
+      "region": "western",
+      "branches": [
+        "physical_electrochemistry",
+        "organic_synthesis"
+      ],
+      "impact_domains": [
+        "biology",
+        "physics"
+      ],
+      "summary": "荷兰化学天才与 1901 年首届诺贝尔化学奖得主，年仅 22 岁提出碳原子正四面体三维构型开创立体化学，继而建立化学动力学、化学平衡热力学与稀溶液渗透压范特霍夫定律。",
+      "popular_layer": {
+        "background": "19 世纪中叶有机化学停留在平面结构式，无法解释为何分子式完全相同的乳酸或酒石酸存在旋光异构体；溶液化学亦缺乏与气体定律对应的定量方程。",
+        "core_insight": "范特霍夫大胆将碳的四根价键伸向三维正四面体顶点，直观解释手性镜像异构；在《化学动力学研究》中进一步导出温度影响平衡常数的范特霍夫方程与渗透压定律。",
+        "evolution_chain": "他与奥斯特瓦尔德、阿伦尼乌斯并称物理化学“离子学派三剑客”，其三维立体化学则直接奠定手性药物合成与生物大分子构象研究基础。",
+        "external_impact": "渗透压与化学平衡理论广泛运用于海水淡化反渗透膜、医用静脉输液配制与化工反应器设计。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-043）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-043",
+            "citation": "van 't Hoff, J. H. Études de dynamique chimique. Amsterdam: Frederik Muller & Co., 1884; Voorstel tot uitbreiding der tegenwoordig in de scheikunde gebruikte structuur-formules in de ruimte, 1874.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "雅各布斯·范特霍夫"
+      ],
+      "keywords": [
+        "雅各布斯范特霍夫",
+        "Jacobus Henricus van 't Hoff",
+        "雅各布斯·范特霍夫"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-vant-hoff.jpg",
+          "caption": "雅各布斯·范特霍夫历史肖像",
+          "credit": "雅各布斯·范特霍夫历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era05-covalent-haber.svg",
+          "caption": "雅各布斯·范特霍夫与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1473,6 +1603,38 @@
       "relation_type": "catalyzed",
       "label": "同位素与原子序数确立现代化学元素命名标准",
       "note": "放射性位移律与同位素推动国际化学界全面按原子序数重定元素体系。"
+    },
+    {
+      "id": "e-supp2-042-1",
+      "source": "sci-chem-ostwald",
+      "target": "sci-chem-arrhenius",
+      "relation_type": "built_on",
+      "label": "共筑物理化学学科",
+      "note": "力挺阿伦尼乌斯电离理论并共同确立物理化学独立学科"
+    },
+    {
+      "id": "e-supp2-042-2",
+      "source": "sci-chem-ostwald",
+      "target": "sci-chem-haber",
+      "relation_type": "verified_or_enabled",
+      "label": "衔接合成氨制硝酸",
+      "note": "奥斯特瓦尔德氨氧化法把哈伯合成氨高效转化为硝酸工业原料"
+    },
+    {
+      "id": "e-supp2-043-1",
+      "source": "sci-chem-vant-hoff",
+      "target": "sci-chem-kekule",
+      "relation_type": "built_on",
+      "label": "把结构式推向三维",
+      "note": "将凯库勒平面碳四价理论拓展为立体正四面体手性化学"
+    },
+    {
+      "id": "e-supp2-043-2",
+      "source": "sci-chem-vant-hoff",
+      "target": "sci-chem-ostwald",
+      "relation_type": "parallel_with",
+      "label": "物理化学三巨头协作",
+      "note": "与奥斯特瓦尔德、阿伦尼乌斯共同奠定现代物理化学"
     }
   ]
 }

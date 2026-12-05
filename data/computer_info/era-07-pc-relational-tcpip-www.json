@@ -1140,6 +1140,71 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-cs-rsa",
+      "title": "罗恩·里维斯特、阿迪·沙米尔与伦纳德·阿德曼",
+      "english_title": "Ron Rivest, Adi Shamir & Leonard Adleman",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1977,
+      "end_year": 1995,
+      "year_display": "1947– / 1952– / 1945–（RSA 公钥密码 1977 / 2002 图灵奖）",
+      "region": "western",
+      "branches": [
+        "cryptography_security",
+        "networking_internet_web"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "military_geopolitics"
+      ],
+      "summary": "MIT 三位密码学大师，1977 年受迪菲—赫尔曼构想启发，基于大整数素因子分解单向难题发明首个实用公钥加密与数字签名体制 RSA，铸就整个互联网电子商务与安全通信基石。",
+      "popular_layer": {
+        "background": "迪菲与赫尔曼 1976 年提出非对称公钥密码伟大构想，但当时尚缺一个既能加密又能实现不可伪造数字签名的具体数学函数。",
+        "core_insight": "里维斯特与沙米尔反复提出候选方案、阿德曼负责逐一攻破，第 43 次尝试终于以欧拉定理和大素数乘积构造出简洁优美且历经近半世纪考验的 RSA 算法。",
+        "evolution_chain": "RSA 的诞生使素数数论这一最纯粹的数学分支一夜之间化身为数字时代信任基础设施，共同荣获 2002 年图灵奖。",
+        "external_impact": "直接支撑全球 HTTPS 网页加密、网上银行支付、软件代码签名与电子邮件安全认证。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-053）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-053",
+            "citation": "Rivest, R. L.; Shamir, A.; Adleman, L. A Method for Obtaining Digital Signatures and Public-Key Cryptosystems. Communications of the ACM, 1978, 21(2): 120–126.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型与宇宙",
+        "科学家",
+        "罗恩·里维斯特、阿迪·沙米尔"
+      ],
+      "keywords": [
+        "罗恩里维斯特、阿迪沙米尔与伦纳德阿德曼",
+        "Ron Rivest, Adi Shamir & Leonard Adleman",
+        "罗恩·里维斯特、阿迪·沙米尔与伦纳德·阿德曼"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-rsa.jpg",
+          "caption": "罗恩·里维斯特、阿迪·沙米尔与伦纳德·阿德曼历史肖像",
+          "credit": "罗恩·里维斯特、阿迪·沙米尔与伦纳德·阿德曼历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "罗恩·里维斯特、阿迪·沙米尔与伦纳德·阿德曼与标准模型与宇宙核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1326,6 +1391,22 @@
       "relation_type": "parallel_with",
       "label": "零知识证明与安全多方计算共筑现代隐私密码学",
       "note": "两大理论支柱共同定义当代可验证隐私计算与区块链密码底座。"
+    },
+    {
+      "id": "e-supp2-053-1",
+      "source": "sci-cs-rsa",
+      "target": "sci-cs-diffie-hellman",
+      "relation_type": "built_on",
+      "label": "实现首个实用公钥体制",
+      "note": "把迪菲—赫尔曼公钥构想落地为兼具加密与签名的 RSA 算法"
+    },
+    {
+      "id": "e-supp2-053-2",
+      "source": "sci-cs-rsa",
+      "target": "sci-cs-berners-lee",
+      "relation_type": "verified_or_enabled",
+      "label": "护航万维网安全商业化",
+      "note": "RSA 与 TLS 加密协议使万维网能够承载全球电子商务与隐私通信"
     }
   ]
 }

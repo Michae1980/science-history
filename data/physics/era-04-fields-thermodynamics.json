@@ -1740,6 +1740,396 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-doppler",
+      "title": "克里斯蒂安·多普勒",
+      "english_title": "Christian Doppler",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1842,
+      "end_year": 1853,
+      "year_display": "1803–1853（多普勒效应 1842）",
+      "region": "western",
+      "branches": [
+        "optics",
+        "astrophysics_cosmology"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "medicine_health"
+      ],
+      "summary": "奥地利物理学家，1842 年提出波源与观察者相对运动导致波频偏移的多普勒效应，从声波一路延伸至恒星光谱红移与宇宙膨胀测量。",
+      "popular_layer": {
+        "background": "19 世纪双星颜色差异引发学界争论，波动光学确立后亟需解释运动波源的频率变化规律。",
+        "core_insight": "多普勒从波动几何推导出相对接近时波前压缩、频率升高，远离时波前拉长、频率降低的普适公式。",
+        "evolution_chain": "1845 年荷兰学者借行驶火车上的铜管乐队实测证实声学多普勒效应，随后成为哈勃发现星系红移的核心观测标尺。",
+        "external_impact": "支撑气象多普勒雷达、警用测速仪以及医院彩色多普勒超声血流成像。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-001）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-001",
+            "citation": "Doppler, C. Über das farbige Licht der Doppelsterne und einiger anderer Gestirne des Himmels. Abhandlungen der Königlichen Böhmischen Gesellschaft der Wissenschaften, 1842, 2: 465–482.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "克里斯蒂安·多普勒"
+      ],
+      "keywords": [
+        "克里斯蒂安多普勒",
+        "Christian Doppler",
+        "克里斯蒂安·多普勒"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-doppler.jpg",
+          "caption": "克里斯蒂安·多普勒历史肖像",
+          "credit": "克里斯蒂安·多普勒历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "克里斯蒂安·多普勒与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-foucault",
+      "title": "莱昂·傅科",
+      "english_title": "Léon Foucault",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1851,
+      "end_year": 1862,
+      "year_display": "1819–1868（傅科摆 1851）",
+      "region": "western",
+      "branches": [
+        "mechanics",
+        "optics"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "engineering_materials"
+      ],
+      "summary": "法国实验物理大师，1851 年在巴黎先贤祠以 67 米长摆首次在地面直观证实地球自转，并用旋转镜法精准测定光速并证明水中光速慢于空气。",
+      "popular_layer": {
+        "background": "哥白尼提出地球自转三百年来，尚缺乏无需仰望星空即可在室内直接目睹地球旋转的力学实验。",
+        "core_insight": "傅科利用长摆摆动平面在惯性系中保持不变的原理，让旋转地面上的摆尖缓缓划出偏转轨迹，同时发明陀螺仪与涡流制动演示。",
+        "evolution_chain": "其水中光速小于空气的实测一举终结牛顿光学微粒说的历史争论，为麦克斯韦电磁光论扫清实验障碍。",
+        "external_impact": "陀螺仪定向原理成为现代航空惯性导航、航天器姿态控制与电磁感应涡流加热的技术源头。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-002）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-002",
+            "citation": "Foucault, L. Démonstration physique du mouvement de rotation de la Terre au moyen du pendule. Comptes Rendus de l'Académie des Sciences, 1851, 32: 135–138.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "莱昂·傅科"
+      ],
+      "keywords": [
+        "莱昂傅科",
+        "Léon Foucault",
+        "莱昂·傅科"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-foucault.jpg",
+          "caption": "莱昂·傅科历史肖像",
+          "credit": "莱昂·傅科历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "莱昂·傅科与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-tyndall",
+      "title": "约翰·丁达尔",
+      "english_title": "John Tyndall",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1859,
+      "end_year": 1880,
+      "year_display": "1820–1893（温室气体吸收 1859）",
+      "region": "western",
+      "branches": [
+        "optics",
+        "thermodynamics_pneumatics"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "chemistry"
+      ],
+      "summary": "爱尔兰籍英国实验物理学家，1859 年首次在实验室证实水汽、二氧化碳与甲烷强烈吸收红外热辐射，揭示地球温室效应物理机制并发现胶体丁达尔散射。",
+      "popular_layer": {
+        "background": "19 世纪地质学家争论冰期成因，学界亟需弄清大气中哪些微量成分在调节地球表面热量平衡。",
+        "core_insight": "丁达尔自制精密比率分光光度热电堆，测出氮气与氧气对红外辐射几乎透明，而二氧化碳与水汽吸收能力高出数百倍。",
+        "evolution_chain": "其实验直接奠定阿伦尼乌斯计算二氧化碳浓度与全球气温关系的定量基础，并推动瑞利建立天空蔚蓝散射理论。",
+        "external_impact": "开创现代气候物理学与胶体光学检测技术，并借无菌空气箱研究推动巴斯德灭菌理论普及。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-003）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-003",
+            "citation": "Tyndall, J. On the Absorption and Radiation of Heat by Gases and Vapours, and on the Physical Connexion of Radiation, Absorption, and Conduction. Philosophical Transactions of the Royal Society, 1861, 151: 1–36.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "约翰·丁达尔"
+      ],
+      "keywords": [
+        "约翰丁达尔",
+        "John Tyndall",
+        "约翰·丁达尔"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-tyndall.jpg",
+          "caption": "约翰·丁达尔历史肖像",
+          "credit": "约翰·丁达尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "约翰·丁达尔与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-stefan",
+      "title": "约瑟夫·斯忒藩",
+      "english_title": "Josef Stefan",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1879,
+      "end_year": 1884,
+      "year_display": "1835–1893（黑体辐射四次方律 1879）",
+      "region": "western",
+      "branches": [
+        "thermodynamics_pneumatics",
+        "optics"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "engineering_materials"
+      ],
+      "summary": "奥地利物理学家，1879 年从实验数据归纳出黑体总辐射功率与绝对温度四次方成正比的定律，并据此首次较准确估算太阳表面温度约 5700 K。",
+      "popular_layer": {
+        "background": "19 世纪中叶热辐射测量数据纷乱，牛顿冷却定律在高温区间严重失效，亟需普适高温辐射公式。",
+        "core_insight": "斯忒藩重新分析丁达尔的铂丝辐射实验，敏锐发现热辐射能量密度按绝对温度 T 的四次方急剧攀升。",
+        "evolution_chain": "1884 年其得意门生玻尔兹曼运用麦克斯韦辐射压与卡诺循环给出严格热力学证明，合称斯忒藩—玻尔兹曼定律，成为普朗克量子假说的前奏。",
+        "external_impact": "成为天体物理测算恒星光度与半径、航天器热控与工业红外测温仪的核心方程。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-004）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-004",
+            "citation": "Stefan, J. Über die Beziehung zwischen der Wärmestrahlung und der Temperatur. Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften, 1879, 79: 391–428.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "约瑟夫·斯忒藩"
+      ],
+      "keywords": [
+        "约瑟夫斯忒藩",
+        "Josef Stefan",
+        "约瑟夫·斯忒藩"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-stefan.jpg",
+          "caption": "约瑟夫·斯忒藩历史肖像",
+          "credit": "约瑟夫·斯忒藩历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "约瑟夫·斯忒藩与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-mach",
+      "title": "恩斯特·马赫",
+      "english_title": "Ernst Mach",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1883,
+      "end_year": 1894,
+      "year_display": "1838–1916（《力学史评》 1883）",
+      "region": "western",
+      "branches": [
+        "mechanics",
+        "methodology_institution"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "engineering_materials"
+      ],
+      "summary": "奥地利物理学家与科学哲学家，1883 年发表《力学史评》犀利批判牛顿绝对时空观并提出马赫原理，同时率先拍摄超音速激波照片留下“马赫数”之名。",
+      "popular_layer": {
+        "background": "牛顿力学统治两百年后，绝对空间与水桶实验背后的惯性起源问题长期被视作理所当然的形而上学前提。",
+        "core_insight": "马赫主张物体惯性源于与宇宙中全部远方物质的相互作用，要求物理学剔除不可观测的绝对时空假设；在流体力学中则揭示声速突破时的激波锥。",
+        "evolution_chain": "《力学史评》深刻震撼青年爱因斯坦，直接点燃狭义与广义相对论对绝对时空的彻底重构。",
+        "external_impact": "超音速空气动力学中的马赫数与激波理论成为现代喷气航空与航天再入设计的通用标尺。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-005）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-005",
+            "citation": "Mach, E. Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt. Leipzig: F. A. Brockhaus, 1883.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "恩斯特·马赫"
+      ],
+      "keywords": [
+        "恩斯特马赫",
+        "Ernst Mach",
+        "恩斯特·马赫"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-mach.jpg",
+          "caption": "恩斯特·马赫历史肖像",
+          "credit": "恩斯特·马赫历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "恩斯特·马赫与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-michelson",
+      "title": "阿尔伯特·迈克耳孙",
+      "english_title": "Albert A. Michelson",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1887,
+      "end_year": 1894,
+      "year_display": "1852–1931（迈克耳孙—莫雷实验 1887 / 1907 诺奖）",
+      "region": "western",
+      "branches": [
+        "optics",
+        "measurement_instruments"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "engineering_materials"
+      ],
+      "summary": "美籍德国出生的光学精密测量宗师，发明高精度迈克耳孙干涉仪，1887 年与莫雷合作得出“以太风”零结果，震撼经典物理学并成为美国首位诺贝尔科学奖得主。",
+      "popular_layer": {
+        "background": "麦克斯韦预言光速恒定后，物理学家普遍认为光在静止“以太”中传播，地球公转理应产生可测的光速方向差。",
+        "core_insight": "迈克耳孙将光束分束后沿垂直臂往返干涉，把测量精度推升至亿分之一量级，却反复观测不到任何以太漂移条纹。",
+        "evolution_chain": "这一“物理学天空的乌云”促使洛伦兹提出长度收缩公式，最终在爱因斯坦 1905 年光速不变原理中获得彻底消解。",
+        "external_impact": "迈克耳孙干涉仪结构经百年演化，直接化身为当代探测引力波的 LIGO 激光干涉仪与天文恒星干涉阵。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-006）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-006",
+            "citation": "Michelson, A. A.; Morley, E. W. On the Relative Motion of the Earth and the Luminiferous Ether. American Journal of Science, 1887, 34(203): 333–345.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "科学家",
+        "阿尔伯特·迈克耳孙"
+      ],
+      "keywords": [
+        "阿尔伯特迈克耳孙",
+        "Albert A. Michelson",
+        "阿尔伯特·迈克耳孙"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-michelson.jpg",
+          "caption": "阿尔伯特·迈克耳孙历史肖像",
+          "credit": "阿尔伯特·迈克耳孙历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "阿尔伯特·迈克耳孙与场论与热力学核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -2142,6 +2532,102 @@
       "relation_type": "parallel_with",
       "label": "电子论与电磁波证实共同把经典电磁推至顶峰",
       "note": "赫兹实验证实电磁波、洛伦兹电子论则逼近狭义相对论边缘。"
+    },
+    {
+      "id": "e-supp2-001-1",
+      "source": "sci-doppler",
+      "target": "sci-fresnel",
+      "relation_type": "built_on",
+      "label": "延续波动光学",
+      "note": "在波动理论框架下推导运动波源的频移公式"
+    },
+    {
+      "id": "e-supp2-001-2",
+      "source": "sci-doppler",
+      "target": "sci-einstein",
+      "relation_type": "verified_or_enabled",
+      "label": "启发相对论多普勒",
+      "note": "相对论将其推广为包含时间膨胀的精确光频移公式"
+    },
+    {
+      "id": "e-supp2-002-1",
+      "source": "sci-foucault",
+      "target": "sci-young",
+      "relation_type": "verified_or_enabled",
+      "label": "实测验证光波动说",
+      "note": "水中光速测量终结光微粒说与波动说之争"
+    },
+    {
+      "id": "e-supp2-002-2",
+      "source": "sci-foucault",
+      "target": "sci-maxwell",
+      "relation_type": "verified_or_enabled",
+      "label": "提供光速基准",
+      "note": "高精度光速测定与电磁理论预测高度吻合"
+    },
+    {
+      "id": "e-supp2-003-1",
+      "source": "sci-tyndall",
+      "target": "sci-faraday",
+      "relation_type": "built_on",
+      "label": "皇家研究所薪火相传",
+      "note": "接任法拉第在皇家研究所的实验物理传统"
+    },
+    {
+      "id": "e-supp2-003-2",
+      "source": "sci-tyndall",
+      "target": "sci-maxwell",
+      "relation_type": "verified_or_enabled",
+      "label": "拓展辐射与散射研究",
+      "note": "光散射与热辐射实验丰富了 19 世纪波动光学"
+    },
+    {
+      "id": "e-supp2-004-1",
+      "source": "sci-stefan",
+      "target": "sci-kirchhoff",
+      "relation_type": "built_on",
+      "label": "推进黑体辐射定量化",
+      "note": "在基尔霍夫黑体概念基础上归纳出总辐射 T4 定律"
+    },
+    {
+      "id": "e-supp2-004-2",
+      "source": "sci-stefan",
+      "target": "sci-boltzmann",
+      "relation_type": "catalyzed",
+      "label": "师生共铸辐射定律",
+      "note": "门生玻尔兹曼为其经验定律给出严格热力学推导"
+    },
+    {
+      "id": "e-supp2-005-1",
+      "source": "sci-mach",
+      "target": "sci-newton",
+      "relation_type": "challenged_or_overturned",
+      "label": "批判绝对时空观",
+      "note": "质疑牛顿水桶实验与绝对空间概念"
+    },
+    {
+      "id": "e-supp2-005-2",
+      "source": "sci-mach",
+      "target": "sci-einstein",
+      "relation_type": "catalyzed",
+      "label": "启发广义相对论",
+      "note": "爱因斯坦将马赫惯性思想命名为马赫原理并融入相对论"
+    },
+    {
+      "id": "e-supp2-006-1",
+      "source": "sci-michelson",
+      "target": "sci-maxwell",
+      "relation_type": "challenged_or_overturned",
+      "label": "动摇静止以太假说",
+      "note": "精密干涉实验未检出预期以太漂移"
+    },
+    {
+      "id": "e-supp2-006-2",
+      "source": "sci-michelson",
+      "target": "sci-lorentz",
+      "relation_type": "verified_or_enabled",
+      "label": "倒逼洛伦兹变换",
+      "note": "零结果促使洛伦兹提出运动尺缩假说"
     }
   ]
 }

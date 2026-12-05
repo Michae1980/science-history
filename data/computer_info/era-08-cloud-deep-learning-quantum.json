@@ -787,6 +787,71 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-cs-pearl",
+      "title": "朱迪亚·珀尔",
+      "english_title": "Judea Pearl",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2000,
+      "end_year": 2020,
+      "year_display": "1936–（贝叶斯网络与因果革命 1988–2000 / 2011 图灵奖）",
+      "region": "western",
+      "branches": [
+        "artificial_intelligence_ml",
+        "algorithms_data_structures"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "medicine_health"
+      ],
+      "summary": "以色列裔美国计算机科学家与哲学家，开创人工智能概率图模型“贝叶斯网络”，并于 2000 年出版《因果论》建立 do-演算与反事实因果推断数学框架，掀起跨越 AI 与实证科学的“因果革命”。",
+      "popular_layer": {
+        "background": "传统逻辑符号 AI 难以应对现实世界的不确定性，而当代统计机器学习虽擅长拟合相关性，却无法回答“如果采取干预措施将会怎样”的因果问题。",
+        "core_insight": "珀尔引入有向无环图表达变量间的因果依赖与概率传播，并提出区分观测、干预与反事实的“因果阶梯”，给出严谨的 do-算子识别法则。",
+        "evolution_chain": "贝叶斯网络奠基了概率机器学习与语音识别推理引擎，因果推断框架则成为当下弥补大模型仅靠统计关联局限的关键前沿方向。",
+        "external_impact": "广泛革新临床医学疗效评估、流行病学归因、计量经济学政策评价与自主决策智能体设计。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-054）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-054",
+            "citation": "Pearl, J. Causality: Models, Reasoning, and Inference. Cambridge University Press, 2000; Probabilistic Reasoning in Intelligent Systems, 1988.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "当代前沿",
+        "科学家",
+        "朱迪亚·珀尔"
+      ],
+      "keywords": [
+        "朱迪亚珀尔",
+        "Judea Pearl",
+        "朱迪亚·珀尔"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-pearl.jpg",
+          "caption": "朱迪亚·珀尔历史肖像",
+          "credit": "朱迪亚·珀尔历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "朱迪亚·珀尔与当代前沿核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -957,6 +1022,22 @@
       "relation_type": "built_on",
       "label": "现代连续霍普菲尔德网络与自注意力机制数学等价",
       "note": "能量吸引子检索思想在当代 Transformer 注意力更新中重获深层理论回响。"
+    },
+    {
+      "id": "e-supp2-054-1",
+      "source": "sci-cs-pearl",
+      "target": "sci-cs-hinton-lecun-bengio",
+      "relation_type": "parallel_with",
+      "label": "因果推理与深度学习互补",
+      "note": "在深度学习擅长相关性拟合之外系统建立 AI 因果干预理论"
+    },
+    {
+      "id": "e-supp2-054-2",
+      "source": "sci-cs-sutton-barto",
+      "target": "sci-cs-pearl",
+      "relation_type": "built_on",
+      "label": "因果模型赋能强化决策",
+      "note": "反事实与干预推断为当代强化学习与智能体决策提供理论支撑"
     }
   ]
 }

@@ -819,6 +819,71 @@
         "精算保险",
         "工程建模"
       ]
+    },
+    {
+      "id": "sci-math-desargues",
+      "title": "吉拉德·笛沙格",
+      "english_title": "Girard Desargues",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "mathematics",
+      "year": 1639,
+      "end_year": 1661,
+      "year_display": "1591–1661（射影几何奠基 1639）",
+      "region": "western",
+      "branches": [
+        "classical_geometry",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "computer_info"
+      ],
+      "summary": "法国数学家与建筑工程师，1639 年受文艺复兴透视画法启发引入“无穷远点”统一圆锥曲线并创立射影几何，提出著名的笛沙格透视三角形定理。",
+      "popular_layer": {
+        "background": "古希腊阿波罗尼奥斯虽详尽研究了椭圆、抛物线与双曲线，但三者在欧氏几何中割裂繁琐，且缺乏解释画作透视灭点的统一几何语言。",
+        "core_insight": "笛沙格大胆规定平行线相交于无穷远点，证明所有圆锥曲线在中心投影下本质上都只是圆的不同投影，射影变换下的交比保持不变。",
+        "evolution_chain": "其著作虽一度遭笛卡尔解析几何光环掩盖，却深深启发少年帕斯卡，并在 19 世纪经蒙日与彭赛列复兴为现代代数几何与拓扑的重要基石。",
+        "external_impact": "射影几何与齐次坐标至今是计算机图形学、3D 游戏渲染、摄影测量与机器视觉的底层数学引擎。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-025）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-025",
+            "citation": "Desargues, G. Brouillon projet d'une atteinte aux événements des rencontres du cône avec un plan. Paris, 1639.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "科学革命",
+        "科学家",
+        "吉拉德·笛沙格"
+      ],
+      "keywords": [
+        "吉拉德笛沙格",
+        "Girard Desargues",
+        "吉拉德·笛沙格"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-desargues.jpg",
+          "caption": "吉拉德·笛沙格历史肖像",
+          "credit": "吉拉德·笛沙格历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era02-analytic-calculus.svg",
+          "caption": "吉拉德·笛沙格与科学革命核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -949,6 +1014,22 @@
       "relation_type": "impacted",
       "label": "变量分析赋能精密历算与工程制造",
       "note": "微积分与对数共同驱动天体轨道计算、机械曲线与金融精算跃迁。"
+    },
+    {
+      "id": "e-supp2-025-1",
+      "source": "sci-math-desargues",
+      "target": "sci-math-apollonius",
+      "relation_type": "built_on",
+      "label": "以射影统一圆锥曲线",
+      "note": "引入无穷远点将阿波罗尼奥斯三类曲线合为一体"
+    },
+    {
+      "id": "e-supp2-025-2",
+      "source": "sci-math-desargues",
+      "target": "sci-math-monge",
+      "relation_type": "catalyzed",
+      "label": "孕育画法与射影复兴",
+      "note": "其透视投影思想在蒙日学派手中复兴为现代射影几何"
     }
   ]
 }

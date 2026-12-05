@@ -1443,6 +1443,331 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-carl-anderson",
+      "title": "卡尔·安德森",
+      "english_title": "Carl David Anderson",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1933,
+      "end_year": 1940,
+      "year_display": "1905–1991（发现正电子 1932 / 1936 诺奖）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "astronomy_earth"
+      ],
+      "summary": "美国实验粒子物理先驱，1932 年在磁场云室宇宙射线照片中捕获人类首条反物质“正电子”径迹，1936 年又共同发现 μ 子，开启高能粒子实验发现浪潮。",
+      "popular_layer": {
+        "background": "狄拉克方程的负能解虽预言了带正电的反电子，但多数物理学家最初将其视作数学奇异点而怀疑其真实存在。",
+        "core_insight": "安德森在强磁场云室中插入铅板以判断粒子减速方向，拍下质量与电子相同却向相反方向偏转的清晰径迹，一举证实反物质真实存在。",
+        "evolution_chain": "随后他与内德迈耶发现质量介于电子与质子之间的 μ 子，迫使物理学家超越“质子—中子—电子”三粒子简图，步入粒子动物园探索时代。",
+        "external_impact": "反物质正电子的发现为现代医院 PET-CT 分子影像诊断与正负电子对撞机奠基。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-013",
+            "citation": "Anderson, C. D. The Positive Electron. Physical Review, 1933, 43(6): 491–494.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "卡尔·安德森"
+      ],
+      "keywords": [
+        "卡尔安德森",
+        "Carl David Anderson",
+        "卡尔·安德森"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-carl-anderson.jpg",
+          "caption": "卡尔·安德森历史肖像",
+          "credit": "卡尔·安德森历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "卡尔·安德森与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-yukawa",
+      "title": "汤川秀树",
+      "english_title": "Hideki Yukawa",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1935,
+      "end_year": 1955,
+      "year_display": "1907–1981（介子核力理论 1935 / 1949 诺奖）",
+      "region": "global",
+      "branches": [
+        "nuclear_particle",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "mathematics"
+      ],
+      "summary": "日本首位诺贝尔奖得主，1935 年大胆预言原子核内质子与中子通过交换有质量的“介子”传递短程强核力，开创以交换媒介粒子解释基本相互作用的现代范式。",
+      "popular_layer": {
+        "background": "中子发现后，核物理面临核心难题：带正电的质子为何在极小原子核内不会因电磁排斥而炸裂，却在核外迅速消失。",
+        "core_insight": "汤川类比电磁力交换无质量光子，结合海森堡不确定性原理推算出短程核力必然对应质量约为电子 200 倍的新媒介粒子。",
+        "evolution_chain": "1947 年鲍威尔在高山核乳胶中发现真正承担核力的 π 介子，验证汤川预言，其交换粒子思想成为后来规范玻色子理论的直接先声。",
+        "external_impact": "重塑现代粒子物理相互作用观，并推动战后日本理论物理跻身世界前沿。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-014）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-014",
+            "citation": "Yukawa, H. On the Interaction of Elementary Particles. I. Proceedings of the Physico-Mathematical Society of Japan, 1935, 17: 48–57.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "汤川秀树"
+      ],
+      "keywords": [
+        "汤川秀树",
+        "Hideki Yukawa",
+        "汤川秀树"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-yukawa.jpg",
+          "caption": "汤川秀树历史肖像",
+          "credit": "汤川秀树历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "汤川秀树与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-wigner",
+      "title": "尤金·维格纳",
+      "english_title": "Eugene Wigner",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1939,
+      "end_year": 1965,
+      "year_display": "1902–1995（庞加莱群与粒子分类 1939 / 1963 诺奖）",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "engineering_materials"
+      ],
+      "summary": "匈牙利裔美国理论物理学家，将群论系统引入量子力学并证明基本粒子本质上是时空对称群的不可约表示，同时主导曼哈顿工程首批核反应堆物理设计。",
+      "popular_layer": {
+        "background": "量子力学诞生初期，大量原子光谱与核能级简并规则显得繁复零碎，学界一度排斥抽象群论工具。",
+        "core_insight": "维格纳在 1939 年里程碑论文中以质量和自旋完全分类相对论基本粒子，揭示对称性不仅简化计算，更是支配自然律的核心架构。",
+        "evolution_chain": "其对称性原理为杨—米尔斯规范场论、宇称守恒检验与粒子标准模型奠定了不可或缺的数学物理地基。",
+        "external_impact": "反应堆中子慢化理论与“维格纳效应”直接关乎现代核电工程安全与核材料设计。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-015）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-015",
+            "citation": "Wigner, E. On Unitary Representations of the Inhomogeneous Lorentz Group. Annals of Mathematics, 1939, 40(1): 149–204.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "尤金·维格纳"
+      ],
+      "keywords": [
+        "尤金维格纳",
+        "Eugene Wigner",
+        "尤金·维格纳"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-wigner.jpg",
+          "caption": "尤金·维格纳历史肖像",
+          "credit": "尤金·维格纳历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "尤金·维格纳与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-td-lee",
+      "title": "李政道",
+      "english_title": "Tsung-Dao Lee",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1956,
+      "end_year": 1969,
+      "year_display": "1926–2024（弱相互作用宇称不守恒 1956 / 1957 诺奖）",
+      "region": "chinese",
+      "branches": [
+        "nuclear_particle",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "mathematics"
+      ],
+      "summary": "美籍华裔物理学家，1956 年与杨振宁合作提出弱相互作用中宇称不守恒并设计多组检验方案，次年获吴健雄实验证实而同获诺奖，同时在统计物理李—杨相变定理与重离子物理领域建树卓著。",
+      "popular_layer": {
+        "background": "1950 年代“θ–τ 之谜”困扰粒子物理学界：两种衰变产物宇称相反的介子却具有完全相同的质量与寿命，无人敢质疑宇称守恒铁律。",
+        "core_insight": "李政道与杨振宁系统复核全部既有实验，指出此前从未在弱相互作用中检验过左右镜像对称，提出 β 衰变极化发射不对称等可检判据。",
+        "evolution_chain": "吴健雄 1957 年钴-60 低温实验迅速证实宇称不守恒，推动弱作用 V-A 理论与电弱统一诞生；晚年他发起 CUSPEA 项目培养近千名中国物理领军人才。",
+        "external_impact": "不仅改写人类对自然界左右对称的哲学认知，也通过中美高能物理合作与北京正负电子对撞机深刻塑造中国当代基础科研格局。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-016）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-016",
+            "citation": "Lee, T. D.; Yang, C. N. Question of Parity Conservation in Weak Interactions. Physical Review, 1956, 104(1): 254–258.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "李政道"
+      ],
+      "keywords": [
+        "李政道",
+        "Tsung-Dao Lee",
+        "李政道"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-td-lee.jpg",
+          "caption": "李政道历史肖像",
+          "credit": "李政道历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "李政道与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-townes",
+      "title": "查尔斯·汤斯",
+      "english_title": "Charles H. Townes",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1958,
+      "end_year": 1968,
+      "year_display": "1915–2015（微波激射器与激光原理 1954–1958 / 1964 诺奖）",
+      "region": "western",
+      "branches": [
+        "optics",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "medicine_health"
+      ],
+      "summary": "美国物理学家，1954 年研制首台受激辐射微波放大器 Maser，1958 年与肖洛提出光学谐振腔激光原理，将爱因斯坦受激辐射理论转化为照亮现代文明的激光技术。",
+      "popular_layer": {
+        "background": "爱因斯坦早在 1917 年提出受激辐射概念，但近四十年间学界一直未能找到粒子数反转与相干光放大的工程途径。",
+        "core_insight": "汤斯利用分子束筛选高能态氨分子并置于谐振腔内实现相干微波振荡，继而推广至可见光波段，奠定激光器核心构型。",
+        "evolution_chain": "1960 年梅曼据此制成首台红宝石激光器，催生非线性光学、飞秒激光与冷原子物理；晚年汤斯转向射电天文，证实银河系中心存在超大质量黑洞。",
+        "external_impact": "激光技术彻底重塑光纤互联网、半导体光刻、精密制造、眼科手术与全息传感。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-017）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-017",
+            "citation": "Schawlow, A. L.; Townes, C. H. Infrared and Optical Masers. Physical Review, 1958, 112(6): 1940–1949.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "科学家",
+        "查尔斯·汤斯"
+      ],
+      "keywords": [
+        "查尔斯汤斯",
+        "Charles H. Townes",
+        "查尔斯·汤斯"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-townes.jpg",
+          "caption": "查尔斯·汤斯历史肖像",
+          "credit": "查尔斯·汤斯历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "查尔斯·汤斯与核与粒子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1781,6 +2106,86 @@
       "relation_type": "built_on",
       "label": "BCS 超导对称破缺与无序固体物理深度共振",
       "note": "安德森在贝尔实验室深化超导与无序局域化，奠基现代凝聚态学派。"
+    },
+    {
+      "id": "e-supp2-013-1",
+      "source": "sci-carl-anderson",
+      "target": "sci-dirac",
+      "relation_type": "verified_or_enabled",
+      "label": "实证狄拉克反物质",
+      "note": "云室宇宙射线照片直接证实狄拉克方程预言的正电子"
+    },
+    {
+      "id": "e-supp2-013-2",
+      "source": "sci-carl-anderson",
+      "target": "sci-yukawa",
+      "relation_type": "catalyzed",
+      "label": "推动介子与粒子探索",
+      "note": "μ 子发现引发核力介子与宇宙射线新粒子鉴别热潮"
+    },
+    {
+      "id": "e-supp2-014-1",
+      "source": "sci-yukawa",
+      "target": "sci-heisenberg",
+      "relation_type": "built_on",
+      "label": "发展核力交换理论",
+      "note": "在海森堡核子模型与不确定性原理上预言媒介介子"
+    },
+    {
+      "id": "e-supp2-014-2",
+      "source": "sci-yukawa",
+      "target": "sci-gellmann",
+      "relation_type": "catalyzed",
+      "label": "通向强相互作用理论",
+      "note": "介子理论成为强子分类与量子色动力学的重要历史阶梯"
+    },
+    {
+      "id": "e-supp2-015-1",
+      "source": "sci-wigner",
+      "target": "sci-dirac",
+      "relation_type": "built_on",
+      "label": "以群论统一相对论量子",
+      "note": "用庞加莱群表示论从对称性出发严格定义基本粒子"
+    },
+    {
+      "id": "e-supp2-015-2",
+      "source": "sci-wigner",
+      "target": "sci-yang",
+      "relation_type": "catalyzed",
+      "label": "奠基规范对称性范式",
+      "note": "对称性支配相互作用的纲领深刻启发杨振宁与规范场论"
+    },
+    {
+      "id": "e-supp2-016-1",
+      "source": "sci-td-lee",
+      "target": "sci-yang",
+      "relation_type": "parallel_with",
+      "label": "共提宇称不守恒",
+      "note": "与杨振宁合作突破弱作用宇称守恒并共创李—杨相变定理"
+    },
+    {
+      "id": "e-supp2-016-2",
+      "source": "sci-wu",
+      "target": "sci-td-lee",
+      "relation_type": "verified_or_enabled",
+      "label": "钴-60 实验证实预言",
+      "note": "吴健雄极化核 β 衰变实验迅速验证宇称不守恒"
+    },
+    {
+      "id": "e-supp2-017-1",
+      "source": "sci-townes",
+      "target": "sci-einstein",
+      "relation_type": "built_on",
+      "label": "受激辐射化为激光",
+      "note": "将爱因斯坦 1917 年受激辐射理论实现为相干光放大器"
+    },
+    {
+      "id": "e-supp2-017-2",
+      "source": "sci-townes",
+      "target": "sci-thorne",
+      "relation_type": "verified_or_enabled",
+      "label": "赋能激光干涉探测",
+      "note": "高相干激光成为 LIGO 引力波精密干涉测量的核心光源"
     }
   ]
 }

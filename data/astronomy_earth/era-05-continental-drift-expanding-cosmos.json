@@ -902,6 +902,136 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-astro-hertzsprung-russell",
+      "title": "埃纳尔·赫茨普龙与亨利·诺里斯·罗素",
+      "english_title": "Ejnar Hertzsprung & Henry Norris Russell",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1913,
+      "end_year": 1930,
+      "year_display": "1873–1967 / 1877–1957（赫罗图 1911–1913）",
+      "region": "western",
+      "branches": [
+        "stellar_galactic_astronomy",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "physics",
+        "mathematics"
+      ],
+      "summary": "丹麦天文学家赫茨普龙与美国天体物理学家罗素，独立将恒星表面温度（光谱型）与绝对光度绘制成二维散点图——“赫罗图（H-R Diagram）”，一举揭示主序星、红巨星与白矮星的演化规律。",
+      "popular_layer": {
+        "background": "20 世纪初哈佛天文台积累了数十万颗恒星的光谱分类数据，但恒星亮度、颜色、质量与寿命之间究竟遵循何种演化脉络尚是一团迷雾。",
+        "core_insight": "两人分别发现恒星并非随机散布在光度—温度平面上，而是高度集中在狭长主序带以及巨星支、白矮星区，使恒星“生老病死”一目了然。",
+        "evolution_chain": "赫罗图在天体物理学中的地位堪比化学元素周期表，成为测定星团年龄、验证恒星核聚变理论与理解超新星爆发的核心导航图。",
+        "external_impact": "至今仍是盖亚卫星银河系亿星普查与韦布望远镜研究宇宙首批恒星的基础分析工具。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-047）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-047",
+            "citation": "Russell, H. N. Relations Between the Spectra and Other Characteristics of the Stars. Popular Astronomy, 1914, 22: 275–294; Hertzsprung, E. Publikationen des Astrophysikalischen Observatoriums zu Potsdam, 1911.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "埃纳尔·赫茨普龙"
+      ],
+      "keywords": [
+        "埃纳尔赫茨普龙与亨利诺里斯罗素",
+        "Ejnar Hertzsprung & Henry Norris Russell",
+        "埃纳尔·赫茨普龙与亨利·诺里斯·罗素"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-hertzsprung-russell.jpg",
+          "caption": "埃纳尔·赫茨普龙与亨利·诺里斯·罗素历史肖像",
+          "credit": "埃纳尔·赫茨普龙与亨利·诺里斯·罗素历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "埃纳尔·赫茨普龙与亨利·诺里斯·罗素与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-eddington",
+      "title": "阿瑟·爱丁顿",
+      "english_title": "Arthur Stanley Eddington",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1919,
+      "end_year": 1932,
+      "year_display": "1882–1944（1919 日食验相对论 / 恒星内部结构）",
+      "region": "western",
+      "branches": [
+        "observational_astrophysics",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "physics",
+        "philosophy_worldview"
+      ],
+      "summary": "英国天体物理巨擘，1919 年率远征队赴西非普林西比岛拍摄日全食星光偏折，轰动全球地验证爱因斯坦广义相对论，并奠基恒星内部辐射平衡理论与“氢聚变供能”预言。",
+      "popular_layer": {
+        "background": "一战期间广义相对论几乎被英语世界隔绝，而恒星为何能持续闪耀数十亿年而未因引力坍缩冷却更是困扰学界半世纪的难题。",
+        "core_insight": "爱丁顿克服战后物资匮乏拍下日食星场底片证实光线弯曲约 1.75 角秒，又提出质光关系与辐射压上限（爱丁顿极限），率先大胆预言恒星能量源自氢核聚变为氦。",
+        "evolution_chain": "尽管晚年与青年钱德拉塞卡关于白矮星质量上限的激烈论战最终由钱德拉塞卡胜出，爱丁顿仍被公认为现代理论天体物理学的开山宗师。",
+        "external_impact": "爱丁顿光度极限至今是衡量类星体与超大质量黑洞吸积盘发光上限的标准标尺。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP2-BIB-048）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP2-BIB-048",
+            "citation": "Dyson, F. W.; Eddington, A. S.; Davidson, C. A Determination of the Deflection of Light by the Sun's Gravitational Field, from Observations Made at the Total Eclipse of May 29, 1919. Philosophical Transactions of the Royal Society A, 1920, 220: 291–333.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "科学家",
+        "阿瑟·爱丁顿"
+      ],
+      "keywords": [
+        "阿瑟爱丁顿",
+        "Arthur Stanley Eddington",
+        "阿瑟·爱丁顿"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-eddington.jpg",
+          "caption": "阿瑟·爱丁顿历史肖像",
+          "credit": "阿瑟·爱丁顿历史肖像，公有领域或开源许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "阿瑟·爱丁顿与相对论与量子核心科学脉络",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1064,6 +1194,38 @@
       "relation_type": "authored_or_led",
       "label": "铀—铅同位素定年首次标定地球数十亿年绝对时钟",
       "note": "霍姆斯终结地球年龄短史争论，确立现代同位素地质年代学。"
+    },
+    {
+      "id": "e-supp2-047-1",
+      "source": "sci-astro-hertzsprung-russell",
+      "target": "sci-astro-cannon-payne",
+      "relation_type": "built_on",
+      "label": "光谱分类化为演化图",
+      "note": "在哈佛恒星光谱序列基础上揭示恒星光度与温度演化主序"
+    },
+    {
+      "id": "e-supp2-047-2",
+      "source": "sci-astro-hertzsprung-russell",
+      "target": "sci-astro-eddington",
+      "relation_type": "catalyzed",
+      "label": "启发恒星内部结构论",
+      "note": "赫罗图主序质光关系直接激发爱丁顿构建恒星内部物理模型"
+    },
+    {
+      "id": "e-supp2-048-1",
+      "source": "sci-astro-eddington",
+      "target": "sci-astro-hertzsprung-russell",
+      "relation_type": "built_on",
+      "label": "破译恒星质光秘密",
+      "note": "从赫罗图主序规律导出恒星内部辐射平衡与核聚变假说"
+    },
+    {
+      "id": "e-supp2-048-2",
+      "source": "sci-astro-eddington",
+      "target": "sci-astro-lemaitre",
+      "relation_type": "catalyzed",
+      "label": "推广膨胀宇宙模型",
+      "note": "向英语学界大力推介勒梅特宇宙膨胀解并推动现代宇宙学"
     }
   ]
 }
