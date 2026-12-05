@@ -757,6 +757,72 @@
         "抗感染医学",
         "现代农业"
       ]
+    },
+    {
+      "id": "sci-bio-ehrlich-metchnikoff",
+      "title": "保罗·埃尔利希与伊利亚·梅奇尼科夫",
+      "english_title": "Paul Ehrlich & Élie Metchnikoff",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "biology",
+      "year": 1908,
+      "end_year": 1910,
+      "year_display": "1882–1910（1908 诺贝尔生理学或医学奖 / 606 魔弹 1910）",
+      "region": "western",
+      "branches": [
+        "microbiology_immunology"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "medicine_health"
+      ],
+      "summary": "现代免疫学细胞与体液两大支柱的奠基双雄：俄国生物学家梅奇尼科夫用玫瑰刺穿海星幼虫，发现主动吞噬入侵异物的“吞噬细胞（先天细胞免疫）”；德国科学家埃尔利希提出抗体特异性识别的“侧链理论（体液免疫）”并研制出人类首个靶向抗菌合成化学药物“606（撒尔佛散）”，开创化学疗法“魔弹（Magic Bullet）”理念。",
+      "popular_layer": {
+        "background": "巴斯德与科赫证实细菌致病后，人体内部究竟靠什么精密机制识别并消灭入侵病原体引发激烈争论。",
+        "core_insight": "梅奇尼科夫（Metchnikoff）与埃尔利希（Ehrlich）最初分属“细胞免疫派”与“体液抗体派”针锋相对，最终证实两大防线协同作战并共享 1908 年诺奖；埃尔利希还将染料组织染色技术转化为靶向杀灭梅毒螺旋体而不伤宿主细胞的现代药物筛选范式。",
+        "evolution_chain": "“魔弹”理念直接演变为当代靶向抗癌小分子、单克隆抗体与抗体偶联药物（ADC）。",
+        "external_impact": "奠定了现代免疫学、血液细胞染色诊断与现代医药化学疗法三大医疗支柱。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-042）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-042",
+            "citation": "Metchnikoff, É. Leçons sur la pathologie comparée de l'inflammation (1892); Ehrlich, P., Nobel Lecture on Partial Cell Functions (1908).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "染色体遗传",
+        "现代免疫学",
+        "化学疗法",
+        "人物"
+      ],
+      "keywords": [
+        "埃尔利希",
+        "梅奇尼科夫",
+        "吞噬细胞",
+        "魔弹化疗"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-ehrlich-metchnikoff.jpg",
+          "caption": "保罗·埃尔利希历史照片",
+          "credit": "保罗·埃尔利希历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era05-chromosome-penicillin.svg",
+          "caption": "梅奇尼科夫细胞吞噬与埃尔利希抗体侧链双防线",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -895,6 +961,22 @@
       "relation_type": "impacted",
       "label": "遗传规律引爆高产杂交育种",
       "note": "孟德尔与群体遗传原理直接推动杂交玉米与现代农作物定向育种革命。"
+    },
+    {
+      "id": "esupp-081",
+      "source": "sci-bio-koch",
+      "target": "sci-bio-ehrlich-metchnikoff",
+      "relation_type": "built_on",
+      "label": "从病原菌鉴定迈向揭示人体细胞与抗体免疫机制",
+      "note": "埃尔利希与梅奇尼科夫阐明宿主对抗科赫病原菌的双重免疫防线。"
+    },
+    {
+      "id": "esupp-082",
+      "source": "sci-bio-ehrlich-metchnikoff",
+      "target": "brk-bio-penicillin-discovery",
+      "relation_type": "catalyzed",
+      "label": "“魔弹”靶向抗菌理念铺垫抗生素医疗时代",
+      "note": "撒尔佛散开创化学靶向抗菌先河，与青霉素共同改写人类抗感染史。"
     }
   ]
 }

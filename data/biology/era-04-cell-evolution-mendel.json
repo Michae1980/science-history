@@ -1158,6 +1158,73 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-bio-miescher",
+      "title": "弗里德里希·米歇尔",
+      "english_title": "Friedrich Miescher",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "biology",
+      "year": 1869,
+      "end_year": 1871,
+      "year_display": "1844–1895（发现“核素”DNA 1869）",
+      "region": "western",
+      "branches": [
+        "molecular_biology",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "medicine_health"
+      ],
+      "summary": "瑞士生理化学家，1869 年在图宾根城堡实验室从医院废弃绷带脓液的白细胞核中，首次分离出一种既非蛋白质、又富含磷元素的酸性新物质——“核素（Nuclein）”，即人类历史上第一次提取出的脱氧核糖核酸（DNA）。",
+      "popular_layer": {
+        "background": "19 世纪中叶学界普遍以为细胞核里全都是蛋白质，对细胞核内部独特的化学物质一无所知。",
+        "core_insight": "米歇尔（Miescher）后来又从莱茵河鲑鱼精子中提取出极高纯度的核素，并敏锐推测这种富磷分子或许与受精遗传传递有关（虽受限于当时技术未能最终证实）。",
+        "evolution_chain": "直到七十五年后（1944）艾弗里才用肺炎双球菌证实米歇尔发现的核酸正是承载生命蓝图的遗传物质。",
+        "external_impact": "标志着分子生物学与核酸化学跨越百年的最初物质起点。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-041）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-041",
+            "citation": "Miescher, F. Ueber die chemische Zusammensetzung der Eiterzellen. Medicinisch-chemische Untersuchungen, 1871, 4: 441–460 (discovered 1869).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "细胞与进化",
+        "发现DNA",
+        "核素",
+        "人物"
+      ],
+      "keywords": [
+        "米歇尔",
+        "核素",
+        "DNA首次分离",
+        "白细胞核"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-miescher.jpg",
+          "caption": "弗里德里希·米歇尔历史肖像",
+          "credit": "弗里德里希·米歇尔历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era04-cell-evolution-mendel.svg",
+          "caption": "米歇尔 1869 年首次从细胞核分离“核素”DNA",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1344,6 +1411,22 @@
       "relation_type": "verified_or_enabled",
       "label": "补全细胞统一性在脑中的实证",
       "note": "神经元学说消除了神经合胞体例外，使细胞学说成为无一例外的全生物通则。"
+    },
+    {
+      "id": "esupp-079",
+      "source": "brk-bio-cell-theory",
+      "target": "sci-bio-miescher",
+      "relation_type": "built_on",
+      "label": "从显微观察细胞核深入到提取细胞核化学物质",
+      "note": "米歇尔在细胞学说基础上首次分离出细胞核内富磷酸性“核素（DNA）”。"
+    },
+    {
+      "id": "esupp-080",
+      "source": "sci-bio-miescher",
+      "target": "con-bio-homeostasis-cellular-unity",
+      "relation_type": "authored_or_led",
+      "label": "揭示细胞核存在独立于蛋白质的独特核酸大分子",
+      "note": "1869 年核素分离埋下了 20 世纪 DNA 遗传革命的第一颗种子。"
     }
   ]
 }

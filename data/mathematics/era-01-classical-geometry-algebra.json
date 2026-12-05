@@ -958,6 +958,138 @@
         "透视几何",
         "历法核算"
       ]
+    },
+    {
+      "id": "sci-math-apollonius",
+      "title": "佩尔加的阿波罗尼奥斯",
+      "english_title": "Apollonius of Perga",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": -200,
+      "end_year": -190,
+      "year_display": "约前240–约前190（《圆锥曲线论》）",
+      "region": "western",
+      "branches": [
+        "classical_geometry"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "physics"
+      ],
+      "summary": "与欧几里得、阿基米德并称古希腊几何三大巨匠，撰成八卷巨著《圆锥曲线论》，首次统一命名椭圆（Ellipse）、抛物线（Parabola）与双曲线（Hyperbola），系统研究其焦点、切线与共轭直径性质，被称为“伟大几何学家”。",
+      "popular_layer": {
+        "background": "此前古希腊人以为椭圆、抛物线和双曲线必须由三种不同顶角的圆锥分别垂直切割得到，缺乏统一视角。",
+        "core_insight": "阿波罗尼奥斯（Apollonius）证明只需用不同倾角的平面切割同一个斜圆锥，便可统一截出全部三种圆锥曲线，并用纯几何比例写出了等价于现代二次方程坐标式的“症状关系”。",
+        "evolution_chain": "沉睡一千八百年后，他的《圆锥曲线论》竟成为开普勒发现行星椭圆轨道、伽利略抛体抛物线与笛卡尔解析几何的现成几何宝库。",
+        "external_impact": "生动印证了古希腊纯几何探索在两千年后引爆近代天体力学革命的惊人生命力。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-025）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-025",
+            "citation": "Apollonius of Perga. Conica (Conics, Books I–VII, ca. 200 BCE); Heath, T. L. (ed.), Cambridge University Press, 1896.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "圆锥曲线",
+        "古希腊三杰",
+        "人物"
+      ],
+      "keywords": [
+        "阿波罗尼奥斯",
+        "圆锥曲线",
+        "椭圆抛物线",
+        "古典几何"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-apollonius.jpg",
+          "caption": "佩尔加的阿波罗尼奥斯历史肖像",
+          "credit": "阿波罗尼奥斯历史版画，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "阿波罗尼奥斯统一截面导出椭圆、抛物线与双曲线",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-diophantus",
+      "title": "亚历山大里亚的丢番图",
+      "english_title": "Diophantus of Alexandria",
+      "node_kind": "scientist",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "year": 250,
+      "end_year": 284,
+      "year_display": "约200–约284（《算术》）",
+      "region": "western",
+      "branches": [
+        "arithmetic_number_theory",
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "philosophy_worldview"
+      ],
+      "summary": "古希腊晚期亚历山大里亚数论大师，撰成十三卷《算术》，首次在西方打破纯文字叙述引入未知数与幂次缩写符号（半符号代数先驱），并系统研究求整数与有理数解的不定方程（丢番图方程）。",
+      "popular_layer": {
+        "background": "古典希腊数学长期偏向几何尺规作图，缺乏把未知数写成简明缩写符号并专攻整数方程解法的代数传统。",
+        "core_insight": "丢番图（Diophantus）专注于寻找高次多项式方程的有理数与正整数解，在《算术》第二卷第 8 题中讨论如何把一个平方数拆成两个平方数之和。",
+        "evolution_chain": "一千三百年后，皮埃尔·德·费马正是在阅读巴歇拉丁译本《算术》这一题的页边空白处，随手写下困扰人类 358 年的“费马大定理”；近代以他命名的丢番图几何则是莫德尔猜想与椭圆曲线算术的核心。",
+        "external_impact": "被公认为欧洲古典代数学与不定方程数论的重要源头。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-026）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-026",
+            "citation": "Diophantus of Alexandria. Arithmetica (ca. 250 CE); Heath, T. L. (trans.), Cambridge University Press, 1910.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "古代中世纪",
+        "不定方程",
+        "算术",
+        "人物"
+      ],
+      "keywords": [
+        "丢番图",
+        "丢番图方程",
+        "算术",
+        "半符号代数"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-diophantus.jpg",
+          "caption": "亚历山大里亚的丢番图历史肖像",
+          "credit": "丢番图《算术》扉页，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era01-axioms-algebra.svg",
+          "caption": "丢番图《算术》开启不定方程与符号缩写代数",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1096,6 +1228,38 @@
       "relation_type": "impacted",
       "label": "古典几何与算术铺路科学革命底座",
       "note": "演绎几何与十进制算法共同成为文艺复兴建筑、航海与天文学的计算工具。"
+    },
+    {
+      "id": "esupp-046",
+      "source": "brk-math-elements",
+      "target": "sci-math-apollonius",
+      "relation_type": "built_on",
+      "label": "承接欧氏几何体系集圆锥曲线研究大成",
+      "note": "阿波罗尼奥斯在《几何原本》基础上把古典几何推向圆锥曲线巅峰。"
+    },
+    {
+      "id": "esupp-047",
+      "source": "sci-math-apollonius",
+      "target": "con-math-axiomatic-deduction",
+      "relation_type": "authored_or_led",
+      "label": "统一椭圆、抛物线与双曲线几何定义",
+      "note": "《圆锥曲线论》成为千年后解析几何与行星椭圆轨道的现成数学工具。"
+    },
+    {
+      "id": "esupp-048",
+      "source": "sci-math-diophantus",
+      "target": "brk-math-al-jabr",
+      "relation_type": "catalyzed",
+      "label": "《算术》译入阿拉伯滋养中世纪代数学",
+      "note": "丢番图不定方程与缩写代数传统经阿拉伯译本与花拉子米代数汇流。"
+    },
+    {
+      "id": "esupp-049",
+      "source": "sci-math-diophantus",
+      "target": "sci-math-fermat",
+      "relation_type": "catalyzed",
+      "label": "《算术》页边空白直接触发费马大定理诞生",
+      "note": "费马研读丢番图平方和问题时写下 xⁿ+yⁿ≠zⁿ 的百年悬案。"
     }
   ]
 }

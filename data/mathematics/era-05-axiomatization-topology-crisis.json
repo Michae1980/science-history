@@ -886,6 +886,73 @@
         "科学哲学",
         "元数学"
       ]
+    },
+    {
+      "id": "sci-math-banach",
+      "title": "斯特凡·巴拿赫",
+      "english_title": "Stefan Banach",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "mathematics",
+      "year": 1922,
+      "end_year": 1932,
+      "year_display": "1892–1945（《线性算子理论》1932）",
+      "region": "western",
+      "branches": [
+        "calculus_analysis",
+        "topology_manifolds"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "波兰利沃夫学派核心领袖与现代泛函分析奠基人，1922 年博士论文及 1932 年里程碑专著《线性算子理论》系统创立“完备赋范线性空间（巴拿赫空间）”，证明哈恩—巴拿赫延拓定理、一致有界原理、开映射定理与巴拿赫不动点定理。",
+      "popular_layer": {
+        "background": "20 世纪初积分方程、微分方程与无穷维序列空间各自积累了大量孤立技巧，急需一套统一的几何—代数抽象框架。",
+        "core_insight": "巴拿赫（Banach）把函数本身视作无穷维空间里的“点”、把微积分算子视作空间变换，仅用范数（长度）与完备性公理便一举统一了绝大多数分析学存在性证明。",
+        "evolution_chain": "巴拿赫空间与希尔伯特空间共同成为现代偏微分方程、数值分析、最优化控制与量子力学算子理论的通用舞台；他与塔斯基发现的“巴拿赫—塔斯基分球悖论”则是选择公理最富戏剧性的推论。",
+        "external_impact": "利沃夫苏格兰咖啡馆里与乌拉姆等数学家记在餐桌笔记本上的问题集，成为 20 世纪数学协作史的一段传奇。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-029）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-029",
+            "citation": "Banach, S. Théorie des opérations linéaires. Warsaw: Monografie Matematyczne, 1932.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "世纪范式革命",
+        "泛函分析",
+        "巴拿赫空间",
+        "人物"
+      ],
+      "keywords": [
+        "巴拿赫",
+        "巴拿赫空间",
+        "泛函分析",
+        "不动点定理"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-banach.jpg",
+          "caption": "斯特凡·巴拿赫历史肖像",
+          "credit": "巴拿赫历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era05-axioms-godel.svg",
+          "caption": "巴拿赫空间与现代泛函分析公理体系",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1048,6 +1115,22 @@
       "relation_type": "authored_or_led",
       "label": "拓扑不变量成为现代数学核心结构支柱",
       "note": "同调群与流形拓扑思想迅速渗透至代数、分析与理论物理前沿。"
+    },
+    {
+      "id": "esupp-055",
+      "source": "sci-math-lebesgue",
+      "target": "sci-math-banach",
+      "relation_type": "built_on",
+      "label": "测度可积函数空间升华为巴拿赫赋范空间",
+      "note": "勒贝格 Lᵖ 空间成为巴拿赫创立完备赋范线性空间最核心的原型。"
+    },
+    {
+      "id": "esupp-056",
+      "source": "sci-math-banach",
+      "target": "sci-math-hilbert",
+      "relation_type": "parallel_with",
+      "label": "巴拿赫空间与希尔伯特空间共筑现代泛函分析",
+      "note": "两大无穷维空间框架统一了 20 世纪偏微分方程与量子算符分析。"
     }
   ]
 }

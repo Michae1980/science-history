@@ -679,6 +679,73 @@
         "CERN",
         "中性流"
       ]
+    },
+    {
+      "id": "sci-penrose",
+      "title": "罗杰·彭罗斯",
+      "english_title": "Roger Penrose",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "physics",
+      "year": 1970,
+      "end_year": 1995,
+      "year_display": "1931–（奇点定理 1965/1970 / 2020 诺贝尔物理学奖）",
+      "region": "western",
+      "branches": [
+        "relativity",
+        "astrophysics_cosmology"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "philosophy_worldview"
+      ],
+      "summary": "英国数学物理大师与 2020 年诺贝尔物理学奖得主，引入全局微分拓扑与“俘获面”概念，严格证明只要物质满足能量条件，引力坍缩必然形成黑洞奇点（不依赖理想球对称假设），并与霍金联手将其推广至宇宙大爆炸奇点定理；他还提出彭罗斯能量提取过程、扭量理论与非周期“彭罗斯镶嵌”。",
+      "popular_layer": {
+        "background": "在 1965 年之前，许多物理学家仍认为奥本海默黑洞奇点只是“完美球对称坍缩”的数学巧合，真实非对称恒星或许会反弹避免奇点。",
+        "core_insight": "彭罗斯（Roger Penrose）抛弃繁琐坐标求解，以优雅的几何拓扑方法一举证明黑洞形成是广义相对论稳健而不可避免的预言；他设计的五重对称非周期铺砖（彭罗斯镶嵌）竟在十年后被丹·谢赫特曼在真实合金“准晶体”中发现！",
+        "evolution_chain": "他与霍金共同奠定了现代黑洞全局时空几何学，2020 年凭黑洞形成定理与发现银心黑洞的根泽尔、盖兹共享诺贝尔物理学奖。",
+        "external_impact": "深刻架起了纯拓扑几何、准晶材料科学与黑洞天体物理之间的奇异桥梁。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-024）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-024",
+            "citation": "Penrose, R. Gravitational Collapse and Space-Time Singularities (PRL 1965); Hawking, S. W., & Penrose, R., Proc. R. Soc. A, 1970, 314: 529–548.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "标准模型与宇宙",
+        "奇点定理",
+        "黑洞几何",
+        "人物"
+      ],
+      "keywords": [
+        "罗杰彭罗斯",
+        "奇点定理",
+        "彭罗斯镶嵌",
+        "扭量理论"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-penrose.jpg",
+          "caption": "罗杰·彭罗斯历史肖像",
+          "credit": "罗杰·彭罗斯公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era07-standard-model-cosmos.svg",
+          "caption": "彭罗斯全局拓扑奇点定理证实黑洞必然形成",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -865,6 +932,22 @@
       "relation_type": "built_on",
       "label": "从夸克构想到 QCD",
       "note": "量子色动力学（QCD）直接在盖尔曼与茨威格夸克模型及色荷假说基础上利用渐近自由完善强相互作用动力学方程。"
+    },
+    {
+      "id": "esupp-044",
+      "source": "sci-oppenheimer",
+      "target": "sci-penrose",
+      "relation_type": "built_on",
+      "label": "证明非球对称引力坍缩同样必然形成黑洞奇点",
+      "note": "彭罗斯用全局拓扑俘获面证实奥本海默黑洞预言是广义相对论普遍必然结果。"
+    },
+    {
+      "id": "esupp-045",
+      "source": "sci-penrose",
+      "target": "sci-hawking",
+      "relation_type": "authored_or_led",
+      "label": "联手霍金将黑洞奇点定理推广至宇宙大爆炸起源",
+      "note": "彭罗斯—霍金奇点定理成为现代经典相对论时空几何的最高峰。"
     }
   ]
 }

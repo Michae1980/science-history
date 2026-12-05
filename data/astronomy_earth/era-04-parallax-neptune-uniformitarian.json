@@ -817,6 +817,72 @@
         "标准时区",
         "防灾预警"
       ]
+    },
+    {
+      "id": "sci-astro-smith-william",
+      "title": "威廉·史密斯",
+      "english_title": "William Smith",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "astronomy_earth",
+      "year": 1815,
+      "end_year": 1839,
+      "year_display": "1769–1839（首张国家地质图 1815）",
+      "region": "western",
+      "branches": [
+        "geology_stratigraphy"
+      ],
+      "impact_domains": [
+        "biology",
+        "engineering_materials"
+      ],
+      "summary": "英国运河测量工程师与“英国地质学之父”，在长达二十余年主持煤矿运河开凿中独立发现“化石层序律”（不同年代岩层各自含有独特化石组合，可据此跨千里识别同一地层），1815 年孤身绘成震撼世界的首张全国彩色地质图《改变世界的地图》。",
+      "popular_layer": {
+        "background": "斯坦诺虽提出了岩层下老上新叠加律，但在地表被森林土壤覆盖、岩层倾斜断裂的真实野外，很难跨越百里判断两座山里的岩石是否同属一层。",
+        "core_insight": "威廉·史密斯（William Smith）凭一双沾满泥泞的靴子走遍英格兰，发现标准化石就是岩层的天然“出厂日期标签”，并首次以绚丽色彩将地下三维地层分布精准映射到全国平面图上。",
+        "evolution_chain": "他的地质填图法与化石层序律直接成为赖尔《地质学原理》与全球地质调查局的通用技术标准。",
+        "external_impact": "极大提升了煤矿、矿脉与地下含水层的科学勘查命中率。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-048）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-048",
+            "citation": "Smith, W. A Delineation of the Strata of England and Wales with Part of Scotland (Geological Map, 1815) & Strata Identified by Organized Fossils (1816).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "视差海王星地质",
+        "化石层序律",
+        "首张地质图",
+        "人物"
+      ],
+      "keywords": [
+        "威廉史密斯",
+        "化石层序律",
+        "国家地质图",
+        "英国地质学之父"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-smith-william.jpg",
+          "caption": "威廉·史密斯历史肖像",
+          "credit": "威廉·史密斯历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era04-uniformitarian-spectra.svg",
+          "caption": "威廉·史密斯化石层序律与首张国家地质图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -947,6 +1013,22 @@
       "relation_type": "catalyzed",
       "label": "格林尼治百年星表积累成就世界零度经线",
       "note": "格林尼治天文台自 1675 年积累的精密航海军表最终在 1884 年获选为本初子午线。"
+    },
+    {
+      "id": "esupp-093",
+      "source": "brk-astro-steno-stratigraphy",
+      "target": "sci-astro-smith-william",
+      "relation_type": "built_on",
+      "label": "以化石层序律实现跨区域地层精准对比",
+      "note": "史密斯把斯坦诺局部岩层叠加原则升级为全国尺度标准化石定年填图。"
+    },
+    {
+      "id": "esupp-094",
+      "source": "sci-astro-smith-william",
+      "target": "brk-astro-uniformitarian-geology",
+      "relation_type": "verified_or_enabled",
+      "label": "首张国家地质图与标准化石奠基全球地质年表",
+      "note": "威廉·史密斯的彩色地质图直接赋能赖尔时代地层系统划分。"
     }
   ]
 }

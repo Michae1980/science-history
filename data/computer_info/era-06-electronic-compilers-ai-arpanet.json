@@ -796,6 +796,206 @@
         "SABRE订票",
         "实时交易"
       ]
+    },
+    {
+      "id": "sci-cs-mccarthy-minsky",
+      "title": "约翰·麦卡锡与马文·明斯基",
+      "english_title": "John McCarthy & Marvin Minsky",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1956,
+      "end_year": 1969,
+      "year_display": "1956–1969（达特茅斯会议 / LISP / 1969 & 1971 图灵奖）",
+      "region": "western",
+      "branches": [
+        "artificial_intelligence_ml",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "philosophy_worldview"
+      ],
+      "summary": "人工智能学科核心缔造双雄：约翰·麦卡锡于 1955 年正式提出“Artificial Intelligence（人工智能）”术语，发明基于 λ 演算、带自动垃圾回收机制的经典函数式/符号语言 LISP，并率先提出“公用计算（云计算远祖）”与分时系统；马文·明斯基共同创立 MIT 人工智能实验室，推动符号知识表示（框架理论）与早期机器人视觉。",
+      "popular_layer": {
+        "background": "1950 年代中叶计算机刚走出数值弹道计算，尚无专门面向符号逻辑推理、表结构处理与自主学习的编程语言与研究机构。",
+        "core_insight": "麦卡锡（McCarthy）与明斯基（Minsky）共同筹办 1956 达特茅斯会议，确立了人工智能作为独立计算机分支的宏大愿景；明斯基 1969 年与佩珀特合著《感知机》严格剖析单层神经网络的异或局限，虽意外触发第一次联结主义寒冬，也反向迫使后人攻克多层反向传播。",
+        "evolution_chain": "LISP 的垃圾回收、动态类型与代码即数据（同像性）思想至今深刻滋养着 Python、JavaScript、Clojure 与现代编译器设计。",
+        "external_impact": "奠定了人工智能半个多世纪的学术建制、语言工具与基础研究议程。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-054）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-054",
+            "citation": "McCarthy, J. Recursive Functions of Symbolic Expressions (LISP), CACM, 1960, 3(4): 184–195; Minsky, M., & Papert, S., Perceptrons, MIT Press, 1969.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "电子机与网络",
+        "AI之父",
+        "LISP",
+        "人物"
+      ],
+      "keywords": [
+        "约翰麦卡锡",
+        "马文明斯基",
+        "LISP语言",
+        "符号人工智能"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-mccarthy-minsky.jpg",
+          "caption": "约翰·麦卡锡公开照片",
+          "credit": "约翰·麦卡锡公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "麦卡锡与明斯基奠基人工智能学科与 LISP 语言",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-dijkstra",
+      "title": "艾兹赫尔·戴克斯特拉",
+      "english_title": "Edsger Wybe Dijkstra",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1959,
+      "end_year": 1968,
+      "year_display": "1930–2002（最短路径 1959 / 信号量 / 结构化编程 1968 / 1972 图灵奖）",
+      "region": "western",
+      "branches": [
+        "algorithms_data_structures",
+        "computer_architecture_os",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "mathematics"
+      ],
+      "summary": "荷兰计算机科学严密化宗师，1959 年仅花二十分钟构思出至今统治地图导航与网络路由的“戴克斯特拉最短路径算法”；创立多道程序并发互斥同步原语“信号量（Semaphore）”与哲学家就餐问题模型；1968 年以名文《GOTO 语句有害论》掀起“结构化程序设计”革命，确立现代软件工程纪律。",
+      "popular_layer": {
+        "background": "1960 年代软件危机频发，程序员滥用无序跳转（GOTO）写出难以阅读与排错的“意大利面条代码”，多任务操作系统也频频死锁崩溃。",
+        "core_insight": "戴克斯特拉（Dijkstra）主张编程是一门严密的数学科学，应通过顺序、分支、循环三种结构化控制流与形式化前置/后置断言从源头保证程序正确性，并设计出分层优雅的 THE 操作系统。",
+        "evolution_chain": "他的信号量与死锁理论（银行家算法）成为所有现代操作系统教科书核心，最短路径算法则是全球导航 App 与互联网 OSPF 路由协议的日常心脏。",
+        "external_impact": "“计算机科学关于计算机的程度，并不比天文学关于望远镜的程度更多”成为学科最著名格言之一。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-055）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-055",
+            "citation": "Dijkstra, E. W. A Note on Two Problems in Connexion with Graphs, Numer. Math., 1959, 1: 269–271; Go To Statement Considered Harmful, CACM, 1968, 11(3): 147–148.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "电子机与网络",
+        "最短路径",
+        "结构化编程",
+        "人物"
+      ],
+      "keywords": [
+        "戴克斯特拉",
+        "Dijkstra算法",
+        "信号量",
+        "结构化编程"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-dijkstra.jpg",
+          "caption": "艾兹赫尔·戴克斯特拉历史肖像",
+          "credit": "艾兹赫尔·戴克斯特拉公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "戴克斯特拉最短路径、并发信号量与结构化编程",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-sutherland",
+      "title": "伊万·萨瑟兰",
+      "english_title": "Ivan Sutherland",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "computer_info",
+      "year": 1963,
+      "end_year": 1968,
+      "year_display": "1938–（Sketchpad 1963 / VR 头显 1968 / 1988 图灵奖）",
+      "region": "western",
+      "branches": [
+        "computer_architecture_os",
+        "programming_languages_compilers"
+      ],
+      "impact_domains": [
+        "engineering_materials"
+      ],
+      "summary": "“计算机图形学之父”，1963 年在 MIT 博士论文中开发出划时代的交互式绘图程序“Sketchpad”，首次允许用户手握光笔直接在屏幕上绘制、缩放、施加几何约束并复制图形对象，一举奠基计算机辅助设计（CAD）、图形用户界面（GUI）与面向对象继承雏形；1968 年更研制出人类首台头戴式虚拟现实/增强现实（VR/AR）显示器“达摩克利斯之剑”。",
+      "popular_layer": {
+        "background": "1960 年代初计算机输出几乎全是枯燥的打字机文本行，工程师画建筑或机械蓝图仍全靠丁字尺与鸭嘴笔。",
+        "core_insight": "萨瑟兰（Ivan Sutherland）在 Sketchpad 中首次实现了“主模板（Master）与实例（Instance）”图形继承机制，以及橡胶筋拉伸、实时约束求解与窗口视口裁剪，展示出屏幕交互图形的惊人魅力。",
+        "evolution_chain": "他随后在犹他大学与埃文斯共同创立全球首个计算机图形学重镇，培养出皮克斯创始人卡特姆尔、Adobe 创始人沃诺克与硅谷图形学一代宗师。",
+        "external_impact": "今天所有工业 CAD 设计、3D 动画电影、触屏绘图与头戴式空间计算皆发端于 Sketchpad。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-056）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-056",
+            "citation": "Sutherland, I. E. Sketchpad: A Man-Machine Graphical Communication System (MIT PhD thesis / AFIPS SJCC 1963: 329–346).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "电子机与网络",
+        "图形学之父",
+        "Sketchpad",
+        "人物"
+      ],
+      "keywords": [
+        "伊万萨瑟兰",
+        "Sketchpad",
+        "计算机图形学",
+        "VR先驱"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-sutherland.jpg",
+          "caption": "伊万·萨瑟兰历史肖像",
+          "credit": "伊万·萨瑟兰公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era06-eniac-arpanet-unix.svg",
+          "caption": "萨瑟兰 Sketchpad 奠基交互图形学与 CAD",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -934,6 +1134,54 @@
       "relation_type": "authored_or_led",
       "label": "控制论反馈闭环奠定自适应信息系统思想",
       "note": "维纳将负反馈与信息熵引入自动控制与计算机科学视野。"
+    },
+    {
+      "id": "esupp-104",
+      "source": "sci-cs-mccarthy-minsky",
+      "target": "mil-cs-dartmouth-ai-1956",
+      "relation_type": "authored_or_led",
+      "label": "筹办达特茅斯会议正式定名人工智能并发明 LISP",
+      "note": "麦卡锡与明斯基共同开启符号主义人工智能研究与 MIT 实验室建制。"
+    },
+    {
+      "id": "esupp-105",
+      "source": "sci-cs-church",
+      "target": "sci-cs-mccarthy-minsky",
+      "relation_type": "built_on",
+      "label": "λ 演算函数模型落地为 LISP 符号编程语言",
+      "note": "麦卡锡把邱奇 λ 演算转化为支持列表处理与垃圾回收的实用语言。"
+    },
+    {
+      "id": "esupp-106",
+      "source": "sci-cs-dijkstra",
+      "target": "con-cs-stored-program-os-network",
+      "relation_type": "authored_or_led",
+      "label": "信号量并发与结构化编程确立现代软件工程纪律",
+      "note": "戴克斯特拉解决多任务互斥死锁并推动软件开发走向严密化。"
+    },
+    {
+      "id": "esupp-107",
+      "source": "sci-cs-dijkstra",
+      "target": "sci-cs-thompson-ritchie",
+      "relation_type": "parallel_with",
+      "label": "操作系统并发原语与分层抽象共塑现代 OS 设计",
+      "note": "THE 分层系统与信号量理念深刻影响 UNIX 及后续多任务操作系统。"
+    },
+    {
+      "id": "esupp-108",
+      "source": "sci-cs-sutherland",
+      "target": "sci-cs-engelbart",
+      "relation_type": "parallel_with",
+      "label": "Sketchpad 图形交互与所有演示之母共启人机交互",
+      "note": "萨瑟兰光笔 CAD 绘图与恩格尔巴特鼠标超文本共同开启现代桌面交互纪元。"
+    },
+    {
+      "id": "esupp-109",
+      "source": "sci-cs-sutherland",
+      "target": "con-cs-stored-program-os-network",
+      "relation_type": "authored_or_led",
+      "label": "开创计算机图形学、CAD 与对象模板实例抽象",
+      "note": "Sketchpad 首次让人类以可视化图形对象直接与计算机对话。"
     }
   ]
 }

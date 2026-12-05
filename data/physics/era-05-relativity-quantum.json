@@ -1259,6 +1259,472 @@
         "红移"
       ],
       "primary_discipline": "physics"
+    },
+    {
+      "id": "sci-becquerel",
+      "title": "亨利·贝克勒尔",
+      "english_title": "Henri Becquerel",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1896,
+      "end_year": 1903,
+      "year_display": "1852–1908（发现天然放射性 1896 / 1903 诺奖）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "medicine_health"
+      ],
+      "summary": "法国物理学家，1896 年在研究伦琴 X 射线与磷光关系时，意外发现封存在暗箱抽屉里未经日晒的铀盐竟自发使感光底片清晰曝光，人类首次发现“天然放射性”，开启核物理大门。",
+      "popular_layer": {
+        "background": "伦琴发现 X 射线数月后，学界猜想某些荧光矿石受阳光照射后是否也会发出穿透性 X 射线。",
+        "core_insight": "贝克勒尔（Becquerel）因巴黎连日阴天把铀盐与包裹黑纸的底片收进抽屉，鬼使神差冲洗后发现底片强烈感光，证明铀原子无需外部能量激发便会自发放出高能穿透射线（贝克勒尔射线）。",
+        "evolution_chain": "这一意外发现立即引导玛丽·居里与皮埃尔·居里展开系统筛查、发现钋和镭，并促使卢瑟福剖析 α、β、γ 三种射线与原子核衰变。",
+        "external_impact": "放射性活度国际单位“贝克勒尔（Bq）”以他命名。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-011）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-011",
+            "citation": "Becquerel, H. Sur les radiations émises par phosphorescence. Comptes Rendus, 1896, 122: 420–421, 501–503.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "天然放射性",
+        "核物理起点",
+        "人物"
+      ],
+      "keywords": [
+        "贝克勒尔",
+        "天然放射性",
+        "铀盐",
+        "Bq单位"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-becquerel.jpg",
+          "caption": "亨利·贝克勒尔历史肖像",
+          "credit": "贝克勒尔历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "贝克勒尔 1896 年暗箱铀盐发现天然放射性",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-thomson-jj",
+      "title": "J.J. 汤姆逊",
+      "english_title": "J. J. Thomson",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1897,
+      "end_year": 1906,
+      "year_display": "1856–1940（发现电子 1897 / 1906 诺奖）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "computer_info"
+      ],
+      "summary": "英国剑桥卡文迪许实验室主任，1897 年在真空阴极射线管中借电场与磁场偏转精确测出射线荷质比，证实其为质量仅约氢原子 1/1836 的带负电微粒——“电子”，人类首次发现亚原子粒子，彻底打破道尔顿原子不可分教条。",
+      "popular_layer": {
+        "background": "19 世纪末英德物理界围绕“阴极射线究竟是某种以太波动还是带电微粒流”激烈争论二十余年。",
+        "core_insight": "汤姆逊（J. J. Thomson）抽高管内真空并证明无论换用何种金属阴极，发射出的带电微粒荷质比完全相同，从而证实电子是一切原子共有的基本组分；他随后还发明质谱法前身并发现氖的稳定同位素。",
+        "evolution_chain": "他提出的“葡萄干布丁”原子模型虽在 1911 年被其学生卢瑟福 α 散射实验修正为核式模型，但电子的发现直接奠基了整个电子学、化学键理论与粒子物理；其子 G.P. 汤姆逊更因证实电子衍射波动性同获诺奖。",
+        "external_impact": "开启了 20 世纪真空管、晶体管与全部现代电子工业时代。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-012）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-012",
+            "citation": "Thomson, J. J. Cathode Rays. Philosophical Magazine, 1897, 44(269): 293–316.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "发现电子",
+        "卡文迪许",
+        "人物"
+      ],
+      "keywords": [
+        "JJ汤姆逊",
+        "电子发现",
+        "阴极射线",
+        "亚原子粒子"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-thomson-jj.jpg",
+          "caption": "J.J. 汤姆逊历史肖像",
+          "credit": "J.J. 汤姆逊历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "J.J. 汤姆逊 1897 年阴极射线实验发现电子",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-de-broglie",
+      "title": "路易·德布罗意",
+      "english_title": "Louis de Broglie",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1924,
+      "end_year": 1929,
+      "year_display": "1892–1987（物质波博士论文 1924 / 1929 诺奖）",
+      "region": "western",
+      "branches": [
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "engineering_materials"
+      ],
+      "summary": "法国贵族物理学家，1924 年在博士论文中提出大胆而优美的对称性假说：既然光波具有粒子性（光子），那么电子等一切实物粒子也必然具有波动性——波长 λ = h/p（德布罗意物质波），一举将波粒二象性推广至全部微观物质。",
+      "popular_layer": {
+        "background": "玻尔 1913 年原子模型虽成功解释氢原子光谱，但为何电子轨道角动量只能取量子化整数倍却像一条莫名其妙的硬规定。",
+        "core_insight": "德布罗意（de Broglie）指出电子绕核轨道恰如琴弦驻波，只有轨道周长恰好等于电子物质波波长的整数倍时才不会自相干涉抵消！评审委员会起初将信将疑，爱因斯坦审阅后盛赞“他掀开了大自然大幕的一角”。",
+        "evolution_chain": "1926 年薛定谔直接顺着德布罗意物质波写出薛定谔波动方程；1927 年戴维森—革末与 G.P. 汤姆逊分别以镍晶体电子衍射实验完美证实电子波动性。",
+        "external_impact": "电子波动性直接催生了分辨率远超光学极限的电子显微镜，彻底革新材料与生命微观结构成像。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-013）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-013",
+            "citation": "De Broglie, L. Recherches sur la théorie des quanta (PhD thesis). Annales de Physique, 1925 (defended 1924), 10(3): 22–128.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "物质波",
+        "波粒二象性",
+        "人物"
+      ],
+      "keywords": [
+        "德布罗意",
+        "物质波",
+        "驻波轨道",
+        "电子显微镜"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-de-broglie.jpg",
+          "caption": "路易·德布罗意历史肖像",
+          "credit": "德布罗意历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "德布罗意物质波驻波诠释量子化轨道",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bose",
+      "title": "萨特延德拉·纳特·玻色",
+      "english_title": "Satyendra Nath Bose",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1924,
+      "end_year": 1925,
+      "year_display": "1894–1974（光子量子统计论文 1924）",
+      "region": "indian",
+      "branches": [
+        "quantum_physics",
+        "condensed_matter"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "computer_info"
+      ],
+      "summary": "印度物理学家，1924 年在达卡大学备课时不借助经典电磁波假设，仅将全同光子按相空间量子态无区别计数便纯统计推导出普朗克黑体辐射公式；论文遭英刊拒稿后他勇敢寄给爱因斯坦，爱因斯坦亲译为德文发表并推广至原子气体，共同创立“玻色—爱因斯坦统计”与凝聚态预言。",
+      "popular_layer": {
+        "background": "普朗克与爱因斯坦此前推导黑体辐射公式仍混杂着经典电磁学驻波模式数，尚未实现纯量子粒子统计自洽。",
+        "core_insight": "玻色（Bose）发现微观全同光子不可区分，任意多光子可同时挤进同一量子态（区别于泡利不相容的费米子）；狄拉克后来将所有服从该统计的整数自旋粒子正式命名为“玻色子（Boson）”。",
+        "evolution_chain": "爱因斯坦据此预言超低温下大量玻色子会集体塌缩到最低能态形成“玻色—爱因斯坦凝聚（BEC）”，七十一年后于 1995 年获激光冷却实验证实（2001 诺奖）。",
+        "external_impact": "玻色统计是激光受激辐射相干放大、超导库珀对与液氦超流等宏观量子奇观的统计核心。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-014）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-014",
+            "citation": "Bose, S. N. Plancks Gesetz und Lichtquantenhypothese. Zeitschrift für Physik, 1924, 26: 178–181.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "印度传统",
+        "玻色统计",
+        "人物"
+      ],
+      "keywords": [
+        "玻色",
+        "玻色子",
+        "玻色爱因斯坦凝聚",
+        "全同粒子"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bose.jpg",
+          "caption": "萨特延德拉·纳特·玻色历史肖像",
+          "credit": "玻色历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "玻色—爱因斯坦全同粒子量子统计",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-pauli",
+      "title": "沃尔夫冈·泡利",
+      "english_title": "Wolfgang Pauli",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1925,
+      "end_year": 1930,
+      "year_display": "1900–1958（不相容原理 1925 / 中微子预言 1930 / 1945 诺奖）",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "astronomy_earth"
+      ],
+      "summary": "奥地利裔瑞士理论物理“神童”与物理界犀利批评家（“物理学良心”），1925 年提出“泡利不相容原理”一举破解元素周期表电子壳层排布之谜，1930 年为挽救 β 衰变能量守恒大胆预言幽灵粒子“中微子”，并严格证明自旋—统计定理。",
+      "popular_layer": {
+        "background": "玻尔原子模型无法解释为何原子中所有电子不一起掉进能量最低的 K 壳层，导致大千世界失去化学多样性。",
+        "core_insight": "泡利（Pauli）提出没有两个电子（及所有半整数自旋费米子）能占据完全相同的四个量子数状态，从而迫使多电子原子逐层向外填充，直接奠定了整个化学周期律与固体物质刚性稳定；1930 年他致信同行提出“绝望的救济办法”预言电中性极轻粒子（费米命名为中微子）。",
+        "evolution_chain": "中微子于 1956 年被莱因斯与考恩实验捕获；泡利不相容产生的电子简并压与中子简并压更是支撑白矮星与中子星抵抗引力坍缩的宇宙支柱。",
+        "external_impact": "没有泡利不相容原理，就没有稳定固体、化学键与恒星演化终点。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-015）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-015",
+            "citation": "Pauli, W. Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren. Z. Phys., 1925, 31: 765–783.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "不相容原理",
+        "中微子",
+        "人物"
+      ],
+      "keywords": [
+        "沃尔夫冈泡利",
+        "泡利不相容原理",
+        "中微子预言",
+        "费米子"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-pauli.jpg",
+          "caption": "沃尔夫冈·泡利历史肖像",
+          "credit": "泡利历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "泡利不相容原理解锁元素周期律与简并压",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-born",
+      "title": "马克斯·玻恩",
+      "english_title": "Max Born",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1925,
+      "end_year": 1926,
+      "year_display": "1882–1970（波函数概率诠释 1926 / 1954 诺奖）",
+      "region": "western",
+      "branches": [
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "philosophy_worldview",
+        "chemistry"
+      ],
+      "summary": "德国哥廷根理论物理学派掌门人，1925 年慧眼识出学生海森堡论文中的非交换乘法正是数学“矩阵”，与约尔当联手铸就严密的“矩阵力学”（写出 [q, p] = iℏ），并于 1926 年提出量子力学基石“玻恩定则”——波函数模方 |ψ|² 代表粒子在某处出现的统计概率密度。",
+      "popular_layer": {
+        "background": "薛定谔写出波动力学方程后，最初误以为波函数 ψ 是电子像电荷云一样在空间真实涂开的实体密度，但波包扩散令该解释无法成立。",
+        "core_insight": "玻恩（Max Born）在研究原子碰撞散射时提出颠覆经典决定论的统计诠释：微观世界本身由概率波支配，测量时电子仍以完整点粒子现身，其落点几率严格由 |ψ|² 决定。",
+        "evolution_chain": "他门下走出海森堡、泡利、奥本海默、费米、冯·诺依曼、吴大猷与钱学森导师冯·卡门等一众巨匠，玻恩定则至今是哥本哈根诠释与量子计算测量塌缩的铁律。",
+        "external_impact": "彻底将“本质随机概率”写入自然界最底层物理法则，激起爱因斯坦“上帝不掷骰子”的世纪哲学论战。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-016）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-016",
+            "citation": "Born, M. Zur Quantenmechanik der Stoßvorgänge. Zeitschrift für Physik, 1926, 37(12): 863–867.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "概率诠释",
+        "哥廷根学派",
+        "人物"
+      ],
+      "keywords": [
+        "马克斯玻恩",
+        "玻恩定则",
+        "矩阵力学",
+        "概率波"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-born.jpg",
+          "caption": "马克斯·玻恩历史肖像",
+          "credit": "马克斯·玻恩历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "玻恩定则 |ψ|² 确立量子力学概率诠释",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-dirac",
+      "title": "保罗·狄拉克",
+      "english_title": "Paul A. M. Dirac",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "physics",
+      "year": 1928,
+      "end_year": 1932,
+      "year_display": "1902–1984（狄拉克方程 1928 / 1933 诺奖）",
+      "region": "western",
+      "branches": [
+        "quantum_physics",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "medicine_health"
+      ],
+      "summary": "英国理论物理传奇巨匠，将狭义相对论与量子力学完美融合，1928 年写出刻在威斯敏斯特教堂石碑上的“狄拉克方程”，自然导出电子自旋 1/2 与磁矩，并凭纯数学方程负能解石破天惊地预言了人类从未见过的“反物质（正电子）”，同时奠基量子电动力学与费米—狄拉克统计。",
+      "popular_layer": {
+        "background": "薛定谔方程是非相对论性的，面对高速电子必须人为硬塞进自旋与精细结构修正，显得既不对称也不自洽。",
+        "core_insight": "狄拉克（Dirac）信奉“物理定律必须具有数学美感”，仅凭要求方程对时间与空间均为一阶线性且满足洛伦兹协变，便导出四分量旋量方程；1931 年他正式断言方程的负能空穴对应质量与电子相同、电荷相反的“反电子”。",
+        "evolution_chain": "仅一年后（1932）卡尔·安德森即在宇宙射线云室中拍到正电子清晰径迹，震撼整个物理学界；狄拉克发明的左矢右矢符号 ⟨ψ|φ⟩ 与 δ 函数至今是全人类量子力学标准教材语言。",
+        "external_impact": "正电子湮灭发光原理如今直接应用于医院肿瘤早期精准筛查的正电子发射断层扫描（PET-CT）。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-017）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-017",
+            "citation": "Dirac, P. A. M. The Quantum Theory of the Electron. Proceedings of the Royal Society A, 1928, 117(778): 610–624.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "相对论与量子",
+        "狄拉克方程",
+        "反物质预言",
+        "人物"
+      ],
+      "keywords": [
+        "保罗狄拉克",
+        "狄拉克方程",
+        "正电子",
+        "反物质"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-dirac.jpg",
+          "caption": "保罗·狄拉克历史肖像",
+          "credit": "保罗·狄拉克历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era05-quantum.svg",
+          "caption": "狄拉克方程融合相对论与量子并预言反物质",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1557,6 +2023,118 @@
       "relation_type": "built_on",
       "label": "哈密顿—雅可比类比",
       "note": "薛定谔直接利用经典分析力学最小作用量与几何光学的数学同构关系（哈密顿—雅可比方程）推导出物质波波动方程。"
+    },
+    {
+      "id": "esupp-019",
+      "source": "sci-becquerel",
+      "target": "brk-xray-radioactivity",
+      "relation_type": "authored_or_led",
+      "label": "暗箱铀盐实验意外发现天然放射性",
+      "note": "贝克勒尔 1896 年发现铀盐自发辐射，与伦琴 X 射线共同引爆微观物理革命。"
+    },
+    {
+      "id": "esupp-020",
+      "source": "sci-becquerel",
+      "target": "sci-curie",
+      "relation_type": "catalyzed",
+      "label": "铀射线现象直接引导居里夫妇发现钋与镭",
+      "note": "玛丽·居里承接贝克勒尔发现并正式命名为“Radioactivity（放射性）”。"
+    },
+    {
+      "id": "esupp-021",
+      "source": "sci-thomson-jj",
+      "target": "brk-xray-radioactivity",
+      "relation_type": "authored_or_led",
+      "label": "1897 年阴极射线实验发现首个亚原子粒子电子",
+      "note": "J.J. 汤姆逊打破原子不可分教条，揭开原子内部微观结构探索序幕。"
+    },
+    {
+      "id": "esupp-022",
+      "source": "sci-thomson-jj",
+      "target": "sci-rutherford",
+      "relation_type": "catalyzed",
+      "label": "卡文迪许师承孕育核式原子结构发现",
+      "note": "卢瑟福检验导师汤姆逊“葡萄干布丁”模型，意外经 α 散射发现原子核。"
+    },
+    {
+      "id": "esupp-023",
+      "source": "sci-de-broglie",
+      "target": "sci-schrodinger",
+      "relation_type": "catalyzed",
+      "label": "电子物质波假说直接启发写出薛定谔波动方程",
+      "note": "德布罗意提出 λ = h/p 驻波解释，薛定谔据此建立波动力学。"
+    },
+    {
+      "id": "esupp-024",
+      "source": "sci-bohr",
+      "target": "sci-de-broglie",
+      "relation_type": "built_on",
+      "label": "用电子驻波自然解释玻尔轨道量子化条件",
+      "note": "物质波赋予玻尔角动量量子化规则以清晰的波动干涉图像。"
+    },
+    {
+      "id": "esupp-025",
+      "source": "brk-planck-quantum",
+      "target": "sci-bose",
+      "relation_type": "built_on",
+      "label": "纯全同粒子量子计数重构普朗克黑体辐射律",
+      "note": "玻色无需经典电磁波假设便推导出黑体谱，与爱因斯坦共创玻色统计。"
+    },
+    {
+      "id": "esupp-026",
+      "source": "sci-bose",
+      "target": "sci-einstein",
+      "relation_type": "catalyzed",
+      "label": "跨洲通信催生玻色—爱因斯坦凝聚态预言",
+      "note": "爱因斯坦亲译玻色论文并推广至原子气体，预言宏观量子凝聚奇观。"
+    },
+    {
+      "id": "esupp-027",
+      "source": "sci-bohr",
+      "target": "sci-pauli",
+      "relation_type": "built_on",
+      "label": "泡利不相容原理解开多电子原子壳层之谜",
+      "note": "泡利以第四量子数（自旋）不相容规则完美解释元素周期律根源。"
+    },
+    {
+      "id": "esupp-028",
+      "source": "sci-pauli",
+      "target": "sci-heisenberg",
+      "relation_type": "parallel_with",
+      "label": "哥廷根—慕尼黑密友共推矩阵力学与量子场论",
+      "note": "泡利第一时间用矩阵力学解出氢原子能级，并与海森堡奠基量子场论。"
+    },
+    {
+      "id": "esupp-029",
+      "source": "sci-born",
+      "target": "sci-heisenberg",
+      "relation_type": "authored_or_led",
+      "label": "识别矩阵乘法并合作完成严密矩阵力学体系",
+      "note": "玻恩、海森堡与约尔当“三人论文”确立量子力学代数公理框架。"
+    },
+    {
+      "id": "esupp-030",
+      "source": "sci-schrodinger",
+      "target": "sci-born",
+      "relation_type": "built_on",
+      "label": "赋予波函数 |ψ|² 概率诠释完成量子物理闭环",
+      "note": "玻恩修正薛定谔连续电荷云误解，确立沿用至今的统计几率定则。"
+    },
+    {
+      "id": "esupp-031",
+      "source": "sci-dirac",
+      "target": "sci-schrodinger",
+      "relation_type": "built_on",
+      "label": "融合狭义相对论升级薛定谔方程并预言反物质",
+      "note": "狄拉克写出四分量旋量电子方程，自然导出自旋并预言正电子存在。"
+    },
+    {
+      "id": "esupp-032",
+      "source": "sci-dirac",
+      "target": "sci-pauli",
+      "relation_type": "built_on",
+      "label": "综合不相容原理与自旋共创费米—狄拉克统计",
+      "note": "狄拉克与费米独立导出半整数自旋粒子统计规律，与玻色统计并立。"
     }
   ]
 }

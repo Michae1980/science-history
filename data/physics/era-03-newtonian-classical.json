@@ -995,6 +995,73 @@
         "电化学"
       ],
       "primary_discipline": "physics"
+    },
+    {
+      "id": "sci-bernoulli-daniel",
+      "title": "丹尼尔·伯努利",
+      "english_title": "Daniel Bernoulli",
+      "node_kind": "scientist",
+      "era_id": "era-03",
+      "primary_discipline": "physics",
+      "year": 1738,
+      "end_year": 1782,
+      "year_display": "1700–1782（《流体动力学》1738）",
+      "region": "western",
+      "branches": [
+        "mechanics",
+        "thermodynamics_pneumatics"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "mathematics"
+      ],
+      "summary": "瑞士伯努利家族杰出物理学家，1738 年出版《流体动力学》确立揭示流速越快压强越低的“伯努利原理”，并率先提出气体压强源于大量微观分子碰撞器壁的气体动理论雏形。",
+      "popular_layer": {
+        "background": "18 世纪初牛顿力学主要研究刚体与质点运动，对水流管道压强变化与气体受压机理缺乏定量规律。",
+        "core_insight": "丹尼尔·伯努利（Daniel Bernoulli）以机械能守恒推导不可压缩流体沿流线的压强—速度关系，并超前百年将气体视作无数高速弹跳弹性微粒，导出压强与分子平均动能成正比。",
+        "evolution_chain": "他的流体方程与欧拉方程共同构筑了经典流体力学，气体微粒模型则在 19 世纪由麦克斯韦与玻尔兹曼复活为统计力学。",
+        "external_impact": "伯努利原理成为现代飞机机翼升力分析、文丘里流量计与水利管道工程的核心法则。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-001）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-001",
+            "citation": "Bernoulli, D. Hydrodynamica, sive de viribus et motibus fluidorum commentarii. Strasbourg, 1738.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "牛顿范式",
+        "流体力学",
+        "气体动理论",
+        "人物"
+      ],
+      "keywords": [
+        "丹尼尔伯努利",
+        "伯努利原理",
+        "流体动力学",
+        "气体分子"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bernoulli-daniel.jpg",
+          "caption": "丹尼尔·伯努利历史肖像",
+          "credit": "丹尼尔·伯努利历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era03-torsion-analytical.svg",
+          "caption": "丹尼尔·伯努利流体能量守恒与动理论雏形",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1181,6 +1248,22 @@
       "relation_type": "verified_or_enabled",
       "label": "实验测定 G 基准",
       "note": "卡文迪许在实验室直接测出铅球间的微弱万有引力，首次在地面尺度标定出引力强度与地球平均密度。"
+    },
+    {
+      "id": "esupp-001",
+      "source": "sci-euler",
+      "target": "sci-bernoulli-daniel",
+      "relation_type": "parallel_with",
+      "label": "圣彼得堡共研流体力学与弹性振动",
+      "note": "伯努利与欧拉在圣彼得堡科学院密切合作，共筑连续介质流体力学。"
+    },
+    {
+      "id": "esupp-002",
+      "source": "sci-bernoulli-daniel",
+      "target": "brk-analytical-mechanics",
+      "relation_type": "built_on",
+      "label": "流体能量守恒汇入 18 世纪分析力学体系",
+      "note": "《流体动力学》将活力（动能）守恒拓展至连续流动介质。"
     }
   ]
 }

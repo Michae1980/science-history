@@ -1043,6 +1043,406 @@
         "冷冻电镜"
       ],
       "primary_discipline": "physics"
+    },
+    {
+      "id": "sci-chandrasekhar",
+      "title": "苏布拉马尼扬·钱德拉塞卡",
+      "english_title": "Subrahmanyan Chandrasekhar",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1935,
+      "end_year": 1969,
+      "year_display": "1910–1995（1.44 太阳质量极限 / 1983 诺贝尔物理学奖）",
+      "region": "indian",
+      "branches": [
+        "astrophysics_cosmology",
+        "relativity"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "mathematics"
+      ],
+      "summary": "印裔美籍天体物理大师，年仅 19 岁赴剑桥航船上将狭义相对论引入电子简并压计算，推导出白矮星存在 1.44 倍太阳质量的绝对上限（钱德拉塞卡极限）——超过该质量的恒星残骸必将继续剧烈引力坍缩为中子星或黑洞。",
+      "popular_layer": {
+        "background": "1930 年代天文学界普遍相信所有恒星燃尽核燃料后都会安详冷却为白矮星，爱丁顿爵士更激烈抵制“恒星会无限坍缩成奇点”的想法。",
+        "core_insight": "钱德拉塞卡（Chandrasekhar）证明当白矮星质量超过 1.44 M☉ 时，相对论高速电子简并压不再能抗衡万有引力；尽管 1935 年在皇家天文学会遭权威爱丁顿公开嘲讽，现代观测证实他的计算完全正确（Ia 型超新星爆发正是白矮星逼近钱德拉塞卡极限的宇宙烟花）。",
+        "evolution_chain": "这一极限直接铺垫了奥本海默中子星与黑洞坍缩理论，也为 1998 年利用 Ia 型超新星发现暗能量提供了标准质量锚点。",
+        "external_impact": "1999 年 NASA 发射的旗舰 X 射线空间望远镜即以钱德拉命名。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-018）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-018",
+            "citation": "Chandrasekhar, S. The Highly Collapsed Configurations of a Stellar Mass (Second Paper). MNRAS, 1935, 95(3): 207–225.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "印度传统",
+        "钱德拉塞卡极限",
+        "人物"
+      ],
+      "keywords": [
+        "钱德拉塞卡",
+        "白矮星上限",
+        "简并压",
+        "中子星黑洞"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chandrasekhar.jpg",
+          "caption": "苏布拉马尼扬·钱德拉塞卡历史肖像",
+          "credit": "钱德拉塞卡公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "钱德拉塞卡 1.44 倍太阳质量极限开启致密星物理",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bethe",
+      "title": "汉斯·贝特",
+      "english_title": "Hans Albrecht Bethe",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1938,
+      "end_year": 1967,
+      "year_display": "1906–2005（恒星核聚变 1938 / 1967 诺奖）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "astrophysics_cosmology"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "military_geopolitics"
+      ],
+      "summary": "德裔美籍核物理与天体物理巨匠，1938 年在华盛顿会议返程火车上系统算出“质子—质子链”与“碳氮氧（CNO）循环”核聚变反应链，彻底解开困扰科学界百年的“太阳与恒星为何能持续发光数十亿年”之谜；二战期间出任曼哈顿计划理论部主任，战后更率先给出兰姆位移非相对论重整化计算。",
+      "popular_layer": {
+        "background": "19 世纪开尔文曾算出若太阳靠化学燃烧或引力收缩供能，最多只能照耀两千万年，远小于地球数十亿年地质年龄。",
+        "core_insight": "贝特（Bethe）运用量子隧穿与核反应截面精确算明：轻质量恒星（如太阳）主靠四个氢核聚变为一个氦核释放质能，大质量恒星则借碳氮氧催化循环高速聚变。",
+        "evolution_chain": "他的恒星供能理论直接引导 1957 年 B²FH 团队揭晓宇宙全部重元素的恒星核合成史；其 1947 年兰姆位移重整化直觉则点亮了费曼、施温格与朝永振一郎完成量子电动力学（QED）的临门一脚。",
+        "external_impact": "为人类和平探索可控核聚变（人造太阳）奠定了基础核反应理论。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-019）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-019",
+            "citation": "Bethe, H. A. Energy Production in Stars. Physical Review, 1939, 55(5): 434–456 (completed 1938).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "恒星核聚变",
+        "核物理",
+        "人物"
+      ],
+      "keywords": [
+        "汉斯贝特",
+        "质子质子链",
+        "CNO循环",
+        "太阳能源"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bethe.jpg",
+          "caption": "汉斯·贝特历史肖像",
+          "credit": "汉斯·贝特历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "汉斯·贝特揭晓太阳与恒星核聚变供能机制",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-oppenheimer",
+      "title": "罗伯特·奥本海默",
+      "english_title": "J. Robert Oppenheimer",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1939,
+      "end_year": 1945,
+      "year_display": "1904–1967（黑洞坍缩论文 1939 / 洛斯阿拉莫斯 1943–1945）",
+      "region": "western",
+      "branches": [
+        "nuclear_particle",
+        "relativity"
+      ],
+      "impact_domains": [
+        "military_geopolitics",
+        "philosophy_worldview"
+      ],
+      "summary": "美国理论物理学家、“原子弹之父”，1939 年与沃尔科夫推导出中子星质量上限（TOV 极限）、同年与斯奈德在广义相对论中首次严格证明大质量恒星坍缩会形成时空视界封闭的“黑洞”；二战领导洛斯阿拉莫斯实验室成功研制首枚核武器，战后执掌普林斯顿高等研究院并深刻反思核伦理。",
+      "popular_layer": {
+        "background": "1930 年代物理学家普遍视史瓦西半径为纯数学怪癖，拒绝相信自然界真会坍缩出连光都逃不出的黑洞。",
+        "core_insight": "奥本海默（Oppenheimer）与斯奈德（1939 年 9 月 1 日二战爆发当天发表）首次动态求解球对称尘埃云引力坍缩，证明在远方观测者眼中恒星将在事件视界处永恒“冻结”；同时他在分子量子力学中还留下著名的玻恩—奥本海默近似。",
+        "evolution_chain": "其黑洞坍缩论文因战争被尘封近二十年，直到 1960 年代惠勒命名“黑洞”与彭罗斯奇点定理后才重放光芒；曼哈顿计划则彻底重塑了 20 世纪“大科学”组织范式与冷战地缘格局。",
+        "external_impact": "奥本海默一生折射出基础科学力量与人类和平伦理责任之间的深刻张力。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-020）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-020",
+            "citation": "Oppenheimer, J. R., & Snyder, H. On Continued Gravitational Contraction. Physical Review, 1939, 56(5): 455–459.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "黑洞预言",
+        "曼哈顿计划",
+        "人物"
+      ],
+      "keywords": [
+        "奥本海默",
+        "TOV极限",
+        "引力坍缩",
+        "原子弹之父"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-oppenheimer.jpg",
+          "caption": "罗伯特·奥本海默历史肖像",
+          "credit": "罗伯特·奥本海默历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "奥本海默引力坍缩黑洞预言与大科学核时代",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-landau",
+      "title": "列夫·朗道",
+      "english_title": "Lev Davidovich Landau",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1937,
+      "end_year": 1962,
+      "year_display": "1908–1968（二级相变 1937 / 超流 1941 / 1962 诺奖）",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "mathematics"
+      ],
+      "summary": "苏联理论物理百科全书式天才，提出以“序参量”与“对称性自发破缺”统一描述磁铁、超导等所有二级相变的朗道相变理论（与金兹堡合建金兹堡—朗道超导方程），提出“准粒子”思想完美解释液氦超流与费米液体，并与栗弗席兹合著传世十卷《理论物理学教程》。",
+      "popular_layer": {
+        "background": "20 世纪中叶固体物理与低温超流现象繁复零散，缺乏类似相对论与量子力学般简洁统一的微观概念语言。",
+        "core_insight": "朗道（Landau）洞穿本质：复杂多体量子系统的低能激发可等效视为弱相互作用的“准粒子（声子、旋子、朗道准粒子）”；而不同物相的转变本质上是系统对称性的改变（对称破缺）。",
+        "evolution_chain": "朗道对称破缺与金兹堡—朗道自由能泛函不仅统治凝聚态物理半个多世纪，更直接启发南部阳一郎与希格斯构建粒子物理电弱对称破缺机制。",
+        "external_impact": "他的十卷《理论物理学教程》与“朗道理论最低标准考试”培养出整个苏联—俄罗斯理论物理学派。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-021）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-021",
+            "citation": "Landau, L. D. On the Theory of Phase Transitions (1937) & The Theory of Superfluidity of Helium II, J. Phys. USSR, 1941, 5: 71.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "凝聚态物理",
+        "对称破缺",
+        "人物"
+      ],
+      "keywords": [
+        "列夫朗道",
+        "二级相变",
+        "液氦超流",
+        "准粒子"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-landau.jpg",
+          "caption": "列夫·朗道历史肖像",
+          "credit": "列夫·朗道历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "朗道对称破缺相变与准粒子凝聚态范式",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-schwinger-tomonaga",
+      "title": "朱利安·施温格与朝永振一郎",
+      "english_title": "Julian Schwinger & Sin-Itiro Tomonaga",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1947,
+      "end_year": 1949,
+      "year_display": "1943–1949（QED 重整化 / 1965 诺贝尔物理学奖）",
+      "region": "global",
+      "branches": [
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "mathematics"
+      ],
+      "summary": "与理查德·费曼齐名的量子电动力学（QED）重整化三巨头中的另两位巨匠：日本物理学家朝永振一郎在二战孤立条件下率先创立协变“超多时间理论”，美国神童施温格以严密算符变分法首次精确算出电子反常磁矩修正 α/(2π) 震惊学界，三人共同驯服困扰物理界二十年的量子场论无穷大危机。",
+      "popular_layer": {
+        "background": "1930–1940 年代计算电子与电磁场高阶量子涨落时，积分结果总是发散至毫无意义的“无穷大”，量子场论一度濒临破产。",
+        "core_insight": "朝永振一郎（Tomonaga）与施温格（Schwinger）严格构造了保持相对论洛伦兹协变的重整化方案，把发散项吸收到裸质量与裸电荷重定义中，算出的电子磁矩与兰姆位移与实验吻合至小数点后十余位（物理史上最精密预言）。",
+        "evolution_chain": "弗里曼·戴森随后证明朝永、施温格与费曼路径积分三种看似迥异的方法在数学上完全等价，共同奠定了标准模型全部规范场论的重整化蓝图。",
+        "external_impact": "施温格门下更培养出格拉肖、温伯格合作者及多位诺奖得主。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-022）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-022",
+            "citation": "Schwinger, J. On Quantum-Electrodynamics and the Magnetic Moment of the Electron, Phys. Rev., 1948, 73: 416; Tomonaga, S., Prog. Theor. Phys., 1946, 1: 27.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "QED重整化",
+        "量子场论",
+        "人物"
+      ],
+      "keywords": [
+        "施温格",
+        "朝永振一郎",
+        "量子电动力学",
+        "电子磁矩"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-schwinger-tomonaga.jpg",
+          "caption": "朱利安·施温格历史照片",
+          "credit": "朱利安·施温格历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "施温格与朝永振一郎完成 QED 协变重整化",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-anderson-pw",
+      "title": "菲利普·安德森",
+      "english_title": "Philip Warren Anderson",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "physics",
+      "year": 1958,
+      "end_year": 1969,
+      "year_display": "1923–2020（安德森局域化 1958 / 安德森—希格斯机制 1962 / 1977 诺奖）",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "philosophy_worldview"
+      ],
+      "summary": "现代凝聚态物理灵魂导师，1958 年发现无序介质中电子量子波干涉会被完全锁死的“安德森局域化”，1962 年在超导体中率先指出规范场与对称破缺结合可让无质量玻色子获得质量（希格斯机制的直接物理先声），并以 1972 年名文《多者异也（More Is Different）》确立复杂系统“涌现论”哲学。",
+      "popular_layer": {
+        "background": "高能粒子物理曾一度垄断“最基础科学”话语权，把固体多体物理轻视为“不过是把基本定律套用到脏材料上的应用分支”。",
+        "core_insight": "安德森（P. W. Anderson）证明当大量微观粒子集聚时，在每个复杂层级都会“涌现”出全新对称破缺规律与奇异准粒子（超导、自旋玻璃、局域绝缘体），绝无法靠还原论单向穷尽。",
+        "evolution_chain": "他 1962 年超导等离激元质量论文被彼得·希格斯直接引用为提出希格斯机制的关键灵感；其自旋玻璃研究更跨越半世纪激发了霍普菲尔德神经网络与塔拉格兰高维概率。",
+        "external_impact": "彻底确立了凝聚态物理与复杂系统科学的独立基础地位。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-023）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-023",
+            "citation": "Anderson, P. W. Absence of Diffusion in Certain Random Lattices, Phys. Rev., 1958, 109: 1492; Plasmons, Gauge Invariance, and Mass, Phys. Rev., 1963, 130: 439.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "核与粒子",
+        "凝聚态泰斗",
+        "多者异也",
+        "人物"
+      ],
+      "keywords": [
+        "菲利普安德森",
+        "安德森局域化",
+        "MoreIsDifferent",
+        "涌现论"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-anderson-pw.jpg",
+          "caption": "菲利普·安德森历史肖像",
+          "credit": "菲利普·安德森公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era06-fission-semiconductor.svg",
+          "caption": "菲利普·安德森局域化、质量机制与涌现哲学",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1293,6 +1693,94 @@
       "relation_type": "built_on",
       "label": "味与色对称性群论",
       "note": "盖尔曼将 SU(3) 对称群引入强子分类并提出夸克模型，随后催生以 SU(3) 色规范对称性为基础的量子色动力学（QCD）。"
+    },
+    {
+      "id": "esupp-033",
+      "source": "sci-pauli",
+      "target": "sci-chandrasekhar",
+      "relation_type": "built_on",
+      "label": "电子简并压叠加狭义相对论导出白矮星上限",
+      "note": "钱德拉塞卡将泡利不相容简并压推向相对论极限，确立 1.44 M☉ 坍缩红线。"
+    },
+    {
+      "id": "esupp-034",
+      "source": "sci-chandrasekhar",
+      "target": "sci-oppenheimer",
+      "relation_type": "built_on",
+      "label": "白矮星质量上限延伸至中子星上限与黑洞坍缩",
+      "note": "奥本海默承接钱德拉塞卡思路，进一步导出中子星极限并证明黑洞视界形成。"
+    },
+    {
+      "id": "esupp-035",
+      "source": "sci-bethe",
+      "target": "brk-nuclear-fission",
+      "relation_type": "parallel_with",
+      "label": "恒星轻核聚变与重核裂变共启核能时代",
+      "note": "1938 年贝特破解恒星聚变能源，同年迈特纳与哈恩揭晓重核裂变。"
+    },
+    {
+      "id": "esupp-036",
+      "source": "sci-bethe",
+      "target": "brk-qed-feynman",
+      "relation_type": "catalyzed",
+      "label": "1947 年兰姆位移估算点亮 QED 重整化突破",
+      "note": "贝特在谢尔特岛会议返程火车上算出兰姆位移，直接指明重整化路径。"
+    },
+    {
+      "id": "esupp-037",
+      "source": "sci-oppenheimer",
+      "target": "brk-nuclear-fission",
+      "relation_type": "built_on",
+      "label": "主持曼哈顿计划将核裂变链式反应推向实用",
+      "note": "奥本海默协调全球顶尖物理学家将核裂变理论落地为大科学工程。"
+    },
+    {
+      "id": "esupp-038",
+      "source": "sci-landau",
+      "target": "brk-transistor",
+      "relation_type": "parallel_with",
+      "label": "凝聚态相变超流理论与半导体固体物理齐飞",
+      "note": "朗道对称破缺与准粒子语言成为现代凝聚态与超导物理通用框架。"
+    },
+    {
+      "id": "esupp-039",
+      "source": "sci-landau",
+      "target": "con-gauge-symmetry-breaking",
+      "relation_type": "built_on",
+      "label": "二级相变自发对称破缺演进为粒子质量起源",
+      "note": "朗道序参量对称破缺思想直接启发规范场对称破缺机制。"
+    },
+    {
+      "id": "esupp-040",
+      "source": "sci-schwinger-tomonaga",
+      "target": "brk-qed-feynman",
+      "relation_type": "authored_or_led",
+      "label": "与费曼三轨合流完成量子电动力学重整化",
+      "note": "施温格、朝永振一郎与费曼共同驯服量子场论无穷大并达成十位精度验证。"
+    },
+    {
+      "id": "esupp-041",
+      "source": "sci-dirac",
+      "target": "sci-schwinger-tomonaga",
+      "relation_type": "built_on",
+      "label": "承接狄拉克辐射场理论解决高阶发散困境",
+      "note": "QED 重整化彻底完善了狄拉克开创的相对论量子电磁理论。"
+    },
+    {
+      "id": "esupp-042",
+      "source": "sci-anderson-pw",
+      "target": "con-gauge-symmetry-breaking",
+      "relation_type": "authored_or_led",
+      "label": "超导规范对称破缺机制直接启发希格斯机制",
+      "note": "安德森 1962 年阐明规范场吞并戈德斯通模获质量的物理机制。"
+    },
+    {
+      "id": "esupp-043",
+      "source": "sci-bardeen",
+      "target": "sci-anderson-pw",
+      "relation_type": "built_on",
+      "label": "BCS 超导对称破缺与无序固体物理深度共振",
+      "note": "安德森在贝尔实验室深化超导与无序局域化，奠基现代凝聚态学派。"
     }
   ]
 }

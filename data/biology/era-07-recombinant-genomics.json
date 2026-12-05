@@ -876,6 +876,139 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-bio-margulis",
+      "title": "琳·马古利斯",
+      "english_title": "Lynn Margulis",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "biology",
+      "year": 1970,
+      "end_year": 1981,
+      "year_display": "1938–2011（《真核细胞的起源》1970）",
+      "region": "western",
+      "branches": [
+        "evolution_ecology",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "philosophy_worldview"
+      ],
+      "summary": "美国演化生物学家，顶住主流学术期刊连续十五次拒稿，在 1967–1970 年系统确立震撼现代生物学的“内共生学说（Endosymbiotic Theory）”——论证真核细胞内负责供能的线粒体与光合作用的叶绿体，原本都是二十亿年前被吞噬却未被消化的独立古细菌，最终演变为紧密共生的细胞器。",
+      "popular_layer": {
+        "background": "传统新达尔文综合论强调演化全靠单个基因缓慢随机突变与竞争淘汰，难以解释从简单原核细菌到复杂真核细胞的巨大飞跃。",
+        "core_insight": "马古利斯（Margulis）敏锐注意到线粒体和叶绿体竟拥有独立于细胞核的环状 DNA、双层膜结构与细菌型核糖体，证明“跨物种共生融合”同样是生命演化最剧烈的创造性引擎；她随后还与洛夫洛克共创盖亚地球系统假说。",
+        "evolution_chain": "1970–1980 年代核糖体 RNA 基因测序彻底铁证线粒体源自 α-变形菌、叶绿体源自蓝细菌，内共生学说成为全世界生物学教科书公认基石。",
+        "external_impact": "深刻拓展了人类对生命演化“竞争与共生并重”的整体理解。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-046）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-046",
+            "citation": "Sagan (Margulis), L. On the Origin of Mitosing Cells, J. Theor. Biol., 1967, 14(3): 255–274; Origin of Eukaryotic Cells, Yale Univ. Press, 1970.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "基因工程",
+        "内共生学说",
+        "真核起源",
+        "人物"
+      ],
+      "keywords": [
+        "琳马古利斯",
+        "内共生学说",
+        "线粒体起源",
+        "叶绿体"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-margulis.jpg",
+          "caption": "琳·马古利斯历史肖像",
+          "credit": "琳·马古利斯公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era07-recombinant-pcr-genome.svg",
+          "caption": "马古利斯内共生学说揭示真核细胞器演化起源",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-blackburn",
+      "title": "伊丽莎白·布莱克本",
+      "english_title": "Elizabeth Blackburn",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "biology",
+      "year": 1984,
+      "end_year": 1989,
+      "year_display": "1948–（发现端粒酶 1984 / 2009 诺贝尔生理学或医学奖）",
+      "region": "western",
+      "branches": [
+        "molecular_biology",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "medicine_health"
+      ],
+      "summary": "澳裔美籍分子生物学家，与杰克·绍斯塔克阐明染色体末端保护帽“端粒（Telomere）”的重复序列机制，并于 1984 年与博士生卡罗尔·格雷德在四膜虫中发现专门负责修补延伸端粒的逆转录酶——“端粒酶（Telomerase）”，一举破解真核线性染色体末端复制缩短难题。",
+      "popular_layer": {
+        "background": "DNA 聚合酶复制线性染色体末端时每次分裂都会截短一小段，长期困扰分子生物学界“为何真核细胞不会迅速丢失重要基因”。",
+        "core_insight": "布莱克本（Blackburn）团队发现端粒像鞋带两端的塑料保护套一样保护染色体免于磨损粘连，而端粒酶自带 RNA 模板可在干细胞与生殖细胞中重新拉长端粒；普通体细胞端粒酶沉默导致端粒逐代缩短（衰老时钟），而多数癌细胞却劫持激活端粒酶以换取无限增殖。",
+        "evolution_chain": "端粒与端粒酶研究开创了当代细胞衰老生物学与抗肿瘤靶向药物新领域，三人共获 2009 年诺奖。",
+        "external_impact": "深刻揭示了细胞复制保真、衰老极限与癌症永生之间的分子权衡。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-047）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-047",
+            "citation": "Greider, C. W., & Blackburn, E. H. Identification of a specific telomere terminal transferase activity in Tetrahymena extracts. Cell, 1985, 43(2): 405–413.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "基因工程",
+        "端粒与端粒酶",
+        "细胞衰老",
+        "人物"
+      ],
+      "keywords": [
+        "布莱克本",
+        "端粒",
+        "端粒酶",
+        "细胞衰老"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-blackburn.jpg",
+          "caption": "伊丽莎白·布莱克本历史肖像",
+          "credit": "伊丽莎白·布莱克本公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era07-recombinant-pcr-genome.svg",
+          "caption": "布莱克本发现染色体端粒保护与端粒酶机制",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1030,6 +1163,38 @@
       "relation_type": "impacted",
       "label": "开启哺乳动物重编程与再生医学",
       "note": "证实细胞分化可逆性，为后续诱导多能干细胞与疾病动物模型奠定基础。"
+    },
+    {
+      "id": "esupp-089",
+      "source": "sci-bio-margulis",
+      "target": "brk-bio-sanger-sequencing-archaea",
+      "relation_type": "verified_or_enabled",
+      "label": "rRNA 测序铁证线粒体与叶绿体源自古细菌共生",
+      "note": "分子系统发育测序彻底证实马古利斯内共生学说并重绘三域生命树。"
+    },
+    {
+      "id": "esupp-090",
+      "source": "sci-bio-margulis",
+      "target": "con-bio-genetic-engineering-genomics",
+      "relation_type": "authored_or_led",
+      "label": "揭示共生融合是真核基因组演化的关键动力",
+      "note": "内共生理论拓展了现代演化生物学关于基因组整合的视野。"
+    },
+    {
+      "id": "esupp-091",
+      "source": "sci-bio-kornberg",
+      "target": "sci-bio-blackburn",
+      "relation_type": "built_on",
+      "label": "破解 DNA 聚合酶线性染色体末端复制缩短难题",
+      "note": "布莱克本发现端粒与端粒酶补全了真核 DNA 复制完整机制。"
+    },
+    {
+      "id": "esupp-092",
+      "source": "sci-bio-blackburn",
+      "target": "con-bio-genetic-engineering-genomics",
+      "relation_type": "authored_or_led",
+      "label": "打通染色体稳定性、细胞衰老与肿瘤分子机制",
+      "note": "端粒与端粒酶成为当代抗衰老与肿瘤生物学核心靶点。"
     }
   ]
 }

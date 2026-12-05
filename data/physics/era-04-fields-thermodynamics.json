@@ -1142,6 +1142,604 @@
         "合成化工"
       ],
       "primary_discipline": "physics"
+    },
+    {
+      "id": "sci-oersted",
+      "title": "汉斯·克里斯蒂安·奥斯特",
+      "english_title": "Hans Christian Ørsted",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1820,
+      "end_year": 1851,
+      "year_display": "1777–1851（发现电流磁效应 1820）",
+      "region": "western",
+      "branches": [
+        "electromagnetism"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "chemistry"
+      ],
+      "summary": "丹麦物理学家与化学家，1820 年在哥本哈根课堂演示实验中敏锐发现通电导线竟使旁边磁针发生偏转，首次证实电与磁并非彼此孤立，一举点燃 19 世纪电磁学革命。",
+      "popular_layer": {
+        "background": "自吉尔伯特《论磁石》以来两百年间，学界普遍认为静电与磁铁是两种毫无因果关联的自然力。",
+        "core_insight": "奥斯特（Ørsted）发现电流周围存在环绕导线的圆形“磁冲突（磁场）”，打破了牛顿力学仅沿连线作用的中心力定式。",
+        "evolution_chain": "消息传抵巴黎后仅数周即激发安培建立电动力学，十一年后促使法拉第逆向发现电磁感应；他还于 1825 年首次制得单质金属铝。",
+        "external_impact": "直接催生了电磁铁、有线电报机与全部近代电机工程。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-002）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-002",
+            "citation": "Ørsted, H. C. Experimenta circa effectum conflictus electrici in acum magneticam. Copenhagen, July 21, 1820.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "电流磁效应",
+        "电磁统一起点",
+        "人物"
+      ],
+      "keywords": [
+        "奥斯特",
+        "电流磁效应",
+        "电磁学起源"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-oersted.jpg",
+          "caption": "汉斯·克里斯蒂安·奥斯特历史肖像",
+          "credit": "奥斯特历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "奥斯特 1820 年电流偏转磁针实验",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-ampere",
+      "title": "安德烈-玛丽·安培",
+      "english_title": "André-Marie Ampère",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1820,
+      "end_year": 1836,
+      "year_display": "1775–1836（《电动力学理论》1826）",
+      "region": "western",
+      "branches": [
+        "electromagnetism"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "mathematics"
+      ],
+      "summary": "法国物理与数学家，被麦克斯韦尊为“电学中的牛顿”，在听闻奥斯特实验后数周内便证实两根平行载流导线相互吸引或排斥，创立“电动力学”并给出定量计算电流与磁场关系的安培环路定律。",
+      "popular_layer": {
+        "background": "奥斯特仅定性展示了电流能偏转磁针，但电流之间如何相互作用、永磁体磁性究竟源自何处仍不明朗。",
+        "core_insight": "安培（Ampère）提出惊人洞见——永磁体内部并无神秘“磁荷”，其磁性本质上源于物质分子内部无数微小的环形电流（安培分子电流假说），并发明螺线管与检流计雏形。",
+        "evolution_chain": "安培环路定律经麦克斯韦补充“位移电流”后成为麦克斯韦方程组四大核心方程之一。",
+        "external_impact": "国际单位制电流基本单位“安培（A）”即以他命名。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-003）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-003",
+            "citation": "Ampère, A.-M. Théorie mathématique des phénomènes électro-dynamiques uniquement déduite de l'expérience. Paris, 1826.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "电动力学",
+        "安培定律",
+        "人物"
+      ],
+      "keywords": [
+        "安培",
+        "安培定律",
+        "分子电流",
+        "电流单位"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-ampere.jpg",
+          "caption": "安德烈-玛丽·安培历史肖像",
+          "credit": "安培历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "安培电流相互作用与分子电流假说",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-fresnel",
+      "title": "奥古斯丁-让·菲涅尔",
+      "english_title": "Augustin-Jean Fresnel",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1818,
+      "end_year": 1827,
+      "year_display": "1788–1827（衍射论文 1818）",
+      "region": "western",
+      "branches": [
+        "optics"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "mathematics"
+      ],
+      "summary": "法国土木工程师与光学大师，发展出严密定量解释光绕过障碍物弯曲的“菲涅尔衍射”理论，并提出光波是垂直于传播方向振动的“横波”，以泊松亮斑实证彻底终结牛顿微粒说百年统治。",
+      "popular_layer": {
+        "background": "托马斯·杨双缝实验虽支持光波动说，但缺乏严格数学衍射计算，也无法解释双折射偏振现象。",
+        "core_insight": "菲涅尔（Fresnel）在 1818 年巴黎科学院竞赛中提交波动衍射论文，评审泊松试图用其公式推出“圆盘阴影正中心竟会出现亮斑”来证伪，结果阿拉果当场实验竟真的拍出中心亮斑（泊松—阿拉果亮斑）！他还发明大幅减轻灯塔透镜重量的阶梯“菲涅尔透镜”。",
+        "evolution_chain": "菲涅尔横波光学直接为麦克斯韦将光统一为横电磁波扫清了概念障碍。",
+        "external_impact": "菲涅尔透镜至今广泛应用于沿海灯塔、舞台聚光灯、汽车车灯与 VR 头显光学系统。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-004）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-004",
+            "citation": "Fresnel, A.-J. Mémoire sur la diffraction de la lumière. Mémoires de l'Académie des Sciences, 1819 (awarded 1818).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "波动光学",
+        "菲涅尔透镜",
+        "人物"
+      ],
+      "keywords": [
+        "菲涅尔",
+        "泊松亮斑",
+        "光横波",
+        "菲涅尔透镜"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-fresnel.jpg",
+          "caption": "奥古斯丁-让·菲涅尔历史肖像",
+          "credit": "菲涅尔历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "菲涅尔衍射横波理论确立光波动说",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-ohm",
+      "title": "格奥尔格·西蒙·欧姆",
+      "english_title": "Georg Simon Ohm",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1827,
+      "end_year": 1854,
+      "year_display": "1789–1854（《伽伐尼电路数学研究》1827）",
+      "region": "western",
+      "branches": [
+        "electromagnetism"
+      ],
+      "impact_domains": [
+        "engineering_materials"
+      ],
+      "summary": "德国物理学家，1827 年在克服伏打电池电压极不稳定的实验困境（改用塞贝克温差电偶稳压源）后，精确测定不同长度和截面积金属导线的电流规律，确立电路学第一定律——欧姆定律 I = V/R。",
+      "popular_layer": {
+        "background": "1820 年代电学实验缺乏稳定电源与标准测量仪器，关于电流与电压关系的文献充斥着相互矛盾的数据。",
+        "core_insight": "欧姆（Ohm）借鉴傅里叶热传导数学模型，首次清晰区分“电势差（电压）”“电流强度”与材料固有“电阻”三大概念，证明导体中电流严格正比于两端电压。",
+        "evolution_chain": "论文发表初期曾遭德国学界冷遇长达十余年，直到英国皇家学会 1841 年授予科普利奖章才获全面承认，成为基尔霍夫电路定律与近代电气工程的地基。",
+        "external_impact": "电阻国际单位“欧姆（Ω）”以他命名，每一条电子线路设计都离不开欧姆定律。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-005）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-005",
+            "citation": "Ohm, G. S. Die galvanische Kette, mathematisch bearbeitet. Berlin: Riemann, 1827.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "欧姆定律",
+        "电路基础",
+        "人物"
+      ],
+      "keywords": [
+        "欧姆",
+        "欧姆定律",
+        "电阻",
+        "电路定量"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-ohm.jpg",
+          "caption": "格奥尔格·西蒙·欧姆历史肖像",
+          "credit": "欧姆历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "欧姆定律确立电压、电流与电阻定量关系",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-hamilton",
+      "title": "威廉·罗文·哈密顿",
+      "english_title": "William Rowan Hamilton",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1833,
+      "end_year": 1865,
+      "year_display": "1805–1865（哈密顿力学 1833 / 四元数 1843）",
+      "region": "western",
+      "branches": [
+        "mechanics",
+        "optics"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "computer_info"
+      ],
+      "summary": "爱尔兰数学物理奇才，22 岁即任都柏林大学天文学教授，发现几何光学最小光程原理与经典力学最小作用量原理形式完全一致，据此创立以广义坐标与广义动量为变量的“哈密顿力学”，并于 1843 年发明四维非交换数系“四元数”。",
+      "popular_layer": {
+        "background": "拉格朗日力学以二阶微分方程描述质点演化，尚未揭示经典粒子轨迹与波动光学波阵面之间的深层数学同构。",
+        "core_insight": "哈密顿（Hamilton）以系统总能量函数——“哈密顿量 H(q, p)”——将力学改写为高度对称的一阶正则相空间方程，并预言了双轴晶体的锥形折射光学奇观。",
+        "evolution_chain": "近百年后薛定谔正是直接把哈密顿—雅可比光学力学类比推广到物质波，写下量子力学方程，哈密顿算符 Ĥ 成为全部现代量子物理的核心。",
+        "external_impact": "他发明的四元数（Quaternion）如今是宇宙飞船姿态控制、无人机飞控与 3D 游戏引擎无万向锁旋转的标准数学工具。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-006）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-006",
+            "citation": "Hamilton, W. R. On a General Method in Dynamics. Philosophical Transactions of the Royal Society, 1834, 124: 247–308.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "哈密顿力学",
+        "四元数",
+        "人物"
+      ],
+      "keywords": [
+        "哈密顿",
+        "哈密顿量",
+        "正则方程",
+        "四元数"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-hamilton.jpg",
+          "caption": "威廉·罗文·哈密顿历史肖像",
+          "credit": "哈密顿历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "哈密顿力学相空间与光学—力学统一",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-clausius",
+      "title": "鲁道夫·克劳修斯",
+      "english_title": "Rudolf Clausius",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1850,
+      "end_year": 1865,
+      "year_display": "1822–1888（热力学第二定律 1850 / 熵 1865）",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "thermodynamics_pneumatics"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "philosophy_worldview"
+      ],
+      "summary": "德国理论物理学家与经典热力学核心奠基人，1850 年调和卡诺热机理论与焦耳能量守恒，给出热力学第二定律严密表述（热量不能自发从低温物体传向高温物体），并于 1865 年正式创造物理学最深邃的概念之一——“熵（Entropy）”。",
+      "popular_layer": {
+        "background": "卡诺原本依托已被淘汰的“热质说”推导热机效率，焦耳能量守恒确立后，学界一度不知如何保住卡诺定理的正确内核。",
+        "core_insight": "克劳修斯（Clausius）在 1865 年用两句传世名言概括整个热力学：“宇宙的能量是恒定的；宇宙的熵趋向于极大值”，首次在物理方程中赋予时间以不可逆的演化方向。",
+        "evolution_chain": "他的宏观态函数熵直接启发玻尔兹曼于 1877 年发现统计微观公式 S = k ln W，并在 20 世纪延伸至香农信息熵与霍金黑洞熵。",
+        "external_impact": "确立了所有热机、制冷机、化工反应器与生物代谢不可逾越的能量转化效率铁律。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-007）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-007",
+            "citation": "Clausius, R. Über verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie. Annalen der Physik, 1865, 201(7): 353–400.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "熵",
+        "热力学第二定律",
+        "人物"
+      ],
+      "keywords": [
+        "克劳修斯",
+        "熵",
+        "热力学第二定律",
+        "时间箭头"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-clausius.jpg",
+          "caption": "鲁道夫·克劳修斯历史肖像",
+          "credit": "克劳修斯历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "克劳修斯提出“熵”与不可逆热力学第二定律",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-kelvin",
+      "title": "威廉·汤姆森（开尔文勋爵）",
+      "english_title": "William Thomson, Lord Kelvin",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1848,
+      "end_year": 1894,
+      "year_display": "1824–1907（绝对温标 1848 / 跨洋电缆 1858–1866）",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "electromagnetism"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "astronomy_earth"
+      ],
+      "summary": "19 世纪英国物理学与工程界泰斗，基于卡诺循环效率与具体测温物质无关的性质于 1848 年确立“热力学绝对温标（开尔文温标 K）”，与克劳修斯共同表述热力学第二定律，并担任首条跨大西洋海底电报电缆总物理顾问。",
+      "popular_layer": {
+        "background": "此前摄氏与华氏温标均依赖水银膨胀或冰水沸点等特定物质属性，缺乏宇宙普适的低温零点定义。",
+        "core_insight": "开尔文（Lord Kelvin）从卡诺热机理论导出绝对零度（−273.15°C），首次统一命名“热力学（Thermodynamics）”与“动能”，并发现焦耳—汤姆森气体节流冷却效应（支撑现代气体液化与低温制冷）。",
+        "evolution_chain": "他晚年以纯热传导模型估算地球年龄偏低引发与地质学界长达三十年的论战，并在 1900 年演讲中敏锐指出经典物理晴空上飘着“以太漂移”与“黑体辐射”两朵乌云——恰恰预告了相对论与量子革命。",
+        "external_impact": "国际单位制热力学温度基本单位“开尔文（K）”以他命名。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-008）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-008",
+            "citation": "Thomson, W. On an Absolute Thermometric Scale founded on Carnot's Theory of the Motive Power of Heat. Philosophical Magazine, 1848, 33: 313–317.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "绝对温标",
+        "两朵乌云",
+        "人物"
+      ],
+      "keywords": [
+        "开尔文",
+        "威廉汤姆森",
+        "绝对零度",
+        "热力学"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-kelvin.jpg",
+          "caption": "威廉·汤姆森（开尔文勋爵）历史肖像",
+          "credit": "开尔文勋爵历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "开尔文绝对温标与热力学综合",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-kirchhoff",
+      "title": "古斯塔夫·基尔霍夫",
+      "english_title": "Gustav Kirchhoff",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1859,
+      "end_year": 1887,
+      "year_display": "1824–1887（电路定律 1845 / 黑体辐射定律 1859）",
+      "region": "western",
+      "branches": [
+        "electromagnetism",
+        "optics",
+        "condensed_matter"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "astronomy_earth"
+      ],
+      "summary": "德国物理学家，年仅 21 岁便写出支配一切复杂电路分析的“基尔霍夫电流与电压定律”；1859 年与化学家本生共创光谱分析术并提出“黑体（Black Body）”理想模型与热辐射定律，直接布下了引爆量子革命的“黑体辐射”导火索。",
+      "popular_layer": {
+        "background": "19 世纪中叶学者发现炽热物体发光光谱随温度剧烈变化，却缺乏普适热辐射理论框架。",
+        "core_insight": "基尔霍夫（Kirchhoff）证明热平衡空腔内辐射发射率与吸收率之比是仅取决于温度与频率的宇宙普适函数，挑战全物理界求出这一精确函数形式。",
+        "evolution_chain": "四十年后，正是他的柏林大学继任者马克斯·普朗克为求解基尔霍夫黑体辐射普适函数被迫引入能量量子 hν，亲手推开量子力学大门。",
+        "external_impact": "基尔霍夫电路定律至今仍是集成电路仿真与电力系统潮流计算的基础方程。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-009）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-009",
+            "citation": "Kirchhoff, G. Über den Zusammenhang zwischen Emission und Absorption von Licht und Wärme. Monatsberichte der Akademie der Wissenschaften zu Berlin, 1859: 783–787.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "黑体辐射",
+        "电路定律",
+        "人物"
+      ],
+      "keywords": [
+        "基尔霍夫",
+        "黑体辐射",
+        "基尔霍夫定律",
+        "光谱分析"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-kirchhoff.jpg",
+          "caption": "古斯塔夫·基尔霍夫历史肖像",
+          "credit": "基尔霍夫历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "基尔霍夫黑体辐射定律为量子假说埋下伏笔",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-lorentz",
+      "title": "亨德里克·安东·洛伦兹",
+      "english_title": "Hendrik Antoon Lorentz",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "physics",
+      "year": 1892,
+      "end_year": 1894,
+      "year_display": "1853–1928（电子论 1892 / 洛伦兹变换 / 1902 诺贝尔物理学奖）",
+      "region": "western",
+      "branches": [
+        "electromagnetism",
+        "relativity"
+      ],
+      "impact_domains": [
+        "physics",
+        "mathematics"
+      ],
+      "summary": "荷兰理论物理巨匠与 1902 年诺贝尔物理学奖得主，将麦克斯韦连续电磁场与微观带电粒子（电子）结合创立经典电子论，导出带电粒子在电磁场中受力的“洛伦兹力”公式，并推导出保持麦克斯韦方程组不变的“洛伦兹变换”。",
+      "popular_layer": {
+        "background": "麦克斯韦方程组预言光速恒定，与经典伽利略速度叠加以及迈克尔逊—莫雷零以太漂移实验陷入尖锐矛盾。",
+        "core_insight": "洛伦兹（Lorentz）引入长度收缩与“地方时”导出严密的洛伦兹坐标变换，并成功用电子振动解释了塞曼磁场光谱分裂现象（与塞曼共享诺奖）。",
+        "evolution_chain": "1905 年年轻的爱因斯坦抛弃静止以太，将洛伦兹变换重新诠释为时空本身的内在相对论几何，奠定狭义相对论；爱因斯坦晚年深情称洛伦兹是“他一生遇见的最伟大、最高尚的人格”。",
+        "external_impact": "洛伦兹力公式是现代粒子加速器、托卡马克核聚变磁约束与质谱仪运行的底层物理方程。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-010）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-010",
+            "citation": "Lorentz, H. A. La théorie électromagnétique de Maxwell et son application aux corps mouvants. Archives Néerlandaises, 1892, 25: 363–552.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "场论与热力学",
+        "洛伦兹变换",
+        "洛伦兹力",
+        "人物"
+      ],
+      "keywords": [
+        "洛伦兹",
+        "洛伦兹变换",
+        "洛伦兹力",
+        "电子论"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-lorentz.jpg",
+          "caption": "亨德里克·安东·洛伦兹历史肖像",
+          "credit": "洛伦兹历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-era04-faraday-maxwell-thermo.svg",
+          "caption": "洛伦兹电子论与洛伦兹变换直通狭义相对论",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1416,6 +2014,134 @@
       "relation_type": "parallel_with",
       "label": "波动图像方法延展",
       "note": "惠更斯在《光论》与周期振荡研究中所锤炼出的机械波动波前传播思路，在百余年后托马斯·杨的光学双缝实验中获得复活与定量化证实。"
+    },
+    {
+      "id": "esupp-003",
+      "source": "sci-oersted",
+      "target": "sci-ampere",
+      "relation_type": "catalyzed",
+      "label": "电流偏转磁针瞬间点燃电动力学创建",
+      "note": "奥斯特 1820 年发现传至巴黎数周内即催生安培电流相互作用实验与定律。"
+    },
+    {
+      "id": "esupp-004",
+      "source": "sci-oersted",
+      "target": "brk-faraday-induction",
+      "relation_type": "catalyzed",
+      "label": "电生磁启发法拉第逆向苦寻磁生电",
+      "note": "电流磁效应直接激发法拉第提出“能否由磁生电”并最终发现电磁感应。"
+    },
+    {
+      "id": "esupp-005",
+      "source": "sci-ampere",
+      "target": "brk-maxwell-equations",
+      "relation_type": "built_on",
+      "label": "安培环路定律补入位移电流汇入麦克斯韦方程",
+      "note": "安培定律成为统一电磁场方程组的核心支柱之一。"
+    },
+    {
+      "id": "esupp-006",
+      "source": "sci-young",
+      "target": "sci-fresnel",
+      "relation_type": "built_on",
+      "label": "双缝干涉升华为严密数学衍射与横波偏振",
+      "note": "菲涅尔用数学衍射与泊松亮斑实证彻底奠定光波动说胜利。"
+    },
+    {
+      "id": "esupp-007",
+      "source": "sci-fresnel",
+      "target": "brk-maxwell-equations",
+      "relation_type": "built_on",
+      "label": "光横波属性为电磁横波统一扫清概念障碍",
+      "note": "菲涅尔证实光是横波，使麦克斯韦得以将光统一为横电磁波。"
+    },
+    {
+      "id": "esupp-008",
+      "source": "sci-ohm",
+      "target": "sci-kirchhoff",
+      "relation_type": "built_on",
+      "label": "单回路欧姆定律推广为复杂网络电路定律",
+      "note": "基尔霍夫把欧姆定律拓展至任意复杂多分支电路节点与回路方程。"
+    },
+    {
+      "id": "esupp-009",
+      "source": "sci-ohm",
+      "target": "brk-faraday-induction",
+      "relation_type": "parallel_with",
+      "label": "电路定量测量与电磁感应共筑电工理论基础",
+      "note": "欧姆定律使电感应产生的电流与阻抗得以精确量化。"
+    },
+    {
+      "id": "esupp-010",
+      "source": "sci-hamilton",
+      "target": "brk-maxwell-equations",
+      "relation_type": "parallel_with",
+      "label": "光学—力学统一与矢量场论共推数学物理高峰",
+      "note": "哈密顿正则相空间方程与四元数深刻影响麦克斯韦电磁场表述。"
+    },
+    {
+      "id": "esupp-011",
+      "source": "sci-hamilton",
+      "target": "sci-boltzmann",
+      "relation_type": "built_on",
+      "label": "哈密顿相空间成为统计力学刘维尔定理舞台",
+      "note": "玻尔兹曼统计力学与相空间微正则系综建立在哈密顿力学基础之上。"
+    },
+    {
+      "id": "esupp-012",
+      "source": "brk-carnot-cycle",
+      "target": "sci-clausius",
+      "relation_type": "built_on",
+      "label": "剥离热质说重构卡诺循环并创造“熵”概念",
+      "note": "克劳修斯综合卡诺与焦耳成果，确立热力学第二定律与熵增原理。"
+    },
+    {
+      "id": "esupp-013",
+      "source": "sci-clausius",
+      "target": "sci-boltzmann",
+      "relation_type": "built_on",
+      "label": "宏观熵态函数在统计力学中获微观概率诠释",
+      "note": "玻尔兹曼揭示克劳修斯宏观熵本质上对应微观状态数的对数。"
+    },
+    {
+      "id": "esupp-014",
+      "source": "brk-carnot-cycle",
+      "target": "sci-kelvin",
+      "relation_type": "built_on",
+      "label": "借卡诺效率普适性确立绝对热力学温标",
+      "note": "开尔文推出绝对零度，并与克劳修斯共同完善热力学第一、二定律。"
+    },
+    {
+      "id": "esupp-015",
+      "source": "sci-kelvin",
+      "target": "sci-clausius",
+      "relation_type": "parallel_with",
+      "label": "等价表述热力学第二定律共筑热力学大厦",
+      "note": "开尔文与克劳修斯分别从热机做功与热流方向给出了等价的第二定律。"
+    },
+    {
+      "id": "esupp-016",
+      "source": "sci-kirchhoff",
+      "target": "sci-boltzmann",
+      "relation_type": "catalyzed",
+      "label": "黑体辐射普适函数挑战开启辐射热力学",
+      "note": "基尔霍夫黑体模型引出斯特藩—玻尔兹曼四次方辐射定律并直通普朗克量子。"
+    },
+    {
+      "id": "esupp-017",
+      "source": "brk-maxwell-equations",
+      "target": "sci-lorentz",
+      "relation_type": "built_on",
+      "label": "连续电磁场与微观带电粒子结合为电子论",
+      "note": "洛伦兹写出洛伦兹力与保持麦克斯韦方程协变的洛伦兹变换。"
+    },
+    {
+      "id": "esupp-018",
+      "source": "sci-lorentz",
+      "target": "brk-hertz-waves",
+      "relation_type": "parallel_with",
+      "label": "电子论与电磁波证实共同把经典电磁推至顶峰",
+      "note": "赫兹实验证实电磁波、洛伦兹电子论则逼近狭义相对论边缘。"
     }
   ]
 }

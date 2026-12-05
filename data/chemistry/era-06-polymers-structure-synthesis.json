@@ -1025,6 +1025,139 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-chem-seaborg",
+      "title": "格伦·西博格",
+      "english_title": "Glenn T. Seaborg",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "chemistry",
+      "year": 1944,
+      "end_year": 1951,
+      "year_display": "1912–1999（锕系理论 1944 / 1951 诺贝尔化学奖）",
+      "region": "western",
+      "branches": [
+        "inorganic_periodic",
+        "quantum_structural"
+      ],
+      "impact_domains": [
+        "physics",
+        "military_geopolitics"
+      ],
+      "summary": "美国核化学巨匠，率队先后发现并合成钚（Pu）、镅、锔、锫、锎等十种超铀新元素，1944 年力排众议提出“锕系理论”，将周期表底部单列出一行 14 个锕系元素，完成门捷列夫以来对元素周期表最重大的现代结构重排。",
+      "popular_layer": {
+        "background": "1940 年代初化学家试图把新合成的 95、96 号元素放进第 6 周期过渡金属下方，结果分离实验屡屡失败。",
+        "core_insight": "西博格（Seaborg）大胆预言 89 号锕之后的重元素如同镧系一样依次填充 5f 电子轨道，应整体单列为“锕系”；按此预言果然瞬间分离出镅和锔，他也成为唯一在世时便有元素（106 号𬭳 Sg）以自己命名的科学家。",
+        "evolution_chain": "他晚年还提出“超重元素稳定岛”构想，指引当代核化学不断冲击 118 号乃至 120 号元素极限。",
+        "external_impact": "钚等超铀核素与同位素电池深刻影响了核能发电与深空探测器能源（如旅行者号、毅力号）。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-038）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-038",
+            "citation": "Seaborg, G. T. The Chemical and Radioactive Properties of the Heavy Elements. Chemical & Engineering News, 1945, 23(23): 2190–2193.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "高分子结构",
+        "锕系理论",
+        "超铀元素",
+        "人物"
+      ],
+      "keywords": [
+        "格伦西博格",
+        "锕系元素",
+        "钚元素",
+        "超重稳定岛"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-seaborg.jpg",
+          "caption": "格伦·西博格历史肖像",
+          "credit": "格伦·西博格历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era06-hybrid-polymer.svg",
+          "caption": "西博格锕系理论重排现代元素周期表",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-chem-mulliken",
+      "title": "罗伯特·马利肯",
+      "english_title": "Robert S. Mulliken",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "chemistry",
+      "year": 1933,
+      "end_year": 1966,
+      "year_display": "1896–1986（分子轨道理论 / 1966 诺贝尔化学奖）",
+      "region": "western",
+      "branches": [
+        "quantum_structural"
+      ],
+      "impact_domains": [
+        "physics",
+        "computer_info"
+      ],
+      "summary": "美国物理化学家，与洪特共同创立“分子轨道（MO）理论”——将电子视为在整分子所有原子核共同形成的离域轨道上运动，不仅完美解释氧分子为何具有顺磁性等价键理论棘手难题，更成为现代量子计算化学软件的绝对主流算法框架。",
+      "popular_layer": {
+        "background": "鲍林的价键理论与杂化轨道擅长直观描绘局域双电子共价键，但在处理激发态光谱、氧分子磁性与大型共轭体系时显得力不从心。",
+        "core_insight": "马利肯（Mulliken）将原子轨道线性组合（LCAO）扩展为贯穿全分子的成键与反键轨道，并引入马利肯电负性与布居分析，与鲍林展开长达数十年的良性学术竞逐。",
+        "evolution_chain": "随着电子计算机普及，分子轨道理论借哈特里—福克自洽场与密度泛函理论（DFT）发展为当代计算化学与新药材料设计的标准引擎。",
+        "external_impact": "电子离域分子轨道观念也直接铺垫了半导体能带与导电高分子理论。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-039）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-039",
+            "citation": "Mulliken, R. S. Electronic Structures of Polyatomic Molecules and Valence (Phys. Rev. 1932–1935) & Nobel Lecture, Science, 1967, 157: 13–24.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "高分子结构",
+        "分子轨道",
+        "量子化学",
+        "人物"
+      ],
+      "keywords": [
+        "罗伯特马利肯",
+        "分子轨道理论",
+        "LCAO",
+        "量子化学"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-mulliken.jpg",
+          "caption": "罗伯特·马利肯历史肖像",
+          "credit": "罗伯特·马利肯历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era06-hybrid-polymer.svg",
+          "caption": "马利肯分子轨道理论与鲍林价键理论双峰并立",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1203,6 +1336,38 @@
       "relation_type": "verified_or_enabled",
       "label": "高分辨波谱精确追踪周环立体专一性",
       "note": "核磁共振与色谱分离让合成家得以毫秒或微克级测定热/光周环产物的精确顺反立体构型。"
+    },
+    {
+      "id": "esupp-073",
+      "source": "sci-chem-soddy",
+      "target": "sci-chem-seaborg",
+      "relation_type": "built_on",
+      "label": "由天然放射性同位素迈向人工合成超铀锕系",
+      "note": "西博格人工合成十种超铀元素并提出锕系理论，重构周期表底部架构。"
+    },
+    {
+      "id": "esupp-074",
+      "source": "sci-chem-seaborg",
+      "target": "imp-chem-plastics-antibiotics",
+      "relation_type": "impacted",
+      "label": "超铀核素与放射同位素赋能核能与深空能源",
+      "note": "钚-238 同位素电池成为深空探测器与核能技术重要能源。"
+    },
+    {
+      "id": "esupp-075",
+      "source": "sci-chem-pauling",
+      "target": "sci-chem-mulliken",
+      "relation_type": "debated_or_competed",
+      "label": "价键杂化轨道与分子离域轨道双峰竞逐互补",
+      "note": "马利肯分子轨道理论与鲍林价键理论从两翼共同完善现代量子化学。"
+    },
+    {
+      "id": "esupp-076",
+      "source": "sci-chem-mulliken",
+      "target": "brk-chem-nature-chemical-bond",
+      "relation_type": "parallel_with",
+      "label": "离域分子轨道解释氧气顺磁性与分子激发光谱",
+      "note": "分子轨道方法成为现代计算机量子化学仿真最核心的算法框架。"
     }
   ]
 }

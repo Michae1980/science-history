@@ -721,6 +721,72 @@
         "AI安全对齐",
         "数字治理"
       ]
+    },
+    {
+      "id": "sci-cs-hopfield",
+      "title": "约翰·霍普菲尔德",
+      "english_title": "John Joseph Hopfield",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "year": 2024,
+      "end_year": 2024,
+      "year_display": "1933–（霍普菲尔德网络 1982 / 2024 诺贝尔物理学奖）",
+      "region": "western",
+      "branches": [
+        "artificial_intelligence_ml"
+      ],
+      "impact_domains": [
+        "physics",
+        "biology"
+      ],
+      "summary": "美国理论物理与计算神经科学家、2024 年诺贝尔物理学奖得主（与辛顿共享）。1982 年他创造性地借用凝聚态物理“自旋玻璃能量极小化”原理，发明能像人脑一样仅凭残缺线索联想还原完整记忆模式的循环神经网络——“霍普菲尔德网络”，一举将统计物理学注入沉寂十余年的神经网络领域并直接催生辛顿的玻尔兹曼机。",
+      "popular_layer": {
+        "background": "1969 年《感知机》批判引发第一次神经网络寒冬后，学界迫切需要一个既有严格数学收敛保证、又能模拟生物联想记忆的新物理动力学模型。",
+        "core_insight": "霍普菲尔德（John Hopfield）把每个记忆图案编码为能量景观中的一个低谷吸引子，当网络输入带有噪声或残缺的片段时，神经元状态沿着能量梯度自动滑落到最近谷底，从而完美重构原始记忆。",
+        "evolution_chain": "这一物理能量框架直接启发辛顿在 1985 年提出概率生成式玻尔兹曼机，而当代现代霍普菲尔德网络更在数学上被证明与 Transformer 自注意力机制存在惊人等价关联！",
+        "external_impact": "成为物理学方法跨越学科边界直接引爆当代人工智能革命的最闪耀典范。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-059）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-059",
+            "citation": "Hopfield, J. J. Neural networks and physical systems with emergent collective computational abilities, PNAS, 1982, 79(8): 2554–2558; Nobel Prize in Physics 2024.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "云计算AI量子",
+        "2024诺奖",
+        "联想记忆网络",
+        "人物"
+      ],
+      "keywords": [
+        "约翰霍普菲尔德",
+        "霍普菲尔德网络",
+        "自旋玻璃",
+        "能量模型"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-hopfield.jpg",
+          "caption": "约翰·霍普菲尔德历史肖像",
+          "credit": "约翰·霍普菲尔德公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era08-cloud-transformer-quantum.svg",
+          "caption": "霍普菲尔德能量景观联想记忆连接物理与 AI",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -875,6 +941,22 @@
       "relation_type": "authored_or_led",
       "label": "量子密钥分发与隐形传态开启量子信息纪元",
       "note": "贝内特与布拉萨德奠定现代量子信息与量子密码学理论基石。"
+    },
+    {
+      "id": "esupp-114",
+      "source": "sci-cs-hopfield",
+      "target": "sci-cs-hinton-lecun-bengio",
+      "relation_type": "catalyzed",
+      "label": "自旋玻璃能量函数联想网络直接启发玻尔兹曼机",
+      "note": "霍普菲尔德将统计物理能量景观引入神经网络，与辛顿共获 2024 诺贝尔物理学奖。"
+    },
+    {
+      "id": "esupp-115",
+      "source": "sci-cs-hopfield",
+      "target": "brk-cs-transformer-llm",
+      "relation_type": "built_on",
+      "label": "现代连续霍普菲尔德网络与自注意力机制数学等价",
+      "note": "能量吸引子检索思想在当代 Transformer 注意力更新中重获深层理论回响。"
     }
   ]
 }

@@ -835,6 +835,73 @@
         "宇宙演化观",
         "高空探空"
       ]
+    },
+    {
+      "id": "sci-astro-holmes",
+      "title": "阿瑟·霍姆斯",
+      "english_title": "Arthur Holmes",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "astronomy_earth",
+      "year": 1913,
+      "end_year": 1931,
+      "year_display": "1890–1965（《地球的年龄》1913 / 地幔对流 1929）",
+      "region": "western",
+      "branches": [
+        "geology_stratigraphy",
+        "plate_tectonics_geophysics"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "physics"
+      ],
+      "summary": "英国地质学家与同位素地质年代学奠基人，早在 21 岁便用铀—铅放射性衰变定年法测出地球年龄至少达数十亿年（彻底终结开尔文几千万年短史争论），更于 1928–1931 年前瞻性地提出“地幔放射性热对流”可充当魏格纳大陆漂移的物理引擎。",
+      "popular_layer": {
+        "background": "1920 年代魏格纳大陆漂移说因提不出足够强大的驱动力而遭主流地球物理界群起攻之，几近销声匿迹。",
+        "core_insight": "霍姆斯（Arthur Holmes）一方面借铀—铅同位素把地质年代表首次标上精确绝对亿年数字（《地球的年龄》），另一方面大胆画出地幔深处岩浆上升、在海底向两侧拉伸、并在海沟俯冲下沉的对流环草图——竟与三十年后的板块构造几乎完全一致！",
+        "evolution_chain": "他的《物理地质学原理》滋养了二战后一代地学家，在 1960 年代海底扩张证实后赢得迟来的崇高历史评价。",
+        "external_impact": "使地质学同时拥有了绝对同位素时钟与地球深部热机动力学图景。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-049）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-049",
+            "citation": "Holmes, A. The Age of the Earth (1913) & Radioactivity and Earth Movements, Trans. Geol. Soc. Glasgow, 1931, 18(3): 559–606.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "大陆漂移膨胀",
+        "同位素定年",
+        "地幔对流",
+        "人物"
+      ],
+      "keywords": [
+        "阿瑟霍姆斯",
+        "地球年龄",
+        "地幔热对流",
+        "同位素地质学"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-holmes.jpg",
+          "caption": "阿瑟·霍姆斯历史肖像",
+          "credit": "阿瑟·霍姆斯历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era05-continental-bigbang.svg",
+          "caption": "霍姆斯放射性定年与地幔热对流前瞻机制",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -981,6 +1048,22 @@
       "relation_type": "parallel_with",
       "label": "相对论理论预言与威尔逊山红移观测交汇",
       "note": "勒梅特 1927 年理论推导与哈勃 1929 年观测共同确立哈勃—勒梅特定律。"
+    },
+    {
+      "id": "esupp-095",
+      "source": "brk-astro-continental-drift",
+      "target": "sci-astro-holmes",
+      "relation_type": "built_on",
+      "label": "率先提出地幔放射性热对流挽救大陆漂移动力学",
+      "note": "霍姆斯在漂移说低谷期提出地幔上升与下沉对流引擎，提前三十年预见板块动力。"
+    },
+    {
+      "id": "esupp-096",
+      "source": "sci-astro-holmes",
+      "target": "con-astro-dynamic-earth-expanding-cosmos",
+      "relation_type": "authored_or_led",
+      "label": "铀—铅同位素定年首次标定地球数十亿年绝对时钟",
+      "note": "霍姆斯终结地球年龄短史争论，确立现代同位素地质年代学。"
     }
   ]
 }

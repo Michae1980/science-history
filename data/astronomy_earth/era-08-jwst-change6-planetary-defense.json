@@ -510,6 +510,72 @@
         "地月经济",
         "空天信息"
       ]
+    },
+    {
+      "id": "sci-astro-genzel-ghez",
+      "title": "赖因哈德·根泽尔与安德烈娅·盖兹",
+      "english_title": "Reinhard Genzel & Andrea Ghez",
+      "node_kind": "scientist",
+      "era_id": "era-08",
+      "primary_discipline": "astronomy_earth",
+      "year": 2002,
+      "end_year": 2020,
+      "year_display": "1990s–2020（银河中心黑洞实证 / 2020 诺贝尔物理学奖）",
+      "region": "global",
+      "branches": [
+        "observational_astrophysics",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "德国马普所赖因哈德·根泽尔与美国加州大学安德烈娅·盖兹率领两支独立竞争团队，借助智利甚大望远镜（VLT）与夏威夷凯克望远镜的红外自适应光学技术，耗时近三十年穿透银河系中心厚重星际尘埃，精准追踪恒星 S2 绕不可见中心源的高速椭圆轨道（公转周期仅 16 年、近心点速度达光速 2.5%），铁证银河系核心“人马座 A*”潜伏着一颗质量约四百万倍太阳的超大质量黑洞。",
+      "popular_layer": {
+        "background": "虽然类星体暗示星系中心可能藏有巨型黑洞，但厚重尘埃遮蔽了银河系核心的可见光，长期缺乏直接动力学铁证。",
+        "core_insight": "根泽尔（Genzel）与盖兹（Ghez）利用激光导星自适应光学实时抵消地球大气湍流模糊，不仅测出恒星 S2 完整闭合轨道，更在 2018 年实测出恒星掠过黑洞时的广义相对论引力红移与史瓦西进动。",
+        "evolution_chain": "二人于 2020 年与彭罗斯共享诺贝尔物理学奖；2022 年事件视界望远镜（EHT）更直接拍出人马座 A* 黑洞阴影环图像，实现动力学追踪与射电成像双重互证。",
+        "external_impact": "确立了几乎所有大型星系核心皆坐镇超大质量黑洞并与星系协同演化的现代星系图景。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-053）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-053",
+            "citation": "Schödel, R., Genzel, R., et al., Nature, 2002, 419: 694; Ghez, A. M., et al., ApJ, 2008, 689: 1044; Nobel Prize in Physics 2020.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "JWST嫦娥气候",
+        "银心黑洞",
+        "2020诺奖",
+        "人物"
+      ],
+      "keywords": [
+        "根泽尔",
+        "安德烈娅盖兹",
+        "人马座A*",
+        "超大质量黑洞"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-genzel-ghez.jpg",
+          "caption": "安德烈娅·盖兹公开照片",
+          "credit": "安德烈娅·盖兹公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era08-jwst-change6-climate.svg",
+          "caption": "根泽尔与盖兹近红外自适应光学锁定银心黑洞",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -640,6 +706,22 @@
       "relation_type": "impacted",
       "label": "超精密太空折叠光学与探测技术外溢产业",
       "note": "JWST 低温红外传感与精密展开结构持续带动高端航天光学制造。"
+    },
+    {
+      "id": "esupp-102",
+      "source": "sci-astro-genzel-ghez",
+      "target": "brk-astro-jwst-early-galaxies-exoplanets",
+      "relation_type": "built_on",
+      "label": "近红外自适应光学追踪银心黑洞衔接 JWST 红外深空",
+      "note": "银心人马座 A* 实证推动 JWST 进一步搜寻早期宇宙超大质量黑洞种子。"
+    },
+    {
+      "id": "esupp-103",
+      "source": "sci-astro-genzel-ghez",
+      "target": "con-astro-multi-messenger-digital-earth",
+      "relation_type": "authored_or_led",
+      "label": "动力学实证超大质量黑洞完善多信使宇宙图景",
+      "note": "恒星轨道追踪与 EHT 阴影成像共同把黑洞推入精密实测天文学时代。"
     }
   ]
 }

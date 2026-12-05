@@ -1015,6 +1015,206 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-chem-fischer-emil",
+      "title": "埃米尔·费歇尔",
+      "english_title": "Emil Fischer",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "chemistry",
+      "year": 1895,
+      "end_year": 1902,
+      "year_display": "1852–1919（1902 诺贝尔化学奖）",
+      "region": "western",
+      "branches": [
+        "organic_synthesis",
+        "biochemistry_medicinal"
+      ],
+      "impact_domains": [
+        "biology",
+        "medicine_health"
+      ],
+      "summary": "19–20 世纪之交德国有机化学与生物化学泰斗，系统破译并人工合成葡萄糖等十六种糖类立体异构体、阐明咖啡因与尿酸等嘌呤结构、开创多肽合成并提出著名的酶催化“锁钥模型”，以及沿用至今的“费歇尔投影式”。",
+      "popular_layer": {
+        "background": "19 世纪末糖类、蛋白质与核酸等生命核心有机分子因手性异构体繁多，结构如同迷宫般难以分辨。",
+        "core_insight": "埃米尔·费歇尔（Emil Fischer）以超凡的立体化学推理逐一锁定 D-葡萄糖四个手性碳空间构型，并洞悉生物酶之所以只催化特定手性底物，犹如“一把钥匙只能打开一把锁”。",
+        "evolution_chain": "他的糖类与多肽立体化学直接奠定了现代糖生物学、蛋白质化学合成与靶向药物分子对接设计。",
+        "external_impact": "费歇尔投影式至今仍是全世界有机化学教材表示手性分子的标准画法。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-035）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-035",
+            "citation": "Fischer, E. Über die Configuration des Traubenzuckers und seiner Isomeren (Ber. Dtsch. Chem. Ges., 1891) & Nobel Lecture 1902.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "量子化学键",
+        "立体化学",
+        "锁钥模型",
+        "人物"
+      ],
+      "keywords": [
+        "埃米尔费歇尔",
+        "费歇尔投影式",
+        "锁钥模型",
+        "糖类合成"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-fischer-emil.jpg",
+          "caption": "埃米尔·费歇尔历史肖像",
+          "credit": "埃米尔·费歇尔历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era05-covalent-haber.svg",
+          "caption": "埃米尔·费歇尔立体化学与酶锁钥模型",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-chem-nernst",
+      "title": "沃尔特·能斯特",
+      "english_title": "Walther Nernst",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "chemistry",
+      "year": 1906,
+      "end_year": 1920,
+      "year_display": "1864–1941（热力学第三定律 1906 / 1920 诺贝尔化学奖）",
+      "region": "western",
+      "branches": [
+        "physical_electrochemistry"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "德国物理化学与热力学巨匠，提出计算电化学电池电动势与离子浓度关系的“能斯特方程”，1906 年发现“能斯特热定理”（即热力学第三定律：绝对零度不可达到，纯晶体熵趋于零），使化学家首次能仅靠热学数据算出任意化学反应平衡常数。",
+      "popular_layer": {
+        "background": "此前虽然知道热力学第一、二定律，但仍差一个积分常数，无法单从反应热与比热容直接预测化学平衡位置。",
+        "core_insight": "能斯特（Nernst）提出绝对零度附近一切凝聚态化学反应的熵变趋于零，补齐热力学三大定律最后一块拼图；他还积极组织 1911 年首届索尔维会议，推动量子论走向全球舞台。",
+        "evolution_chain": "能斯特方程如今既是锂电池、燃料电池电动势计算的基石，也是神经细胞膜静息电位（霍奇金—赫胥黎模型）的核心电化学方程。",
+        "external_impact": "打通了低温量子比热异常与经典化学热力学平衡计算。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-036）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-036",
+            "citation": "Nernst, W. Über die Berechnung chemischer Gleichgewichte aus thermischen Messungen. Nachr. Kgl. Ges. Wiss. Göttingen, 1906: 1–40.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "量子化学键",
+        "热力学第三定律",
+        "能斯特方程",
+        "人物"
+      ],
+      "keywords": [
+        "沃尔特能斯特",
+        "能斯特方程",
+        "热力学第三定律",
+        "电化学"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-nernst.jpg",
+          "caption": "沃尔特·能斯特历史肖像",
+          "credit": "沃尔特·能斯特历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era05-covalent-haber.svg",
+          "caption": "能斯特方程与热力学第三定律",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-chem-soddy",
+      "title": "弗雷德里克·索迪",
+      "english_title": "Frederick Soddy",
+      "node_kind": "scientist",
+      "era_id": "era-05",
+      "primary_discipline": "chemistry",
+      "year": 1913,
+      "end_year": 1921,
+      "year_display": "1877–1956（同位素概念 1913 / 1921 诺贝尔化学奖）",
+      "region": "western",
+      "branches": [
+        "inorganic_periodic",
+        "analytical_quantitative"
+      ],
+      "impact_domains": [
+        "physics",
+        "astronomy_earth"
+      ],
+      "summary": "英国放射化学家，与卢瑟福共同阐明放射性源于一种元素自发“嬗变”为另一种元素，1913 年进一步提出划时代的“同位素（Isotope）”概念——不同原子质量的放射性核素竟可占据元素周期表中的“同一个位置”，彻底化解了数十种新放射性物质塞不进周期表的危机。",
+      "popular_layer": {
+        "background": "20 世纪初短短十年间涌现出四十余种放射性新物质，而周期表铅到铀之间却只剩寥寥几个空位，周期律一度面临崩塌风险。",
+        "core_insight": "索迪（Soddy）与法扬斯总结出放射性位移定律，指出同种元素可以拥有化学性质几乎相同但原子量不同的“同位素”（后知乃原子核中子数不同所致），一举拯救并深化了门捷列夫周期律。",
+        "evolution_chain": "同位素概念随后直接赋能碳-14 考古测年、铀-铅地质定年（解开地球 45.4 亿年年龄）以及核医学同位素示踪。",
+        "external_impact": "成为连接核物理、周期表化学与地球年代学的黄金枢纽。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-037）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-037",
+            "citation": "Soddy, F. Intra-atomic Charge. Nature, 1913, 92: 399–400; Nobel Lecture 1922.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "量子化学键",
+        "同位素",
+        "放射化学",
+        "人物"
+      ],
+      "keywords": [
+        "弗雷德里克索迪",
+        "同位素",
+        "元素嬗变",
+        "位移定律"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-soddy.jpg",
+          "caption": "弗雷德里克·索迪历史肖像",
+          "credit": "弗雷德里克·索迪历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era05-covalent-haber.svg",
+          "caption": "索迪提出同位素化解周期表空位危机",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1225,6 +1425,54 @@
       "relation_type": "verified_or_enabled",
       "label": "原子序数定型规范周期表元素认证",
       "note": "X 射线核电荷测量为 IUPAC 审定元素真伪、厘定空位编号提供了不容争议的物理判据。"
+    },
+    {
+      "id": "esupp-067",
+      "source": "sci-chem-pasteur",
+      "target": "sci-chem-fischer-emil",
+      "relation_type": "built_on",
+      "label": "手性立体化学升华为糖类与多肽精密构型",
+      "note": "费歇尔承接巴斯德手性传统，逐一锁定葡萄糖立体异构并提出酶锁钥模型。"
+    },
+    {
+      "id": "esupp-068",
+      "source": "sci-chem-fischer-emil",
+      "target": "brk-chem-macromolecule-hypothesis",
+      "relation_type": "catalyzed",
+      "label": "多肽链合成研究铺垫生物大分子化学概念",
+      "note": "费歇尔人工合成十八肽，为施陶丁格提出大分子共价长链假说提供先导。"
+    },
+    {
+      "id": "esupp-069",
+      "source": "sci-chem-arrhenius",
+      "target": "sci-chem-nernst",
+      "relation_type": "built_on",
+      "label": "电离学说与热力学汇流诞生能斯特方程",
+      "note": "能斯特在溶液电离理论基础上建立定量电极电势方程与热力学第三定律。"
+    },
+    {
+      "id": "esupp-070",
+      "source": "sci-chem-nernst",
+      "target": "brk-chem-haber-bosch-ammonia",
+      "relation_type": "catalyzed",
+      "label": "热力学平衡计算直接推动高温高压合成氨",
+      "note": "能斯特热定理促成精确核算氨合成高压高温平衡，引发与哈伯的经典论战。"
+    },
+    {
+      "id": "esupp-071",
+      "source": "sci-chem-mendeleev",
+      "target": "sci-chem-soddy",
+      "relation_type": "built_on",
+      "label": "同位素概念化解周期表放射性物质超载危机",
+      "note": "索迪阐明原子序数同位而原子量各异，使门捷列夫周期表迈入核时代。"
+    },
+    {
+      "id": "esupp-072",
+      "source": "sci-chem-soddy",
+      "target": "mil-chem-iupac-founding",
+      "relation_type": "catalyzed",
+      "label": "同位素与原子序数确立现代化学元素命名标准",
+      "note": "放射性位移律与同位素推动国际化学界全面按原子序数重定元素体系。"
     }
   ]
 }

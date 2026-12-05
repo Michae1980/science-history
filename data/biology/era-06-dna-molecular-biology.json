@@ -900,6 +900,204 @@
         "环境保护署",
         "生态立法"
       ]
+    },
+    {
+      "id": "sci-bio-chargaff",
+      "title": "埃尔温·查伽夫",
+      "english_title": "Erwin Chargaff",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1950,
+      "end_year": 1952,
+      "year_display": "1905–2002（查伽夫碱基比例规则 1950）",
+      "region": "western",
+      "branches": [
+        "molecular_biology"
+      ],
+      "impact_domains": [
+        "chemistry"
+      ],
+      "summary": "奥地利裔美国生物化学家，受艾弗里 DNA 转化实验震撼转向核酸研究，利用纸色谱与紫外分光技术于 1950 年发现震惊学界的“查伽夫规则”：无论取自何种物种，DNA 分子中腺嘌呤（A）与胸腺嘧啶（T）摩尔数严格相等、鸟嘌呤（G）与胞嘧啶（C）严格相等，彻底推翻“四核苷酸简单重复假说”。",
+      "popular_layer": {
+        "background": "此前主流“四核苷酸假说”误以为 DNA 只是四种碱基按 1:1:1:1 单调重复的无信息骨架，因而不可能携带复杂遗传密码。",
+        "core_insight": "查伽夫（Chargaff）不仅证明不同物种的 (A+T)/(G+C) 比例千差万别（足以编码无限遗传信息），更锁定了 A=T、G=C 这一神奇的 1:1 配对等式。",
+        "evolution_chain": "1952 年查伽夫访问剑桥时将该规则亲告沃森与克里克，成为二人次年拼出 DNA 双螺旋互补碱基氢键配对模型的决定性拼图之一。",
+        "external_impact": "确立了核酸化学定量分析与碱基互补配对的实验基石。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-043）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-043",
+            "citation": "Chargaff, E. Chemical specificity of nucleic acids and mechanism of their enzymatic degradation. Experientia, 1950, 6(6): 201–209.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "DNA双螺旋",
+        "查伽夫规则",
+        "碱基配对",
+        "人物"
+      ],
+      "keywords": [
+        "查伽夫",
+        "查伽夫规则",
+        "A=T与G=C",
+        "DNA定量"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-chargaff.jpg",
+          "caption": "埃尔温·查伽夫历史肖像",
+          "credit": "埃尔温·查伽夫公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "查伽夫 A=T、G=C 定律推翻四核苷酸旧说",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-hodgkin-huxley",
+      "title": "艾伦·霍奇金与安德鲁·赫胥黎",
+      "english_title": "Alan Hodgkin & Andrew Huxley",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1952,
+      "end_year": 1963,
+      "year_display": "1952（动作电位方程 / 1963 诺贝尔生理学或医学奖）",
+      "region": "western",
+      "branches": [
+        "neuroscience_behavior",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "computer_info"
+      ],
+      "summary": "英国剑桥电生理学黄金搭档，利用枪乌贼直径达一毫米的巨型神经轴突与电压钳技术，在 1952 年发表五篇传世论文建立精确描述神经冲动产生与传导的“霍奇金—赫胥黎（H–H）非线性微分方程组”，首次揭示神经电信号本质是细胞膜上钠离子与钾离子通道按电压毫秒级开关引发的电化学脉冲。",
+      "popular_layer": {
+        "background": "自卡哈尔确立神经元学说以来，神经纤维究竟如何把电信号无衰减地传遍全身一米多长，一直停留在模糊猜想阶段。",
+        "core_insight": "霍奇金（Hodgkin）与赫胥黎（Huxley）手摇机械计算器耗时数周求解他们写出的四维非线性微分方程，竟完美复现了实测动作电位的峰形、阈值与不应期，并精准预言了离子选择性膜通道的存在。",
+        "evolution_chain": "H–H 方程成为现代电生理学、心脏起搏研究与计算神经科学仿真大脑脉冲神经网络（SNN）的不朽基石。",
+        "external_impact": "被誉为生物学史上定量数学建模与精密物理实验结合的最高典范之一。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-044）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-044",
+            "citation": "Hodgkin, A. L., & Huxley, A. F. A Quantitative Description of Membrane Current and its Application to Conduction and Excitation in Nerve. J. Physiol., 1952, 117(4): 500–544.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "DNA双螺旋",
+        "动作电位",
+        "神经电生理",
+        "人物"
+      ],
+      "keywords": [
+        "霍奇金",
+        "赫胥黎",
+        "动作电位",
+        "离子通道方程"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-hodgkin-huxley.jpg",
+          "caption": "艾伦·霍奇金公开照片",
+          "credit": "艾伦·霍奇金公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "霍奇金—赫胥黎离子通道动作电位模型",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-bio-kornberg",
+      "title": "阿瑟·科恩伯格",
+      "english_title": "Arthur Kornberg",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "biology",
+      "year": 1956,
+      "end_year": 1959,
+      "year_display": "1918–2007（发现 DNA 聚合酶 1956 / 1959 诺奖）",
+      "region": "western",
+      "branches": [
+        "molecular_biology"
+      ],
+      "impact_domains": [
+        "chemistry",
+        "medicine_health"
+      ],
+      "summary": "美国生物化学大师，1956 年从大肠杆菌中分离出人类发现的首个催化 DNA 合成的关键酶——“DNA 聚合酶 I”，并成功在无细胞的试管体系中以天然 DNA 为模板首次人工酶促合成出具有生物活性的 DNA 分子，实证了双螺旋模板复制的生化机制。",
+      "popular_layer": {
+        "background": "沃森与克里克提出双螺旋半保留复制设想后，学界迫切需要找到细胞内究竟由哪种酶“拉链式”把游离核苷酸按模板逐个拼接成新链。",
+        "core_insight": "科恩伯格（Arthur Kornberg）耗费海量细菌提取物纯化出 DNA 聚合酶，证明 DNA 复制需要模板、引物与四种脱氧核苷三磷酸（dNTP），且聚合酶竟自带“校对纠错”功能保证遗传高保真（其子罗杰·科恩伯格后来也因解析真核转录酶获 2006 诺贝尔化学奖）。",
+        "evolution_chain": "DNA 聚合酶的发现直接为 1970–1980 年代的重组 DNA 基因克隆、桑格测序法与穆利斯 PCR 指数扩增备齐了最核心的酶学工具。",
+        "external_impact": "把生命遗传复制从纸面结构模型转化为可操控的分子生物学标准试剂盒。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-045）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-045",
+            "citation": "Lehman, I. R., Bessman, M. J., Simms, E. S., & Kornberg, A. Enzymatic Synthesis of Deoxyribonucleic Acid I. J. Biol. Chem., 1958, 233(1): 163–170.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "DNA双螺旋",
+        "DNA聚合酶",
+        "体外合成",
+        "人物"
+      ],
+      "keywords": [
+        "科恩伯格",
+        "DNA聚合酶",
+        "体外复制",
+        "分子工具酶"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-bio-kornberg.jpg",
+          "caption": "阿瑟·科恩伯格历史肖像",
+          "credit": "阿瑟·科恩伯格公开照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-bio-era06-dna-central-dogma.svg",
+          "caption": "科恩伯格发现 DNA 聚合酶实证体外模板复制",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1054,6 +1252,54 @@
       "relation_type": "impacted",
       "label": "开启分子遗传医学诊断新纪元",
       "note": "破译遗传密码与基因调控为遗传病分子诊断和后续重组生物制药奠定理论基础。"
+    },
+    {
+      "id": "esupp-083",
+      "source": "brk-bio-dna-heredity-avery",
+      "target": "sci-bio-chargaff",
+      "relation_type": "catalyzed",
+      "label": "艾弗里实验促使查伽夫转攻核酸定量分析",
+      "note": "查伽夫测定多种生物 DNA 发现 A=T、G=C 规则，推翻四核苷酸假说。"
+    },
+    {
+      "id": "esupp-084",
+      "source": "sci-bio-chargaff",
+      "target": "brk-bio-dna-double-helix",
+      "relation_type": "verified_or_enabled",
+      "label": "A=T、G=C 摩尔等式直接锁定双螺旋碱基配对",
+      "note": "查伽夫规则与 51 号 X 射线衍射照片共同助沃森—克里克拼出双螺旋。"
+    },
+    {
+      "id": "esupp-085",
+      "source": "sci-bio-cajal",
+      "target": "sci-bio-hodgkin-huxley",
+      "relation_type": "built_on",
+      "label": "神经元分立结构升华为离子通道动作电位方程",
+      "note": "霍奇金与赫胥黎定量阐明神经脉冲沿轴突无衰减传导的电化学机理。"
+    },
+    {
+      "id": "esupp-086",
+      "source": "sci-bio-hodgkin-huxley",
+      "target": "con-bio-central-dogma",
+      "relation_type": "parallel_with",
+      "label": "神经定量建模与分子遗传中心法则同期双峰",
+      "note": "1950 年代生命科学在信息编码与神经电生理两端同时进入精确定量时代。"
+    },
+    {
+      "id": "esupp-087",
+      "source": "brk-bio-dna-double-helix",
+      "target": "sci-bio-kornberg",
+      "relation_type": "built_on",
+      "label": "纯化 DNA 聚合酶实证双螺旋模板酶促复制",
+      "note": "科恩伯格在试管中首次完成具有生物活性的 DNA 酶促合成。"
+    },
+    {
+      "id": "esupp-088",
+      "source": "sci-bio-kornberg",
+      "target": "con-bio-central-dogma",
+      "relation_type": "verified_or_enabled",
+      "label": "DNA 聚合酶落地中心法则“DNA 复制”核心环",
+      "note": "发现聚合酶为后来重组 DNA、桑格测序与 PCR 提供不可替代的酶学利器。"
     }
   ]
 }

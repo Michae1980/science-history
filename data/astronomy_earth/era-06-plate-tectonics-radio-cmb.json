@@ -864,6 +864,203 @@
         "抗震设防",
         "碳排放警钟"
       ]
+    },
+    {
+      "id": "sci-astro-zwicky",
+      "title": "弗里茨·兹威基",
+      "english_title": "Fritz Zwicky",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1933,
+      "end_year": 1937,
+      "year_display": "1898–1974（后发座暗物质 1933 / 超新星中子星 1934）",
+      "region": "western",
+      "branches": [
+        "cosmology_dark_universe",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "瑞士裔美国加州理工天才怪杰天文学家，1933 年用维里定理测量后发座星系团成员星系高速运动，发现可见星系引力远远拉不住它们，由此人类史上首次提出“暗物质（Dunkle Materie）”；1934 年又与巴德共同命名“超新星”并石破天惊地预言其爆发会留下超高密度“中子星”并产生宇宙射线，1937 年更预言星系团引力透镜。",
+      "popular_layer": {
+        "background": "1930 年代初天文学界以为望远镜里发光的恒星与气体就是宇宙物质的全部，中子也才刚刚于 1932 年被查德威克发现。",
+        "core_insight": "兹威基（Zwicky）以极具穿透力的物理直觉在短短四年内连续抛出暗物质、超新星、中子星与星系引力透镜四大超前预言，因性格桀骜不驯生前长期遭主流学界冷落，如今却全部被现代观测一一证实为当代天体物理核心支柱。",
+        "evolution_chain": "四十年后薇拉·鲁宾以星系旋转曲线铁证让兹威基的暗物质预言席卷全球；约瑟琳·贝尔发现脉冲星则实证了他与巴德的中子星预言。",
+        "external_impact": "被公认为 20 世纪最具超前洞察力的天体物理预言大师。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-050）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-050",
+            "citation": "Zwicky, F. Die Rotverschiebung von extragalaktischen Nebeln, Helv. Phys. Acta, 1933, 6: 110–127; Baade, W., & Zwicky, F., PNAS, 1934, 20: 254–259.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "板块构造CMB",
+        "暗物质首提",
+        "中子星预言",
+        "人物"
+      ],
+      "keywords": [
+        "弗里茨兹威基",
+        "暗物质",
+        "超新星",
+        "中子星"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-zwicky.jpg",
+          "caption": "弗里茨·兹威基历史肖像",
+          "credit": "弗里茨·兹威基公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "兹威基首提暗物质、超新星与中子星预言",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-bell-burnell",
+      "title": "约瑟琳·贝尔·伯奈尔",
+      "english_title": "Jocelyn Bell Burnell",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1967,
+      "end_year": 1968,
+      "year_display": "1943–（发现首颗脉冲星 1967）",
+      "region": "western",
+      "branches": [
+        "observational_astrophysics",
+        "stellar_galactic_astronomy"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "英国北爱尔兰射电天文学家，1967 年攻读剑桥博士期间亲手架设射电阵列并逐米审阅数公里记录纸带，敏锐捕捉到一处仅占厘米宽、每隔 1.337 秒极其规律闪耀的神秘射电脉冲（最初戏称“小绿人 LGM-1”），发现人类史上首颗“脉冲星”——高速旋转的致密中子星，实证了巴德与兹威基三十三年前的预言。",
+      "popular_layer": {
+        "background": "1960 年代中子星仅停留在纸面理论推演中，学界普遍认为直径仅二十公里的暗弱中子星在浩瀚宇宙中根本无法被望远镜观测到。",
+        "core_insight": "贝尔（Jocelyn Bell Burnell）没有把纸带上的微小“杂波”当成干扰随手划掉，而是锲而不舍追踪验证并迅速发现另外三颗脉冲星，证实高速自转强磁场中子星如同宇宙灯塔般扫过地球。",
+        "evolution_chain": "尽管 1974 年诺贝尔物理学奖仅授予其导师休伊什引发科学史著名公案，她后来获颁基础物理学特别突破奖（300 万美元全数捐设奖学金资助女性与少数群体物理学生）；脉冲星更成为检验广义相对论引力波衰减的宇宙超精密原子钟。",
+        "external_impact": "开启了高能致密天体射电观测与脉冲星计时阵探测低频引力波的当代前沿。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-051）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-051",
+            "citation": "Hewish, A., Bell, S. J., Pilkington, J. D. H., Scott, P. F., & Collins, R. A. Observation of a Rapidly Pulsating Radio Source. Nature, 1968, 217: 709–713.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "板块构造CMB",
+        "发现脉冲星",
+        "中子星实证",
+        "人物"
+      ],
+      "keywords": [
+        "约瑟琳贝尔",
+        "脉冲星",
+        "中子星",
+        "射电灯塔"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-bell-burnell.jpg",
+          "caption": "约瑟琳·贝尔·伯奈尔历史肖像",
+          "credit": "约瑟琳·贝尔·伯奈尔公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "约瑟琳·贝尔 1967 年发现首颗脉冲星",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-astro-wilson-tuzo",
+      "title": "约翰·图佐·威尔逊",
+      "english_title": "John Tuzo Wilson",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "astronomy_earth",
+      "year": 1963,
+      "end_year": 1965,
+      "year_display": "1908–1993（热点假说 1963 / 转换断层 1965）",
+      "region": "western",
+      "branches": [
+        "plate_tectonics_geophysics"
+      ],
+      "impact_domains": [
+        "engineering_materials"
+      ],
+      "summary": "加拿大地球物理大师，早年曾是大陆固定论捍卫者，在 1960 年代果断转向并贡献出板块构造理论最后三块关键拼图：1963 年提出“地幔热点”解释夏威夷链状火山岛移动轨迹；1965 年提出全新断层类型“转换断层（Transform Fault）”完美解释大洋中脊锯齿错断与圣安德烈亚斯断层；并提出超大陆分合的“威尔逊旋回”。",
+      "popular_layer": {
+        "background": "海底扩张模型问世初期面临两大质疑：为何夏威夷火山远离板块边界却喷发不止？为何大洋中脊被无数横向断裂切得支离破碎？",
+        "core_insight": "图佐·威尔逊（Tuzo Wilson）指出太平洋板块像传送带一样缓缓滑过地球深部相对静止的“地幔热柱热点”，才烤出一连串年龄递增的夏威夷岛链；而中脊间的横向断层并非传统平移断层，而是连接两段扩张脊的“转换断层”，其震源错动方向与旧理论截然相反——随即被赛克斯地震观测 100% 证实！",
+        "evolution_chain": "转换断层的实证为 1967–1968 年摩根与麦肯齐完成球面刚性板块构造数学模型扫清了最后障碍。",
+        "external_impact": "“威尔逊旋回”至今是地质学解读大西洋开合与青藏高原碰撞造山亿年周期的经典范式。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-052）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-052",
+            "citation": "Wilson, J. T. A New Class of Faults and their Bearing on Continental Drift. Nature, 1965, 207: 343–347.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "板块构造CMB",
+        "转换断层",
+        "地幔热点",
+        "人物"
+      ],
+      "keywords": [
+        "图佐威尔逊",
+        "转换断层",
+        "热点火山",
+        "威尔逊旋回"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-astro-wilson-tuzo.jpg",
+          "caption": "约翰·图佐·威尔逊历史肖像",
+          "credit": "约翰·图佐·威尔逊公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-astro-era06-plate-tectonics-cmb.svg",
+          "caption": "图佐·威尔逊转换断层与地幔热点补全板块构造",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1026,6 +1223,46 @@
       "relation_type": "authored_or_led",
       "label": "长期碳监测揭示人类改变行星大气组成",
       "note": "基林曲线成为理解地球大气—海洋—生物圈耦合失衡的基准标尺。"
+    },
+    {
+      "id": "esupp-097",
+      "source": "brk-astro-galaxies-expanding-universe",
+      "target": "sci-astro-zwicky",
+      "relation_type": "built_on",
+      "label": "星系团红移测速首次揭露大量不可见暗物质",
+      "note": "兹威基在后发座星系团率先提出暗物质，并预言超新星与中子星。"
+    },
+    {
+      "id": "esupp-098",
+      "source": "sci-astro-zwicky",
+      "target": "sci-astro-bell-burnell",
+      "relation_type": "verified_or_enabled",
+      "label": "1967 年发现首颗脉冲星铁证实证中子星预言",
+      "note": "约瑟琳·贝尔捕获周期性射电脉冲，让兹威基三十三年前的中子星预言成真。"
+    },
+    {
+      "id": "esupp-099",
+      "source": "sci-astro-jansky-reber",
+      "target": "sci-astro-bell-burnell",
+      "relation_type": "built_on",
+      "label": "射电天文学窗口迎来脉冲星划时代重大发现",
+      "note": "大型射电阵列让致密中子星成为全宇宙最精准的射电脉冲时钟。"
+    },
+    {
+      "id": "esupp-100",
+      "source": "sci-astro-hess-tharp",
+      "target": "sci-astro-wilson-tuzo",
+      "relation_type": "built_on",
+      "label": "提出转换断层与热点破解大洋中脊锯齿谜团",
+      "note": "威尔逊解释了夏威夷岛链与中脊横向断裂，彻底完善海底扩张。"
+    },
+    {
+      "id": "esupp-101",
+      "source": "sci-astro-wilson-tuzo",
+      "target": "brk-astro-plate-tectonics",
+      "relation_type": "authored_or_led",
+      "label": "转换断层与威尔逊旋回补齐板块构造最后拼图",
+      "note": "威尔逊的刚性块体边界分类直接促成 1967–1968 板块构造理论定型。"
     }
   ]
 }

@@ -883,6 +883,72 @@
         "小波压缩",
         "超弦几何"
       ]
+    },
+    {
+      "id": "sci-math-milnor",
+      "title": "约翰·米尔诺",
+      "english_title": "John Willard Milnor",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "year": 1970,
+      "end_year": 1995,
+      "year_display": "1931–（怪球 1956 / 菲尔兹 1962 / 沃尔夫 1989 / 阿贝尔 2011）",
+      "region": "western",
+      "branches": [
+        "topology_manifolds",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "罕见包揽菲尔兹奖、沃尔夫奖与阿贝尔奖三大满贯的美国拓扑与动力系统巨匠：年仅 25 岁便震撼发现“7 维怪球（Exotic Spheres）”——与标准 7 维球面在拓扑上完全相同、却拥有互不等价的光滑微分结构，一手引爆微分拓扑学革命，后期又在复动力系统与米尔诺 K-理论中开疆拓土。",
+      "popular_layer": {
+        "background": "此前数学界普遍直觉以为：两个空间既然可以连续无撕裂地互相变形（同胚），那它们上面的微积分光滑结构理应也是等价的。",
+        "core_insight": "米尔诺（John Milnor）证明 7 维球面上竟然存在 28 种互不等价的微分结构！这一发现彻底区分了“拓扑流形”与“光滑微分流形”，催生了高维手术理论、亚当斯—米尔诺特征类与斯梅尔证明高维庞加莱猜想。",
+        "evolution_chain": "他还以无与伦比的清晰文笔写出《从微分观点看拓扑》《莫尔斯理论》等传世教科书，启蒙了整整几代全球数学家。",
+        "external_impact": "其全纯复动力系统研究也与曼德布罗集分形几何深度呼应。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-033）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-033",
+            "citation": "Milnor, J. On Manifolds Homeomorphic to the 7-Sphere, Ann. Math., 1956, 64: 399–405; Dynamics in One Complex Variable (1990); Abel Prize Citation 2011.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "现代综合",
+        "三大满贯",
+        "微分拓扑",
+        "人物"
+      ],
+      "keywords": [
+        "约翰米尔诺",
+        "7维怪球",
+        "微分拓扑",
+        "复动力系统"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-milnor.jpg",
+          "caption": "约翰·米尔诺历史肖像",
+          "credit": "约翰·米尔诺公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era07-complexity-fermat.svg",
+          "caption": "约翰·米尔诺 7 维怪球开启微分拓扑革命",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1061,6 +1127,22 @@
       "relation_type": "impacted",
       "label": "卡拉比—丘流形与计算机证明启迪跨界前沿",
       "note": "一方面成为超弦理论紧致空间，一方面开启机器辅助验证数学先河。"
+    },
+    {
+      "id": "esupp-063",
+      "source": "sci-math-chern",
+      "target": "sci-math-milnor",
+      "relation_type": "built_on",
+      "label": "特征类与手术理论引爆高维微分拓扑怪球发现",
+      "note": "米尔诺运用庞特里亚金—陈特征类震撼发现 7 维球面存在多种不等价光滑结构。"
+    },
+    {
+      "id": "esupp-064",
+      "source": "sci-math-milnor",
+      "target": "sci-math-thurston",
+      "relation_type": "catalyzed",
+      "label": "微分拓扑与复动力系统深刻影响低维流形学派",
+      "note": "米尔诺与瑟斯顿共同将低维拓扑与全纯动力系统推向当代几何前沿。"
     }
   ]
 }

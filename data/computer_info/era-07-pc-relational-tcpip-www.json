@@ -1008,6 +1008,138 @@
         "TLS加密",
         "数字经济成型"
       ]
+    },
+    {
+      "id": "sci-cs-kay-liskov",
+      "title": "艾伦·凯与芭芭拉·利斯科夫",
+      "english_title": "Alan Kay & Barbara Liskov",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1972,
+      "end_year": 1988,
+      "year_display": "1972–1988（Smalltalk / 2003 & 2008 图灵奖）",
+      "region": "western",
+      "branches": [
+        "programming_languages_compilers",
+        "computer_architecture_os"
+      ],
+      "impact_domains": [
+        "engineering_materials"
+      ],
+      "summary": "现代软件工程“面向对象与数据抽象”双巨匠：艾伦·凯在施乐帕克研究中心领导开发 Smalltalk 语言、构想出类似现代平板电脑的便携式“Dynabook”并塑造桌面图标多窗口隐喻（名言“预测未来的最好方式就是去发明它”）；芭芭拉·利斯科夫在 MIT 设计 CLU 语言奠基抽象数据类型（ADT），并提出指导一切大型面向对象架构的“里氏替换原则（LSP）”，后又联合提出实用拜占庭容错（PBFT）。",
+      "popular_layer": {
+        "background": "1970 年代软件代码行数突破百万级，传统全局数据与过程混杂的写法导致系统一改就崩，极难模块化复用。",
+        "core_insight": "艾伦·凯（Alan Kay）借鉴生物细胞消息传递思想，提出将内部状态封装在独立“对象（Object）”中并仅靠消息交互；利斯科夫（Barbara Liskov）则用严格的类型抽象与子类型行为替换准则为大型软件模块化提供数学纪律。",
+        "evolution_chain": "Smalltalk 图形桌面直接启发了乔布斯打造苹果 Macintosh；面向对象与抽象数据类型则成为 Java、C++、Python、Swift 等现代主流开发语言的通用范式。",
+        "external_impact": "塑造了当代个人便携计算设备形态与大型复杂软件架构设计原则。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-057）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-057",
+            "citation": "Kay, A. C. The Early History of Smalltalk (HOPL-II, 1993); Liskov, B., & Zilles, S., Programming with Abstract Data Types, ACM SIGPLAN Notices, 1974, 9(4): 50–59.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "PC互联网WWW",
+        "面向对象",
+        "里氏替换原则",
+        "人物"
+      ],
+      "keywords": [
+        "艾伦凯",
+        "芭芭拉利斯科夫",
+        "Smalltalk",
+        "面向对象编程"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-kay-liskov.jpg",
+          "caption": "艾伦·凯公开照片",
+          "credit": "艾伦·凯公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "艾伦·凯与利斯科夫奠基面向对象与抽象数据类型",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-cs-goldwasser-micali",
+      "title": "莎菲·戈德瓦塞尔与西尔维奥·米卡利",
+      "english_title": "Shafi Goldwasser & Silvio Micali",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "computer_info",
+      "year": 1982,
+      "end_year": 1985,
+      "year_display": "1982–1985（概率加密 / 零知识证明 / 2012 图灵奖）",
+      "region": "western",
+      "branches": [
+        "cryptography_security",
+        "algorithms_data_structures"
+      ],
+      "impact_domains": [
+        "mathematics"
+      ],
+      "summary": "现代密码学理论化与零知识证明（ZKP）奠基双雄：1982 年共同发表《概率加密》，首次把密码安全性建立在严格的计算复杂性“语义安全”定义之上（加密同一明文每次产生不同密文）；1985 年与拉克夫联合提出颠覆直觉的“零知识证明”——证明者可以在不泄露任何秘密信息本身的前提下，令验证者 100% 确信某个命题为真。",
+      "popular_layer": {
+        "background": "早期公钥密码虽给出了 RSA 等巧妙方案，但学界尚缺乏判断“一个加密系统到底算不算真正安全、会不会泄露部分比特信息”的严格数学定义。",
+        "core_insight": "戈德瓦塞尔（Goldwasser）与米卡利（Micali）通过引入随机性确立现代可证明安全密码学标准；而“零知识证明”更是像魔术般把“验证真实性”与“暴露原始隐私数据”彻底解耦。",
+        "evolution_chain": "二人荣获 2012 年图灵奖；零知识证明与交互式证明不仅革新了理论计算机 PCP 定理，如今更成为区块链隐私扩容（ZK-Rollup）、去中心化身份认证与可验证 AI 推理的核心密码引擎。",
+        "external_impact": "彻底将密码学从经验攻防艺术升级为严密可证明的现代数学科学。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-058）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-058",
+            "citation": "Goldwasser, S., & Micali, S. Probabilistic Encryption, JCSS, 1984 (STOC 1982); Goldwasser, S., Micali, S., & Rackoff, C., The Knowledge Complexity of Interactive Proof-Systems, STOC, 1985: 291–304.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "PC互联网WWW",
+        "零知识证明",
+        "概率加密",
+        "人物"
+      ],
+      "keywords": [
+        "戈德瓦塞尔",
+        "米卡利",
+        "零知识证明",
+        "概率加密"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-cs-goldwasser-micali.jpg",
+          "caption": "莎菲·戈德瓦塞尔公开照片",
+          "credit": "莎菲·戈德瓦塞尔公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-cs-era07-pc-tcpip-www.svg",
+          "caption": "戈德瓦塞尔—米卡利概率加密与零知识证明",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1162,6 +1294,38 @@
       "relation_type": "authored_or_led",
       "label": "RISC 量化设计支撑桌面与服务器芯片狂飙",
       "note": "精简指令集架构大幅提升个人电脑与网络服务器算力密度。"
+    },
+    {
+      "id": "esupp-110",
+      "source": "sci-cs-sutherland",
+      "target": "sci-cs-kay-liskov",
+      "relation_type": "built_on",
+      "label": "对象模板与交互图形演进为 Smalltalk 面向对象体系",
+      "note": "艾伦·凯在施乐帕克将 Sketchpad 理念发展为图形桌面与面向对象编程。"
+    },
+    {
+      "id": "esupp-111",
+      "source": "sci-cs-kay-liskov",
+      "target": "brk-cs-pc-gnu-linux",
+      "relation_type": "catalyzed",
+      "label": "图形桌面隐喻与抽象数据类型赋能个人电脑软件",
+      "note": "面向对象与模块化抽象支撑起个人电脑时代复杂图形应用软件爆发。"
+    },
+    {
+      "id": "esupp-112",
+      "source": "sci-cs-diffie-hellman",
+      "target": "sci-cs-goldwasser-micali",
+      "relation_type": "built_on",
+      "label": "公钥密码升级为严格可证明安全与零知识证明",
+      "note": "戈德瓦塞尔与米卡利确立语义安全标准并开创零知识交互证明。"
+    },
+    {
+      "id": "esupp-113",
+      "source": "sci-cs-goldwasser-micali",
+      "target": "sci-cs-yao-andrew",
+      "relation_type": "parallel_with",
+      "label": "零知识证明与安全多方计算共筑现代隐私密码学",
+      "note": "两大理论支柱共同定义当代可验证隐私计算与区块链密码底座。"
     }
   ]
 }

@@ -1225,6 +1225,140 @@
         "信号频域",
         "数学有效性"
       ]
+    },
+    {
+      "id": "sci-math-jacobi",
+      "title": "卡尔·古斯塔夫·雅可比",
+      "english_title": "Carl Gustav Jacob Jacobi",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "mathematics",
+      "year": 1829,
+      "end_year": 1851,
+      "year_display": "1804–1851（《椭圆函数新基础》1829）",
+      "region": "western",
+      "branches": [
+        "calculus_analysis",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "19 世纪德国最具创造力的数学大师之一，与阿贝尔共同创立双周期椭圆函数与 θ 函数理论，发明多元微积分换元与非线性线性化核心工具“雅可比行列式/矩阵”，并建立衔接哈密顿力学与波动光学的“哈密顿—雅可比方程”。",
+      "popular_layer": {
+        "background": "勒让德研究椭圆积分四十年却受困于积分不可初等化，而多元微分方程变换与分析力学积分也亟需更强解析武器。",
+        "core_insight": "雅可比（Jacobi）名言“永远要倒过来想（man muss immer umkehren）”——通过把椭圆积分反演为双周期椭圆函数，一举打开复分析、数论四平方和定理与力学可积系统的新天地。",
+        "evolution_chain": "雅可比矩阵如今遍布机器人运动学、非线性优化与深度学习自动微分反向传播，θ 函数则直通现代模形式与弦论。",
+        "external_impact": "他在柯尼斯堡大学首创“数学研讨班（Seminar）”教学制度，塑造了现代研究型大学数学培养模式。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-027）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-027",
+            "citation": "Jacobi, C. G. J. Fundamenta nova theoriae functionum ellipticarum. Königsberg, 1829.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "椭圆函数",
+        "雅可比矩阵",
+        "人物"
+      ],
+      "keywords": [
+        "雅可比",
+        "椭圆函数",
+        "雅可比矩阵",
+        "哈密顿雅可比方程"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-jacobi.jpg",
+          "caption": "卡尔·古斯塔夫·雅可比历史肖像",
+          "credit": "雅可比历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era04-noneuclid-groups.svg",
+          "caption": "雅可比椭圆函数反演与雅可比矩阵体系",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-dedekind",
+      "title": "理查德·戴德金",
+      "english_title": "Richard Dedekind",
+      "node_kind": "scientist",
+      "era_id": "era-04",
+      "primary_discipline": "mathematics",
+      "year": 1872,
+      "end_year": 1888,
+      "year_display": "1831–1916（戴德金分割 1872 / 理想论 1871）",
+      "region": "western",
+      "branches": [
+        "algebra_group_theory",
+        "arithmetic_number_theory",
+        "mathematical_logic_foundations"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "高斯的最后一位博士生、现代抽象代数学与实数严密化先驱，1872 年发表《连续性与无理数》以“戴德金分割”仅从有理数严格构造出完备实数系；为挽救高次代数整数唯一因子分解失效，创立“理想（Ideal）”“环（Ring）”“域（Field）”与“模（Module）”现代核心代数概念。",
+      "popular_layer": {
+        "background": "两千年来数学家每天都在使用实数连续统，却从未有人能严格说清无理数 √2 究竟作为数学对象如何定义。",
+        "core_insight": "戴德金（Dedekind）用把有理数集一刀切为左右两半的“戴德金分割”精确定义每个实数；在代数数论中他用集合构成的“理想”替代库默尔模糊的“理想数”，首次展现出以结构集合取代繁琐计算的现代数学灵魂。",
+        "evolution_chain": "他与康托尔保持密切通信支持集合论，其理想论与格理论直接经埃米·诺特发扬为 20 世纪抽象代数学标准框架。",
+        "external_impact": "1888 年《数是什么，数应当是什么》更率先给出自然数皮亚诺公理的集合论刻画。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-028）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-028",
+            "citation": "Dedekind, R. Stetigkeit und irrationale Zahlen (1872) & Über die Theorie der ganzen algebraischen Zahlen (1871–1894).",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "19世纪综合",
+        "实数构造",
+        "理想与环",
+        "人物"
+      ],
+      "keywords": [
+        "戴德金",
+        "戴德金分割",
+        "理想论",
+        "实数完备性"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-dedekind.jpg",
+          "caption": "理查德·戴德金历史肖像",
+          "credit": "戴德金历史照片，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era04-noneuclid-groups.svg",
+          "caption": "戴德金分割构造实数与抽象理想论奠基",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1419,6 +1553,46 @@
       "relation_type": "impacted",
       "label": "抽象结构转向辐射 20 世纪科技全景",
       "note": "19 世纪纯数学革命为相对论、量子对称与信息计算备齐了数学底座。"
+    },
+    {
+      "id": "esupp-050",
+      "source": "sci-math-abel",
+      "target": "sci-math-jacobi",
+      "relation_type": "parallel_with",
+      "label": "双双反演椭圆积分共创双周期椭圆函数",
+      "note": "雅可比与阿贝尔几乎同期将椭圆积分反演为椭圆函数，开启复分析新纪元。"
+    },
+    {
+      "id": "esupp-051",
+      "source": "sci-math-jacobi",
+      "target": "con-math-rigor-structure-symmetry",
+      "relation_type": "authored_or_led",
+      "label": "雅可比行列式与 θ 函数丰富现代分析工具",
+      "note": "雅可比在分析力学、数论与多元微积分留下深远核心工具。"
+    },
+    {
+      "id": "esupp-052",
+      "source": "sci-math-gauss",
+      "target": "sci-math-dedekind",
+      "relation_type": "built_on",
+      "label": "高斯最后一位学生创立代数数论理想与环",
+      "note": "戴德金继承高斯《算术研究》衣钵，以理想论彻底解决代数整数分解难题。"
+    },
+    {
+      "id": "esupp-053",
+      "source": "sci-math-dedekind",
+      "target": "sci-math-noether",
+      "relation_type": "built_on",
+      "label": "戴德金理想与环概念经诺特升华为抽象代数",
+      "note": "诺特常说“一切早已写在戴德金的著作里”，在其基础上建起现代交换代数。"
+    },
+    {
+      "id": "esupp-054",
+      "source": "sci-math-dedekind",
+      "target": "sci-math-weierstrass",
+      "relation_type": "parallel_with",
+      "label": "戴德金分割与极限算术化共同夯实实数地基",
+      "note": "戴德金从有理数严格构造连续统，完成了两千年无理数逻辑闭环。"
     }
   ]
 }

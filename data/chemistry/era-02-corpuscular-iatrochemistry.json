@@ -662,6 +662,73 @@
         "试金标准",
         "化学制药"
       ]
+    },
+    {
+      "id": "sci-chem-paracelsus",
+      "title": "帕拉塞尔苏斯",
+      "english_title": "Paracelsus",
+      "node_kind": "scientist",
+      "era_id": "era-02",
+      "primary_discipline": "chemistry",
+      "year": 1543,
+      "end_year": 1560,
+      "year_display": "1493–1541（医疗化学著作 1540s–1560s 广泛刊行）",
+      "region": "western",
+      "branches": [
+        "alchemy_proto_chemistry",
+        "biochemistry_medicinal"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "philosophy_worldview"
+      ],
+      "summary": "瑞士文艺复兴医生、炼金术改革者与“医疗化学（Iatrochemistry）之父”，公开焚烧盖伦权威典籍，主张炼金术的目标在于配制治病救人的化学药物，提出“剂量决定毒性”的现代毒理学第一定律，并引入硫—汞—盐三要素说。",
+      "popular_layer": {
+        "background": "16 世纪初欧洲炼金术沉迷点石成金，而大学医学院则墨守两千年前草药四体液放血旧规。",
+        "core_insight": "帕拉塞尔苏斯（Paracelsus）率先将汞、锑、铁、锌等无机矿物提纯配伍引入临床医疗，名言“万物皆毒，唯有剂量决定其是否为毒药”至今仍是药理学与毒理学的金科玉律。",
+        "evolution_chain": "他的医疗化学学派直接培育出范·海尔蒙特与格劳伯，推动化学走出点金术而进入系统实验室药物分析。",
+        "external_impact": "奠定了现代化学制药、职业病毒理学与定量给药观念的早期起点。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-034）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-034",
+            "citation": "Paracelsus. Septem Defensiones (1538; published posthumously 1564); Pagel, W., Paracelsus: An Introduction to Philosophical Medicine, Karger, 1982.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "微粒定量",
+        "医疗化学",
+        "毒理学之父",
+        "人物"
+      ],
+      "keywords": [
+        "帕拉塞尔苏斯",
+        "医疗化学",
+        "剂量决定毒性",
+        "三要素说"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-paracelsus.jpg",
+          "caption": "帕拉塞尔苏斯历史肖像",
+          "credit": "帕拉塞尔苏斯历史肖像，公有领域（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era02-corpuscular-gas.svg",
+          "caption": "帕拉塞尔苏斯开启医疗化学与矿物药物实验",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -776,6 +843,22 @@
       "relation_type": "impacted",
       "label": "奠定欧洲试金与矿冶标准",
       "note": "阿格里科拉将定量试金天平称重制度化，直接塑造了欧洲矿业检验规范。"
+    },
+    {
+      "id": "esupp-065",
+      "source": "sci-chem-paracelsus",
+      "target": "mil-chem-iatrochemistry-rise",
+      "relation_type": "authored_or_led",
+      "label": "创立医疗化学学派扭转炼金术方向",
+      "note": "帕拉塞尔苏斯把炼金实验重心从点金转向配制提纯矿物药物。"
+    },
+    {
+      "id": "esupp-066",
+      "source": "sci-chem-paracelsus",
+      "target": "sci-chem-van-helmont",
+      "relation_type": "catalyzed",
+      "label": "医疗化学传统孕育范·海尔蒙特气体实验",
+      "note": "范·海尔蒙特继承并修正帕拉塞尔苏斯学说，迈向定量气体化学。"
     }
   ]
 }

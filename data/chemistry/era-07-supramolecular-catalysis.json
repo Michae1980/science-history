@@ -831,6 +831,73 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "sci-chem-hoffmann-fukui",
+      "title": "罗阿尔德·霍夫曼与福井谦一",
+      "english_title": "Roald Hoffmann & Kenichi Fukui",
+      "node_kind": "scientist",
+      "era_id": "era-07",
+      "primary_discipline": "chemistry",
+      "year": 1970,
+      "end_year": 1981,
+      "year_display": "1965–1981（轨道对称守恒 / 前线轨道 / 1981 诺贝尔化学奖）",
+      "region": "global",
+      "branches": [
+        "quantum_structural",
+        "organic_synthesis"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "理论有机化学双壁：日本化学家福井谦一率先提出化学反应主要由最高占据轨道（HOMO）与最低未占轨道（LUMO）主导的“前线轨道理论”；霍夫曼与伍德沃德联手发现“分子轨道对称守恒原理（伍德沃德—霍夫曼规则）”，以优雅的量子对称性精准预言并统一解释了热反应与光化学周环反应的立体选择性。",
+      "popular_layer": {
+        "background": "1960 年代大量环加成与电环化反应在加热和光照下竟然给出截然相反的立体产物，一度被称为“无明显机理的神秘反应”。",
+        "core_insight": "霍夫曼（Hoffmann）与福井谦一（Fukui）揭示：化学反应路径并非只看能量高低，更受反应物与产物分子轨道波函数相位对称性的严格守恒约束，从而把深奥的量子轨道化作每位合成化学家纸笔可画的直观预测法则。",
+        "evolution_chain": "该理论打通了量子力学计算化学与复杂天然产物全合成之间的最后一公里。",
+        "external_impact": "极大提升了现代医药手性分子合成与功能光电有机材料设计的精准可控度。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-040）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-040",
+            "citation": "Woodward, R. B., & Hoffmann, R. The Conservation of Orbital Symmetry. Angew. Chem. Int. Ed., 1969, 8(11): 781–853; Fukui, K., Nobel Lecture, Science, 1982, 218: 747.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "超分子催化",
+        "轨道对称守恒",
+        "前线轨道",
+        "人物"
+      ],
+      "keywords": [
+        "霍夫曼",
+        "福井谦一",
+        "HOMO与LUMO",
+        "周环反应"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-chem-hoffmann-fukui.jpg",
+          "caption": "罗阿尔德·霍夫曼公开照片",
+          "credit": "罗阿尔德·霍夫曼公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-chem-era07-c60-liion-supra.svg",
+          "caption": "前线轨道与轨道对称守恒统一有机反应机理",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1025,6 +1092,22 @@
       "relation_type": "verified_or_enabled",
       "label": "偶联合成提供长链共轭有机配体",
       "note": "Suzuki 偶联大量制备刚性多羧酸芳香连杆分子，为 MOF 网状多孔结构可编程设计提供原料。"
+    },
+    {
+      "id": "esupp-077",
+      "source": "sci-chem-woodward",
+      "target": "sci-chem-hoffmann-fukui",
+      "relation_type": "authored_or_led",
+      "label": "全合成实战升华为伍德沃德—霍夫曼轨道对称律",
+      "note": "伍德沃德与霍夫曼合作总结周环反应量子对称守恒法则。"
+    },
+    {
+      "id": "esupp-078",
+      "source": "sci-chem-mulliken",
+      "target": "sci-chem-hoffmann-fukui",
+      "relation_type": "built_on",
+      "label": "分子轨道概念落地为 HOMO/LUMO 化学反应预言",
+      "note": "福井谦一前线轨道与霍夫曼对称守恒将量子轨道直接交给有机合成家。"
     }
   ]
 }

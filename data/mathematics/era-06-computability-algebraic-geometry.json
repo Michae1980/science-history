@@ -1024,6 +1024,207 @@
         "现代经济学",
         "运筹优化"
       ]
+    },
+    {
+      "id": "sci-math-serre",
+      "title": "让-皮埃尔·塞尔",
+      "english_title": "Jean-Pierre Serre",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "mathematics",
+      "year": 1951,
+      "end_year": 1965,
+      "year_display": "1926–（菲尔兹奖 1954 / 首届阿贝尔奖 2003）",
+      "region": "western",
+      "branches": [
+        "topology_manifolds",
+        "differential_algebraic_geometry",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "physics"
+      ],
+      "summary": "20 世纪下半叶最具影响力的法国数学大师，年仅 27 岁即获菲尔兹奖（迄今最年轻纪录）并在 2003 年荣获首届阿贝尔奖。他以“塞尔谱序列”彻底变革球面高维同伦群计算，在 1955 年名篇 FAC 中用层上同调架起复几何与代数几何的桥梁，并提出引发费马大定理证明的塞尔模性猜想。",
+      "popular_layer": {
+        "background": "1940 年代末代数拓扑球面同伦群计算几乎陷入死胡同，而抽象代数几何也缺乏同调工具。",
+        "core_insight": "塞尔（Serre）把勒雷谱序列与层论锻造成锐利无比的通用利器，其清晰的写作风格与格罗滕迪克长达十余年的经典通信，直接孕育了现代代数几何的黄金时代。",
+        "evolution_chain": "他的伽罗瓦上同调与 ℓ-进表示思想深刻塑造了德利涅、怀尔斯、法尔廷斯与整个朗兰兹纲领。",
+        "external_impact": "被公认为横跨拓扑、代数几何与数论三大领域的现代数学语言塑造者。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-030）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-030",
+            "citation": "Serre, J.-P. Faisceaux algébriques cohérents (FAC), Annals of Mathematics, 1955, 61(2): 197–278; Abel Prize Citation 2003.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "首届阿贝尔奖",
+        "层论与同伦",
+        "人物"
+      ],
+      "keywords": [
+        "让皮埃尔塞尔",
+        "塞尔谱序列",
+        "层上同调",
+        "首届阿贝尔奖"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-serre.jpg",
+          "caption": "让-皮埃尔·塞尔历史肖像",
+          "credit": "让-皮埃尔·塞尔公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era06-turing-grothendieck.svg",
+          "caption": "塞尔谱序列与层论打通拓扑、几何与数论",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-nash",
+      "title": "约翰·福布斯·纳什",
+      "english_title": "John Forbes Nash Jr.",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "mathematics",
+      "year": 1950,
+      "end_year": 1956,
+      "year_display": "1928–2015（纳什均衡 1950 / 1994 诺贝尔经济学奖 / 2015 阿贝尔奖）",
+      "region": "western",
+      "branches": [
+        "combinatorics_applied_math",
+        "differential_algebraic_geometry"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "philosophy_worldview"
+      ],
+      "summary": "史上唯一同时包揽诺贝尔经济学奖（1994）与数学阿贝尔奖（2015）的传奇天才：21 岁仅用 27 页博士论文证明有限非合作博弈必存在“纳什均衡”；随即在纯数学巅峰证明震惊几何界的“纳什等距嵌入定理”与非线性偏微分方程德乔治—纳什正则性定理。",
+      "popular_layer": {
+        "background": "冯·诺依曼早期博弈论主要聚焦于“你赢即我输”的零和博弈，难以刻画商业竞争、军备竞赛与市场议价等非零和复杂策略互动。",
+        "core_insight": "纳什（John Nash）借角谷静夫不动点定理证明：任意有限多人非合作博弈至少存在一个无人能靠单方面改变策略获益的稳定平衡态（纳什均衡）；而在黎曼几何中，他出人意料地证明任何光滑黎曼流形都能等距无拉伸地嵌入高维欧氏空间。",
+        "evolution_chain": "纳什均衡彻底重构了现代微观经济学、拍卖机制设计、演化生物学与多智能体强化学习（AI 博弈）；其非线偏微分方程迭代技巧更演变为现代几何分析标准工具。",
+        "external_impact": "他与精神分裂症抗争并重返学术巅峰的传奇人生广为传颂。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-031）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-031",
+            "citation": "Nash, J. F. Equilibrium Points in N-Person Games, PNAS, 1950, 36(1): 48–49; The Imbedding Problem for Riemannian Manifolds, Ann. Math., 1956, 63: 20–63.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "纳什均衡",
+        "等距嵌入",
+        "人物"
+      ],
+      "keywords": [
+        "约翰纳什",
+        "纳什均衡",
+        "非合作博弈",
+        "等距嵌入"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-nash.jpg",
+          "caption": "约翰·福布斯·纳什历史肖像",
+          "credit": "约翰·纳什公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era06-turing-grothendieck.svg",
+          "caption": "约翰·纳什非合作博弈均衡与黎曼等距嵌入",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "sci-math-ito",
+      "title": "伊藤清",
+      "english_title": "Kiyosi Itô",
+      "node_kind": "scientist",
+      "era_id": "era-06",
+      "primary_discipline": "mathematics",
+      "year": 1944,
+      "end_year": 1951,
+      "year_display": "1915–2008（伊藤积分 1944 / 2006 首届高斯奖）",
+      "region": "global",
+      "branches": [
+        "probability_statistics",
+        "calculus_analysis"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "physics"
+      ],
+      "summary": "日本概率论大师与“随机微积分之父”，1944 年在二战孤立环境中创立“伊藤积分”与“伊藤引理”，使人类首次能够对处处不可微的布朗运动粗糙路径进行严密微积分运算，建立随机微分方程（SDE）现代理论体系。",
+      "popular_layer": {
+        "background": "布朗运动轨迹虽然连续却处处不可微、变差无穷大，经典牛顿—莱布尼茨微积分与链式法则在随机噪声面前全部失灵。",
+        "core_insight": "伊藤清（Kiyosi Itô）发现布朗运动增量平方 (dW_t)² 与时间增量 dt 同阶，从而在链式法则中必须多出一项二阶导数修正（伊藤引理），一举打通了随机过程样本路径演化与偏微分方程之间的桥梁。",
+        "evolution_chain": "1973 年布莱克、斯科尔斯与默顿直接运用伊藤引理导出著名的期权定价公式（1997 诺贝尔经济学奖），使伊藤随机微积分成为华尔街量化金融、信号滤波、人口演化与当代扩散生成式 AI（Diffusion Models）的共同数学核心。",
+        "external_impact": "2006 年国际数学联盟将首届“高斯应用数学奖”授予伊藤清。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "依据一手历史原典与标准科学史文献（SUPP-BIB-032）。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "SUPP-BIB-032",
+            "citation": "Itô, K. Stochastic Integral. Proceedings of the Imperial Academy (Tokyo), 1944, 20(8): 519–524; On Stochastic Differential Equations, Memoirs AMS, 1951.",
+            "level": "A"
+          }
+        ]
+      },
+      "tags": [
+        "大科学与分子",
+        "随机微积分",
+        "伊藤引理",
+        "人物"
+      ],
+      "keywords": [
+        "伊藤清",
+        "伊藤引理",
+        "随机微分方程",
+        "量化金融底座"
+      ],
+      "media": [
+        {
+          "type": "portrait",
+          "src": "assets/media/sci-math-ito.jpg",
+          "caption": "伊藤清历史肖像",
+          "credit": "伊藤清公开照片，开放许可（Wikimedia Commons）",
+          "aspect": "portrait"
+        },
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-math-era06-turing-grothendieck.svg",
+          "caption": "伊藤清随机微积分与布朗运动伊藤引理",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1194,6 +1395,54 @@
       "relation_type": "authored_or_led",
       "label": "可计算性成为现代数学核心新维度",
       "note": "算法有效性与判定边界从此与传统存在性证明并列为数学核心议题。"
+    },
+    {
+      "id": "esupp-057",
+      "source": "sci-math-serre",
+      "target": "sci-math-grothendieck",
+      "relation_type": "catalyzed",
+      "label": "层论通信直接催化概形与现代代数几何革命",
+      "note": "塞尔与格罗滕迪克的长期通信及 FAC 层论奠基了现代代数几何。"
+    },
+    {
+      "id": "esupp-058",
+      "source": "brk-math-analysis-situs",
+      "target": "sci-math-serre",
+      "relation_type": "built_on",
+      "label": "塞尔谱序列革新高维球面同伦群计算",
+      "note": "塞尔以谱序列突破庞加莱开创的代数拓扑高维计算瓶颈。"
+    },
+    {
+      "id": "esupp-059",
+      "source": "sci-math-von-neumann",
+      "target": "sci-math-nash",
+      "relation_type": "built_on",
+      "label": "将零和博弈拓展为普适多人非合作纳什均衡",
+      "note": "纳什用不动点定理将冯·诺依曼博弈论推向现代经济学与 AI 博弈核心。"
+    },
+    {
+      "id": "esupp-060",
+      "source": "sci-math-nash",
+      "target": "imp-math-computing-info-cryptography",
+      "relation_type": "impacted",
+      "label": "纳什均衡重塑现代经济学、拍卖与算法博弈",
+      "note": "非合作博弈框架成为机制设计、市场均衡与多智能体策略基石。"
+    },
+    {
+      "id": "esupp-061",
+      "source": "brk-math-probability-axioms",
+      "target": "sci-math-ito",
+      "relation_type": "built_on",
+      "label": "在测度概率公理上创立随机微积分与伊藤引理",
+      "note": "伊藤清让处处不可微的布朗运动拥有了严密的随机微分方程演算。"
+    },
+    {
+      "id": "esupp-062",
+      "source": "sci-math-ito",
+      "target": "imp-math-computing-info-cryptography",
+      "relation_type": "impacted",
+      "label": "伊藤引理奠基现代量化金融与扩散生成模型",
+      "note": "随机微分方程广泛驱动金融衍生品定价、航天滤波与当代 AI 扩散模型。"
     }
   ]
 }
