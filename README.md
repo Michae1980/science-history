@@ -1,64 +1,105 @@
-# 科学发展史 · 脉络与跨领域影响工作台（物理学、化学全八时代已上线）
+# History of Science Workbench · 科学发展史工作台
 
-纯静态、离线可用的科学史交互工作台。以时间演进为骨架、以实体关联为网络，重点展现重大科学突破的问题背景、核心科学图景、承前启后脉络，以及向其他自然科学（化学、生物学、数学、天文学与地球科学、计算机与信息科学）与外部领域（工程与材料、医学与健康、军事与地缘、哲学与世界观）的重大辐射。
+**English** · [简体中文 (Chinese)](./README_ZH.md)
 
-> 当前已贯通**物理学**与**化学**全史八大时代（远古–至今，全库 **263 个实体、496 条关联边**，10/10 影响域全覆盖），并按 GB/T 13745-2009、OECD FORD（2015）与国际科学史学会 IsisCB 规范统一六大学科板块扩展接口；实时收录规模以页面展示为准。
+**An Interactive Knowledge Graph & 3D Cosmic River of Science from Antiquity to the 21st Century — Trace Ideas, Breakthroughs, Scientists, and Cross-Disciplinary Impact Across 6 Major Disciplines**
 
-## 核心特性
+> **Play Live Workbench (English UI) →** https://michae1980.github.io/science-history/?lang=en  
+> **中文版在线访问 →** https://michae1980.github.io/science-history/?lang=zh
 
-- **多学科扩展 + 八大时代全景**：
-  - 顶部学科切换条与八大时代色带协同工作，支持单时代精读与全史分段全景浏览；新学科按规范放入 `data/<discipline>/` 并运行构建即自动上线。
-- **双模式协同视图 + 实体目录**：
-  - **⏳ 时间脉络视图**：按「科学家 → 研究成果 → 科学概念」主干三层 + 可折叠「关键事件 / 跨领域影响」补充层排布，或按影响域/学科板块分组，自动防重叠并支持悬停/点击高亮上下游关联弧。
-  - **🕸 关系图谱视图**：内置 **◎ 聚焦关联**（左前置渊源 → 中当前焦点 → 右后续衍生与跨领域辐射；下方独立呈现学术论争与同期平行呼应）与 **🌐 全局力导向图谱**（零依赖 HTML5 Canvas 物理引擎，支持斥力/距离调节、拖拽与缩放）。
-  - **📋 实体目录**：支持按年代、实体类型与关联度排序并一键定位。
-- **B 类分层阅读体验**：
-  - **科普主线层（默认展开）**：面向具备高中至大学通识理科背景的深度科普读者，讲清物理/科学直觉、实验逻辑与思想跃迁，省略繁琐数学推导。
-  - **学术考据与争议层（按需展开）**：保留 A/B/C 三级置信度、史学争议对照与参考文献清单。
-- **智能检索与脉络追溯**：支持中英文姓名/定律/原著模糊匹配与简称联想（如 `Einstein`、`Principia`、`弹道`、`细胞`、`LIGO`），以及任意两实体间的广度优先（BFS）最短关联路径追溯。
-- **零依赖纯静态离线**：Python 3 标准库构建与校验，静态数据按 `(discipline, era_id)` 自动分片并通过 JS 回调注入，支持双击 `site/index.html` 离线打开，并支持 PWA 安装。
+---
 
-## 目录结构
+## Why Explore the History of Science Workbench
+
+Most timelines flatten scientific history into isolated dates, while encyclopedias scatter connected breakthroughs across disconnected articles. **History of Science Workbench** unites **all 6 major scientific disciplines** (Physics, Mathematics, Biology, Chemistry, Astronomy & Earth Sciences, and Computer & Information Science) across **all 8 historical eras** (Antiquity to Present) into a single-connected, zero-dependency interactive knowledge graph:
+
+- **752 curated entities** (including **393 towering historical scientists**, weighted by historical stature across disciplines)
+- **1,372 directed & parallel links** (evolutionary lineage, experimental verification, priority debates, and cross-disciplinary radiation)
+- **10/10 impact domains** (from cross-science fertilization to engineering, medicine, geopolitics, and philosophy)
+- **410 localized public-domain portraits & plates** + original bilingual SVG concept diagrams
+- **Full English & Chinese bilingual UI** (`EN / 中文` one-click switch in the top bar)
+
+---
+
+## Core Interactive Views
+
+### 1. 3D Cosmic River of History (`3D Cosmos`)
+- **Try It Live →** [3D Cosmic River (All Sciences, English)](https://michae1980.github.io/science-history/?view=cosmos&discipline=all&era=all&lang=en)
+- A zero-dependency HTML5 Canvas 3D meandering star river flowing from ancient headwaters to the broad modern delta, with 6 interwoven discipline currents, animated stardust motes, volumetric depth shells, and a golden **Same-Era Wave** ring on hover or selection.
+- Drag vertically to roll the star river, drag horizontally to orbit, hold `Shift` + drag (or horizontal scroll) to glide across millennia, or click any era pill on the bottom rail to fly smoothly across time.
+
+### 2. Multi-Density Elastic Timeline & Density Minimap (`Timeline`)
+- **Try It Live →** [Full-History Timeline Panorama](https://michae1980.github.io/science-history/?view=timeline&discipline=all&era=all&lang=en)
+- Switch between **Core / Key / All** semantic density levels, expand inline cluster pills (`+N more`) in place, toggle between **Elastic Density** and **Linear Years**, and scrub or resize the bottom density minimap across 8 eras.
+- Group lanes by **Entity Kind** (Primary 3 + Collapsible Supplementary), **Impact Domain**, or **Discipline**.
+
+### 3. Focus Graph, Force-Directed Graph & Shortest-Path Finder (`Graph` & `Path`)
+- **Try It Live →** [Focus Graph: Newton Principia](https://michae1980.github.io/science-history/?view=focus&discipline=all&era=all&node=brk-principia&lang=en)
+- **Focus Graph**: Visualizes upstream origins & authors on the left, the focused entity in the center, downstream lineage & cross-domain radiation on the right, and academic debates / contemporaries below.
+- **Global Force Graph**: Interactive physics canvas with repulsion/distance sliders, drag, and touch pinch-zoom.
+- **Cross-Era Path Finder**: Breadth-first search (BFS) traces the shortest evolutionary chain between any two entities across thousands of years and disciplines.
+
+### 4. Dual-Layer Narrative & Scholarly Apparatus
+- **Narrative Layer (Expanded by Default)**: Written for curious readers with a high-school to undergraduate STEM background—covering historical background, core scientific intuition, evolution chain, and external impact without heavy equations.
+- **Scholarly Apparatus & Debates (Collapsible)**: Preserves **A / B / C** evidence confidence grades, historiographical priority disputes, and primary archival references.
+
+---
+
+## Shareable Deep Links
+
+| Parameter | Example | Effect |
+| --- | --- | --- |
+| `lang` | `?lang=en` / `?lang=zh` | Switch between full English and Chinese editions |
+| `view` | `?view=cosmos` / `timeline` / `focus` / `graph` / `directory` | Open a specific interactive view |
+| `discipline` | `?discipline=all` / `physics` / `mathematics` / `biology` / `chemistry` / `astronomy_earth` / `computer_info` | Filter to All Sciences or a single discipline |
+| `era` | `?era=all` / `era-01` .. `era-08` | Focus on a specific historical era |
+| `node` | `?node=sci-einstein` / `brk-principia` / `sci-dirac` | Open and center on a specific entity |
+
+---
+
+## Project Structure
 
 ```text
 science-history/
-├── .gitignore
-├── .github/
-│   └── workflows/
-│       └── deploy-pages.yml               # 构建、校验与 GitHub Pages 自动部署工作流
-├── README.md
+├── .github/workflows/deploy-pages.yml    # Automated build, validation & GitHub Pages CI/CD
+├── README.md                             # English overview (default)
+├── README_ZH.md                          # Simplified Chinese overview
 ├── schema/
-│   ├── science-history.v2.schema.json     # 多学科与跨学科关联包 JSON Schema 契约
-│   ├── physics-history.v1.schema.json     # 首期物理学 v1 契约（向后兼容保留）
-│   └── taxonomy.v1.json                   # 多学科板块、八大时代（含分学科标题/界标）、实体、影响域与词典
+│   ├── science-history.v2.schema.json    # Multi-discipline & cross-link JSON Schema
+│   └── taxonomy.v1.json                  # 6 disciplines, 8 eras, entity kinds, impacts & branches
 ├── data/
-│   ├── physics/era-01..08-*.json          # 物理学全史八大时代分册（148 节点）
-│   ├── chemistry/era-01..08-*.json        # 化学全史八大时代分册（115 节点）
-│   └── cross-discipline/                  # 跨学科桥接关联包（含 physics-chemistry-links.json 等）
+│   ├── physics/era-01..08-*.json         # Physics (8 eras)
+│   ├── mathematics/era-01..08-*.json     # Mathematics (8 eras)
+│   ├── biology/era-01..08-*.json         # Biology (8 eras)
+│   ├── chemistry/era-01..08-*.json       # Chemistry (8 eras)
+│   ├── astronomy_earth/era-01..08-*.json # Astronomy & Earth Sciences (8 eras)
+│   ├── computer_info/era-01..08-*.json   # Computer & Information Science (8 eras)
+│   ├── cross-discipline/*.json           # Cross-disciplinary bridge edge packs
+│   └── i18n/en/*.json                    # Extensible English overlay packs (752 nodes, 1,372 edges)
 ├── prototype/
-│   ├── template.html                      # 前端唯一源码模板
-│   ├── assets/                            # 本地离线肖像、手稿版画与双语矢量 SVG 概念图
-│   └── pwa/                               # PWA 配置、Service Worker 模板与图标
+│   ├── template.html                     # Single-source frontend template
+│   ├── assets/                           # 410 local portraits/plates & SVG concept diagrams
+│   └── pwa/                              # PWA manifest, Service Worker & icon
 ├── scripts/
-│   ├── fetch_media.py                     # 公有领域历史影像本地化脚本
-│   ├── build_site.py                      # 多学科静态分片与 PWA 哈希清单构建脚本
-│   └── validate.py                        # 连通性、Schema、图文、隐私与产物门禁脚本
-└── site/                                  # 构建输出的纯静态站点（含 .nojekyll）
+│   ├── fetch_media.py                    # Public-domain portrait & historical plate localizer
+│   ├── build_site.py                     # Zero-dependency static shard, i18n & PWA builder
+│   └── validate.py                       # Schema, connectivity, media, JS syntax & quality gate
+└── site/                                 # Generated static site (offline file:// & GitHub Pages)
 ```
 
-## 本地构建与运行
+## Local Build & Offline Preview
 
 ```bash
-# 1. 重建静态站点与分片数据并执行全量校验（仅需 Python 3.9+）
+# 1. Build static shards & run full quality gate (Python 3.9+ only, zero third-party deps)
 python3 scripts/build_site.py && python3 scripts/validate.py
 
-# 2. 离线打开
-# 直接用浏览器打开 site/index.html，或启动本地静态服务体验 PWA：
+# 2. Preview locally (works directly via file:// or local HTTP server for PWA)
 python3 -m http.server 8080 -d site
 ```
 
-## 在线访问与 GitHub Pages 部署
+## Live Site & Deployment
 
-- **在线站点**：`https://michae1980.github.io/science-history/`
-- **GitHub 仓库**：`https://github.com/Michae1980/science-history`
-- **自动部署**：每次向 `main` 分支推送代码时，`.github/workflows/deploy-pages.yml` 会自动执行 `python3 scripts/build_site.py` 与 `python3 scripts/validate.py`，校验零错误后将 `./site` 发布至 GitHub Pages。
+- **Live Workbench (English)**: https://michae1980.github.io/science-history/?lang=en
+- **Live Workbench (Chinese)**: https://michae1980.github.io/science-history/?lang=zh
+- **Repository**: https://github.com/Michae1980/science-history
+- **CI/CD**: Every push to `main` triggers `.github/workflows/deploy-pages.yml`, running `build_site.py` and `validate.py` before deploying `./site` to GitHub Pages.

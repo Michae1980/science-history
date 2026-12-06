@@ -5534,7 +5534,7 @@
             return;
           }
 
-          const t = (nowMs - startMs) * 0.001;
+          const tSec = (nowMs - startMs) * 0.001;
 
           if (flyTarget) {
             cylSpin += (flyTarget.spin - cylSpin) * 0.1;
@@ -5599,7 +5599,7 @@
             const sx = cx + ((d.x - camTargetX * 0.15 - camYaw * 160) % (width * 1.4));
             const sy = cy + ((d.y - Math.sin(cylSpin * 0.25) * 90) % (height * 1.2));
             if (sx < 0 || sx > width || sy < 0 || sy > height) continue;
-            ctx.globalAlpha = d.alpha * (0.65 + 0.35 * Math.sin(t * 1.5 + d.phase));
+            ctx.globalAlpha = d.alpha * (0.65 + 0.35 * Math.sin(tSec * 1.5 + d.phase));
             ctx.fillStyle = d.tint;
             ctx.beginPath();
             ctx.arc(sx, sy, d.size, 0, Math.PI * 2);
@@ -5613,7 +5613,7 @@
           for (let i = 0; i <= nebulaSteps; i++) {
             const u = i / nebulaSteps;
             const nx = -CYL_L / 2 + u * CYL_L;
-            const rs = riverStateAt(nx, t);
+            const rs = riverStateAt(nx, tSec);
             const np = projectPoint(nx, rs.cy, rs.cz, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
             if (!np) continue;
             const cloudR = Math.max(24, rs.ry * np.sc * 1.45);
@@ -5639,7 +5639,7 @@
             for (let k = 0; k <= streamSegs; k++) {
               const u = k / streamSegs;
               const sx3 = -CYL_L / 2 + u * CYL_L;
-              const rs = riverStateAt(sx3, t);
+              const rs = riverStateAt(sx3, tSec);
               const ang = baseAng + u * Math.PI * twistRate + cylSpin + Math.sin(u * Math.PI * 3.5 + sIdx) * 0.22;
               const sy3 = rs.cy + rs.ry * radFrac * Math.sin(ang);
               const sz3 = rs.cz + rs.rz * radFrac * Math.cos(ang);
@@ -5663,7 +5663,7 @@
               ctx.strokeStyle = sIdx === 0 ? "rgba(186, 230, 253, 0.24)" : "rgba(196, 181, 253, 0.18)";
               ctx.lineWidth = 1.3;
               ctx.setLineDash([24, 96]);
-              ctx.lineDashOffset = -(t * (28 + sIdx * 9) + sIdx * 40);
+              ctx.lineDashOffset = -(tSec * (28 + sIdx * 9) + sIdx * 40);
               ctx.stroke();
               ctx.setLineDash([]);
             }
@@ -5673,9 +5673,9 @@
           // 2C) Animated drifting stardust motes flowing continuously along the river current
           for (let i = 0; i < riverMotes.length; i++) {
             const m = riverMotes[i];
-            const u = (m.u0 + t * m.speed) % 1;
+            const u = (m.u0 + tSec * m.speed) % 1;
             const mx3 = -CYL_L / 2 + u * CYL_L;
-            const rs = riverStateAt(mx3, t);
+            const rs = riverStateAt(mx3, tSec);
             const ang = m.theta + u * Math.PI * 1.2 + cylSpin;
             const my3 = rs.cy + rs.ry * m.radialFrac * Math.sin(ang);
             const mz3 = rs.cz + rs.rz * m.radialFrac * Math.cos(ang);
@@ -5690,7 +5690,7 @@
             // Delicate trailing streak showing left -> right flow
             const uPrev = Math.max(0, u - 0.009);
             const px3 = -CYL_L / 2 + uPrev * CYL_L;
-            const rsPrev = riverStateAt(px3, t);
+            const rsPrev = riverStateAt(px3, tSec);
             const angPrev = m.theta + uPrev * Math.PI * 1.2 + cylSpin;
             const pp = projectPoint(
               px3,
@@ -5719,7 +5719,7 @@
           const bandArr = Array.from(eraBands.values());
           let lastEraLabelRight = -Infinity;
           bandArr.forEach((b) => {
-            const rsMid = riverStateAt(b.midX, t);
+            const rsMid = riverStateAt(b.midX, tSec);
             const topPos = projectPoint(b.midX, rsMid.cy - rsMid.ry * 0.96 - 22, rsMid.cz - 24, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
             if (topPos && topPos.x > 16 && topPos.x < width - 16) {
               const lblTxt = shortEraLabel(b.era, state.disciplineId);
@@ -5739,7 +5739,7 @@
           // 3) Compute current 3D organic river coords and project stars back-to-front
           const projStars = [];
           stars.forEach((s) => {
-            const rs = riverStateAt(s.x, t);
+            const rs = riverStateAt(s.x, tSec);
             const ang = s.theta + cylSpin;
             s.wy = rs.cy + rs.ry * s.radialFrac * Math.sin(ang);
             s.wz = rs.cz + rs.rz * s.radialFrac * Math.cos(ang);
@@ -5769,10 +5769,10 @@
 
           // Highlight Active Organic Cross-Section Wave Ring ("同年代星潮")
           if (focusStar) {
-            const rsFoc = riverStateAt(focusStar.x, t);
+            const rsFoc = riverStateAt(focusStar.x, tSec);
             drawCrossSectionRing3D(
               focusStar.x,
-              t,
+              tSec,
               1.06,
               cosY,
               sinY,
@@ -5817,7 +5817,7 @@
               if (focusStar && !isFocusEdge && !isCross && (a.tier > 1 || b.tier > 1)) return;
 
               const mx3 = (a.wx + b.wx) * 0.5;
-              const rsMid = riverStateAt(mx3, t);
+              const rsMid = riverStateAt(mx3, tSec);
               const dyMid = (a.wy + b.wy) * 0.5 - rsMid.cy;
               const dzMid = (a.wz + b.wz) * 0.5 - rsMid.cz;
               const bow = isCross ? 0.45 : 1.18;
@@ -5836,7 +5836,7 @@
                 ctx.globalAlpha = 0.90;
                 ctx.lineWidth = 2.0;
                 ctx.setLineDash([7, 5]);
-                ctx.lineDashOffset = -t * 28;
+                ctx.lineDashOffset = -tSec * 28;
               } else {
                 ctx.strokeStyle = strokeCol;
                 ctx.globalAlpha = focusStar ? 0.08 : (isCross ? 0.30 : 0.17);
@@ -5889,7 +5889,7 @@
             const showL1Spike = s.isSci && s.tier === 1 && s.zDepth < 40;
             const showL2Spike = s.isSci && s.tier === 2 && s.zDepth < -10;
             if (isFocus || showL1Spike || showL2Spike) {
-              const pulse = 0.92 + 0.08 * Math.sin(t * 2.1 + s.twinklePhase);
+              const pulse = 0.92 + 0.08 * Math.sin(tSec * 2.1 + s.twinklePhase);
               const spikeLen = r * (isFocus ? 4.4 : showL1Spike ? 3.4 : 2.1) * pulse;
               ctx.globalAlpha = focusAlpha * (isFocus ? 0.95 : showL1Spike ? 0.80 : 0.52);
               ctx.strokeStyle = s.isSci ? "#e0f2fe" : s.color;
@@ -5938,7 +5938,7 @@
 
             // Target reticle for active focused/selected star
             if (isFocus) {
-              const retR = r + 7 + Math.sin(t * 4) * 1.5;
+              const retR = r + 7 + Math.sin(tSec * 4) * 1.5;
               ctx.strokeStyle = "#fde68a";
               ctx.lineWidth = 1.7;
               ctx.beginPath();
