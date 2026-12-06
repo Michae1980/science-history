@@ -1,0 +1,583 @@
+{
+  "lang": "en",
+  "scope": "cross_links",
+  "nodes": {},
+  "edges": {
+    "xacs-01": {
+      "label": "Apollo guidance computer engineering practice establishes high-reliability software engineering standards",
+      "note": "The moon landing mission forced the invention of strong fault-tolerant real-time scheduling software and software engineering disciplines."
+    },
+    "xacs-02": {
+      "label": "Distributed big data storage and retrieval support Gaia’s three-dimensional map of one billion stars",
+      "note": "Petabyte-scale astrometric data and global open scientific databases rely on modern distributed storage and indexing technologies."
+    },
+    "xacs-03": {
+      "label": "AI physics large model speeds up global medium-term weather forecasting thousands of times",
+      "note": "Neural network weather forecast models are being integrated with traditional supercomputing fluid models to protect global disaster prevention and reduction."
+    },
+    "xba-01": {
+      "label": "Iron ball cooling experiment expands Earth's deep time simultaneously with Earth's \"Natural Era\"",
+      "note": "Buffon estimated that the earth was at least 75,000 years old, which echoed Hatton's revelation of hundreds of millions of years in geological rock formations."
+    },
+    "xba-02": {
+      "label": "Fossil catastrophic extinction record and Ryle's uniformitarianism debate jointly shape geological history",
+      "note": "Cuvier established the fact of mass extinction of organisms, and after a hundred years of collision with Ryle's uniformitarianism, they were finally unified in the evidence of plates and impacts."
+    },
+    "xba-03": {
+      "label": "\"Principles of Geology\" The view of deep time uniform variability directly nourishes Darwinian natural selection",
+      "note": "Darwin read Ryle's works intensively on the Beagle and proposed his theory of biological evolution based on the geological slow accumulation of time."
+    },
+    "xba-04": {
+      "label": "The separation and union of Pangea perfectly explains the evolution of similar fossils and species isolation across oceans",
+      "note": "Wegener's pieced together continental plates revealed that the homologous ancient organisms in South America and Africa did not migrate through undersea land bridges."
+    },
+    "xba-05": {
+      "label": "Asteroid impact 66 million years ago reshaped Earth's evolutionary tree niche",
+      "note": "The extinction of non-avian dinosaurs during the impact winter directly opened a historical window for the radiative evolution of mammals and human ancestors."
+    },
+    "xba-06": {
+      "label": "From the ecological warning of \"Silent Spring\" to the coupling view of Gaia's biosphere",
+      "note": "Lovelock and Margulis revealed that the biosphere actively participates in regulating the oxygen content of the Earth's atmosphere and global climate stability."
+    },
+    "xba-07": {
+      "label": "Research on Earth's extremophiles guides search for life in ancient Martian lakes",
+      "note": "The understanding of the three domains of Earth's deep-sea hydrothermal fluids and extremophilic archaea has become a biological reference for Perseverance and JWST to search for markers of extraterrestrial life."
+    },
+    "xbcs-01": {
+      "label": "Artificial neural networks inspired by Cajal discrete neurons and synaptic plasticity",
+      "note": "The multi-layer neuron signaling prototype of the biological brain directly inspired the perceptron and deep convolutional network architecture."
+    },
+    "xbcs-02": {
+      "label": "The trial-and-error reward and punishment mechanism of animal behavior evolves into temporal difference reinforcement learning",
+      "note": "Pavlov's classical conditioning and Thorndike's law of effect inspired modern agent reward and punishment learning algorithms."
+    },
+    "xbcs-03": {
+      "label": "Large-scale distributed parallel computing accelerates whole-genome sequencing assembly",
+      "note": "Bioinformatics sequence comparison and cloud computing clusters have become core tools for modern precision medicine and ancient genomics."
+    },
+    "xbm-01": {
+      "label": "Fibonacci numbers and the golden angle are commonly found in plant phyllotaxis and petals.",
+      "note": "The arrangement of sunflower spiral seeds and pine cone scales demonstrates the natural growth optimization rules of the Fibonacci sequence."
+    },
+    "xbm-02": {
+      "label": "Revealing the 3:1 and 9:3:3:1 laws of inheritance using binomial combination probabilities",
+      "note": "Mendel introduced classical combinatorial mathematics and large-sample statistical proportions into hybridization experiments to decipher the laws of discrete genetic factors."
+    },
+    "xbm-03": {
+      "label": "Created analysis of variance, maximum likelihood estimation and modern experimental statistics",
+      "note": "While unifying Darwin and Mendel, Fisher created the cornerstone of modern mathematical statistics and randomized controlled experiment design."
+    },
+    "xbm-04": {
+      "label": "Turing's 1952 reaction-diffusion equation reveals biological pattern self-organization",
+      "note": "Turing proposed a mathematical model of chemical morphogenesis to explain embryonic development and the spontaneous symmetry breaking of striped spots on animal fur."
+    },
+    "xbm-05": {
+      "label": "Information entropy and discrete coding perspectives reshape the thinking of genetic code deciphering",
+      "note": "Shannon information theory prompted molecular biologists to understand DNA transcription and translation from the perspective of \"quaternary triplet code and redundant error correction\"."
+    },
+    "xbm-06": {
+      "label": "Fractal geometry quantitatively describes bronchus, capillary tree and neural network",
+      "note": "The fractal self-similar scaling law explains how biological circulation and respiratory systems maximize the material exchange surface area within a limited volume."
+    },
+    "xbm-07": {
+      "label": "Compressed sensing mathematical algorithm dramatically speeds up clinical magnetic resonance (MRI) imaging",
+      "note": "Tao Zhexuan and Kanders's sparse sampling recovery theorem shortens medical MRI scanning time exponentially and improves the efficiency of accurate diagnosis and treatment."
+    },
+    "xca-01": {
+      "label": "Evidence from vein rocks paved the way for the birth of modern stratigraphy",
+      "note": "Agricola's \"On Mining and Metallurgy\" systematically classified mineral veins, providing the soil for Stanno to study the laws of rock formations and crystals."
+    },
+    "xca-02": {
+      "label": "Laboratory element spectral lines directly unlock the chemical composition of the sun and stars",
+      "note": "Bunsen-Kirchhoff established the unique spectral fingerprint of each element, which Secchi and Eggstrom then carried into astronomical telescopes."
+    },
+    "xca-03": {
+      "label": "In 1896, the quantitative formula for the greenhouse effect obtained long-term empirical evidence on the Keeling curve.",
+      "note": "Arrhenius was the first to calculate the impact of a doubling of atmospheric CO₂ on surface temperatures, accurately tracked half a century later by the Keeling Curve."
+    },
+    "xca-04": {
+      "label": "Atmospheric ozone satellite monitoring and global carbon monitoring jointly protect the earth's atmosphere",
+      "note": "Earth-based remote sensing satellites simultaneously support stratospheric ozone hole repair verification and global carbon-neutral emissions tracking."
+    },
+    "xca-05": {
+      "label": "Stellar nucleosynthesis reveals the origin of the universe of Mendeleev’s periodic table elements",
+      "note": "The B²FH theory explains how all natural chemical elements on Earth are forged step by step in stars and supernovae."
+    },
+    "xca-06": {
+      "label": "High-precision isotope geochemical mass spectrometry determines 2.83 billion-year-old lunar dorsal basalt",
+      "note": "Modern mass spectrometry isotope analysis technology accurately determines the age and extremely low KREEP loss characteristics of samples from the Chang'e-6 lunar far side."
+    },
+    "xcb-01": {
+      "label": "Five-year-old willow tree weighing opens up quantitative inquiry into plant nutrition",
+      "note": "Van Helmont proved that the dry weight of plants does not mainly come from the soil. A hundred years later, Ingenhaus finally revealed that its carbon source comes from air carbon dioxide and photosynthesis."
+    },
+    "xcb-02": {
+      "label": "Oxidation theory explains that respiration and photosynthetic gases are complementary",
+      "note": "Lavoisier established the concepts of oxygen and carbon dioxide and proved that animal respiration is slow oxidation, allowing Ingenhaus to clearly describe the process of plants absorbing carbon and releasing oxygen."
+    },
+    "xcb-03": {
+      "label": "Agricultural biochemical nutrition responds to animal internal environment metabolism",
+      "note": "Liebig elucidated plant mineral nutrition and organic metabolic chemistry, and Bernard revealed animal liver glycogen synthesis and homeostasis regulation, jointly promoting the maturity of physiological and biochemistry."
+    },
+    "xcb-04": {
+      "label": "Gooseneck bottle experiment and attenuated vaccine foundation for etiology",
+      "note": "Pasteur completely overturned the theory of spontaneous generation of microorganisms and created vaccines for anthrax and rabies. Together with Koch, he established the theory of pathogenic bacteria of modern infectious diseases."
+    },
+    "xcb-05": {
+      "label": "Vaccinia inspires artificially attenuated universal vaccine paradigm",
+      "note": "Inspired by Jenner's natural cowpox, Pasteur pioneered the artificial attenuation method in the laboratory and promoted \"Vaccine\" as a general term for all vaccines."
+    },
+    "xcb-06": {
+      "label": "Protein α-helices and model methods directly inspire double helices",
+      "note": "Pauling used precise bond lengths, bond angles, and hydrogen bonds to spell out the α-helix, which directly inspired Watson and Crick to use the ball-and-stick model to solve the DNA double helix."
+    },
+    "xcb-07": {
+      "label": "Diffraction pattern No. 51 accurately locks B-type DNA parameters",
+      "note": "High-resolution X-ray diffraction patterns of B-mode DNA taken by Rosalind Franklin demonstrated the presence of the phosphate backbone and accurately determined the pitch and radius of the helix."
+    },
+    "xcb-08": {
+      "label": "Penicillin is urgently needed in clinical practice to stimulate three-dimensional analysis of crystals",
+      "note": "After Fleming discovered penicillin, Hodgkin used X-ray crystallography to confirm its four-membered β-lactam ring structure for the first time, paving the way for semi-synthetic antibiotics."
+    },
+    "xcb-09": {
+      "label": "Insulin amino acid sequence points to blueprint for total chemical synthesis",
+      "note": "Sanger determined the 51 amino acid sequence of bovine insulin in 1955. Ten years later, the Chinese team took the lead in completing the total synthesis of crystalline bovine insulin with full biological activity."
+    },
+    "xcb-10": {
+      "label": "The dual-line evolution of total chemical synthesis and genetic engineering of insulin",
+      "note": "The total chemical synthesis of crystalline bovine insulin in 1965 and the recombinant human insulin from Escherichia coli in 1978 jointly marked the mastery of humankind's ability to artificially produce proteins."
+    },
+    "xcb-11": {
+      "label": "Artemisinin antimalarial therapy saves millions of lives around the world",
+      "note": "Tu Youyou's team discovered artemisinin through low-temperature ether cold extraction, which has become the first-line core drug for global public health in the fight against drug-resistant falciparum malaria."
+    },
+    "xcb-12": {
+      "label": "The jump from in vitro plasmid splicing to in vivo precision editing",
+      "note": "Recombinant DNA genetic engineering further evolved in the 21st century with CRISPR-Cas9 site-directed scissors of living genomes guided by a single guide RNA."
+    },
+    "xcb-13": {
+      "label": "Programmable nucleic acid scissors reshaping synthetic and developmental biology",
+      "note": "CRISPR-Cas9 turns precise editing of any genomic site into a routine laboratory operation and becomes a core tool in programmable life sciences."
+    },
+    "xcb-14": {
+      "label": "Massive genome sequence data nourishes AI protein folding",
+      "note": "The hundreds of millions of multiple sequence evolutionary alignment data accumulated through high-throughput genome sequencing have become the core input for AlphaFold2 to achieve atomic-level three-dimensional structure prediction."
+    },
+    "xcb-15": {
+      "label": "AI protein structure prediction accelerates precision biopharmaceutical design",
+      "note": "AlphaFold2 and ab initio protein design are significantly shortening the development cycle of targeted antibodies, artificial enzymes and new vaccines."
+    },
+    "xcb-16": {
+      "label": "In vivo bioorthogonal chemistry empowers tumor-targeting drug conjugates",
+      "note": "The bioorthogonal click reaction pioneered by Bertozzi and Sharpless can non-toxically trace sugar chains in living cells and accurately assemble anti-cancer antibody-drug conjugates."
+    },
+    "xccs-01": {
+      "label": "Precision purification and analytical testing support high-purity semiconductor silicon wafer processes",
+      "note": "Ultra-pure chemical reagents and elemental trace analysis ensure the yield of modern nanoscale photolithography chips."
+    },
+    "xccs-02": {
+      "label": "Attention architecture and equivariant neural network solve fifty-year protein folding problem",
+      "note": "Evoformer's attention mechanism directly empowers AlphaFold2 to predict more than 200 million protein three-dimensional structures."
+    },
+    "xccs-03": {
+      "label": "Deep learning representation methods help design life molecules from scratch",
+      "note": "Modern AI protein design is comprehensively built on a technology stack of deep neural networks and generative models."
+    },
+    "xcm-01": {
+      "label": "Created modern three-dimensional vector analysis and chemical thermodynamics phase laws",
+      "note": "Gibbs independently laid the foundation for modern vector calculus notation and introduced free energy geometric surfaces into multiphase chemical equilibrium."
+    },
+    "xcm-02": {
+      "label": "Group theory symmetry explains molecular point groups, benzene ring resonance and spectral selection laws",
+      "note": "Abstract group theory was comprehensively applied to 230 space groups in molecular symmetry point group classification, infrared Raman spectroscopy and crystals in the 20th century."
+    },
+    "xcm-03": {
+      "label": "Fourier Transform Revolutionizes Nuclear Magnetic Resonance and Infrared Spectroscopy Analysis",
+      "note": "Pulse Fourier transform (FT-NMR/FT-IR) greatly improves the sensitivity of structure determination of complex organic and biological macromolecules."
+    },
+    "xcm-04": {
+      "label": "Hilbert space eigenequations support quantum chemical bonds and hybrid orbitals",
+      "note": "Molecular orbital and valence bond theory are both based on the variational approximation of the multi-electron Schrödinger equation in Hilbert space."
+    },
+    "xcm-05": {
+      "label": "Euler polyhedral formula V−E+F=2 Number of locked five-membered fullerene rings",
+      "note": "Euler's topological formula strictly determines that any carbon cage fullerene, including C60, must contain exactly 12 five-membered rings."
+    },
+    "xcm-06": {
+      "label": "High-dimensional lattice symmetry echoes network chemical space topology",
+      "note": "High-dimensional sphere stacking lattice geometry and metal-organic framework (MOF) three-dimensional periodic grid topology jointly expand material space design."
+    },
+    "xcm-07": {
+      "label": "High-dimensional probabilistic optimization and geometric deep learning empower protein structure prediction",
+      "note": "High-dimensional statistics and equivariant neural network mathematical methods drive breakthroughs in AlphaFold2 and computational protein design."
+    },
+    "xma-01": {
+      "label": "The circumference of the Earth was calculated for the first time using the offset angles of parallel lines in Euclidean geometry.",
+      "note": "Eratosthenes used the geometric relationship between two parallel solar rays and the central angle of the sphere to measure the circumference of the earth in one fell swoop."
+    },
+    "xma-02": {
+      "label": "High-order interpolation and spherical trigonometry in the Song and Yuan Dynasties pushed \"The Time Calendar\" to its peak",
+      "note": "Guo Shoujing's \"arc-shaped circle cutting technique\" and the difference method continued the tradition of Chinese algebra in the Song and Yuan Dynasties to serve precise calendar calculations."
+    },
+    "xma-03": {
+      "label": "Ceres orbit determination method and perturbation theory pave the way for Neptune calculations",
+      "note": "Gaussian least squares orbit determination and Lagrangian perturbation equations formed the mathematical engine for the 19th century computational discovery of Neptune."
+    },
+    "xma-04": {
+      "label": "Least squares error and spherical harmonics improve the determination of Earth's oblate gravity field",
+      "note": "The measured error fitting of meridian radian directly gave rise to Legendre polynomials and modern geodetic gravity measurements."
+    },
+    "xma-05": {
+      "label": "Fourier spectrum analysis confirms three major Milankovitch cycles of deep-sea oxygen isotopes",
+      "note": "Modern time series spectral analysis accurately extracts 100,000-, 41,000-, and 23,000-year orbital peaks from seafloor foraminiferal cores."
+    },
+    "xma-06": {
+      "label": "Computer Numerical Fluid Dynamics pioneered modern meteorology and climate prediction",
+      "note": "Von Neumann presided over the world's first computer numerical weather prediction in 1950, which directly evolved into the IPCC climate coupled model."
+    },
+    "xmcs-01": {
+      "label": "The etymology of “Algorithm” and the confluence of ancient computing traditions",
+      "note": "Algorismi, the Latin translation of Khwarizmi, evolved into the cornerstone word \"algorithm\" of modern computer science."
+    },
+    "xmcs-02": {
+      "label": "Invented the stepped drum calculator and clarified binary arithmetic",
+      "note": "Leibniz not only built a mechanical four-algorithm computer, but also proposed a 0/1 binary system."
+    },
+    "xmcs-03": {
+      "label": "Boolean logic algebra provides the underlying language for electronic digital switching circuits",
+      "note": "The Boolean operations of 0 and 1 are directly transformed into the operation rules of vacuum tubes, transistors and logic gates."
+    },
+    "xmcs-04": {
+      "label": "The theoretical prototype of universal Turing machine is implemented as a stored program electronic computer",
+      "note": "Alan Turing strictly defined \"computability\" and directly guided the birth of electronic general-purpose machines after World War II."
+    },
+    "xmcs-05": {
+      "label": "Proposed the \"von Neumann architecture\" in which instructions and data co-exist in memory.",
+      "note": "The 1945 EDVAC report set the standard for general computer hardware architecture for the next eighty years."
+    },
+    "xmcs-06": {
+      "label": "Information entropy and channel capacity theorem support reliable error correction communication in packet networks",
+      "note": "Shannon information theory fundamentally defines the mathematical limits of digital network transmission and compression."
+    },
+    "xmcs-07": {
+      "label": "The combination of Diffie-Hellman public key ideas and RSA algorithm creates modern cryptography",
+      "note": "NP intractability, large number decomposition and discrete logarithms together form the cornerstone of Internet security encryption."
+    },
+    "xmcs-08": {
+      "label": "Bidirectional empowerment of formal theorem prover and large language model reasoning and verification",
+      "note": "Lean 4 type-checking kernels and AI proof generation are merging to enable automatic mathematical verification."
+    },
+    "xpa-01": {
+      "label": "\"Almagest\" is a collection of classical geocentric geometry systems.",
+      "note": "Ptolemy absorbed the Hipparchus star catalog and geometric models to establish a standard geocentric system for predicting planetary positions for over a millennium."
+    },
+    "xpa-02": {
+      "label": "Optical atmospheric refraction and empirical tests criticize ancient celestial sphere models",
+      "note": "Ibn Haitham's \"Doubtful Ptolemy\" questions the physical feasibility of a solid celestial sphere and determines the height of atmospheric refraction."
+    },
+    "xpa-03": {
+      "label": "\"Mengxi Bi Tan\" describes the magnetic declination and armillary sphere reform",
+      "note": "In the Northern Song Dynasty, Shen Kuo recorded in detail the magnetic declination of the compass, the uplift of marine fossils in the Taihang Mountains, and the improvement of the astronomical armillary sphere."
+    },
+    "xpa-04": {
+      "label": "The heliocentric universe model completely reconstructs the human planetary space center",
+      "note": "Copernicus's 1543 \"On the Revolutions of the Celestial Spheres\" moved the Earth from the center of the universe to an ordinary planet orbiting the sun."
+    },
+    "xpa-05": {
+      "label": "The limit of naked eye observation accuracy is handed over to the Greenwich Optical Star Catalog",
+      "note": "Tycho established the standard for precision celestial position observation at Skywatch Castle, which was upgraded optically by Flamsteed at Greenwich."
+    },
+    "xpa-06": {
+      "label": "The three laws of elliptical orbit support the calculation of periodic regression of Halley's Comet",
+      "note": "Kepler's laws of planetary motion and Newton's gravity together make comets' long elliptical periodic orbits predictable."
+    },
+    "xpa-07": {
+      "label": "Telescopic observation tradition extends to Saturn's ring gaps and solar parallax",
+      "note": "Galileo launched telescope observations of Jupiter's satellites and Saturn's anomalies, and Cassini used this to accurately measure the scale of the solar system and the structure of Saturn's rings."
+    },
+    "xpa-08": {
+      "label": "Jointly reveal the true disk structure of Saturn’s rings and Titan’s moons",
+      "note": "Huygens was the first to explain the rings of Saturn and discover Titan. Cassini then discovered the four moons of Saturn and the Cassini Gap."
+    },
+    "xpa-09": {
+      "label": "\"Principle\" Gravity fulfills Halley's Comet cycle prediction",
+      "note": "Halley personally urged and financed the publication of Newton's Principia and then used the law of gravity to predict the return of a comet in 1758."
+    },
+    "xpa-10": {
+      "label": "\"Celestial Mechanics\" Perturbation analysis leads directly to the mathematical discovery of Neptune",
+      "note": "Laplace perturbation celestial mechanics and the nebular hypothesis became the theoretical tools for Le Verrier-Adams to invert the position of Neptune."
+    },
+    "xpa-11": {
+      "label": "Proves that Saturn's rings must be composed of countless independent particles rather than rigid bodies",
+      "note": "In 1857, Maxwell strictly proved from the dynamic stability that the rings of Saturn could only be rings of dispersed rock ice particles."
+    },
+    "xpa-12": {
+      "label": "General relativity field equations give birth to inflationary Big Bang cosmology",
+      "note": "Lemaître directly solved Einstein's gravitational field equations and obtained the solution to the expanding universe and the hypothesis of primordial atoms."
+    },
+    "xpa-13": {
+      "label": "Dark matter evidence from galaxy rotation curves integrated into ΛCDM standard model",
+      "note": "The dark matter established by Vera Rubin and the Planck CMB acoustic peak accurately corroborate the 27% cold dark matter proportion in the universe."
+    },
+    "xpa-14": {
+      "label": "Black hole physics and quantum origins of the early universe guide the frontier of deep space",
+      "note": "Hawking's singularity theorem and the idea of ​​primordial black holes continue to inspire JWST's observation and testing of very early supermassive black hole seeds."
+    },
+    "xpa-15": {
+      "label": "LIGO gravitational wave detection opens a new era of multi-messenger cosmology",
+      "note": "Gravitational wave astronomy promoted by Kip Thorne, together with JWST and the Planck satellite, form the backbone of contemporary multi-messenger deep space exploration."
+    },
+    "xpb-01": {
+      "label": "Created a tradition of comparative animal anatomy and classification",
+      "note": "Aristotle personally dissected and observed more than 500 species of animals, proposed the \"Ladder of Nature\" and laid the foundation for classical zoology and embryonic observation."
+    },
+    "xpb-02": {
+      "label": "Teachers at Lyceum established botany",
+      "note": "Theophrastus inherited Aristotle's Academy legacy and systematically applied natural classification methods to the plant kingdom."
+    },
+    "xpb-03": {
+      "label": "\"Micrograph\" names biological \"cells\"",
+      "note": "Hooke used a compound microscope to observe thin slices of cork in 1665 and coined the word \"cell\", ushering in the era of microscopy together with Malpighi and Leeuwenhoek."
+    },
+    "xpb-04": {
+      "label": "Microscopic observation and cell naming lead directly to the cell theory",
+      "note": "The paradigm of microscopic observation and the term \"cell\" established by Hooke's \"Micrograph\" evolved into the Schleiden-Schwann cell theory in the 19th century."
+    },
+    "xpb-05": {
+      "label": "Achromatic optical objectives enable discovery of cell nuclei",
+      "note": "Optical lens aberration elimination technology allowed biologists in the 19th century to clearly distinguish cell nuclei and cell division processes."
+    },
+    "xpb-06": {
+      "label": "Physics, optics, vision, physiology and experimental medicine echo",
+      "note": "Thomas Young founded the theory of three primary colors of vision and the physiology of astigmatism, and together with 19th-century experimental physiology, used physical quantitative tools to analyze sensory mechanisms."
+    },
+    "xpb-07": {
+      "label": "X-ray diffraction reveals key evidence of DNA double helix",
+      "note": "Röntgen's discovery of the physical principles of X-rays and Bragg diffraction became Franklin's physical weapon for taking Photo No. 51 and locking the geometric parameters of the double helix."
+    },
+    "xpb-08": {
+      "label": "\"What is Life\" predicts aperiodic crystals",
+      "note": "Schrödinger's 1944 book predicted that genetic material is an \"aperiodic crystal\" from the perspective of quantum physics and introduced the concept of negentropy, directly inspiring Watson, Crick and Wilkins to devote themselves to DNA exploration."
+    },
+    "xpb-09": {
+      "label": "Physical crystallography and genetics merge into molecular biology",
+      "note": "The establishment of the DNA double helix structure marks the thorough integration of physical structure analysis methods into the genetic core of life."
+    },
+    "xpb-10": {
+      "label": "Semiconductor computing power and lasers enable high-throughput sequencing",
+      "note": "Laser fluorescence detection and integrated circuit parallel computing enabled shotgun splicing of the 3 billion base pair human genome."
+    },
+    "xpb-11": {
+      "label": "Neuronal synaptic networks inspire contemporary artificial intelligence architecture",
+      "note": "The principles of discrete neurons and synaptic connections revealed by Cajal became the biological prototype of deep neural networks and brain-like computing."
+    },
+    "xpb-12": {
+      "label": "Semiconductor laser fiber technology empowers optogenetics",
+      "note": "Micro high-brightness laser diodes and fiber-optic probes enable optogenetics to control light with millisecond precision in the brains of living, freely moving animals."
+    },
+    "xpc-01": {
+      "label": "Sharing the foundation of classical four-element natural philosophy",
+      "note": "Aristotle's four elements of earth, water, air, and fire and the property transformation framework dominated both ancient physics and medieval alchemy."
+    },
+    "xpc-02": {
+      "label": "Translation Movement in Baghdad Spawns Arabic Text on Experimental Chemistry",
+      "note": "The Abbasid Dynasty's translation and academic network compiled the classics of previous generations, which directly supported the rise of Arab distillation equipment and strong acid preparation systems."
+    },
+    "xpc-03": {
+      "label": "Establish the particle theory and operational definition of elements",
+      "note": "In \"The Doubting Chemist\", Boyle used the experimental criterion of irreducible decomposition and the view of particle rearrangement to shake up the classical theory of elements."
+    },
+    "xpc-04": {
+      "label": "Quantitative gas laws open up pneumatic chemistry",
+      "note": "Boyle's gas pressure and volume quantitative experiments directly inspired Black and Cavendish's research on gas separation and weighing in the 18th century."
+    },
+    "xpc-05": {
+      "label": "Public reproduction of phosphorus production promotes research on single substances",
+      "note": "Boyle's laboratory independently reproduced and disclosed the white phosphorus preparation process, accelerating the discovery of modern chemical elements."
+    },
+    "xpc-06": {
+      "label": "Fixed air quantitative method inspired experiments on the composition of hydrogen and water",
+      "note": "Blake's pneumatic chemistry paradigm of quantitative collection of gases directly inspired Cavendish to separate combustible air and determine water as hydroxide in 1766."
+    },
+    "xpc-07": {
+      "label": "The discovery of oxygen led to quantitative experiments on the synthesis of water from hydrogen and oxygen",
+      "note": "After Scheele and Priestley separated oxygen, Cavendish confirmed the composition of water for the first time by detonating a mixture of hydrogen and oxygen with an electric spark, making \"water\" withdraw from the ranks of elements."
+    },
+    "xpc-08": {
+      "label": "Lavoisier participated in laying the foundation for metric quality standards",
+      "note": "Lavoisier's tradition of precision balance measurement was directly integrated into the establishment of the French Revolution's metric kilogram and metric standards."
+    },
+    "xpc-09": {
+      "label": "Invention of continuous DC voltaic pile",
+      "note": "Volta built the first chemical battery by stacking zinc and copper salt water, which immediately opened the era of electrolytic chemistry."
+    },
+    "xpc-10": {
+      "label": "Davy electrolysis tradition evolved into Faraday's quantitative law",
+      "note": "Based on Davy's pioneering work on molten salt electrolysis, Faraday quantitatively revealed the universal proportional relationship between the mass of the material electrolyzed and the amount of electricity passed through it."
+    },
+    "xpc-11": {
+      "label": "1825 Benzene molecule was isolated and discovered for the first time",
+      "note": "Faraday was the first to isolate benzene (C₆H₆) from lighting gas condensate, and forty years later Kekulé solved its six-membered ring structure."
+    },
+    "xpc-12": {
+      "label": "Chemical atomism supports statistical thermodynamics",
+      "note": "The atomic-molecule image established by Dalton and Avogadro became the physical premise of Maxwell and Boltzmann's gas kinetic theory."
+    },
+    "xpc-13": {
+      "label": "The laws of thermodynamics evolve into chemical free energy criteria",
+      "note": "The first and second laws of thermodynamics were developed by Gibbs into quantitative criteria for free energy and chemical equilibrium."
+    },
+    "xpc-14": {
+      "label": "The chemical group rules of the periodic table guide the separation of polonium and radium",
+      "note": "Marie Curie used the law of co-precipitation and chemical separation of elements from the same group in the periodic table to gradually separate polonium and radium from pitch uranium slag and verify the vacancies of heavy elements."
+    },
+    "xpc-15": {
+      "label": "Nuclear atomic model identifies source of electrons for chemical bonds",
+      "note": "Rutherford's nuclear atoms and Bohr's shell model revealed that chemical properties are determined by the arrangement of valence electrons outside the nucleus, and Moseley finalized the modern periodic table based on atomic numbers."
+    },
+    "xpc-16": {
+      "label": "Schrödinger equation solved for the first time the covalent bond of hydrogen molecules",
+      "note": "Only a year after wave mechanics was finalized, Heitler and London directly used it to calculate the bond energy and bond length of hydrogen molecules, giving rise to quantum chemistry."
+    },
+    "xpc-17": {
+      "label": "X-ray diffraction enables three-dimensional analysis of macromolecules",
+      "note": "Roentgen's discovery of X-rays and the Bragg crystal diffraction equation became Hodgkin's fundamental tools for analyzing penicillin, vitamin B12, and insulin."
+    },
+    "xpc-18": {
+      "label": "Hydrogen bonds and helical configurations lead directly to the DNA double helix",
+      "note": "Pauling's protein α-helix, bond length parameters and hydrogen bond complementary pairing principles directly inspired Watson and Crick to construct the DNA double helix model."
+    },
+    "xpc-19": {
+      "label": "Low-dimensional carbon context from zero-dimensional fullerene to two-dimensional graphene",
+      "note": "C₆₀ Fullerene, carbon nanotubes and graphene jointly build a spectrum of low-dimensional carbon materials spanning condensed matter physics and nanochemistry."
+    },
+    "xpc-20": {
+      "label": "AI scientific computing drives the frontiers of materials and physics in both directions",
+      "note": "AlphaFold and generative molecular design have become iconic paradigms at the deep intersection of physics, chemistry and computer science."
+    },
+    "xpc-21": {
+      "label": "The turn to particulate elements culminates in Lavoisier's revolution",
+      "note": "The quantitative elemental turn initiated by Boyle in the 17th century was fully systematized in 1789 in Fundamentals of Chemistry."
+    },
+    "xpc-22": {
+      "label": "Mature physical chemistry can directly be implemented in the high-pressure catalytic industry",
+      "note": "The thermodynamic and kinetic theories established at the end of the 19th century were transformed into modern chemical engineering through the ammonia synthesis process at the beginning of the 20th century."
+    },
+    "xpc-23": {
+      "label": "The Master-Disciple Heritage of the Royal Academy",
+      "note": "David discovered and promoted Faraday, an apprentice bookbinder, to the Royal Institution in London, starting a dual legend of electromagnetism and electrochemistry."
+    },
+    "xpc-24": {
+      "label": "Continuous DC empowered molten electrolysis",
+      "note": "The strong DC power provided by the voltaic pile allowed David to electrolyze molten alkali to produce active metals such as potassium and sodium."
+    },
+    "xpc-25": {
+      "label": "Wave optics and dispersion theory support spectral analysis",
+      "note": "The improvement of wave optics and grating/prism resolution in the 19th century laid the foundation for Bunsen and Kirchhoff to accurately identify the characteristic line spectra of elements."
+    },
+    "xpc-26": {
+      "label": "Kirchhoff's radiation law opens up blackbody quantum puzzle",
+      "note": "Kirchhoff raised the question of the universal function of absolute blackbody radiation, which directly led Wien, experimentalists and Planck to the energy quantum hypothesis forty years later."
+    },
+    "xpc-27": {
+      "label": "The convergence of ensemble statistical mechanics and chemical thermodynamics",
+      "note": "Gibbs's macroscopic chemical potential and statistical ensemble theory and Boltzmann's microscopic probability entropy formula confirmed each other on both sides of the Atlantic."
+    },
+    "xpc-28": {
+      "label": "Nuclear atoms and Bohr model guide X-ray sequencing",
+      "note": "Moseley followed Bohr's atomic theory at Rutherford's Manchester Laboratory and directly measured the integer charge of the nucleus using characteristic X-ray wavelengths."
+    },
+    "xpc-29": {
+      "label": "Nuclear spin quantum theory spawns nuclear magnetic resonance instrument",
+      "note": "After Pauli and Rabi established the quantum mechanical description of nuclear spin magnetic moments, physical and chemical spectroscopy joined forces to pioneer modern NMR structural analysis."
+    },
+    "xpc-30": {
+      "label": "No. 51 X-ray photo directly proves DNA double helix",
+      "note": "High-precision diffraction photographs of B-type DNA taken by Franklin and Gosling provide key hard evidence of helical spacing, diameter, and phosphate externalization."
+    },
+    "xpcs-01": {
+      "label": "Pascal developed mankind's first practical gear adding machine in 1642",
+      "note": "Blaise Pascal invented the Pascaline, a gravitational pawl carry calculator for tax accounting purposes."
+    },
+    "xpcs-02": {
+      "label": "Semiconductor transistors completely replace bulky vacuum tubes and trigger Moore's Law",
+      "note": "The transistor and planar integrated circuit technology invented by Bardeen and others directly support the miniaturization of computers and the surge in computing power."
+    },
+    "xpcs-03": {
+      "label": "In 1981, he proposed the idea of ​​“using quantum computers to simulate quantum nature”.",
+      "note": "Richard Feynman pointed out that it is difficult for classical computers to simulate quantum many-body exponentials, which directly ignited a wave of quantum computing research."
+    },
+    "xpcs-04": {
+      "label": "The principles of quantum superposition and entanglement are implemented into fault-tolerant quantum computing chips",
+      "note": "Centuries-old quantum mechanics principles have evolved into a new generation of non-classical information processing platform through surface code error correction."
+    },
+    "xpcs-05": {
+      "label": "Statistical physics Boltzmann distribution and spin glass breed neural network",
+      "note": "Hopfield and Hinton used physical energy landscapes and Boltzmann machines to lay the foundation for deep learning (2024 Nobel Prize in Physics)."
+    },
+    "xpcs-06": {
+      "label": "Bell Experiment and Micius Satellite Demonstration BB84 Quantum Key Distribution",
+      "note": "The physical verification of quantum non-locality and the BB84 quantum communication protocol jointly promote the global quantum security network."
+    },
+    "xpm-01": {
+      "label": "The method of exhaustion and leverage balance create a tradition of mathematical physics",
+      "note": "Archimedes used the rigorous geometric exhaustion method to calculate the area of ​​a parabola and the volume of a sphere, becoming the forerunner of classical integral calculus."
+    },
+    "xpm-02": {
+      "label": "Chord tables and spherical geometry promote the development of classical trigonometry",
+      "note": "Ptolemy's \"Almagest\" developed chord tables and Ptolemaic theorems, transforming Euclidean geometry into precise astronomical calculation tools."
+    },
+    "xpm-03": {
+      "label": "Solve the fourth equation of optical reflection using geometry and algebra",
+      "note": "Ibn Haitham solved the famous geometric algebraic problem of Alhazen's spherical mirror reflection in the Book of Optics."
+    },
+    "xpm-04": {
+      "label": "Napier's Logarithm Calculation of Three Laws of Greatly Accelerating Planets",
+      "note": "Kepler praised the logarithmic table for doubling the computing power of astronomers and quickly completing the verification of the third law of planetary orbital periods."
+    },
+    "xpm-05": {
+      "label": "Pascal and Fermat communicated to create classical probability theory",
+      "note": "Blaise Pascal used Pascal's triangle to recursively solve the gold problem, and together with Fermat opened the era of probability mathematics."
+    },
+    "xpm-06": {
+      "label": "Published mankind's first monograph on probability theory \"On Calculation in Gambling\"",
+      "note": "Huygens systematized the Pascal-Fermat expectation theory in 1657 and deepened the differential geometry of evolutes in the study of pendulum clocks."
+    },
+    "xpm-07": {
+      "label": "Founded the calculus and started the era of calculus with Leibniz",
+      "note": "Newton independently invented calculus based on instantaneous velocity and universal gravitation, and promoted modern science in tandem with Leibniz's symbolic system."
+    },
+    "xpm-08": {
+      "label": "Leading 18th-century mathematics with functional analysis and seven-bridge graph theory",
+      "note": "As a master of mechanics and mathematics, Euler shaped functions, complex analysis, and graph theory into the core language of modern mathematics."
+    },
+    "xpm-09": {
+      "label": "Pure analytical classical mechanics using delta variation method and analytical mechanics",
+      "note": "Lagrange completely rewrote mechanics into a system of variational differential equations that did not rely on geometric intuition."
+    },
+    "xpm-10": {
+      "label": "\"The Analytical Theory of Probability\" is a collection of the 18th century's masterpieces of probability and error analysis.",
+      "note": "Laplace popularized the central limit theorem and Bayesian inference, and fully introduced probability theory into the error analysis of celestial mechanics."
+    },
+    "xpm-11": {
+      "label": "Riemannian bending manifold metric becomes the mathematical backbone of general relativity",
+      "note": "Einstein used Riemannian geometry and the Ricci tensor to interpret gravity as the geometric curvature of four-dimensional space-time."
+    },
+    "xpm-12": {
+      "label": "Noether's continuous symmetry conservation law evolves into the Yang-Mills gauge field",
+      "note": "Noether's theorem reveals the deep correspondence between symmetry and conservation, and directly guided the construction of gauge field theory and the standard model of particles in the 20th century."
+    },
+    "xpm-13": {
+      "label": "Hilbert space and operator spectrum theory lay the foundation for the quantum mechanical framework",
+      "note": "The infinite-dimensional complex inner product space provides a unified mathematical expression for the Schrödinger wave function and Heisenberg matrix mechanics."
+    },
+    "xpm-14": {
+      "label": "Calabi-Yau manifold provides six-dimensional compact space for superstring theory",
+      "note": "The Ricci flat manifold geometry proved by Shing-tung Yau has become an important stage for the geometrization of high-dimensional unified field theory and particle physics."
+    },
+    "xpm-15": {
+      "label": "A hundred years later, the derivation of the Boltzmann equation from hard sphere dynamics was strictly completed.",
+      "note": "2026 Fields Medal winner Deng Yu and others have rigorously connected the microscopic reversible particle collision with Boltzmann's macroscopic irreversible equation."
+    }
+  }
+}

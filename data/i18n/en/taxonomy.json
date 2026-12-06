@@ -1,0 +1,319 @@
+{
+  "lang": "en",
+  "platform_title": "History of Science Workbench · Lineage & Cross-Disciplinary Impact",
+  "short_brand": "History of Science",
+  "disciplines": {
+    "physics": {
+      "label": "Physics",
+      "description": "From natural philosophy and classical mechanics to electromagnetism, relativity, quantum mechanics, and contemporary fundamental physics."
+    },
+    "chemistry": {
+      "label": "Chemistry",
+      "description": "From alchemy and phlogiston debates to Lavoisier's quantitative revolution, the periodic table, chemical bonding, and modern synthetic and materials chemistry."
+    },
+    "biology": {
+      "label": "Biology",
+      "description": "From classical anatomy and cell theory to evolution, genetics, the DNA double helix, molecular biology, and gene editing."
+    },
+    "mathematics": {
+      "label": "Mathematics",
+      "description": "From Euclidean geometry, arithmetic, and algebra to analytic geometry, calculus, non-Euclidean geometry, group theory, computability, Langlands, and formal proof."
+    },
+    "astronomy_earth": {
+      "label": "Astronomy & Earth",
+      "description": "From classical astronomy, Earth circumference measurement, and deep geological time to expanding galaxies, plate tectonics, CMB, exoplanets, JWST, and lunar exploration."
+    },
+    "computer_info": {
+      "label": "Computer & Info",
+      "description": "From ancient counting rods and automata to Babbage's Analytical Engine, electronic computers, UNIX, TCP/IP & the Web, deep learning, Transformers, and quantum information."
+    }
+  },
+  "eras": {
+    "era-01": {
+      "title": "Antiquity & Medieval",
+      "global_title": "Antiquity & Medieval Foundations",
+      "range_label": "Ancient–1542",
+      "boundary_note": "From ancient natural philosophy, classical geometry, alchemy, and astronomy to medieval Islamic and Chinese empirical synthesis.",
+      "short_titles": {
+        "all": "Antiquity & Medieval",
+        "physics": "Antiquity & Medieval",
+        "chemistry": "Ancient Alchemy",
+        "biology": "Classical Medicine",
+        "mathematics": "Classical Geometry",
+        "astronomy_earth": "Ancient Sky & Earth",
+        "computer_info": "Ancient Calculators"
+      },
+      "discipline_titles": {
+        "physics": "Antiquity & Medieval Natural Philosophy",
+        "chemistry": "Metallurgy, Alchemy & Proto-Chemistry",
+        "biology": "Classical Natural History & Medicine",
+        "mathematics": "Classical Geometry & Early Algebra",
+        "astronomy_earth": "Classical Astronomy & Geodesy",
+        "computer_info": "Ancient Calculation, Ciphers & Automata"
+      }
+    },
+    "era-02": {
+      "title": "Scientific Revolution",
+      "global_title": "The Scientific Revolution",
+      "range_label": "1543–1687",
+      "boundary_note": "From Copernicus and Vesalius (1543) to Newton's Principia (1687): heliocentric astronomy, experimental method, analytic geometry, and calculus.",
+      "short_titles": {
+        "all": "Scientific Revolution",
+        "physics": "Scientific Revolution",
+        "chemistry": "Corpuscular Dawn",
+        "biology": "Circulation & Micro",
+        "mathematics": "Analytic & Calculus",
+        "astronomy_earth": "Heliocentric & Strata",
+        "computer_info": "Mechanical Calculators"
+      },
+      "discipline_titles": {
+        "physics": "The Scientific Revolution & Mechanics",
+        "chemistry": "Iatrochemistry & Corpuscular Dawn",
+        "biology": "Anatomy, Circulation & Microscopy",
+        "mathematics": "Analytic Geometry & Calculus",
+        "astronomy_earth": "Heliocentrism, Stratigraphy & Comets",
+        "computer_info": "Mechanical Calculators & Binary Logic"
+      }
+    },
+    "era-03": {
+      "title": "Newtonian Paradigm",
+      "global_title": "Enlightenment & Classical Paradigm",
+      "range_label": "1688–1800",
+      "boundary_note": "Analytical mechanics, Lavoisier's Chemical Revolution, Linnaean taxonomy, vaccination, probability, and deep geological time.",
+      "short_titles": {
+        "all": "Enlightenment Era",
+        "physics": "Newtonian Paradigm",
+        "chemistry": "Chemical Revolution",
+        "biology": "Taxonomy & Immunity",
+        "mathematics": "Analysis & Probability",
+        "astronomy_earth": "Deep Time & Uranus",
+        "computer_info": "Punched Cards & Semaphores"
+      },
+      "discipline_titles": {
+        "physics": "Newtonian Paradigm & Analytical Mechanics",
+        "chemistry": "The Chemical Revolution & Oxygen",
+        "biology": "Binomial Taxonomy & Vaccination",
+        "mathematics": "Mathematical Analysis & Probability",
+        "astronomy_earth": "Deep Geological Time & Celestial Survey",
+        "computer_info": "Punched-Card Control & Optical Telegraph"
+      }
+    },
+    "era-04": {
+      "title": "Fields & Thermodynamics",
+      "global_title": "19th-Century Grand Synthesis",
+      "range_label": "1801–1894",
+      "boundary_note": "Electromagnetism, thermodynamics, atomic theory, periodic table, cell theory, Darwinian evolution, non-Euclidean geometry, and Babbage's Analytical Engine.",
+      "short_titles": {
+        "all": "19th-C Synthesis",
+        "physics": "Fields & Thermo",
+        "chemistry": "Atoms & Periodic Law",
+        "biology": "Cells & Evolution",
+        "mathematics": "Non-Euclid & Groups",
+        "astronomy_earth": "Parallax & Geology",
+        "computer_info": "Analytical Engine"
+      },
+      "discipline_titles": {
+        "physics": "Field Theory, Electromagnetism & Thermodynamics",
+        "chemistry": "Atomic Theory, Periodic Law & Organics",
+        "biology": "Cell Theory, Evolution & Mendelian Heredity",
+        "mathematics": "Non-Euclidean Geometry, Groups & Rigor",
+        "astronomy_earth": "Uniformitarian Geology, Parallax & Neptune",
+        "computer_info": "Analytical Engine, Telegraph & Tabulation"
+      }
+    },
+    "era-05": {
+      "title": "Relativity & Quantum",
+      "global_title": "Early 20th-Century Paradigm Shift",
+      "range_label": "1895–1932",
+      "boundary_note": "X-rays, relativity, quantum mechanics, covalent bonding, chromosome genetics, Gödel's incompleteness, continental drift, and the expanding universe.",
+      "short_titles": {
+        "all": "Paradigm Shift",
+        "physics": "Relativity & Quantum",
+        "chemistry": "Quantum Bonding",
+        "biology": "Chromosomes & Synthesis",
+        "mathematics": "Axioms & Topology",
+        "astronomy_earth": "Drift & Expansion",
+        "computer_info": "Analog & Lambda"
+      },
+      "discipline_titles": {
+        "physics": "Relativity & the Quantum Revolution",
+        "chemistry": "Quantum Bonding, Catalysis & Polymers",
+        "biology": "Chromosomal Genetics & Antibiotics",
+        "mathematics": "Axiomatization, Topology & Incompleteness",
+        "astronomy_earth": "Continental Drift & Expanding Cosmos",
+        "computer_info": "Analog Computing, Channel & Lambda Theory"
+      }
+    },
+    "era-06": {
+      "title": "Nuclear & Particle",
+      "global_title": "Big Science & Molecular Era",
+      "range_label": "1933–1969",
+      "boundary_note": "Nuclear fission, QED, semiconductors, DNA double helix, plate tectonics, CMB, electronic computers, compilers, and ARPANET.",
+      "short_titles": {
+        "all": "Big Science Era",
+        "physics": "Nuclear & Particle",
+        "chemistry": "Polymers & Structure",
+        "biology": "DNA Double Helix",
+        "mathematics": "Computability & Geometry",
+        "astronomy_earth": "Plate Tectonics & CMB",
+        "computer_info": "Electronic & ARPANET"
+      },
+      "discipline_titles": {
+        "physics": "Nuclear, Particle & Condensed Matter Foundations",
+        "chemistry": "Polymers, Structural Chemistry & Synthesis",
+        "biology": "DNA Double Helix & Molecular Biology",
+        "mathematics": "Computability, Probability & Modern Geometry",
+        "astronomy_earth": "Plate Tectonics, Radio Astronomy & CMB",
+        "computer_info": "Electronic Computers, Compilers & ARPANET"
+      }
+    },
+    "era-07": {
+      "title": "Standard Model & Cosmos",
+      "global_title": "Modern Synthesis & Information Age",
+      "range_label": "1970–1999",
+      "boundary_note": "Standard Model, dark matter & inflation, recombinant DNA & PCR, Fermat's Last Theorem, exoplanets, relational databases, TCP/IP, and the World Wide Web.",
+      "short_titles": {
+        "all": "Modern Synthesis",
+        "physics": "Standard Model",
+        "chemistry": "Supramolecular",
+        "biology": "Genetic Engineering",
+        "mathematics": "Fermat & Complexity",
+        "astronomy_earth": "Exoplanets & Earth Sys",
+        "computer_info": "PC, Internet & Web"
+      },
+      "discipline_titles": {
+        "physics": "Standard Model, Black Holes & Cosmology",
+        "chemistry": "Supramolecular Chemistry, Batteries & Nanocarbons",
+        "biology": "Recombinant DNA, PCR & Genomics",
+        "mathematics": "Complexity Theory, Fermat & Modularity",
+        "astronomy_earth": "Exoplanets, Dark Energy & Earth System",
+        "computer_info": "Personal Computing, TCP/IP & World Wide Web"
+      }
+    },
+    "era-08": {
+      "title": "Contemporary Frontiers",
+      "global_title": "21st-Century Frontiers",
+      "range_label": "2000–Present",
+      "boundary_note": "Higgs boson, LIGO gravitational waves, CRISPR & mRNA vaccines, AlphaFold, Poincaré proof, JWST, deep learning, Transformers, and quantum computing.",
+      "short_titles": {
+        "all": "21st-C Frontiers",
+        "physics": "Modern Frontiers",
+        "chemistry": "Click, MOF & AI Chem",
+        "biology": "CRISPR & mRNA",
+        "mathematics": "21st-C Frontiers",
+        "astronomy_earth": "JWST & Climate",
+        "computer_info": "Cloud, AI & Quantum"
+      },
+      "discipline_titles": {
+        "physics": "Gravitational Waves, Higgs & Quantum Info",
+        "chemistry": "Click Chemistry, MOFs & AI Protein Design",
+        "biology": "Gene Editing, mRNA, iPSC & Paleogenomics",
+        "mathematics": "Poincaré Proof, Langlands & Formal Verification",
+        "astronomy_earth": "JWST Deep Space, Lunar Farside & Climate",
+        "computer_info": "Cloud, Deep Learning, LLMs & Quantum Info"
+      }
+    }
+  },
+  "node_kinds": {
+    "scientist": "Scientist",
+    "breakthrough": "Breakthrough",
+    "concept": "Concept",
+    "milestone": "Milestone",
+    "impact": "Impact"
+  },
+  "impact_domains": {
+    "chemistry": "Chemistry",
+    "biology": "Biology",
+    "astronomy_earth": "Astronomy & Earth",
+    "computer_info": "Computer & Info",
+    "mathematics": "Mathematics",
+    "physics": "Physics",
+    "engineering_materials": "Engineering & Materials",
+    "medicine_health": "Medicine & Health",
+    "military_geopolitics": "Military & Geopolitics",
+    "philosophy_worldview": "Philosophy & Worldview"
+  },
+  "regions": {
+    "western": "Western Tradition",
+    "chinese": "Chinese Tradition",
+    "islamic": "Islamic Tradition",
+    "indian": "Indian Tradition",
+    "global": "Global Scientific Community"
+  },
+  "relation_types": {
+    "authored_or_led": "Authored / Led",
+    "built_on": "Built On",
+    "challenged_or_overturned": "Challenged / Overturned",
+    "verified_or_enabled": "Verified / Enabled",
+    "catalyzed": "Catalyzed",
+    "impacted": "Cross-Domain Impact",
+    "debated_or_competed": "Debated / Priority Dispute",
+    "parallel_with": "Parallel / Echoed"
+  },
+  "branches": {
+    "mechanics": "Mechanics & Kinematics",
+    "astronomy_celestial": "Astronomy & Celestial Mechanics",
+    "optics": "Optics",
+    "thermodynamics_pneumatics": "Thermodynamics & Pneumatics",
+    "magnetism_electricity": "Magnetism & Early Electricity",
+    "measurement_instruments": "Measurement & Instruments",
+    "methodology_institution": "Methodology & Institutions",
+    "electromagnetism": "Electromagnetism & Field Theory",
+    "relativity": "Relativity & Gravitation",
+    "quantum_physics": "Quantum Mechanics & QFT",
+    "nuclear_particle": "Nuclear & Particle Physics",
+    "condensed_matter": "Condensed Matter & Statistical Physics",
+    "astrophysics_cosmology": "Astrophysics & Cosmology",
+    "quantum_information": "Quantum Information & Frontiers",
+    "alchemy_proto_chemistry": "Alchemy & Proto-Chemistry",
+    "analytical_quantitative": "Analytical & Quantitative Chemistry",
+    "inorganic_periodic": "Inorganic & Periodic Law",
+    "organic_synthesis": "Organic Chemistry & Synthesis",
+    "physical_electrochemistry": "Physical & Electrochemistry",
+    "quantum_structural": "Quantum & Structural Chemistry",
+    "polymer_materials": "Polymers & Materials Chemistry",
+    "biochemistry_medicinal": "Biochemistry & Medicinal Chemistry",
+    "catalysis_supramolecular": "Catalysis & Supramolecular Chemistry",
+    "computational_ai_chemistry": "Computational & AI Chemistry",
+    "natural_history_anatomy": "Natural History & Anatomy",
+    "microbiology_immunology": "Microbiology & Immunology",
+    "evolution_ecology": "Evolution & Ecology",
+    "genetics_heredity": "Genetics & Genomics",
+    "cell_developmental": "Cell & Developmental Biology",
+    "molecular_biology": "Molecular Biology & Central Dogma",
+    "physiology_metabolism": "Physiology & Metabolism",
+    "neuroscience_behavior": "Neuroscience & Behavior",
+    "synthetic_gene_editing": "Synthetic Biology & Gene Editing",
+    "paleogenomics_evo_devo": "Paleogenomics & Evo-Devo",
+    "classical_geometry": "Classical Geometry & Axioms",
+    "arithmetic_number_theory": "Arithmetic & Number Theory",
+    "algebra_group_theory": "Algebra & Group Theory",
+    "calculus_analysis": "Calculus & Modern Analysis",
+    "probability_statistics": "Probability & Statistics",
+    "differential_algebraic_geometry": "Differential & Algebraic Geometry",
+    "topology_manifolds": "Topology & Manifolds",
+    "mathematical_logic_foundations": "Mathematical Logic & Foundations",
+    "computability_complexity": "Computability & Complexity",
+    "combinatorics_applied_math": "Combinatorics & Applied Math",
+    "ancient_astronomy_cartography": "Ancient Astronomy & Cartography",
+    "geology_stratigraphy": "Geology & Stratigraphy",
+    "stellar_galactic_astronomy": "Stellar & Galactic Astronomy",
+    "planetary_solar_system": "Planetary Science & Solar System",
+    "plate_tectonics_geophysics": "Plate Tectonics & Geophysics",
+    "atmospheric_climate_science": "Atmospheric & Climate Science",
+    "oceanography_earth_system": "Oceanography & Earth System",
+    "observational_astrophysics": "Observational Astrophysics",
+    "cosmology_dark_universe": "Modern Cosmology & Dark Universe",
+    "space_exploration_exoplanets": "Space Exploration & Exoplanets",
+    "mechanical_computing_automata": "Mechanical Computing & Automata",
+    "computability_automata_theory": "Computability & Automata Theory",
+    "computer_architecture_os": "Computer Architecture & OS",
+    "programming_languages_compilers": "Programming Languages & Compilers",
+    "algorithms_data_structures": "Algorithms & Data Structures",
+    "databases_distributed_systems": "Databases & Distributed Systems",
+    "networking_internet_web": "Networking, Internet & Web",
+    "cryptography_security": "Cryptography & Security",
+    "artificial_intelligence_ml": "AI, Machine Learning & LLMs",
+    "quantum_computing_info": "Quantum Computing & Info"
+  }
+}

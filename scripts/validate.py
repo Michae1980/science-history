@@ -58,7 +58,9 @@ def validate() -> tuple[list[str], list[str]]:
     valid_branches = {b["id"] for b in taxonomy["branches"]}
     valid_relations = {r["id"] for r in taxonomy["relation_types"]}
 
-    data_files = sorted(DATA_DIR.rglob("*.json"))
+    data_files = sorted(
+        p for p in DATA_DIR.rglob("*.json") if "i18n" not in p.relative_to(DATA_DIR).parts
+    )
     if not data_files:
         errors.append("data/ 目录下没有任何数据包")
         return errors, warnings

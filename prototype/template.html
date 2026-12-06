@@ -2323,6 +2323,7 @@
         </div>
         <button class="btn" id="btnPathFinder" title="跨时代脉络路径追溯">路径</button>
         <button class="btn btn-icon" id="btnGuide" title="编写口径与全史路线图">ⓘ</button>
+        <button class="btn" id="btnLang" title="Switch Language / 切换语言" style="font-weight:700;min-width:44px;justify-content:center;">EN</button>
         <button class="btn btn-icon" id="btnTheme" title="切换明暗主题">◐</button>
       </div>
     </header>
@@ -2373,7 +2374,7 @@
   <div class="modal-backdrop" id="pathModal">
     <div class="modal-card wide">
       <div class="modal-header">
-        <span>🧭 脉络路径追溯（知识演进与跨领域传导链）</span>
+        <span id="pathModalTitle">🧭 脉络路径追溯（知识演进与跨领域传导链）</span>
         <button class="btn" data-close-modal="pathModal">关闭</button>
       </div>
       <div class="modal-body">
@@ -2382,7 +2383,7 @@
           <span>→</span>
           <select id="pathToSelect" class="select-sm" style="flex:1;min-width:180px;"></select>
           <label style="font-size:12px;display:inline-flex;align-items:center;gap:4px;cursor:pointer;">
-            <input type="checkbox" id="pathDirected" /> 仅按有向箭头
+            <input type="checkbox" id="pathDirected" /> <span id="pathDirectedLabel">仅按有向箭头</span>
           </label>
           <button class="btn primary" id="btnRunPath">追踪路径</button>
         </div>
@@ -2395,7 +2396,7 @@
   <div class="modal-backdrop" id="guideModal">
     <div class="modal-card wide">
       <div class="modal-header">
-        <span>ℹ️ 编写口径、实体体系与全史路线图</span>
+        <span id="guideModalTitle">ℹ️ 编写口径、实体体系与全史路线图</span>
         <button class="btn" data-close-modal="guideModal">关闭</button>
       </div>
       <div class="modal-body" id="guideModalBody"></div>
@@ -2421,15 +2422,23 @@
     (function () {
       const DOCS = {};
       const FT = {};
+      const I18N_INDEX = {};
+      const I18N_DOCS = {};
       window.PHYHIST_REGISTER_DOCS = function (eraId, map) {
         Object.assign(DOCS, map);
       };
       window.PHYHIST_REGISTER_FT = function (eraId, map) {
         Object.assign(FT, map);
       };
+      window.SCIHIST_REGISTER_I18N_INDEX = function (lang, payload) {
+        I18N_INDEX[lang] = payload || {};
+      };
+      window.SCIHIST_REGISTER_I18N_DOCS = function (lang, map) {
+        I18N_DOCS[lang] = map || {};
+      };
       window.SCIHIST_REGISTER_DOCS = window.PHYHIST_REGISTER_DOCS;
       window.SCIHIST_REGISTER_FT = window.PHYHIST_REGISTER_FT;
-      window.__PHYHIST_STORES__ = { DOCS, FT };
+      window.__PHYHIST_STORES__ = { DOCS, FT, I18N_INDEX, I18N_DOCS };
     })();
   </script>
   <script src="data/index.js"></script>
@@ -2437,7 +2446,7 @@
   <script>
     (function () {
       const IDX = window.SCIHIST_INDEX || window.PHYHIST_INDEX;
-      const { DOCS, FT } = window.__PHYHIST_STORES__;
+      const { DOCS, FT, I18N_INDEX, I18N_DOCS } = window.__PHYHIST_STORES__;
       if (!IDX) {
         document.getElementById("drawerBody").innerHTML =
           '<div class="empty-state">数据索引未能加载，请确认已运行构建脚本并保留 data/index.js。</div>';
@@ -2456,6 +2465,7 @@
       const ERA_MAP = new Map(TAX.eras.map((e) => [e.id, e]));
 
       const state = {
+        lang: localStorage.getItem("phyhist_lang") === "en" ? "en" : "zh",
         disciplineId: ACTIVE_DISCIPLINES.length >= 2 ? "all" : (ACTIVE_DISCIPLINES[0]?.id || "physics"),
         eraId: "all",
         mainView: "timeline", // timeline | graph | directory
@@ -2538,6 +2548,450 @@
         if (popoverBackdropEl) popoverBackdropEl.classList.remove("open");
       }
 
+
+      // ------------------- Multi-Language (i18n) Engine -------------------
+      const UI_I18N = {
+        zh: {
+          brandShort: "科学发展史工作台",
+          brandFull: "科学发展史 · 脉络与跨领域影响工作台",
+          tabTimeline: "时间脉络",
+          tabCosmos: "3D 星空",
+          tabGraph: "关系图谱",
+          tabGraphMob: "图谱",
+          tabDirectory: "目录",
+          searchPlaceholder: "搜索人名、定律、著作…",
+          btnFilter: "筛选",
+          btnPath: "路径",
+          btnCite: "引用",
+          btnClose: "关闭",
+          btnCloseEsc: "关闭 (Esc)",
+          recentLabel: "最近",
+          recentCount: "最近浏览",
+          allSciences: "全科学史",
+          allEras: "全史全景",
+          plannedTag: "规划中",
+          reservedGroup: "预留扩展板块",
+          clearFilter: "× 清除",
+          itemsUnit: "项",
+          starsUnit: "颗星辰",
+          density1: "主干",
+          density2: "核心",
+          density3: "全部",
+          fitBtn: "适应",
+          focusBtn: "聚焦",
+          forceBtn: "力导向",
+          centerBtn: "居中",
+          relayoutBtn: "重排",
+          sortYearAsc: "按年代升序",
+          sortYearDesc: "按年代降序",
+          sortDegreeDesc: "按关联度降序",
+          sortKind: "按实体类型",
+          fpEntityKinds: "实体类型",
+          fpImpactRegion: "影响域与地域",
+          fpImpactLabel: "跨领域影响",
+          fpRegionLabel: "地域传统",
+          fpAllImpacts: "全部影响域",
+          fpAllRegions: "全部地域",
+          fpSciGroup: "基础科学交叉",
+          fpExtGroup: "工程、医学与人文外溢",
+          fpLanesTitle: "泳道与关联显示",
+          fpLaneGroup: "泳道分组",
+          fpGroupKind: "主干三层 + 补充",
+          fpGroupImpact: "按影响域分组",
+          fpGroupDisc: "按学科板块",
+          fpScaleMode: "时间刻度",
+          fpScaleElastic: "弹性密度",
+          fpScaleLinear: "线性年代",
+          fpShowSupp: "展开补充泳道",
+          fpShowLines: "显示脉络连线",
+          fpForceTitle: "力导向参数",
+          fpRepulsion: "节点斥力",
+          fpDistance: "连边距离",
+          fpReset: "重置筛选",
+          fpDone: "完成",
+          relLineage: "主脉络演化",
+          relRadiation: "跨领域辐射",
+          relParallel: "论争与平行",
+          laneCorner: "泳道 / 年代",
+          suppLayerOpen: "▾ 补充层",
+          suppLayerClosed: "▸ 补充层",
+          suppBandOpen: "▾ 收起补充信息",
+          suppBandClosed: "▸ 展开补充信息",
+          suppBandSub: "关键事件与跨领域影响",
+          internalBase: "学科内部基础",
+          clusterExpand: "项展开",
+          emptyFilter: "当前筛选条件下没有匹配的实体，请放宽筛选条件。",
+          cosmosTitle: "3D 历史星河",
+          cosmosHintAll: "左古代 → 右现代 · 六大学科蜿蜒星流 · 上下翻滚 · 左右调视角",
+          cosmosHintSingle: "左古代 → 右现代 · 立体星河长流 · 上下翻滚 · 左右调视角",
+          cosmosOrbit: "巡航",
+          cosmosEdges: "星轨",
+          cosmosLabelsMinimal: "标签: 精简",
+          cosmosLabelsCore: "标签: 核心",
+          cosmosLabelsOff: "标签: 关",
+          cosmosReset: "复位",
+          cosmosWave: "同年代星潮",
+          cosmosLinks: "条知识关联",
+          cosmosClickDetail: "点击打开详细侧边栏 →",
+          focusUpstream: "⬅ 前置渊源与提出者",
+          focusCenter: "◎ 当前聚焦实体",
+          focusDownstream: "➡ 后续衍生与跨领域辐射",
+          focusParallel: "⇄ 学术论争、优先权争议与同期平行呼应",
+          focusNoUp: "当前筛选下无上游节点",
+          focusNoDown: "当前筛选下无下游节点",
+          locateTimeline: "⏳ 在时间脉络中定位",
+          dirColTime: "时间",
+          dirColKind: "实体类型",
+          dirColName: "名称与科普定位",
+          dirColImpact: "辐射影响域",
+          dirColConf: "考据与连通度",
+          dirColJump: "直达视角",
+          dirBtnDetail: "详情",
+          dirBtnTl: "脉络",
+          dirBtnFocus: "聚焦",
+          confGrade: "级",
+          degLabel: "度",
+          drawerEmptyTitle: "点击左侧任意实体展开详细脉络",
+          drawerEmptyDesc: "这里将呈现双层结构内容：<br/>1）默认展开的<strong>科普主线层</strong>（背景、核心科学直觉、演进脉络、跨领域影响）；<br/>2）按需展开的<strong>学术考据与争议层</strong>（A/B/C 置信度、史学争议对照与参考文献）。",
+          drawerPickSeed: "查看核心枢纽《自然哲学的数学原理》",
+          secBg: "历史背景与核心问题",
+          secInsight: "核心突破与科学直觉",
+          secEvo: "承前启后演进脉络",
+          secExt: "跨领域辐射与外部影响",
+          secNet: "关联网络",
+          netUp: "前置渊源 / 提出者",
+          netDown: "后续演进 / 催生",
+          netRad: "跨领域辐射目标",
+          netPar: "论争与同期平行",
+          schSummary: "📚 学术考据、史学争议与参考文献（点击展开）",
+          schConf: "置信度",
+          schControv: "争议",
+          schNote: "口径说明：",
+          schNoControv: "本条目主线事实学界共识度较高，暂无单列史学争议。",
+          schTakeaway: "结论尺度：",
+          schRefs: "参考文献与档案出处",
+          mediaSource: "出处：",
+          mediaZoomHint: "（点击图片放大）",
+          lightboxSource: "来源与许可：",
+          pathModalTitle: "🧭 脉络路径追溯（知识演进与跨领域传导链）",
+          pathDirected: "仅按有向箭头",
+          pathRun: "追踪路径",
+          pathNotFound: "在当前方向约束下未找到可达路径，请尝试取消“仅按有向箭头”进行双向关联追溯。",
+          pathSame: "起点与终点为同一实体。",
+          pathReverse: "⬅（逆向关联）",
+          guideModalTitle: "ℹ️ 编写口径、实体体系与全史路线图",
+          searchEmpty: "未找到匹配实体",
+          toastCopied: "已复制标准简介与首条参考文献",
+          toastKeepOneKind: "至少保留一种实体类型",
+          toastKeepOneRel: "至少保留一种关联线型",
+          toastSwitched: "已切换至中文界面",
+          landmarkSuffix: " 界标",
+          bcePrefix: "前 ",
+          tier1: "L1 主干",
+          tier2: "L2 核心",
+          tier3: "L3 扩展",
+          linksWord: "关联",
+        },
+        en: {
+          brandShort: "History of Science",
+          brandFull: "History of Science Workbench · Lineage & Cross-Disciplinary Impact",
+          tabTimeline: "Timeline",
+          tabCosmos: "3D Cosmos",
+          tabGraph: "Graph",
+          tabGraphMob: "Graph",
+          tabDirectory: "Directory",
+          searchPlaceholder: "Search scientists, laws, works…",
+          btnFilter: "Filter",
+          btnPath: "Path",
+          btnCite: "Cite",
+          btnClose: "Close",
+          btnCloseEsc: "Close (Esc)",
+          recentLabel: "Recent",
+          recentCount: "Recent",
+          allSciences: "All Sciences",
+          allEras: "All Eras",
+          plannedTag: "Planned",
+          reservedGroup: "Reserved Disciplines",
+          clearFilter: "× Clear",
+          itemsUnit: "items",
+          starsUnit: "stars",
+          density1: "Core",
+          density2: "Key",
+          density3: "All",
+          fitBtn: "Fit",
+          focusBtn: "Focus",
+          forceBtn: "Force",
+          centerBtn: "Center",
+          relayoutBtn: "Reset",
+          sortYearAsc: "Year ↑",
+          sortYearDesc: "Year ↓",
+          sortDegreeDesc: "Connections ↓",
+          sortKind: "Entity Kind",
+          fpEntityKinds: "Entity Kinds",
+          fpImpactRegion: "Impact Domain & Region",
+          fpImpactLabel: "Cross-Domain Impact",
+          fpRegionLabel: "Regional Tradition",
+          fpAllImpacts: "All Domains",
+          fpAllRegions: "All Regions",
+          fpSciGroup: "Core Science Crossovers",
+          fpExtGroup: "Engineering, Medicine & Society",
+          fpLanesTitle: "Lanes & Connections",
+          fpLaneGroup: "Group Lanes By",
+          fpGroupKind: "Primary 3 + Supplementary",
+          fpGroupImpact: "Impact Domain",
+          fpGroupDisc: "Discipline",
+          fpScaleMode: "Time Scale",
+          fpScaleElastic: "Elastic Density",
+          fpScaleLinear: "Linear Years",
+          fpShowSupp: "Show Supplementary",
+          fpShowLines: "Show Lineage Lines",
+          fpForceTitle: "Force Layout",
+          fpRepulsion: "Repulsion",
+          fpDistance: "Link Distance",
+          fpReset: "Reset Filters",
+          fpDone: "Done",
+          relLineage: "Core Lineage",
+          relRadiation: "Cross-Domain",
+          relParallel: "Debate & Parallel",
+          laneCorner: "Lane / Year",
+          suppLayerOpen: "▾ More",
+          suppLayerClosed: "▸ More",
+          suppBandOpen: "▾ Hide Supplementary",
+          suppBandClosed: "▸ Show Supplementary",
+          suppBandSub: "Milestones & Cross-Domain Impacts",
+          internalBase: "Foundational Core",
+          clusterExpand: "more",
+          emptyFilter: "No matching entities under current filters. Try widening your filter criteria.",
+          cosmosTitle: "3D Cosmic River of History",
+          cosmosHintAll: "Antiquity → Modern · 6-Discipline Flowing Currents · Drag to Roll & Orbit",
+          cosmosHintSingle: "Antiquity → Modern · 3D Flowing Star River · Drag to Roll & Orbit",
+          cosmosOrbit: "Cruise",
+          cosmosEdges: "Orbits",
+          cosmosLabelsMinimal: "Labels: Minimal",
+          cosmosLabelsCore: "Labels: Key",
+          cosmosLabelsOff: "Labels: Off",
+          cosmosReset: "Reset",
+          cosmosWave: "Same-Era Wave",
+          cosmosLinks: "links",
+          cosmosClickDetail: "Click for details →",
+          focusUpstream: "⬅ Upstream Origins & Authors",
+          focusCenter: "◎ Focused Entity",
+          focusDownstream: "➡ Downstream Lineage & Impact",
+          focusParallel: "⇄ Debates, Priority Disputes & Contemporaries",
+          focusNoUp: "No upstream nodes in current view",
+          focusNoDown: "No downstream nodes in current view",
+          locateTimeline: "⏳ Locate in Timeline",
+          dirColTime: "Era / Year",
+          dirColKind: "Type",
+          dirColName: "Entity & Overview",
+          dirColImpact: "Impact Domains",
+          dirColConf: "Evidence & Links",
+          dirColJump: "Inspect",
+          dirBtnDetail: "Details",
+          dirBtnTl: "Timeline",
+          dirBtnFocus: "Focus",
+          confGrade: "",
+          degLabel: "Deg",
+          drawerEmptyTitle: "Select any entity on the left to inspect its lineage",
+          drawerEmptyDesc: "Dual-layer structure:<br/>1) <strong>Narrative Layer</strong> (historical background, core scientific intuition, lineage chain, external impact);<br/>2) <strong>Scholarly Layer</strong> (A/B/C confidence, historiographical debates, and primary citations).",
+          drawerPickSeed: "Explore Core Hub: Newton's Principia",
+          secBg: "Historical Background & Core Question",
+          secInsight: "Core Breakthrough & Scientific Intuition",
+          secEvo: "Lineage & Evolution Chain",
+          secExt: "Cross-Disciplinary Radiation & External Impact",
+          secNet: "Connection Network",
+          netUp: "Upstream Origins / Authors",
+          netDown: "Downstream Evolution / Catalyzed",
+          netRad: "Cross-Domain Radiation",
+          netPar: "Debates & Contemporaries",
+          schSummary: "📚 Scholarly Apparatus, Debates & References (Expand)",
+          schConf: "Confidence",
+          schControv: "Debates",
+          schNote: "Editorial Note: ",
+          schNoControv: "Strong scholarly consensus on core facts; no standalone historiographical dispute recorded.",
+          schTakeaway: "Takeaway: ",
+          schRefs: "References & Primary Sources",
+          mediaSource: "Source: ",
+          mediaZoomHint: " (click to enlarge)",
+          lightboxSource: "Source & License: ",
+          pathModalTitle: "🧭 Lineage Path Finder (Evolution & Cross-Domain Chain)",
+          pathDirected: "Directed edges only",
+          pathRun: "Trace Path",
+          pathNotFound: "No path found under directed constraint. Try unchecking 'Directed edges only'.",
+          pathSame: "Start and end nodes are identical.",
+          pathReverse: "⬅ (Reverse link)",
+          guideModalTitle: "ℹ️ Editorial Methodology, Taxonomy & Full-History Roadmap",
+          searchEmpty: "No matching entities found",
+          toastCopied: "Copied summary and primary citation",
+          toastKeepOneKind: "Keep at least one entity type selected",
+          toastKeepOneRel: "Keep at least one relation type selected",
+          toastSwitched: "Switched to English Edition",
+          landmarkSuffix: " ★",
+          bcePrefix: "",
+          tier1: "L1 Core",
+          tier2: "L2 Key",
+          tier3: "L3 Extended",
+          linksWord: "links",
+        },
+      };
+
+      function isEn() {
+        return state.lang === "en";
+      }
+      function t(key) {
+        return (UI_I18N[state.lang] && UI_I18N[state.lang][key]) || UI_I18N.zh[key] || key;
+      }
+      function i18nIdx() {
+        return isEn() ? (I18N_INDEX.en || null) : null;
+      }
+      function i18nDocs() {
+        return isEn() ? (I18N_DOCS.en || null) : null;
+      }
+      function locTitle(n) {
+        if (!n) return "";
+        if (!isEn()) return n.title;
+        return i18nIdx()?.nodes_meta?.[n.id]?.title || n.english_title || n.title;
+      }
+      function locSubTitle(n) {
+        if (!n) return "";
+        return isEn() ? n.title : (n.english_title || "");
+      }
+      function locYear(n) {
+        if (!n) return "";
+        if (!isEn()) return n.year_display;
+        const ov = i18nIdx()?.nodes_meta?.[n.id]?.year_display;
+        if (ov) return ov;
+        return n.year < 0 ? `${Math.abs(n.year)} BCE` : String(n.year);
+      }
+      function locShortYear(n) {
+        return locYear(n).split("（")[0].split(" (")[0];
+      }
+      function locSummary(n) {
+        if (!n) return "";
+        if (!isEn()) return n.summary;
+        return i18nIdx()?.nodes_meta?.[n.id]?.summary || n.summary;
+      }
+      function locRoles(n) {
+        if (!n) return {};
+        if (!isEn()) return n.discipline_roles || {};
+        return i18nIdx()?.nodes_meta?.[n.id]?.discipline_roles || n.discipline_roles || {};
+      }
+      function locEdge(e) {
+        if (!e || !isEn()) return e;
+        const ov = i18nIdx()?.edges?.[e.id];
+        if (!ov) return e;
+        return { ...e, label: ov.label || e.label, note: ov.note || e.note };
+      }
+      function locDoc(n) {
+        const base = DOCS[n.id];
+        if (!base || !isEn()) return base;
+        const ov = i18nDocs()?.[n.id];
+        if (!ov) return base;
+        const pop = {
+          background: ov.popular_layer?.background || base.popular_layer.background,
+          core_insight: ov.popular_layer?.core_insight || base.popular_layer.core_insight,
+          evolution_chain: ov.popular_layer?.evolution_chain || base.popular_layer.evolution_chain,
+          external_impact: ov.popular_layer?.external_impact || base.popular_layer.external_impact,
+        };
+        const sch = {
+          ...base.scholarly_layer,
+          confidence_note: ov.confidence_note || base.scholarly_layer.confidence_note,
+          controversies:
+            ov.controversies && ov.controversies.length === (base.scholarly_layer.controversies || []).length
+              ? ov.controversies
+              : base.scholarly_layer.controversies,
+        };
+        const media = (base.media || []).map((m, i) => ({
+          ...m,
+          caption: (ov.media_captions && ov.media_captions[i]) || m.caption,
+          credit: (ov.media_credits && ov.media_credits[i]) || m.credit,
+        }));
+        return { ...base, popular_layer: pop, scholarly_layer: sch, media };
+      }
+      function locDiscLabel(d) {
+        if (!d) return "";
+        return isEn() ? (i18nIdx()?.taxonomy?.disciplines?.[d.id]?.label || d.label) : d.label;
+      }
+      function locDiscDesc(d) {
+        if (!d) return "";
+        return isEn() ? (i18nIdx()?.taxonomy?.disciplines?.[d.id]?.description || d.description) : d.description;
+      }
+      function locKindLabel(k) {
+        if (!k) return "";
+        return isEn() ? (i18nIdx()?.taxonomy?.node_kinds?.[k.id] || k.label) : k.label;
+      }
+      function locImpactLabel(imp) {
+        if (!imp) return "";
+        return isEn() ? (i18nIdx()?.taxonomy?.impact_domains?.[imp.id] || imp.label) : imp.label;
+      }
+      function locRegionLabel(reg) {
+        if (!reg) return "";
+        return isEn() ? (i18nIdx()?.taxonomy?.regions?.[reg.id] || reg.label) : reg.label;
+      }
+      function locBranchLabel(br) {
+        if (!br) return "";
+        return isEn() ? (i18nIdx()?.taxonomy?.branches?.[br.id] || br.label) : br.label;
+      }
+      function locRelLabel(rel) {
+        if (!rel) return "";
+        return isEn() ? (i18nIdx()?.taxonomy?.relation_types?.[rel.id] || rel.label) : rel.label;
+      }
+      function locEraRange(era) {
+        if (!era) return "";
+        return isEn() ? (i18nIdx()?.taxonomy?.eras?.[era.id]?.range_label || era.range_label) : era.range_label;
+      }
+      function fmtYearTickLoc(yr) {
+        if (isEn()) return yr < 0 ? `${Math.abs(yr)} BCE` : String(yr);
+        return yr < 0 ? `前 ${Math.abs(yr)}` : String(yr);
+      }
+
+      function applyStaticI18n() {
+        document.documentElement.lang = isEn() ? "en" : "zh-CN";
+        const langBtn = document.getElementById("btnLang");
+        if (langBtn) langBtn.textContent = isEn() ? "中文" : "EN";
+        const tabMap = {
+          tabTimeline: t("tabTimeline"),
+          tabCosmos: t("tabCosmos"),
+          tabGraph: t("tabGraph"),
+          tabDirectory: t("tabDirectory"),
+        };
+        Object.entries(tabMap).forEach(([id, txt]) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = txt;
+        });
+        document.querySelectorAll(".mobile-tab").forEach((btn) => {
+          const v = btn.dataset.view;
+          if (v === "timeline") btn.textContent = t("tabTimeline");
+          else if (v === "cosmos") btn.textContent = t("tabCosmos");
+          else if (v === "graph") btn.textContent = t("tabGraphMob");
+          else if (v === "directory") btn.textContent = t("tabDirectory");
+        });
+        const si = document.getElementById("searchInput");
+        if (si) si.placeholder = t("searchPlaceholder");
+        const fpBtn = document.getElementById("btnFilterPopover");
+        if (fpBtn) {
+          const badge = document.getElementById("filterBadge");
+          const badgeHtml = badge ? badge.outerHTML : '<span class="filter-badge" id="filterBadge" style="display:none;">0</span>';
+          fpBtn.innerHTML = `${t("btnFilter")} ${badgeHtml}`;
+        }
+        const setTxt = (id, txt) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = txt;
+        };
+        setTxt("btnPathFinder", t("btnPath"));
+        setTxt("btnPathWithPrev", t("btnPath"));
+        setTxt("btnCopyCite", t("btnCite"));
+        setTxt("btnCloseMobileDrawer", t("btnClose"));
+        setTxt("pathModalTitle", t("pathModalTitle"));
+        setTxt("pathDirectedLabel", t("pathDirected"));
+        setTxt("btnRunPath", t("pathRun"));
+        setTxt("guideModalTitle", t("guideModalTitle"));
+        setTxt("btnCloseLightbox", t("btnCloseEsc"));
+        document.querySelectorAll("[data-close-modal]").forEach((b) => {
+          b.textContent = t("btnClose");
+        });
+      }
+
       function showToast(msg) {
         const el = document.getElementById("toast");
         el.textContent = msg;
@@ -2566,12 +3020,23 @@
 
       function getEraTitleForDisc(era, discId) {
         if (!era) return "";
+        if (isEn()) {
+          const ev = i18nIdx()?.taxonomy?.eras?.[era.id];
+          if (ev) {
+            if (!discId || discId === "all") return ev.global_title || ev.title;
+            return (ev.discipline_titles && ev.discipline_titles[discId]) || ev.global_title || ev.title;
+          }
+        }
         if (!discId || discId === "all") return era.global_title || era.title;
         return (era.discipline_titles && era.discipline_titles[discId]) || era.global_title || era.title;
       }
 
       function getEraBoundaryNoteForDisc(era, discId) {
         if (!era) return "";
+        if (isEn()) {
+          const ev = i18nIdx()?.taxonomy?.eras?.[era.id];
+          if (ev && ev.boundary_note) return ev.boundary_note;
+        }
         const key = discId || "all";
         return (
           (era.discipline_boundary_notes && era.discipline_boundary_notes[key]) ||
@@ -2613,6 +3078,7 @@
           params.set("discipline", state.disciplineId);
           params.set("era", state.eraId);
           if (state.timelineDensity !== "auto") params.set("density", state.timelineDensity);
+          if (state.lang && state.lang !== "zh") params.set("lang", state.lang);
           if (state.selectedId) params.set("node", state.selectedId);
           const next = window.location.pathname + "?" + params.toString();
           window.history.replaceState(null, "", next);
@@ -2622,6 +3088,8 @@
       function loadFromUrl() {
         try {
           const params = new URLSearchParams(window.location.search);
+          const lg = params.get("lang");
+          if (lg === "en" || lg === "zh") { state.lang = lg; localStorage.setItem("phyhist_lang", lg); }
           const v = params.get("view");
           if (v === "timeline") state.mainView = "timeline";
           else if (v === "cosmos") state.mainView = "cosmos";
@@ -2778,14 +3246,14 @@
 
       function renderHeaderStats() {
         const disc = DISC_MAP.get(state.disciplineId);
-        const brandTitle = TAX.platform_title || "科学发展史工作台";
-        const shortBrand = "科学发展史工作台";
+        const brandTitle = t("brandFull");
+        const shortBrand = t("brandShort");
         const titleEl = document.getElementById("brandTitle");
         if (titleEl) titleEl.textContent = shortBrand;
         document.title =
           state.disciplineId === "all"
             ? brandTitle
-            : `${shortBrand} · ${disc?.label || ""}`;
+            : `${shortBrand} · ${locDiscLabel(disc)}`;
       }
 
       function renderDisciplineRibbon() {
@@ -2793,18 +3261,18 @@
         if (!sel) return;
         const allOpt =
           ACTIVE_DISCIPLINES.length >= 2
-            ? `<option value="all">🌐 全科学史 (${IDX.stats.node_count})</option>`
+            ? `<option value="all">🌐 ${escapeHtml(t("allSciences"))} (${IDX.stats.node_count})</option>`
             : "";
         const activeOpts = (TAX.disciplines || [])
           .filter((d) => d.status === "active")
-          .map((d) => `<option value="${d.id}">${escapeHtml(d.icon || "📚")} ${escapeHtml(d.label)} (${d.node_count || 0})</option>`)
+          .map((d) => `<option value="${d.id}">${escapeHtml(d.icon || "📚")} ${escapeHtml(locDiscLabel(d))} (${d.node_count || 0})</option>`)
           .join("");
         const plannedOpts = (TAX.disciplines || [])
           .filter((d) => d.status !== "active")
-          .map((d) => `<option value="${d.id}">${escapeHtml(d.icon || "📚")} ${escapeHtml(d.label)}（规划中）</option>`)
+          .map((d) => `<option value="${d.id}">${escapeHtml(d.icon || "📚")} ${escapeHtml(locDiscLabel(d))} (${escapeHtml(t("plannedTag"))})</option>`)
           .join("");
 
-        sel.innerHTML = allOpt + activeOpts + (plannedOpts ? `<optgroup label="预留扩展板块">${plannedOpts}</optgroup>` : "");
+        sel.innerHTML = allOpt + activeOpts + (plannedOpts ? `<optgroup label="${escapeHtml(t("reservedGroup"))}">${plannedOpts}</optgroup>` : "");
         sel.value = state.disciplineId;
 
         if (!sel.dataset.wired) {
@@ -2850,6 +3318,12 @@
       function shortEraLabel(era, discId) {
         if (!era) return "";
         const key = discId || "all";
+        if (isEn()) {
+          const ev = i18nIdx()?.taxonomy?.eras?.[era.id];
+          if (ev?.short_titles?.[key]) return ev.short_titles[key];
+          if (ev?.short_titles?.all) return ev.short_titles.all;
+          if (ev?.title) return ev.title;
+        }
         if (era.short_titles && era.short_titles[key]) return era.short_titles[key];
         if (era.short_titles && era.short_titles.all) return era.short_titles.all;
         if (discId && discId !== "physics" && discId !== "all" && era.discipline_titles && era.discipline_titles[discId]) {
@@ -2862,8 +3336,8 @@
         const el = document.getElementById("eraRibbon");
         const discNodes = getDisciplineNodes();
         const activeCount = TAX.eras.filter((e) => e.status === "active").length;
-        const allChip = `<button class="era-chip ${state.eraId === "all" ? "active" : ""}" data-era="all" title="全史全景（远古–2025 · 串联 ${activeCount} 时代 · 共 ${discNodes.length} 实体）">
-          <span>全史全景</span>
+        const allChip = `<button class="era-chip ${state.eraId === "all" ? "active" : ""}" data-era="all" title="${escapeHtml(t("allEras"))} (${discNodes.length} ${escapeHtml(t("itemsUnit"))})">
+          <span>${escapeHtml(t("allEras"))}</span>
         </button>`;
         const eraChips = TAX.eras
           .map((e) => {
@@ -2924,7 +3398,7 @@
           .map((k) => {
             const cnt = discNodes.filter((n) => n.node_kind === k.id).length;
             const checked = state.activeKinds.has(k.id) ? "checked" : "";
-            return `<label class="fp-check"><input type="checkbox" data-fp-kind="${k.id}" ${checked}><span class="pill-dot" style="background:${k.color}"></span><span>${escapeHtml(k.label)} (${cnt})</span></label>`;
+            return `<label class="fp-check"><input type="checkbox" data-fp-kind="${k.id}" ${checked}><span class="pill-dot" style="background:${k.color}"></span><span>${escapeHtml(locKindLabel(k))} (${cnt})</span></label>`;
           })
           .join("");
 
@@ -2933,35 +3407,35 @@
         );
         const sciImps = availableImpacts
           .filter((d) => d.group === "science")
-          .map((d) => `<option value="${d.id}" ${state.activeImpact === d.id ? "selected" : ""}>${escapeHtml(d.label)}</option>`)
+          .map((d) => `<option value="${d.id}" ${state.activeImpact === d.id ? "selected" : ""}>${escapeHtml(locImpactLabel(d))}</option>`)
           .join("");
         const extImps = availableImpacts
           .filter((d) => d.group !== "science")
-          .map((d) => `<option value="${d.id}" ${state.activeImpact === d.id ? "selected" : ""}>${escapeHtml(d.label)}</option>`)
+          .map((d) => `<option value="${d.id}" ${state.activeImpact === d.id ? "selected" : ""}>${escapeHtml(locImpactLabel(d))}</option>`)
           .join("");
         const impOpts =
-          '<option value="all">全部影响域</option>' +
-          (sciImps ? `<optgroup label="基础科学交叉">${sciImps}</optgroup>` : "") +
-          (extImps ? `<optgroup label="工程、医学与人文外溢">${extImps}</optgroup>` : "");
+          `<option value="all">${escapeHtml(t("fpAllImpacts"))}</option>` +
+          (sciImps ? `<optgroup label="${escapeHtml(t("fpSciGroup"))}">${sciImps}</optgroup>` : "") +
+          (extImps ? `<optgroup label="${escapeHtml(t("fpExtGroup"))}">${extImps}</optgroup>` : "");
 
-        const regOpts = ['<option value="all">全部地域</option>']
+        const regOpts = [`<option value="all">${escapeHtml(t("fpAllRegions"))}</option>`]
           .concat(
             TAX.regions.map(
-              (r) => `<option value="${r.id}" ${state.activeRegion === r.id ? "selected" : ""}>${escapeHtml(r.label)}</option>`
+              (r) => `<option value="${r.id}" ${state.activeRegion === r.id ? "selected" : ""}>${escapeHtml(locRegionLabel(r))}</option>`
             )
           )
           .join("");
 
         const groupOpts = `
-          <option value="kind" ${state.timelineGroup === "kind" ? "selected" : ""}>主干三层 + 补充</option>
-          <option value="impact" ${state.timelineGroup === "impact" ? "selected" : ""}>按影响域分组</option>
-          ${ACTIVE_DISCIPLINES.length >= 2 ? `<option value="discipline" ${state.timelineGroup === "discipline" ? "selected" : ""}>按学科板块</option>` : ""}
+          <option value="kind" ${state.timelineGroup === "kind" ? "selected" : ""}>${escapeHtml(t("fpGroupKind"))}</option>
+          <option value="impact" ${state.timelineGroup === "impact" ? "selected" : ""}>${escapeHtml(t("fpGroupImpact"))}</option>
+          ${ACTIVE_DISCIPLINES.length >= 2 ? `<option value="discipline" ${state.timelineGroup === "discipline" ? "selected" : ""}>${escapeHtml(t("fpGroupDisc"))}</option>` : ""}
         `;
 
         const relChks = [
-          { id: "lineage", label: "主脉络演化", color: "#1d4ed8" },
-          { id: "radiation", label: "跨领域辐射", color: "#be123c" },
-          { id: "parallel", label: "论争与平行", color: "#9333ea" },
+          { id: "lineage", label: t("relLineage"), color: "#1d4ed8" },
+          { id: "radiation", label: t("relRadiation"), color: "#be123c" },
+          { id: "parallel", label: t("relParallel"), color: "#9333ea" },
         ]
           .map(
             (g) => `<label class="fp-check"><input type="checkbox" data-fp-rel="${g.id}" ${state.activeRelGroups.has(g.id) ? "checked" : ""}><span class="pill-dot" style="background:${g.color}"></span><span>${g.label}</span></label>`
@@ -2971,49 +3445,49 @@
         const forceBlock =
           state.mainView === "graph" && state.graphSubView === "force"
             ? `<div class="fp-section">
-                <div class="fp-title">力导向参数</div>
+                <div class="fp-title">${escapeHtml(t("fpForceTitle"))}</div>
                 <div class="fp-row">
-                  <label class="fp-field">节点斥力 <input type="range" id="repulsionSlider" min="90" max="420" value="${state.forceRepulsion}"></label>
-                  <label class="fp-field">连边距离 <input type="range" id="distanceSlider" min="60" max="220" value="${state.forceDistance}"></label>
+                  <label class="fp-field">${escapeHtml(t("fpRepulsion"))} <input type="range" id="repulsionSlider" min="90" max="420" value="${state.forceRepulsion}"></label>
+                  <label class="fp-field">${escapeHtml(t("fpDistance"))} <input type="range" id="distanceSlider" min="60" max="220" value="${state.forceDistance}"></label>
                 </div>
               </div>`
             : "";
 
         pop.innerHTML = `
           <div class="fp-section">
-            <div class="fp-title">实体类型</div>
+            <div class="fp-title">${escapeHtml(t("fpEntityKinds"))}</div>
             <div class="fp-grid">${kindChks}</div>
           </div>
           <div class="fp-section">
-            <div class="fp-title">影响域与地域</div>
+            <div class="fp-title">${escapeHtml(t("fpImpactRegion"))}</div>
             <div class="fp-row">
-              <label class="fp-field">跨领域影响 <select id="fpImpactSelect" class="select-sm">${impOpts}</select></label>
-              <label class="fp-field">地域传统 <select id="fpRegionSelect" class="select-sm">${regOpts}</select></label>
+              <label class="fp-field">${escapeHtml(t("fpImpactLabel"))} <select id="fpImpactSelect" class="select-sm">${impOpts}</select></label>
+              <label class="fp-field">${escapeHtml(t("fpRegionLabel"))} <select id="fpRegionSelect" class="select-sm">${regOpts}</select></label>
             </div>
           </div>
           <div class="fp-section">
-            <div class="fp-title">泳道与关联显示</div>
+            <div class="fp-title">${escapeHtml(t("fpLanesTitle"))}</div>
             <div class="fp-row" style="margin-bottom:8px;">
-              <label class="fp-field">泳道分组
+              <label class="fp-field">${escapeHtml(t("fpLaneGroup"))}
                 <select id="fpGroupSelect" class="select-sm">${groupOpts}</select>
               </label>
-              <label class="fp-field">时间刻度
+              <label class="fp-field">${escapeHtml(t("fpScaleMode"))}
                 <select id="fpScaleSelect" class="select-sm">
-                  <option value="elastic" ${state.timelineScaleMode === "elastic" ? "selected" : ""}>弹性密度</option>
-                  <option value="linear" ${state.timelineScaleMode === "linear" ? "selected" : ""}>线性年代</option>
+                  <option value="elastic" ${state.timelineScaleMode === "elastic" ? "selected" : ""}>${escapeHtml(t("fpScaleElastic"))}</option>
+                  <option value="linear" ${state.timelineScaleMode === "linear" ? "selected" : ""}>${escapeHtml(t("fpScaleLinear"))}</option>
                 </select>
               </label>
             </div>
             <div class="fp-grid">
-              <label class="fp-check"><input type="checkbox" id="fpSuppChk" ${state.showSupplementaryLanes ? "checked" : ""}><span>展开补充泳道</span></label>
-              <label class="fp-check"><input type="checkbox" id="fpLinesChk" ${state.timelineShowLines ? "checked" : ""}><span>显示脉络连线</span></label>
+              <label class="fp-check"><input type="checkbox" id="fpSuppChk" ${state.showSupplementaryLanes ? "checked" : ""}><span>${escapeHtml(t("fpShowSupp"))}</span></label>
+              <label class="fp-check"><input type="checkbox" id="fpLinesChk" ${state.timelineShowLines ? "checked" : ""}><span>${escapeHtml(t("fpShowLines"))}</span></label>
               ${relChks}
             </div>
           </div>
           ${forceBlock}
           <div class="fp-footer">
-            <button class="btn btn-xs" id="btnResetFilters">重置筛选</button>
-            <button class="btn primary btn-xs" id="btnCloseFilterPopover">完成</button>
+            <button class="btn btn-xs" id="btnResetFilters">${escapeHtml(t("fpReset"))}</button>
+            <button class="btn primary btn-xs" id="btnCloseFilterPopover">${escapeHtml(t("fpDone"))}</button>
           </div>
         `;
 
@@ -3110,28 +3584,28 @@
         const activeFilterCnt = countActiveFilters();
         const quickResetBtn =
           activeFilterCnt > 0
-            ? `<button class="btn btn-xs active-pill" id="btnQuickReset" title="清空筛选条件">× 清除</button>`
+            ? `<button class="btn btn-xs active-pill" id="btnQuickReset">${escapeHtml(t("clearFilter"))}</button>`
             : "";
-        const countTag = `<span class="nav-count">${visibleCount} 项</span>`;
+        const countTag = `<span class="nav-count">${visibleCount} ${escapeHtml(t("itemsUnit"))}</span>`;
 
         if (state.mainView === "timeline") {
           const effTier = getEffectiveTier(getFilteredNodes());
-          const dLabelMap = { 1: "主干", 2: "核心", 3: "全部" };
+          const dLabelMap = { 1: t("density1"), 2: t("density2"), 3: t("density3") };
           const dBtns = [1, 2, 3]
             .map(
-              (t) =>
-                `<button class="density-btn ${effTier === t ? "active" : ""}" data-density="${t}" title="切换信息密度：${dLabelMap[t]}">${dLabelMap[t]}</button>`
+              (lvl) =>
+                `<button class="density-btn ${effTier === lvl ? "active" : ""}" data-density="${lvl}">${escapeHtml(dLabelMap[lvl])}</button>`
             )
             .join("");
           tb.innerHTML = `
             ${quickResetBtn}
-            <span class="nav-count" id="navCountTag">${visibleCount} 项</span>
-            <div class="density-group" title="按重要度分级显示：主干(L1) / 核心(L2) / 全部(L3)">${dBtns}</div>
+            <span class="nav-count" id="navCountTag">${visibleCount} ${escapeHtml(t("itemsUnit"))}</span>
+            <div class="density-group">${dBtns}</div>
             <div class="zoom-group">
-              <button class="btn btn-xs" id="tlZoomOut" title="缩小">−</button>
+              <button class="btn btn-xs" id="tlZoomOut">−</button>
               <span id="tlZoomVal" style="font-size:11.5px;min-width:34px;text-align:center;">${Math.round(state.timelineZoom * 100)}%</span>
-              <button class="btn btn-xs" id="tlZoomIn" title="放大">+</button>
-              <button class="btn btn-xs" id="tlZoomFit" title="适应视口宽度">适应</button>
+              <button class="btn btn-xs" id="tlZoomIn">+</button>
+              <button class="btn btn-xs" id="tlZoomFit">${escapeHtml(t("fitBtn"))}</button>
             </div>
           `;
           tb.querySelectorAll("[data-density]").forEach((btn) => {
@@ -3160,18 +3634,18 @@
         } else if (state.mainView === "cosmos") {
           tb.innerHTML = `
             ${quickResetBtn}
-            <span class="nav-count">${visibleCount} 颗星辰</span>
+            <span class="nav-count">${visibleCount} ${escapeHtml(t("starsUnit"))}</span>
           `;
         } else if (state.mainView === "graph") {
           const forceBtns =
             state.graphSubView === "force"
-              ? `<button class="btn btn-xs" id="btnForceFit">居中</button><button class="btn btn-xs" id="btnForceReset">重排</button>`
+              ? `<button class="btn btn-xs" id="btnForceFit">${escapeHtml(t("centerBtn"))}</button><button class="btn btn-xs" id="btnForceReset">${escapeHtml(t("relayoutBtn"))}</button>`
               : "";
           tb.innerHTML = `
             ${quickResetBtn}
             ${countTag}
-            <button class="btn btn-xs ${state.graphSubView === "focus" ? "active-pill" : ""}" data-gsub="focus">聚焦</button>
-            <button class="btn btn-xs ${state.graphSubView === "force" ? "active-pill" : ""}" data-gsub="force">力导向</button>
+            <button class="btn btn-xs ${state.graphSubView === "focus" ? "active-pill" : ""}" data-gsub="focus">${escapeHtml(t("focusBtn"))}</button>
+            <button class="btn btn-xs ${state.graphSubView === "force" ? "active-pill" : ""}" data-gsub="force">${escapeHtml(t("forceBtn"))}</button>
             ${forceBtns}
           `;
           tb.querySelectorAll("[data-gsub]").forEach((b) =>
@@ -3187,10 +3661,10 @@
             ${quickResetBtn}
             ${countTag}
             <select id="dirSortSelect" class="select-sm" style="padding:2px 6px;font-size:11.5px;">
-              <option value="year_asc" ${state.dirSort === "year_asc" ? "selected" : ""}>按年代升序</option>
-              <option value="year_desc" ${state.dirSort === "year_desc" ? "selected" : ""}>按年代降序</option>
-              <option value="degree_desc" ${state.dirSort === "degree_desc" ? "selected" : ""}>按关联度降序</option>
-              <option value="kind" ${state.dirSort === "kind" ? "selected" : ""}>按实体类型</option>
+              <option value="year_asc" ${state.dirSort === "year_asc" ? "selected" : ""}>${escapeHtml(t("sortYearAsc"))}</option>
+              <option value="year_desc" ${state.dirSort === "year_desc" ? "selected" : ""}>${escapeHtml(t("sortYearDesc"))}</option>
+              <option value="degree_desc" ${state.dirSort === "degree_desc" ? "selected" : ""}>${escapeHtml(t("sortDegreeDesc"))}</option>
+              <option value="kind" ${state.dirSort === "kind" ? "selected" : ""}>${escapeHtml(t("sortKind"))}</option>
             </select>
           `;
           document.getElementById("dirSortSelect").addEventListener("change", (ev) => {
@@ -3218,15 +3692,15 @@
         const card = document.getElementById("tlHoverCard");
         if (!card || !node) return;
         const kind = KIND_MAP.get(node.node_kind);
-        const tierLabel = node.importance_tier === 1 ? "L1 主干" : node.importance_tier === 2 ? "L2 核心" : "L3 扩展";
+        const tierLabel = node.importance_tier === 1 ? t("tier1") : node.importance_tier === 2 ? t("tier2") : t("tier3");
         card.innerHTML = `
           <div class="tl-hover-meta">
-            <span>${escapeHtml(node.year_display.split("（")[0])} · ${escapeHtml(kind?.label || node.node_kind)}</span>
-            <span style="color:var(--primary);font-weight:600;">${tierLabel} · ${node.degree} 关联</span>
+            <span>${escapeHtml(locShortYear(node))} · ${escapeHtml(locKindLabel(kind) || node.node_kind)}</span>
+            <span style="color:var(--primary);font-weight:600;">${escapeHtml(tierLabel)} · ${node.degree} ${escapeHtml(t("linksWord"))}</span>
           </div>
-          <div class="tl-hover-title">${escapeHtml(node.title)}</div>
-          <div class="tl-hover-en">${escapeHtml(node.english_title)}</div>
-          <div class="tl-hover-summary">${escapeHtml(node.summary)}</div>
+          <div class="tl-hover-title">${escapeHtml(locTitle(node))}</div>
+          <div class="tl-hover-en">${escapeHtml(locSubTitle(node))}</div>
+          <div class="tl-hover-summary">${escapeHtml(locSummary(node))}</div>
         `;
         positionTlHoverCard(ev);
         card.classList.add("open");
@@ -3527,9 +4001,9 @@
                         <span>${escapeHtml(node.year_display.split("（")[0])} · ${escapeHtml(kind.label)}${escapeHtml(regionTag)}</span>
                         ${dots}
                       </div>
-                      <div style="font-weight:700;font-size:14px;color:var(--text);margin-top:2px;">${escapeHtml(node.title)}</div>
-                      <div style="font-size:11.5px;color:var(--text-faint);">${escapeHtml(node.english_title)}</div>
-                      <div class="mobile-tl-summary">${escapeHtml(node.summary)}</div>
+                      <div style="font-weight:700;font-size:14px;color:var(--text);margin-top:2px;">${escapeHtml(locTitle(node))}</div>
+                      <div style="font-size:11.5px;color:var(--text-faint);">${escapeHtml(locSubTitle(node))}</div>
+                      <div class="mobile-tl-summary">${escapeHtml(locSummary(node))}</div>
                     </div>
                   </article>`;
                 })
@@ -3600,7 +4074,7 @@
             if (items.length) {
               lanes.push({
                 id: k.id,
-                title: `${k.icon} ${k.label}`,
+                title: `${k.icon} ${locKindLabel(k)}`,
                 tier: "primary",
                 color: k.color,
                 items,
@@ -3616,7 +4090,7 @@
               suppCountHidden += items.length;
               suppLanes.push({
                 id: k.id,
-                title: `${k.icon} ${k.label}`,
+                title: `${k.icon} ${locKindLabel(k)}`,
                 tier: "supplementary",
                 color: k.color,
                 items,
@@ -3644,7 +4118,7 @@
             if (items.length) {
               lanes.push({
                 id: d.id,
-                title: `${d.icon || "📚"} ${d.label}`,
+                title: `${d.icon || "📚"} ${locDiscLabel(d)}`,
                 tier: "primary",
                 color: d.color,
                 items,
@@ -3658,7 +4132,7 @@
             if (items.length) {
               lanes.push({
                 id: d.id,
-                title: d.label,
+                title: locImpactLabel(d),
                 tier: "primary",
                 color: d.color,
                 items,
@@ -3670,7 +4144,7 @@
           if (internalItems.length) {
             lanes.push({
               id: "_internal",
-              title: "学科内部基础",
+              title: t("internalBase"),
               tier: "primary",
               color: "#475569",
               items: internalItems,
@@ -3911,7 +4385,7 @@
         });
 
         const totalH = Math.max(curTop, 320);
-        const fmtYearTick = (yr) => (yr < 0 ? `前 ${Math.abs(yr)}` : String(yr));
+        const fmtYearTick = fmtYearTickLoc;
 
         let ticks = [];
         let eraBandsHtml = "";
@@ -3920,7 +4394,7 @@
             const segTitle = getEraTitleForDisc(seg.era, state.disciplineId);
             return `<div class="axis-era-band ${i % 2 === 1 ? "alt" : ""}" data-jump-era="${seg.era.id}" style="left:${seg.x}px;width:${seg.w}px;" title="点击精读「${escapeHtml(segTitle)}（${escapeHtml(seg.era.range_label)}）」">
               <span>${escapeHtml(segTitle)}</span>
-              <span class="axis-era-range">${escapeHtml(seg.era.range_label)}</span>
+              <span class="axis-era-range">${escapeHtml(locEraRange(seg.era))}</span>
             </div>`;
           });
           eraBandsHtml = segList
@@ -3944,7 +4418,7 @@
           }
           majorYears.forEach((my, idx) => {
             const x = majorXs[idx];
-            ticks.push(`<div class="axis-tick major" style="left:${x}px;background:var(--surface);z-index:2;padding-right:4px;">${fmtYearTick(my)} 界标</div>`);
+            ticks.push(`<div class="axis-tick major" style="left:${x}px;background:var(--surface);z-index:2;padding-right:4px;">${fmtYearTick(my)}${escapeHtml(t("landmarkSuffix"))}</div>`);
           });
         }
 
@@ -3952,12 +4426,12 @@
           .map((l) => {
             if (l.isDivider) {
               return `<div class="lane-label-box lane-divider" data-toggle-supp="1" style="height:${l.height}px;" title="点击展开或收起补充泳道">
-                <span>${state.showSupplementaryLanes ? "▾ 补充层" : "▸ 补充层"}</span>
+                <span>${escapeHtml(state.showSupplementaryLanes ? t("suppLayerOpen") : t("suppLayerClosed"))}</span>
               </div>`;
             }
             const cleanTitle = l.title.replace(/^[^\u4e00-\u9fffA-Za-z0-9]+/, "").trim();
             const visCnt = l.renderItems.reduce((acc, it) => acc + (it.isCluster ? 0 : 1), 0);
-            const subLabel = visCnt < l.items.length ? `${visCnt}/${l.items.length} 项` : `${l.items.length} 项`;
+            const subLabel = visCnt < l.items.length ? `${visCnt}/${l.items.length} ${t("itemsUnit")}` : `${l.items.length} ${t("itemsUnit")}`;
             return `<div class="lane-label-box tier-${l.tier}" style="height:${l.height}px;">
               <div class="lane-label-title" style="color:${l.color}">${escapeHtml(cleanTitle)}</div>
               <div class="lane-label-sub">${subLabel}</div>
@@ -3969,7 +4443,7 @@
           .map((l, i) => {
             if (l.isDivider) {
               return `<div class="tl-sep-band" data-toggle-supp="1" style="top:${l.top}px;height:${l.height}px;">
-                <span>${state.showSupplementaryLanes ? "▾ 收起补充信息" : "▸ 展开补充信息"}（关键事件与跨领域影响 · ${l.count}）</span>
+                <span>${escapeHtml(state.showSupplementaryLanes ? t("suppBandOpen") : t("suppBandClosed"))} (${escapeHtml(t("suppBandSub"))} · ${l.count})</span>
               </div>`;
             }
             return `<div class="lane-band tier-${l.tier} ${i % 2 === 1 ? "alt" : ""}" style="top:${l.top}px;height:${l.height}px;"></div>`;
@@ -3984,7 +4458,7 @@
                 const topSample = item.items[0]?.title || "";
                 const pillTip = `点击原地展开该时段聚合的 ${item.count} 个实体（含 ${topSample} 等）`;
                 return `<button class="tl-cluster-pill" data-cluster-key="${escapeHtml(item.clusterKey)}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;" title="${escapeHtml(pillTip)}">
-                  <span>+${item.count} 项展开</span>
+                  <span>+${item.count} ${escapeHtml(t("clusterExpand"))}</span>
                 </button>`;
               }
               const node = item.node;
@@ -4006,11 +4480,11 @@
                 ${thumbHtml}
                 <div class="tl-card-main">
                   <div class="tl-card-top">
-                    <span>${l1Mark}${escapeHtml(node.year_display.split("（")[0])}${escapeHtml(regionTag)}</span>
+                    <span>${l1Mark}${escapeHtml(locShortYear(node))}${escapeHtml(regionTag)}</span>
                     ${impactDots}
                   </div>
-                  <div class="tl-card-title" title="${escapeHtml(node.title)}">${escapeHtml(node.title)}</div>
-                  ${!isCompact && l.tier === "primary" ? `<div class="tl-card-en" title="${escapeHtml(node.english_title)}">${escapeHtml(node.english_title)}</div>` : ""}
+                  <div class="tl-card-title" title="${escapeHtml(locTitle(node))}">${escapeHtml(locTitle(node))}</div>
+                  ${!isCompact && l.tier === "primary" ? `<div class="tl-card-en" title="${escapeHtml(locSubTitle(node))}">${escapeHtml(locSubTitle(node))}</div>` : ""}
                 </div>
               </div>`;
             })
@@ -4020,7 +4494,7 @@
         host.innerHTML = `
           <div class="timeline-outer" style="width:${canvasW + 118}px;">
             <div class="timeline-header-row">
-              <div class="timeline-corner">泳道 / 年代</div>
+              <div class="timeline-corner">${escapeHtml(t("laneCorner"))}</div>
               <div class="timeline-axis" style="width:${canvasW}px;">${ticks.join("")}</div>
             </div>
             <div class="timeline-body">
@@ -4191,20 +4665,21 @@
         function renderSideCard(item, side) {
           const k = KIND_MAP.get(item.peer.node_kind);
           const rel = REL_MAP.get(item.edge.relation_type);
+          const eLoc = locEdge(item.edge);
           const thumbHtml = item.peer.thumb
-            ? `<img class="focus-thumb-mini" src="${escapeHtml(item.peer.thumb.src)}" alt="${escapeHtml(item.peer.title)}" loading="lazy" />`
+            ? `<img class="focus-thumb-mini" src="${escapeHtml(item.peer.thumb.src)}" alt="${escapeHtml(locTitle(item.peer))}" loading="lazy" />`
             : "";
           return `<div class="focus-node-card" data-focus-jump="${item.peer.id}" data-side="${side}" style="border-left-color:${k.color};">
-            <span class="rel-badge" style="background:${rel.color}18;color:${rel.color};">${escapeHtml(rel.label)} · ${escapeHtml(item.edge.label)}</span>
+            <span class="rel-badge" style="background:${rel.color}18;color:${rel.color};">${escapeHtml(locRelLabel(rel))} · ${escapeHtml(eLoc.label)}</span>
             <div style="display:flex;align-items:center;gap:8px;margin-top:2px;">
               ${thumbHtml}
               <div style="min-width:0;flex:1;">
-                <div style="font-weight:700;font-size:13.5px;">${k.icon} ${escapeHtml(item.peer.title)}</div>
-                <div style="font-size:11px;color:var(--text-muted);">${escapeHtml(item.peer.english_title)}</div>
-                <div style="font-size:11px;color:var(--text-faint);">${escapeHtml(item.peer.year_display)}</div>
+                <div style="font-weight:700;font-size:13.5px;">${k.icon} ${escapeHtml(locTitle(item.peer))}</div>
+                <div style="font-size:11px;color:var(--text-muted);">${escapeHtml(locSubTitle(item.peer))}</div>
+                <div style="font-size:11px;color:var(--text-faint);">${escapeHtml(locYear(item.peer))}</div>
               </div>
             </div>
-            <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">${escapeHtml(item.edge.note)}</div>
+            <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">${escapeHtml(eLoc.note)}</div>
           </div>`;
         }
 
@@ -4226,38 +4701,38 @@
             <svg class="focus-svg" id="focusSvg"></svg>
             <div class="focus-grid">
               <div class="focus-col">
-                <div class="focus-col-title"><span>⬅ 前置渊源与提出者</span><span>${upstream.length}</span></div>
-                ${upstream.length ? upstream.map((i) => renderSideCard(i, "left")).join("") : '<div class="meta-chip">当前筛选下无上游节点</div>'}
+                <div class="focus-col-title"><span>${escapeHtml(t("focusUpstream"))}</span><span>${upstream.length}</span></div>
+                ${upstream.length ? upstream.map((i) => renderSideCard(i, "left")).join("") : `<div class="meta-chip">${escapeHtml(t("focusNoUp"))}</div>`}
               </div>
 
               <div class="focus-col focus-col-center">
-                <div class="focus-col-title"><span>◎ 当前聚焦实体</span><span>${escapeHtml(focusKind.label)}</span></div>
+                <div class="focus-col-title"><span>${escapeHtml(t("focusCenter"))}</span><span>${escapeHtml(locKindLabel(focusKind))}</span></div>
                 <div class="focus-center-card" id="focusCenterCard">
                   <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-                    <span class="kind-badge" style="background:${focusKind.bg};color:${focusKind.color};">${focusKind.icon} ${escapeHtml(focusKind.label)}</span>
-                    <span style="font-size:12px;color:var(--text-faint);">${escapeHtml(focusNode.year_display)}</span>
+                    <span class="kind-badge" style="background:${focusKind.bg};color:${focusKind.color};">${focusKind.icon} ${escapeHtml(locKindLabel(focusKind))}</span>
+                    <span style="font-size:12px;color:var(--text-faint);">${escapeHtml(locYear(focusNode))}</span>
                   </div>
-                  <h3 style="margin:8px 0 2px;font-family:var(--font-serif);font-size:18px;">${escapeHtml(focusNode.title)}</h3>
-                  <div style="font-size:12px;color:var(--text-faint);margin-bottom:6px;">${escapeHtml(focusNode.english_title)}</div>
+                  <h3 style="margin:8px 0 2px;font-family:var(--font-serif);font-size:18px;">${escapeHtml(locTitle(focusNode))}</h3>
+                  <div style="font-size:12px;color:var(--text-faint);margin-bottom:6px;">${escapeHtml(locSubTitle(focusNode))}</div>
                   ${centerThumbHtml}
-                  <p style="margin:0 0 10px;font-size:13px;line-height:1.6;">${escapeHtml(focusNode.summary)}</p>
+                  <p style="margin:0 0 10px;font-size:13px;line-height:1.6;">${escapeHtml(locSummary(focusNode))}</p>
                   <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;">${impactPills}</div>
                   <div style="display:flex;gap:6px;flex-wrap:wrap;">
-                    <button class="btn" id="btnLocateInTimeline">⏳ 在时间脉络中定位</button>
+                    <button class="btn" id="btnLocateInTimeline">${escapeHtml(t("locateTimeline"))}</button>
                   </div>
                 </div>
               </div>
 
               <div class="focus-col">
-                <div class="focus-col-title"><span>➡ 后续衍生与跨领域辐射</span><span>${downstream.length}</span></div>
-                ${downstream.length ? downstream.map((i) => renderSideCard(i, "right")).join("") : '<div class="meta-chip">当前筛选下无下游节点</div>'}
+                <div class="focus-col-title"><span>${escapeHtml(t("focusDownstream"))}</span><span>${downstream.length}</span></div>
+                ${downstream.length ? downstream.map((i) => renderSideCard(i, "right")).join("") : `<div class="meta-chip">${escapeHtml(t("focusNoDown"))}</div>`}
               </div>
             </div>
 
             ${
               parallels.length
                 ? `<div class="focus-parallel-zone" id="focusParallelZone">
-                    <div style="font-weight:700;font-size:12.5px;color:#7e22ce;">⇄ 学术论争、优先权争议与同期平行呼应（${parallels.length}）</div>
+                    <div style="font-weight:700;font-size:12.5px;color:#7e22ce;">${escapeHtml(t("focusParallel"))} (${parallels.length})</div>
                     <div class="focus-parallel-grid">${parallels.map((i) => renderSideCard(i, "bottom")).join("")}</div>
                   </div>`
                 : ""
@@ -4358,7 +4833,7 @@
               impact: "#fb7185",
             };
             const isSci = k.id === "scientist";
-            return `<span class="cosmos-leg-item" style="${isSci ? "color:#ffffff;font-weight:700;" : ""}"><span class="cosmos-leg-dot" style="background:${cMap[k.id] || k.color};box-shadow:0 0 ${isSci ? 9 : 5}px ${cMap[k.id] || k.color};${isSci ? "width:10px;height:10px;" : ""}"></span>${escapeHtml(k.label)}${isSci ? " ★" : ""}</span>`;
+            return `<span class="cosmos-leg-item" style="${isSci ? "color:#ffffff;font-weight:700;" : ""}"><span class="cosmos-leg-dot" style="background:${cMap[k.id] || k.color};box-shadow:0 0 ${isSci ? 9 : 5}px ${cMap[k.id] || k.color};${isSci ? "width:10px;height:10px;" : ""}"></span>${escapeHtml(locKindLabel(k))}${isSci ? " ★" : ""}</span>`;
           })
           .join("");
 
@@ -4367,7 +4842,7 @@
             const lbl = shortEraLabel(e, state.disciplineId);
             return `<button class="cosmos-era-btn" data-cosmos-era="${e.id}" title="${escapeHtml(getEraTitleForDisc(e, state.disciplineId))} (${escapeHtml(e.range_label)})">
               <span>${escapeHtml(lbl)}</span>
-              <span class="yr">${escapeHtml(e.range_label.split("–")[0])}</span>
+              <span class="yr">${escapeHtml(locEraRange(e).split("–")[0])}</span>
             </button>`;
           })
           .join("");
@@ -4376,16 +4851,16 @@
           <div class="cosmos-stage" id="cosmosStage">
             <canvas class="cosmos-canvas" id="cosmosCanvas"></canvas>
             <div class="cosmos-hud cosmos-hint">
-              <span>✨ <strong>3D 历史星河</strong></span>
-              <span>左古代 → 右现代 · ${state.disciplineId === "all" && ACTIVE_DISCIPLINES.length >= 2 ? "六大学科蜿蜒星流" : "立体星河长流"} · 上下翻滚 · 左右调视角</span>
+              <span>✨ <strong>${escapeHtml(t("cosmosTitle"))}</strong></span>
+              <span>${escapeHtml(state.disciplineId === "all" && ACTIVE_DISCIPLINES.length >= 2 ? t("cosmosHintAll") : t("cosmosHintSingle"))}</span>
             </div>
             <div class="cosmos-hud cosmos-era-rail" id="cosmosEraRail">${eraRailBtns}</div>
             <div class="cosmos-hud cosmos-legend">${kindLegend}</div>
             <div class="cosmos-hud cosmos-controls">
-              <button class="cosmos-ctrl-btn ${state.cosmosAutoRotate ? "active" : ""}" id="btnCosmosOrbit" title="开启或暂停星河自转巡航">巡航</button>
-              <button class="cosmos-ctrl-btn ${state.cosmosShowEdges ? "active" : ""}" id="btnCosmosEdges" title="显示或隐藏星座演进连线">星轨</button>
-              <button class="cosmos-ctrl-btn active" id="btnCosmosLabels" title="切换星辰名称显示密度">标签: 精简</button>
-              <button class="cosmos-ctrl-btn" id="btnCosmosReset" title="重置默认斜向全景视角">复位</button>
+              <button class="cosmos-ctrl-btn ${state.cosmosAutoRotate ? "active" : ""}" id="btnCosmosOrbit">${escapeHtml(t("cosmosOrbit"))}</button>
+              <button class="cosmos-ctrl-btn ${state.cosmosShowEdges ? "active" : ""}" id="btnCosmosEdges">${escapeHtml(t("cosmosEdges"))}</button>
+              <button class="cosmos-ctrl-btn active" id="btnCosmosLabels">${escapeHtml(t("cosmosLabelsMinimal"))}</button>
+              <button class="cosmos-ctrl-btn" id="btnCosmosReset">${escapeHtml(t("cosmosReset"))}</button>
             </div>
             <div class="cosmos-tooltip" id="cosmosTooltip"></div>
           </div>
@@ -4713,20 +5188,20 @@
               ${thumbHtml}
               <div style="min-width:0;flex:1;">
                 <div class="cosmos-tt-meta">
-                  <span>${escapeHtml(n.year_display.split("（")[0])}</span>
+                  <span>${escapeHtml(locShortYear(n))}</span>
                   <span>·</span>
-                  <span>${escapeHtml(disc?.label || "")}</span>
+                  <span>${escapeHtml(locDiscLabel(disc))}</span>
                   <span>·</span>
-                  <span style="color:${star.isSci ? "#fef08a" : star.color};font-weight:700;">${escapeHtml(k?.label || "")}</span>
+                  <span style="color:${star.isSci ? "#fef08a" : star.color};font-weight:700;">${escapeHtml(locKindLabel(k))}</span>
                 </div>
-                <div class="cosmos-tt-title">${escapeHtml(n.title)}</div>
-                <div class="cosmos-tt-en">${escapeHtml(n.english_title)}</div>
+                <div class="cosmos-tt-title">${escapeHtml(locTitle(n))}</div>
+                <div class="cosmos-tt-en">${escapeHtml(locSubTitle(n))}</div>
               </div>
             </div>
-            <div class="cosmos-tt-summary">${escapeHtml(n.summary)}</div>
+            <div class="cosmos-tt-summary">${escapeHtml(locSummary(n))}</div>
             <div class="cosmos-tt-foot">
-              <span>${n.degree} 条知识关联</span>
-              <span>点击打开详细侧边栏 →</span>
+              <span>${n.degree} ${escapeHtml(t("cosmosLinks"))}</span>
+              <span>${escapeHtml(t("cosmosClickDetail"))}</span>
             </div>
           `;
           const rect = stage.getBoundingClientRect();
@@ -4786,7 +5261,7 @@
         const btnLabels = document.getElementById("btnCosmosLabels");
         const btnReset = document.getElementById("btnCosmosReset");
 
-        const labelModeTexts = { minimal: "标签: 精简", core: "标签: 核心", off: "标签: 关" };
+        const labelModeTexts = { minimal: t("cosmosLabelsMinimal"), core: t("cosmosLabelsCore"), off: t("cosmosLabelsOff") };
         btnLabels.textContent = labelModeTexts[state.cosmosLabelMode] || "标签: 精简";
 
         btnOrbit.addEventListener("click", () => {
@@ -5216,7 +5691,7 @@
             );
             const crest = projectPoint(focusStar.x, rsFoc.cy - rsFoc.ry * 1.06 - 30, rsFoc.cz - 20, cosY, sinY, cosP, sinP, fov, cx, cy, camTargetX);
             if (crest) {
-              const yrTxt = `${focusStar.node.year_display.split("（")[0]} · 同年代星潮`;
+              const yrTxt = `${locShortYear(focusStar.node)} · ${t("cosmosWave")}`;
               ctx.font = "600 10.5px -apple-system, BlinkMacSystemFont, sans-serif";
               const tw = ctx.measureText(yrTxt).width + 14;
               const bx = Math.max(10, Math.min(width - tw - 10, crest.x - tw / 2));
@@ -5397,7 +5872,7 @@
               : s.isSci
                 ? "600 11px -apple-system, BlinkMacSystemFont, sans-serif"
                 : "500 10px -apple-system, BlinkMacSystemFont, sans-serif";
-            const labelTxt = s.node.title.length > 11 ? s.node.title.slice(0, 10) + "…" : s.node.title;
+            const rawLbl = locTitle(s.node); const maxCh = isEn() ? 18 : 11; const labelTxt = rawLbl.length > maxCh ? rawLbl.slice(0, maxCh - 1) + "…" : rawLbl;
             const tw = ctx.measureText(labelTxt).width;
             const lx = s.sx + r + 6;
             const ly = s.sy - 6;
@@ -5440,7 +5915,7 @@
         }
 
         const legendHtml = TAX.node_kinds
-          .map((k) => `<span><span class="pill-dot" style="background:${k.color}"></span> ${escapeHtml(k.label)}</span>`)
+          .map((k) => `<span><span class="pill-dot" style="background:${k.color}"></span> ${escapeHtml(locKindLabel(k))}</span>`)
           .join("");
 
         host.innerHTML = `
@@ -5627,7 +6102,7 @@
             }
 
             ctx.fillStyle = isDark ? "#e2e8f0" : "#1e293b";
-            const label = sn.meta.title;
+            const label = locTitle(sn.meta);
             const labelY = sn.y + sn.radius + 13;
             const tw = ctx.measureText(label).width;
             ctx.fillStyle = isDark ? "rgba(15, 23, 42, 0.78)" : "rgba(246, 245, 240, 0.84)";
@@ -5722,10 +6197,10 @@
               tooltip.style.display = "block";
               tooltip.style.left = Math.min(rect.width - 260, sx + 14) + "px";
               tooltip.style.top = Math.min(rect.height - 90, sy + 14) + "px";
-              tooltip.innerHTML = `<div style="font-weight:700;color:${kind.color}">${kind.icon} ${escapeHtml(hit.meta.title)}</div>
-                <div style="font-size:11px;color:var(--text-muted);margin-top:1px;">${escapeHtml(hit.meta.english_title)}</div>
-                <div style="font-size:11px;color:var(--text-faint);margin:2px 0;">${escapeHtml(hit.meta.year_display)} · 关联度 ${hit.meta.degree}</div>
-                <div>${escapeHtml(hit.meta.summary)}</div>`;
+              tooltip.innerHTML = `<div style="font-weight:700;color:${kind.color}">${kind.icon} ${escapeHtml(locTitle(hit.meta))}</div>
+                <div style="font-size:11px;color:var(--text-muted);margin-top:1px;">${escapeHtml(locSubTitle(hit.meta))}</div>
+                <div style="font-size:11px;color:var(--text-faint);margin:2px 0;">${escapeHtml(locYear(hit.meta))} · ${escapeHtml(t("degLabel"))} ${hit.meta.degree}</div>
+                <div>${escapeHtml(locSummary(hit.meta))}</div>`;
               canvas.style.cursor = "pointer";
             } else {
               tooltip.style.display = "none";
@@ -5893,12 +6368,12 @@
                 .join("");
               return `<article class="dir-card" style="border-left-color:${k.color};">
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;font-size:11.5px;color:var(--text-faint);">
-                  <span>${escapeHtml(k.label)} · ${escapeHtml(n.year_display.split("（")[0])}</span>
+                  <span>${escapeHtml(locKindLabel(k))} · ${escapeHtml(locShortYear(n))}</span>
                   <span><span class="conf-badge conf-${n.confidence}">${n.confidence} 级</span> · 度 ${n.degree}</span>
                 </div>
-                <button type="button" class="dir-title-btn" data-dir-open="${n.id}" style="text-align:left;font-size:15px;">${escapeHtml(n.title)}</button>
-                <div style="font-size:11.5px;color:var(--text-faint);">${escapeHtml(n.english_title)}</div>
-                <div class="mobile-tl-summary" style="-webkit-line-clamp:3;">${escapeHtml(n.summary)}</div>
+                <button type="button" class="dir-title-btn" data-dir-open="${n.id}" style="text-align:left;font-size:15px;">${escapeHtml(locTitle(n))}</button>
+                <div style="font-size:11.5px;color:var(--text-faint);">${escapeHtml(locSubTitle(n))}</div>
+                <div class="mobile-tl-summary" style="-webkit-line-clamp:3;">${escapeHtml(locSummary(n))}</div>
                 ${imps ? `<div style="display:flex;flex-wrap:wrap;gap:4px;">${imps}</div>` : ""}
                 <div class="dir-card-actions">
                   <button class="btn btn-xs" data-dir-open="${n.id}">详情</button>
@@ -5917,18 +6392,18 @@
                 .map((did) => `<span class="meta-chip">${escapeHtml(IMPACT_MAP.get(did)?.label || did)}</span>`)
                 .join("");
               return `<tr>
-                <td style="white-space:nowrap;">${escapeHtml(n.year_display)}</td>
-                <td><span class="kind-badge" style="background:${k.bg};color:${k.color};">${k.icon} ${escapeHtml(k.label)}</span></td>
+                <td style="white-space:nowrap;">${escapeHtml(locYear(n))}</td>
+                <td><span class="kind-badge" style="background:${k.bg};color:${k.color};">${k.icon} ${escapeHtml(locKindLabel(k))}</span></td>
                 <td>
-                  <button type="button" class="dir-title-btn" data-dir-open="${n.id}">${escapeHtml(n.title)}</button>
-                  <div style="font-size:11.5px;color:var(--text-faint);">${escapeHtml(n.english_title)}</div>
-                  <div style="font-size:12px;color:var(--text-muted);margin-top:2px;">${escapeHtml(n.summary)}</div>
+                  <button type="button" class="dir-title-btn" data-dir-open="${n.id}">${escapeHtml(locTitle(n))}</button>
+                  <div style="font-size:11.5px;color:var(--text-faint);">${escapeHtml(locSubTitle(n))}</div>
+                  <div style="font-size:12px;color:var(--text-muted);margin-top:2px;">${escapeHtml(locSummary(n))}</div>
                 </td>
                 <td>${imps || '<span style="color:var(--text-faint);">—</span>'}</td>
-                <td style="white-space:nowrap;"><span class="conf-badge conf-${n.confidence}">${n.confidence} 级</span> · 度 ${n.degree}</td>
+                <td style="white-space:nowrap;"><span class="conf-badge conf-${n.confidence}">${n.confidence}${t("confGrade") ? " " + t("confGrade") : ""}</span> · ${escapeHtml(t("degLabel"))} ${n.degree}</td>
                 <td style="white-space:nowrap;">
-                  <button class="btn" data-dir-tl="${n.id}">⏳ 脉络</button>
-                  <button class="btn" data-dir-focus="${n.id}">◎ 聚焦</button>
+                  <button class="btn" data-dir-tl="${n.id}">⏳ ${escapeHtml(t("dirBtnTl"))}</button>
+                  <button class="btn" data-dir-focus="${n.id}">◎ ${escapeHtml(t("dirBtnFocus"))}</button>
                 </td>
               </tr>`;
             })
@@ -5938,12 +6413,12 @@
             <table class="dir-table">
               <thead>
                 <tr>
-                  <th>时间</th>
-                  <th>实体类型</th>
-                  <th>名称与科普定位</th>
-                  <th>辐射影响域</th>
-                  <th>考据与连通度</th>
-                  <th>直达视角</th>
+                  <th>${escapeHtml(t("dirColTime"))}</th>
+                  <th>${escapeHtml(t("dirColKind"))}</th>
+                  <th>${escapeHtml(t("dirColName"))}</th>
+                  <th>${escapeHtml(t("dirColImpact"))}</th>
+                  <th>${escapeHtml(t("dirColConf"))}</th>
+                  <th>${escapeHtml(t("dirColJump"))}</th>
                 </tr>
               </thead>
               <tbody>${rows}</tbody>
@@ -5977,13 +6452,13 @@
         btnPathPrev.disabled = state.recentIds.length < 2;
         btnCopy.disabled = !state.selectedId;
 
-        recentSel.innerHTML = '<option value="">最近浏览 (' + state.recentIds.length + ")</option>";
+        recentSel.innerHTML = '<option value="">' + escapeHtml(t("recentCount")) + " (" + state.recentIds.length + ")</option>";
         state.recentIds.forEach((rid) => {
           const rn = NODE_MAP.get(rid);
           if (!rn) return;
           const opt = document.createElement("option");
           opt.value = rid;
-          opt.textContent = rn.title;
+          opt.textContent = locTitle(rn);
           recentSel.appendChild(opt);
         });
 
@@ -5991,28 +6466,28 @@
           body.innerHTML = `
             <div class="empty-state">
               <div style="font-size:28px;margin-bottom:8px;">🔭</div>
-              <div style="font-weight:700;font-size:15px;color:var(--text);margin-bottom:6px;">点击左侧任意实体展开详细脉络</div>
-              <p style="font-size:13px;line-height:1.6;">这里将呈现双层结构内容：<br/>1）默认展开的<strong>科普主线层</strong>（背景、核心物理直觉、演进脉络、跨领域影响）；<br/>2）按需展开的<strong>学术考据与争议层</strong>（A/B/C 置信度、史学争议对照与参考文献）。</p>
-              <button class="btn primary" id="btnPickSeed">查看核心枢纽《自然哲学的数学原理》</button>
+              <div style="font-weight:700;font-size:15px;color:var(--text);margin-bottom:6px;">${escapeHtml(t("drawerEmptyTitle"))}</div>
+              <p style="font-size:13px;line-height:1.6;">${t("drawerEmptyDesc")}</p>
+              <button class="btn primary" id="btnPickSeed">${escapeHtml(t("drawerPickSeed"))}</button>
             </div>`;
           document.getElementById("btnPickSeed")?.addEventListener("click", () => selectNode("brk-principia"));
           return;
         }
 
         const n = NODE_MAP.get(state.selectedId);
-        const doc = DOCS[n.id];
+        const doc = locDoc(n);
         const kind = KIND_MAP.get(n.node_kind);
         const region = REGION_MAP.get(n.region);
         const pop = doc.popular_layer;
         const sch = doc.scholarly_layer;
 
         const branchChips = n.branches
-          .map((bid) => `<span class="meta-chip">${escapeHtml(BRANCH_MAP.get(bid)?.label || bid)}</span>`)
+          .map((bid) => `<span class="meta-chip">${escapeHtml(locBranchLabel(BRANCH_MAP.get(bid)) || bid)}</span>`)
           .join("");
         const impactChips = n.impact_domains
           .map((did) => {
             const d = IMPACT_MAP.get(did);
-            return `<span class="meta-chip" style="border-color:${d.color};color:${d.color};">${escapeHtml(d.label)}</span>`;
+            return `<span class="meta-chip" style="border-color:${d.color};color:${d.color};">${escapeHtml(locImpactLabel(d))}</span>`;
           })
           .join("");
 
@@ -6042,10 +6517,11 @@
               ${list
                 .map(({ e, peer }) => {
                   const pk = KIND_MAP.get(peer.node_kind);
-                  return `<button class="neighbor-chip" data-jump="${peer.id}" title="${escapeHtml(e.note)}">
+                  const eLoc = locEdge(e);
+                  return `<button class="neighbor-chip" data-jump="${peer.id}" title="${escapeHtml(eLoc.note)}">
                     <span>${pk.icon}</span>
-                    <span>${escapeHtml(peer.title)}</span>
-                    <span style="font-size:10.5px;color:var(--text-faint);">(${escapeHtml(e.label)})</span>
+                    <span>${escapeHtml(locTitle(peer))}</span>
+                    <span style="font-size:10.5px;color:var(--text-faint);">(${escapeHtml(eLoc.label)})</span>
                   </button>`;
                 })
                 .join("")}
@@ -6059,11 +6535,11 @@
                 (c) => `<div class="controversy-card">
                   <div style="font-weight:700;">⚖️ ${escapeHtml(c.topic)}</div>
                   <ul>${c.positions.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>
-                  <div style="color:var(--primary);font-weight:600;">结论尺度：${escapeHtml(c.takeaway)}</div>
+                  <div style="color:var(--primary);font-weight:600;">${escapeHtml(t("schTakeaway"))}${escapeHtml(c.takeaway)}</div>
                 </div>`
               )
               .join("")
-          : '<div style="font-size:12px;color:var(--text-faint);margin-top:8px;">本条目主线事实学界共识度较高，暂无单列史学争议。</div>';
+          : `<div style="font-size:12px;color:var(--text-faint);margin-top:8px;">${escapeHtml(t("schNoControv"))}</div>`;
 
         const sourcesHtml = sch.sources
           .map(
@@ -6072,7 +6548,7 @@
           .join("");
 
         const mediaList = doc.media || [];
-        const mediaTypeLabels = { portrait: "人物肖像", cover: "原著扉页", plate: "历史版画", diagram: "实验概念图" };
+        const mediaTypeLabels = isEn() ? { portrait: "Portrait", cover: "Title Page", plate: "Historical Plate", diagram: "Concept Diagram" } : { portrait: "人物肖像", cover: "原著扉页", plate: "历史版画", diagram: "实验概念图" };
         const mediaHtml = mediaList.length
           ? `<div class="media-card" id="drawerMediaCard">
               ${
@@ -6090,20 +6566,20 @@
               </div>
               <div class="media-caption">
                 <div id="drawerMediaCaption">${escapeHtml(mediaList[0].caption)}</div>
-                <div class="media-credit" id="drawerMediaCredit">出处：${escapeHtml(mediaList[0].credit)}（点击图片放大）</div>
+                <div class="media-credit" id="drawerMediaCredit">${escapeHtml(t("mediaSource"))}${escapeHtml(mediaList[0].credit)}${escapeHtml(t("mediaZoomHint"))}</div>
               </div>
             </div>`
           : "";
 
         const discLabels = (n.disciplines && n.disciplines.length ? n.disciplines : [n.primary_discipline || "physics"])
-          .map((did) => DISC_MAP.get(did)?.label || did)
+          .map((did) => locDiscLabel(DISC_MAP.get(did)) || did)
           .join(" / ");
 
-        const roleEntries = Object.entries(n.discipline_roles || {});
+        const roleEntries = Object.entries(locRoles(n));
         const rolesHtml = roleEntries.length
           ? `<div style="font-size:12px;color:var(--text-muted);margin:0 0 10px;line-height:1.55;">
               ${roleEntries
-                .map(([did, txt]) => `<div><strong style="color:${DISC_MAP.get(did)?.color || "var(--text)"};">${escapeHtml(DISC_MAP.get(did)?.label || did)}：</strong>${escapeHtml(txt)}</div>`)
+                .map(([did, txt]) => `<div><strong style="color:${DISC_MAP.get(did)?.color || "var(--text)"};">${escapeHtml(locDiscLabel(DISC_MAP.get(did)) || did)}: </strong>${escapeHtml(txt)}</div>`)
                 .join("")}
             </div>`
           : "";
@@ -6113,55 +6589,55 @@
             <span class="pill-dot" style="background:${kind.color}"></span>
             <span>${escapeHtml(discLabels)}</span>
             <span>·</span>
-            <span>${escapeHtml(kind.label)}</span>
+            <span>${escapeHtml(locKindLabel(kind))}</span>
             <span>·</span>
-            <span>${escapeHtml(n.year_display)}</span>
+            <span>${escapeHtml(locYear(n))}</span>
             <span>·</span>
-            <span>${escapeHtml(region?.label || n.region)}</span>
+            <span>${escapeHtml(locRegionLabel(region) || n.region)}</span>
           </div>
-          <h2 class="drawer-title">${escapeHtml(n.title)}</h2>
-          <div class="drawer-subtitle">${escapeHtml(n.english_title)}</div>
+          <h2 class="drawer-title">${escapeHtml(locTitle(n))}</h2>
+          <div class="drawer-subtitle">${escapeHtml(locSubTitle(n))}</div>
           <div class="meta-tags">${branchChips}${impactChips}</div>
           ${rolesHtml}
 
-          <div class="summary-callout">${escapeHtml(n.summary)}</div>
+          <div class="summary-callout">${escapeHtml(locSummary(n))}</div>
           ${mediaHtml}
 
           <div class="layer-section">
-            <h4>历史背景与核心问题</h4>
+            <h4>${escapeHtml(t("secBg"))}</h4>
             <p>${escapeHtml(pop.background)}</p>
           </div>
           <div class="layer-section">
-            <h4>核心突破与科学直觉</h4>
+            <h4>${escapeHtml(t("secInsight"))}</h4>
             <p>${escapeHtml(pop.core_insight)}</p>
           </div>
           <div class="layer-section">
-            <h4>承前启后演进脉络</h4>
+            <h4>${escapeHtml(t("secEvo"))}</h4>
             <p>${escapeHtml(pop.evolution_chain)}</p>
           </div>
           <div class="layer-section">
-            <h4 style="color:var(--accent-rose);">跨领域辐射与外部影响</h4>
+            <h4 style="color:var(--accent-rose);">${escapeHtml(t("secExt"))}</h4>
             <p>${escapeHtml(pop.external_impact)}</p>
           </div>
 
           <div class="layer-section">
-            <h4>关联网络</h4>
-            ${chipBlock("前置渊源 / 提出者", upstream)}
-            ${chipBlock("后续演进 / 催生", downstream)}
-            ${chipBlock("跨领域辐射目标", radiation)}
-            ${chipBlock("论争与同期平行", parallel)}
+            <h4>${escapeHtml(t("secNet"))}</h4>
+            ${chipBlock(t("netUp"), upstream)}
+            ${chipBlock(t("netDown"), downstream)}
+            ${chipBlock(t("netRad"), radiation)}
+            ${chipBlock(t("netPar"), parallel)}
           </div>
 
           <details class="scholarly-details">
             <summary>
-              <span>📚 学术考据、史学争议与参考文献（点击展开）</span>
-              <span class="conf-badge conf-${sch.confidence}">置信度 ${sch.confidence} · 争议 ${sch.controversies.length}</span>
+              <span>${escapeHtml(t("schSummary"))}</span>
+              <span class="conf-badge conf-${sch.confidence}">${escapeHtml(t("schConf"))} ${sch.confidence} · ${escapeHtml(t("schControv"))} ${sch.controversies.length}</span>
             </summary>
             <div style="margin-top:10px;font-size:12.5px;color:var(--text-muted);">
-              <strong>口径说明：</strong>${escapeHtml(sch.confidence_note)}
+              <strong>${escapeHtml(t("schNote"))}</strong>${escapeHtml(sch.confidence_note)}
             </div>
             ${controversiesHtml}
-            <div style="margin-top:12px;font-weight:700;font-size:12.5px;">参考文献与档案出处</div>
+            <div style="margin-top:12px;font-weight:700;font-size:12.5px;">${escapeHtml(t("schRefs"))}</div>
             <ol class="source-list">${sourcesHtml}</ol>
           </details>
         `;
@@ -6183,7 +6659,7 @@
               imgEl.alt = m.caption;
               imgEl.className = m.type === "portrait" ? "portrait" : "contain";
               capEl.textContent = m.caption;
-              credEl.textContent = `出处：${m.credit}（点击图片放大）`;
+              credEl.textContent = `${t("mediaSource")}${m.credit}${t("mediaZoomHint")}`;
               body.querySelectorAll("[data-media-idx]").forEach((t) => t.classList.toggle("active", t === tab));
             });
           });
@@ -6200,7 +6676,7 @@
         const img = document.getElementById("lightboxImg");
         img.src = mediaItem.src;
         img.alt = mediaItem.caption;
-        document.getElementById("lightboxCredit").textContent = `来源与许可：${mediaItem.credit}`;
+        document.getElementById("lightboxCredit").textContent = `${t("lightboxSource")}${mediaItem.credit}`;
         lb.classList.add("open");
       }
 
@@ -6227,7 +6703,8 @@
         IDX.nodes.forEach((n) => {
           const titleL = n.title.toLowerCase();
           const enTitleL = (n.english_title || "").toLowerCase();
-          const ftL = (FT[n.id] || "").toLowerCase();
+          const enOv = I18N_INDEX.en?.nodes_meta?.[n.id];
+          const ftL = ((FT[n.id] || "") + " " + (enOv?.title || "") + " " + (enOv?.summary || "")).toLowerCase();
           let score = 0;
 
           // Must match either every original token OR at least one expanded alias target
@@ -6265,7 +6742,7 @@
         const results = runSearch(q);
         searchFocusIdx = -1;
         if (!results.length) {
-          searchDropdown.innerHTML = '<div class="search-item" style="color:var(--text-faint);">未找到匹配实体</div>';
+          searchDropdown.innerHTML = `<div class="search-item" style="color:var(--text-faint);">${escapeHtml(t("searchEmpty"))}</div>`;
           searchDropdown.classList.add("open");
           return;
         }
@@ -6275,9 +6752,9 @@
             return `<div class="search-item" data-sidx="${idx}" data-nid="${n.id}">
               <span>${k.icon}</span>
               <div style="min-width:0;flex:1;">
-                <div style="font-weight:700;font-size:13px;">${escapeHtml(n.title)} <span style="font-weight:400;color:var(--text-faint);font-size:11.5px;">${escapeHtml(n.year_display)}</span></div>
-                <div style="font-size:11px;color:var(--primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(n.english_title)}</div>
-                <div style="font-size:11.5px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(n.summary)}</div>
+                <div style="font-weight:700;font-size:13px;">${escapeHtml(locTitle(n))} <span style="font-weight:400;color:var(--text-faint);font-size:11.5px;">${escapeHtml(locYear(n))}</span></div>
+                <div style="font-size:11px;color:var(--primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(locSubTitle(n))}</div>
+                <div style="font-size:11.5px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(locSummary(n))}</div>
               </div>
             </div>`;
           })
@@ -6359,7 +6836,7 @@
         const toSel = document.getElementById("pathToSelect");
         if (fromSel.options.length === 0) {
           const opts = IDX.nodes
-            .map((n) => `<option value="${n.id}">${escapeHtml(n.title)} / ${escapeHtml(n.english_title)} (${escapeHtml(n.year_display.split("（")[0])})</option>`)
+            .map((n) => `<option value="${n.id}">${escapeHtml(locTitle(n))} (${escapeHtml(locShortYear(n))})</option>`)
             .join("");
           fromSel.innerHTML = opts;
           toSel.innerHTML = opts;
@@ -6377,19 +6854,19 @@
         const out = document.getElementById("pathResult");
         const res = findShortestPath(fromId, toId, directed);
         if (res === null) {
-          out.innerHTML = '<div class="empty-state">在当前方向约束下未找到可达路径，请尝试取消“仅按有向箭头”进行双向关联追溯。</div>';
+          out.innerHTML = `<div class="empty-state">${escapeHtml(t("pathNotFound"))}</div>`;
           return;
         }
         if (res.length === 0) {
-          out.innerHTML = '<div class="empty-state">起点与终点为同一实体。</div>';
+          out.innerHTML = `<div class="empty-state">${escapeHtml(t("pathSame"))}</div>`;
           return;
         }
 
         const startNode = NODE_MAP.get(res[0]);
         const sk = KIND_MAP.get(startNode.node_kind);
         let html = `<div class="path-step" data-path-jump="${startNode.id}">
-          <strong>${sk.icon} ${escapeHtml(startNode.title)}</strong> <span style="color:var(--text-faint);font-size:12px;">${escapeHtml(startNode.english_title)} · ${escapeHtml(startNode.year_display)}</span>
-          <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(startNode.summary)}</div>
+          <strong>${sk.icon} ${escapeHtml(locTitle(startNode))}</strong> <span style="color:var(--text-faint);font-size:12px;">${escapeHtml(locSubTitle(startNode))} · ${escapeHtml(locYear(startNode))}</span>
+          <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(locSummary(startNode))}</div>
         </div>`;
 
         for (let i = 1; i < res.length; i++) {
@@ -6397,13 +6874,14 @@
           const targetNode = NODE_MAP.get(hop.nodeId);
           const tk = KIND_MAP.get(targetNode.node_kind);
           const rel = REL_MAP.get(hop.edge.relation_type);
-          const dirMark = hop.reverse ? "⬅（逆向关联）" : "➡";
+          const eLoc = locEdge(hop.edge);
+          const dirMark = hop.reverse ? t("pathReverse") : "➡";
           html += `<div class="path-arrow">
-            <span>${dirMark} <strong>[${escapeHtml(rel.label)} · ${escapeHtml(hop.edge.label)}]</strong> ${escapeHtml(hop.edge.note)}</span>
+            <span>${dirMark} <strong>[${escapeHtml(locRelLabel(rel))} · ${escapeHtml(eLoc.label)}]</strong> ${escapeHtml(eLoc.note)}</span>
           </div>
           <div class="path-step" data-path-jump="${targetNode.id}">
-            <strong>${tk.icon} ${escapeHtml(targetNode.title)}</strong> <span style="color:var(--text-faint);font-size:12px;">${escapeHtml(targetNode.english_title)} · ${escapeHtml(targetNode.year_display)}</span>
-            <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(targetNode.summary)}</div>
+            <strong>${tk.icon} ${escapeHtml(locTitle(targetNode))}</strong> <span style="color:var(--text-faint);font-size:12px;">${escapeHtml(locSubTitle(targetNode))} · ${escapeHtml(locYear(targetNode))}</span>
+            <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(locSummary(targetNode))}</div>
           </div>`;
         }
         out.innerHTML = html;
@@ -6418,12 +6896,14 @@
       // ------------------- Guide Modal -------------------
       function renderGuideModal() {
         const body = document.getElementById("guideModalBody");
+        const liveTxt = isEn() ? "Active" : "已上线";
+        const planTxt = isEn() ? "Planned" : "规划中";
         const erasHtml = TAX.eras
           .map(
             (e) => `<tr>
               <td><strong>${escapeHtml(getEraTitleForDisc(e, state.disciplineId))}</strong></td>
-              <td style="white-space:nowrap;">${escapeHtml(e.range_label)}</td>
-              <td>${e.status === "active" ? '<span class="conf-badge conf-A">已上线</span>' : '<span class="conf-badge conf-C">规划中</span>'}</td>
+              <td style="white-space:nowrap;">${escapeHtml(locEraRange(e))}</td>
+              <td>${e.status === "active" ? `<span class="conf-badge conf-A">${liveTxt}</span>` : `<span class="conf-badge conf-C">${planTxt}</span>`}</td>
               <td style="font-size:12px;color:var(--text-muted);">${escapeHtml(getEraBoundaryNoteForDisc(e, state.disciplineId))}</td>
             </tr>`
           )
@@ -6431,14 +6911,42 @@
         const discsHtml = (TAX.disciplines || [])
           .map(
             (d) => `<tr>
-              <td><strong>${escapeHtml(d.icon || "📚")} ${escapeHtml(d.label)}</strong></td>
+              <td><strong>${escapeHtml(d.icon || "📚")} ${escapeHtml(locDiscLabel(d))}</strong></td>
               <td><code>${escapeHtml(d.data_dir)}/</code></td>
-              <td>${d.status === "active" ? `<span class="conf-badge conf-A">已上线 (${d.node_count || 0})</span>` : '<span class="conf-badge conf-C">已预留</span>'}</td>
-              <td style="font-size:12px;color:var(--text-muted);">${escapeHtml(d.description)}</td>
+              <td>${d.status === "active" ? `<span class="conf-badge conf-A">${liveTxt} (${d.node_count || 0})</span>` : `<span class="conf-badge conf-C">${planTxt}</span>`}</td>
+              <td style="font-size:12px;color:var(--text-muted);">${escapeHtml(locDiscDesc(d))}</td>
             </tr>`
           )
           .join("");
-        const activeDiscNames = ACTIVE_DISCIPLINES.map((d) => d.label).join("、") || "物理学";
+        const activeDiscNames = ACTIVE_DISCIPLINES.map((d) => locDiscLabel(d)).join(isEn() ? ", " : "、") || (isEn() ? "Physics" : "物理学");
+        if (isEn()) {
+          body.innerHTML = `
+            <div class="summary-callout">
+              Designed for curious readers with a high-school to undergraduate STEM background, this workbench covers all 8 historical eras across ${escapeHtml(activeDiscNames)} (${IDX.stats.node_count} entities, ${IDX.stats.edge_count} links), highlighting historical questions, experimental logic, and conceptual leaps without heavy mathematical derivations.
+            </div>
+            <h4>1. Dual-Layer Editorial Architecture</h4>
+            <ul>
+              <li><strong>Narrative Layer (Expanded by Default)</strong>: Grounded in standard history-of-science scholarship, Nobel open data, SEP, and archival sources, with full-history path tracing and bilingual search.</li>
+              <li><strong>Scholarly Apparatus & Debates (Collapsible)</strong>: Preserves A (primary archival) / B (peer-reviewed monographs) / C (reference leads) confidence tiers alongside historiographical debates.</li>
+            </ul>
+            <h4>2. Eight Historical Eras (All Active)</h4>
+            <div class="table-scroll" style="margin-top:8px;">
+              <table class="dir-table">
+                <thead><tr><th>Era</th><th>Timeframe</th><th>Status</th><th>Boundary & Scope</th></tr></thead>
+                <tbody>${erasHtml}</tbody>
+              </table>
+            </div>
+            <h4 style="margin-top:16px;">3. Multi-Disciplinary & Multi-Language Architecture</h4>
+            <p style="font-size:12.5px;color:var(--text-muted);margin:4px 0 8px;">Disciplines register in <code>schema/taxonomy.v1.json</code> with era packs under <code>data/&lt;discipline&gt;/</code> and language overlays under <code>data/i18n/&lt;lang&gt;/</code>, compiled into offline-safe static shards.</p>
+            <div class="table-scroll" style="margin-top:6px;">
+              <table class="dir-table">
+                <thead><tr><th>Discipline</th><th>Directory</th><th>Status</th><th>Scope</th></tr></thead>
+                <tbody>${discsHtml}</tbody>
+              </table>
+            </div>
+          `;
+          return;
+        }
         body.innerHTML = `
           <div class="summary-callout">
             本工作台面向具备高中至大学通识理科背景的深度科普读者，现已上线「${escapeHtml(activeDiscNames)}」八大历史时代（全库共 ${IDX.stats.node_count} 个实体、${IDX.stats.edge_count} 条关联边），并支持在「全科学史（History of Science）」视图中联动浏览跨学科演化网络：重点讲清问题背景、实验逻辑与思想跃迁，省略繁琐公式推导。
@@ -6590,9 +7098,9 @@
         const n = NODE_MAP.get(state.selectedId);
         const doc = DOCS[n.id];
         const firstSrc = doc?.scholarly_layer?.sources?.[0]?.citation || "";
-        const text = `${n.title}（${n.english_title}，${n.year_display}）. ${n.summary}${firstSrc ? " 来源：" + firstSrc : ""}`;
+        const text = `${locTitle(n)} (${locYear(n)}). ${locSummary(n)}${firstSrc ? (isEn() ? " Source: " : " 来源：") + firstSrc : ""}`;
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(() => showToast("已复制标准简介与首条参考文献"));
+          navigator.clipboard.writeText(text).then(() => showToast(t("toastCopied")));
         } else {
           showToast(text.slice(0, 60) + "…");
         }
@@ -6674,8 +7182,31 @@
         navigator.serviceWorker.register("./sw.js").catch(() => {});
       }
 
+      const btnLang = document.getElementById("btnLang");
+      if (btnLang) {
+        btnLang.addEventListener("click", () => {
+          state.lang = isEn() ? "zh" : "en";
+          localStorage.setItem("phyhist_lang", state.lang);
+          const pathFrom = document.getElementById("pathFromSelect");
+          const pathTo = document.getElementById("pathToSelect");
+          if (pathFrom) pathFrom.innerHTML = "";
+          if (pathTo) pathTo.innerHTML = "";
+          applyStaticI18n();
+          renderHeaderStats();
+          renderDisciplineRibbon();
+          renderEraRibbon();
+          renderFilters();
+          renderTabs();
+          renderDrawer();
+          renderMain();
+          syncUrl();
+          showToast(t("toastSwitched"));
+        });
+      }
+
       // Initialize
       loadFromUrl();
+      applyStaticI18n();
       renderHeaderStats();
       renderDisciplineRibbon();
       renderEraRibbon();

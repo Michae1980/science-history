@@ -1,4 +1,4 @@
-const CACHE_NAME = "science-history-pwa-836a102f";
+const CACHE_NAME = "science-history-pwa-036e0c65";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -100,7 +100,9 @@ const CORE_ASSETS = [
   "./data/docs/docs_physics_era_07.js",
   "./data/ft/ft_physics_era_07.js",
   "./data/docs/docs_physics_era_08.js",
-  "./data/ft/ft_physics_era_08.js"
+  "./data/ft/ft_physics_era_08.js",
+  "./data/i18n/en_index.js",
+  "./data/i18n/en_docs.js"
 ];
 
 self.addEventListener("install", (event) => {

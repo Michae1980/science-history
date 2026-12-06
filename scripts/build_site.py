@@ -27,7 +27,9 @@ def era_slug(era_id: str) -> str:
 
 def build() -> dict:
     taxonomy = load_json(SCHEMA_DIR / "taxonomy.v1.json")
-    data_files = sorted(DATA_DIR.rglob("*.json"))
+    data_files = sorted(
+        p for p in DATA_DIR.rglob("*.json") if "i18n" not in p.relative_to(DATA_DIR).parts
+    )
     if not data_files:
         raise RuntimeError("data/ 目录下未找到任何数据包 JSON 文件")
 
@@ -267,6 +269,66 @@ def build() -> dict:
         )
         era_script_tags.append(f'  <script src="{doc_rel}"></script>')
         era_script_tags.append(f'  <script src="{ft_rel}"></script>')
+
+    # Compile multi-language overlay packs from data/i18n/<lang>/
+    i18n_root = DATA_DIR / "i18n"
+    available_langs = ["zh"]
+    if i18n_root.exists():
+        i18n_out_dir = SITE_DIR / "data" / "i18n"
+        i18n_out_dir.mkdir(parents=True, exist_ok=True)
+        for lang_dir in sorted(p for p in i18n_root.iterdir() if p.is_dir()):
+            lang = lang_dir.name
+            tax_overlay = {}
+            nodes_meta_ov: dict[str, dict] = {}
+            nodes_docs_ov: dict[str, dict] = {}
+            edges_ov: dict[str, dict] = {}
+            for jf in sorted(lang_dir.glob("*.json")):
+                payload = load_json(jf)
+                if jf.name == "taxonomy.json":
+                    tax_overlay = payload
+                    continue
+                for nid, nd in (payload.get("nodes") or {}).items():
+                    nodes_meta_ov[nid] = {
+                        "title": nd.get("title", ""),
+                        "year_display": nd.get("year_display", ""),
+                        "summary": nd.get("summary", ""),
+                        "discipline_roles": nd.get("discipline_roles") or {},
+                    }
+                    nodes_docs_ov[nid] = {
+                        "popular_layer": nd.get("popular_layer") or {},
+                        "confidence_note": nd.get("confidence_note", ""),
+                        "controversies": nd.get("controversies") or [],
+                        "media_captions": nd.get("media_captions") or [],
+                        "media_credits": nd.get("media_credits") or [],
+                    }
+                for eid, ed in (payload.get("edges") or {}).items():
+                    edges_ov[eid] = {
+                        "label": ed.get("label", ""),
+                        "note": ed.get("note", ""),
+                    }
+
+            idx_rel = f"data/i18n/{lang}_index.js"
+            doc_rel = f"data/i18n/{lang}_docs.js"
+            (SITE_DIR / idx_rel).write_text(
+                f'window.SCIHIST_REGISTER_I18N_INDEX({json.dumps(lang)}, '
+                + json.dumps(
+                    {"taxonomy": tax_overlay, "nodes_meta": nodes_meta_ov, "edges": edges_ov},
+                    ensure_ascii=False,
+                    separators=(",", ":"),
+                )
+                + ");\n",
+                encoding="utf-8",
+            )
+            (SITE_DIR / doc_rel).write_text(
+                f'window.SCIHIST_REGISTER_I18N_DOCS({json.dumps(lang)}, '
+                + json.dumps(nodes_docs_ov, ensure_ascii=False, separators=(",", ":"))
+                + ");\n",
+                encoding="utf-8",
+            )
+            shard_rel_paths.extend([idx_rel, doc_rel])
+            era_script_tags.append(f'  <script src="{idx_rel}"></script>')
+            era_script_tags.append(f'  <script src="{doc_rel}"></script>')
+            available_langs.append(lang)
 
     # Render site/index.html from prototype/template.html
     template_path = PROTOTYPE_DIR / "template.html"
