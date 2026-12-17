@@ -340,15 +340,32 @@ def build() -> dict:
     rendered_html = template_html.replace(marker, "\n".join(era_script_tags))
     (SITE_DIR / "index.html").write_text(rendered_html, encoding="utf-8")
 
+    # Copy modular frontend assets (CSS & view engines) into site/assets/
+    site_assets_dir = SITE_DIR / "assets"
+    site_assets_dir.mkdir(parents=True, exist_ok=True)
+    modular_files = ("app.css", "i18n-ui.js", "timeline.js", "graph.js", "cosmos.js")
+    modular_rel_paths: list[str] = []
+    modular_digest_chunks: list[str] = []
+    for fname in modular_files:
+        src_file = PROTOTYPE_DIR / fname
+        if not src_file.exists():
+            raise RuntimeError(f"缺少前端模块文件: {src_file.relative_to(ROOT)}")
+        shutil.copy2(src_file, site_assets_dir / fname)
+        modular_rel_paths.append(f"assets/{fname}")
+        modular_digest_chunks.append(src_file.read_text(encoding="utf-8"))
+
     # Sync PWA assets with auto-generated SW cache name and asset list
     pwa_dir = PROTOTYPE_DIR / "pwa"
     for fname in ("manifest.webmanifest", "icon.svg"):
         shutil.copy2(pwa_dir / fname, SITE_DIR / fname)
 
-    core_assets = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./data/index.js"] + [
-        f"./{rel}" for rel in shard_rel_paths
-    ]
-    digest = hashlib.sha256((rendered_html + index_text + ",".join(core_assets)).encode("utf-8")).hexdigest()[:8]
+    core_assets = (
+        ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./data/index.js"]
+        + [f"./{rel}" for rel in modular_rel_paths]
+        + [f"./{rel}" for rel in shard_rel_paths]
+    )
+    digest_source = rendered_html + index_text + "".join(modular_digest_chunks) + ",".join(core_assets)
+    digest = hashlib.sha256(digest_source.encode("utf-8")).hexdigest()[:8]
     sw_cache_name = f"science-history-pwa-{digest}"
     sw_src = (pwa_dir / "sw.js").read_text(encoding="utf-8")
     sw_rendered = sw_src.replace(
@@ -362,7 +379,7 @@ def build() -> dict:
 
     assets_src = PROTOTYPE_DIR / "assets"
     if assets_src.exists():
-        shutil.copytree(assets_src, SITE_DIR / "assets", dirs_exist_ok=True)
+        shutil.copytree(assets_src, site_assets_dir, dirs_exist_ok=True)
     (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     return {

@@ -286,6 +286,11 @@ def validate() -> tuple[list[str], list[str]]:
         SITE_DIR / "sw.js",
         SITE_DIR / "icon.svg",
         SITE_DIR / "data" / "index.js",
+        SITE_DIR / "assets" / "app.css",
+        SITE_DIR / "assets" / "i18n-ui.js",
+        SITE_DIR / "assets" / "timeline.js",
+        SITE_DIR / "assets" / "graph.js",
+        SITE_DIR / "assets" / "cosmos.js",
     ]
     for rf in required_site_files:
         if not rf.exists():
@@ -297,6 +302,15 @@ def validate() -> tuple[list[str], list[str]]:
         if "PHYHIST_SW_CACHE_NAME" in sw_text or "PHYHIST_SW_CORE_ASSETS" in sw_text:
             errors.append("site/sw.js 未替换缓存注入占位符")
 
+    # Budget gates
+    site_html = SITE_DIR / "index.html"
+    if site_html.exists() and site_html.stat().st_size > 120 * 1024:
+        errors.append(f"site/index.html 超过 120 KB 预算 ({site_html.stat().st_size} bytes)")
+
+    site_css = SITE_DIR / "assets" / "app.css"
+    if site_css.exists() and site_css.stat().st_size > 80 * 1024:
+        errors.append(f"site/assets/app.css 超过 80 KB 预算 ({site_css.stat().st_size} bytes)")
+
     index_js = SITE_DIR / "data" / "index.js"
     if index_js.exists() and index_js.stat().st_size >= 1.5 * 1024 * 1024:
         warnings.append(f"index.js 体积较大 ({index_js.stat().st_size} bytes)")
@@ -305,7 +319,6 @@ def validate() -> tuple[list[str], list[str]]:
         if shard.stat().st_size > 2048 * 1024:
             errors.append(f"分片体积超过 2048 KB: {shard.name}")
 
-    site_html = SITE_DIR / "index.html"
     if site_html.exists():
         html_text = site_html.read_text(encoding="utf-8")
         if "<!-- PHYHIST_ERA_SCRIPTS -->" in html_text:
@@ -316,12 +329,26 @@ def validate() -> tuple[list[str], list[str]]:
                 if "fetch(" in line and not line.strip().startswith("//"):
                     warnings.append("template/index.html 存在 fetch( 调用，需确认不影响 file:// 离线运行")
 
+    for mod_js in sorted((SITE_DIR / "assets").glob("*.js")):
+        mod_text = mod_js.read_text(encoding="utf-8", errors="ignore")
+        for line in mod_text.splitlines():
+            if "fetch(" in line and not line.strip().startswith("//"):
+                warnings.append(f"{mod_js.relative_to(ROOT)} 存在 fetch( 调用，需确认不影响 file:// 离线运行")
+
     # Privacy & residual scan across public source and site dirs
     scan_targets = (
         list(SCHEMA_DIR.glob("*"))
         + list(DATA_DIR.rglob("*.json"))
         + list((ROOT / ".github" / "workflows").glob("*.yml"))
-        + [PROTOTYPE_DIR / "template.html", ROOT / "README.md"]
+        + [
+            PROTOTYPE_DIR / "template.html",
+            PROTOTYPE_DIR / "app.css",
+            PROTOTYPE_DIR / "i18n-ui.js",
+            PROTOTYPE_DIR / "timeline.js",
+            PROTOTYPE_DIR / "graph.js",
+            PROTOTYPE_DIR / "cosmos.js",
+            ROOT / "README.md",
+        ]
         + list((PROTOTYPE_DIR / "pwa").glob("*"))
         + list(SITE_DIR.rglob("*"))
     )
@@ -339,7 +366,7 @@ def validate() -> tuple[list[str], list[str]]:
         for word in FORBIDDEN_RESIDUALS:
             if word in lowered:
                 errors.append(f"旧项目残留关键词 '{word}': {rel}")
-        if BAD_RHETORIC_RE.search(text) and target.suffix in {".html", ".md", ".json"}:
+        if BAD_RHETORIC_RE.search(text) and target.suffix in {".html", ".md", ".json", ".js", ".css"}:
             errors.append(f"受控语言禁用修辞 '不是…而是…': {rel}")
 
     # Gitignore & tracking isolation check
@@ -368,6 +395,7 @@ def validate() -> tuple[list[str], list[str]]:
     node_bin = shutil.which("node")
     if node_bin and site_html.exists():
         js_files = [SITE_DIR / "sw.js", SITE_DIR / "data" / "index.js"]
+        js_files += sorted((SITE_DIR / "assets").glob("*.js"))
         js_files += sorted((SITE_DIR / "data" / "docs").glob("*.js"))
         js_files += sorted((SITE_DIR / "data" / "ft").glob("*.js"))
         for jf in js_files:

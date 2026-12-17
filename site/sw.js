@@ -1,10 +1,15 @@
-const CACHE_NAME = "science-history-pwa-f8663287";
+const CACHE_NAME = "science-history-pwa-491fb859";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icon.svg",
   "./data/index.js",
+  "./assets/app.css",
+  "./assets/i18n-ui.js",
+  "./assets/timeline.js",
+  "./assets/graph.js",
+  "./assets/cosmos.js",
   "./data/docs/docs_astronomy_earth_era_01.js",
   "./data/ft/ft_astronomy_earth_era_01.js",
   "./data/docs/docs_astronomy_earth_era_02.js",
