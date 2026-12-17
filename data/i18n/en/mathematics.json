@@ -2773,6 +2773,81 @@
       "discipline_roles": {},
       "media_captions": [],
       "media_credits": []
+    },
+    "brk-math-aryabhatiya": {
+      "title": "Aryabhatiya: Place-Value Arithmetic & Sine Tables",
+      "year_display": "499 CE",
+      "summary": "Composed in 499 CE by Aryabhata, the Aryabhatiya systematized decimal place-value arithmetic, approximated pi as 3.1416, introduced the kuttaka algorithm for linear Diophantine equations, and replaced chords with half-chord sine tables.",
+      "popular_layer": {
+        "background": "Classical Hellenistic astronomy relied on cumbersome full-chord tables, while 5th-century Indian calendrical astronomy required compact trigonometric calculations and integer equation solvers.",
+        "core_insight": "Aryabhata replaced full chords with half-chords (jya) tabulated via 24 second-order differences, gave pi ≈ 62832/20000, and formulated the kuttaka Euclidean pulverizer for linear indeterminate equations.",
+        "evolution_chain": "The Sanskrit half-chord jya entered Arabic astronomy as jayb and was rendered in Latin as sinus, directly producing the modern trigonometric sine function.",
+        "external_impact": "Combined with decimal positional notation, Indian sine tables powered Islamic and Renaissance astronomical tables, spherical trigonometry, and celestial navigation."
+      },
+      "confidence_note": "Verified from the 499 CE Sanskrit text of the Aryabhatiya (Shukla & Sarma 1976 critical edition) and Plofker (2009).",
+      "controversies": [],
+      "discipline_roles": {
+        "mathematics": "Established Indian decimal place-value algorithms, half-chord sine tables, and Diophantine solvers",
+        "astronomy_earth": "Improved eclipse and planetary ephemerides using Earth-rotation modeling and sine tables"
+      },
+      "media_captions": [
+        "Aryabhatiya place-value arithmetic, half-chord sine tables, and pi approximation"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
+    },
+    "brk-math-kerala-infinite-series": {
+      "title": "Kerala School Infinite Series for Pi & Trigonometry",
+      "year_display": "ca. 1400–1530",
+      "summary": "Led by Madhava of Sangamagrama, the Kerala school derived infinite power series for pi/4, sine, and cosine—plus convergence-accelerating remainder terms—over two centuries before Europe, recording geometric proofs in the Yuktibhasa.",
+      "popular_layer": {
+        "background": "High-precision South Indian planetary ephemerides demanded arc and sine values accurate to more than ten decimal places, exceeding practical limits of finite polygon interpolation.",
+        "core_insight": "By partitioning circular arcs into infinitesimal segments and applying asymptotic sums of powers, Madhava derived pi/4 = 1 - 1/3 + 1/5 - 1/7 + ..., power series for sin x and cos x, and rational correction terms computing pi to 11 digits.",
+        "evolution_chain": "Nilakantha's Tantrasangraha (1501) and Jyeshthadeva's Yuktibhasa (ca. 1530) preserved detailed geometric derivations two centuries ahead of Gregory, Leibniz, and Newton.",
+        "external_impact": "The Kerala tradition reshaped global historiography of analysis by demonstrating independent origins of infinite series outside Europe."
+      },
+      "confidence_note": "Verified from Jyeshthadeva's Ganita-Yukti-Bhasa (Sarma et al. 2008 critical edition) and Plofker (2009).",
+      "controversies": [
+        {
+          "topic": "Possible transmission of Kerala infinite series to 17th-century Europe",
+          "positions": [
+            "Some historians hypothesize that Jesuit missionaries on the Malabar coast could have encountered Kerala astronomical manuscripts.",
+            "Mainstream historiography (e.g., Plofker 2009) finds no documentary proof of direct transmission and treats European power series as independent discoveries."
+          ],
+          "takeaway": "Regardless of transmission hypotheses, the Kerala school's priority in discovering trigonometric power series and remainder acceleration is firmly established."
+        }
+      ],
+      "discipline_roles": {
+        "mathematics": "Discovered arctangent, sine, and cosine infinite power series with remainder acceleration centuries before Europe",
+        "astronomy_earth": "Enabled high-precision South Indian planetary and eclipse tables"
+      },
+      "media_captions": [
+        "Kerala school Madhava infinite series, trigonometric expansions, and Yuktibhasa proofs"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
+    },
+    "brk-math-langlands-correspondence": {
+      "title": "Systematization of the Langlands Program (Corvallis Conference)",
+      "year_display": "1977–1979 (Corvallis Proceedings)",
+      "summary": "The 1977 Corvallis summer institute and its 1979 two-volume AMS proceedings systematized Robert Langlands's 1967 conjectures into a comprehensive research program linking Galois representations, automorphic forms, and L-functions via functoriality.",
+      "popular_layer": {
+        "background": "Mid-20th-century number theory and harmonic analysis had diverged into separate languages; after Langlands's 1967 letter to André Weil, mathematicians needed a shared dictionary to coordinate attacks across subfields.",
+        "core_insight": "Edited by Borel and Casselman, the Corvallis volumes codified the Langlands dual group, local-global compatibility, and the functoriality principle, turning non-abelian reciprocity into a structured grand unification blueprint.",
+        "evolution_chain": "The Corvallis framework powered half a century of breakthroughs—from Wiles's modularity proof of Fermat's Last Theorem and Fields Medals for Lafforgue and Ngô to the 2024 proof of the geometric Langlands conjecture.",
+        "external_impact": "In theoretical physics, Kapustin and Witten showed that geometric Langlands duality mirrors electromagnetic S-duality in four-dimensional gauge theory."
+      },
+      "confidence_note": "Verified from Borel & Casselman (1979, AMS Corvallis Proceedings) and the 2018 Abel Prize citation.",
+      "controversies": [],
+      "discipline_roles": {},
+      "media_captions": [
+        "Langlands Program bridge between Galois representations, dual groups, and automorphic L-functions"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
     }
   },
   "edges": {
@@ -3587,6 +3662,30 @@
     "em08-25": {
       "label": "Abel Prize honors giants in high-dimensional probability and interdisciplinary mathematics",
       "note": "The 2024 Abel Prize highlights the central place of high-dimensional probabilistic analysis in contemporary science and mathematics."
+    },
+    "p2-e01": {
+      "label": "Built on",
+      "note": "Brahmagupta built directly on Aryabhata's decimal arithmetic and indeterminate equation methods."
+    },
+    "p2-e02": {
+      "label": "Catalyzed",
+      "note": "Indian place-value arithmetic and sine tables entered Baghdad scholarship and shaped Islamic algebra and trigonometry."
+    },
+    "p2-e03": {
+      "label": "Built on",
+      "note": "The Kerala school extended classical Indian algebraic and cyclic-quadrilateral traditions into infinite series."
+    },
+    "p2-e04": {
+      "label": "Impacted",
+      "note": "High-precision trigonometric power series enhanced South Indian calendrical and arc computations."
+    },
+    "p2-e27": {
+      "label": "Systematized",
+      "note": "Langlands's 1967 vision was codified into the full Langlands Program via the 1979 Corvallis proceedings."
+    },
+    "p2-e28": {
+      "label": "Guided",
+      "note": "Langlands reciprocity between elliptic curves and modular forms directly guided Wiles's proof of Fermat's Last Theorem."
     }
   }
 }

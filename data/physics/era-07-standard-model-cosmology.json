@@ -1071,6 +1071,157 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "brk-phys-spontaneous-symmetry-breaking",
+      "title": "自发对称性破缺与重整化群相变理论",
+      "english_title": "Spontaneous Symmetry Breaking & Renormalization Group",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "physics": "统一凝聚态连续相变临界普适性与高能粒子物理有效场论标度流",
+        "mathematics": "催生非线性动力系统不动点分析与统计力学严密重整化理论"
+      },
+      "year": 1971,
+      "year_display": "1971 年（1982 / 2008 诺贝尔物理学奖）",
+      "region": "global",
+      "branches": [
+        "condensed_matter",
+        "nuclear_particle"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials"
+      ],
+      "summary": "肯尼斯·威尔逊于 1971 年建立连续相变重整化群（RG）理论，与南部阳一郎、朗道—安德森开创的自发对称性破缺思想合流，解释了迥异物质在临界点共享相同临界指数的普适性之谜。",
+      "tags": [
+        "重整化群",
+        "自发对称性破缺",
+        "临界现象",
+        "凝聚态物理",
+        "普适性"
+      ],
+      "keywords": [
+        "renormalization group",
+        "spontaneous symmetry breaking",
+        "critical exponents",
+        "Wilson",
+        "universality"
+      ],
+      "popular_layer": {
+        "background": "铁磁体在居里点退磁与液气临界乳光属于截然不同的微观物质，实验却测出几乎完全相同的临界幂律指数，经典平均场理论对此束手无策。",
+        "core_insight": "威尔逊提出逐级“粗粒化”积分掉短波长涨落的重整化群流：不同微观哈密顿量在临界不动点处坍缩到仅由空间维度与对称性决定的普适类，同时阐明了有效场论随能量标度演化的物理本质。",
+        "evolution_chain": "凝聚态物理中的自发对称性破缺与重整化群迅速反哺高能物理，不仅解释了希格斯机制与 QCD 渐近自由，还重塑了量子场论对“可重整化性”的根本认知。",
+        "external_impact": "成为现代凝聚态材料相变设计、格点规范场数值模拟以及高分子标度物理的共同理论支柱。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据 Wilson (1971) Physical Review B 原始两篇论文及 1982 年诺贝尔物理学奖官方公告核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-019",
+            "level": "A",
+            "citation": "Wilson, K. G. (1971). Renormalization Group and Critical Phenomena I & II. Physical Review B 4(9): 3174–3205."
+          },
+          {
+            "id": "P2-BIB-020",
+            "level": "A",
+            "citation": "The Nobel Prize in Physics 1982 — Kenneth G. Wilson, Official Nobel Prize Citation (NobelPrize.org)."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-ssb-rg.svg",
+          "caption": "自发对称性破缺、重整化群粗粒化标度流与临界普适类原理图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-phys-quantum-hall-effect",
+      "title": "整数与分数量子霍尔效应与拓扑不变量",
+      "english_title": "Integer & Fractional Quantum Hall Effects",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "physics",
+      "disciplines": [
+        "physics",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "physics": "发现超越朗道对称性破缺范式的拓扑量子物态与分数电荷准粒子",
+        "mathematics": "将陈省身示性类（陈数）直接确立为可精密测量的物理观测量"
+      },
+      "year": 1980,
+      "end_year": 1982,
+      "year_display": "1980–1982 年（1985 / 1998 诺贝尔物理学奖）",
+      "region": "western",
+      "branches": [
+        "condensed_matter",
+        "quantum_physics"
+      ],
+      "impact_domains": [
+        "physics",
+        "engineering_materials",
+        "mathematics"
+      ],
+      "summary": "克劳斯·冯·克利青在 1980 年发现二维电子气霍尔电阻以 h/e² 整数分式呈现百万分之一级精确平台，1982 年崔琦、施特默与劳克林继而发现分数量子霍尔效应，正式开启拓扑量子物态时代。",
+      "tags": [
+        "量子霍尔效应",
+        "拓扑物态",
+        "陈数",
+        "冯·克利青常数",
+        "凝聚态物理"
+      ],
+      "keywords": [
+        "Quantum Hall Effect",
+        "von Klitzing",
+        "TKNN",
+        "Chern number",
+        "topological matter",
+        "fractional charge"
+      ],
+      "popular_layer": {
+        "background": "按经典固体理论，半导体样品中的杂质与几何缺陷必然导致电导率涨落，物理学家未曾料到脏样品中竟会出现比宏观基准还精准的量子平台。",
+        "core_insight": "1980 年冯·克利青在极低温强磁场硅 MOSFET 中测得霍尔电阻锁定在 h/(νe²)；随后索利斯等人（TKNN）证明整数 ν 对应布里渊区陈数拓扑不变量，从而对局部杂质免疫；1982 年分数量子霍尔效应进一步揭示强关联电子形成带分数电荷的新量子流体。",
+        "evolution_chain": "量子霍尔效应首次突破朗道“对称性破缺”物态分类框架，直接催生 21 世纪拓扑绝缘体、量子反常霍尔效应与拓扑量子计算前沿。",
+        "external_impact": "冯·克利青常数 R_K = h/e² 被国际计量局采纳为全球电阻量子基准，支撑 2019 年国际单位制（SI）基本常数重定义。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据 von Klitzing et al. (1980)、Tsui, Stormer & Gossard (1982) 及 TKNN (1982) PRL 原论文核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-021",
+            "level": "A",
+            "citation": "von Klitzing, K., Dorda, G., & Pepper, M. (1980). New Method for High-Accuracy Determination of the Fine-Structure Constant Based on Quantized Hall Resistance. Phys. Rev. Lett. 45(6): 494–497."
+          },
+          {
+            "id": "P2-BIB-022",
+            "level": "A",
+            "citation": "Tsui, D. C., Stormer, H. L., & Gossard, A. C. (1982). Two-Dimensional Magnetotransport in the Extreme Quantum Limit. Phys. Rev. Lett. 48(22): 1559–1562."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-quantum-hall.svg",
+          "caption": "量子霍尔电阻平台、陈数拓扑保护与 SI 电阻基准示意图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1353,6 +1504,38 @@
       "relation_type": "verified_or_enabled",
       "label": "奠基现代 ΛCDM 宇宙学",
       "note": "暴胀空间平坦性预言与现代暗能量宇宙观测相呼应"
+    },
+    {
+      "id": "p2-e19",
+      "source": "sci-kenneth-wilson",
+      "target": "brk-phys-spontaneous-symmetry-breaking",
+      "relation_type": "authored_or_led",
+      "label": "创立",
+      "note": "肯尼斯·威尔逊于 1971 年发表重整化群奠基论文并系统解决临界现象标度难题。"
+    },
+    {
+      "id": "p2-e20",
+      "source": "brk-phys-spontaneous-symmetry-breaking",
+      "target": "brk-electroweak-qcd",
+      "relation_type": "verified_or_enabled",
+      "label": "理论支撑",
+      "note": "自发对称性破缺与重整化群流为电弱对称破缺和量子色动力学跑动耦合提供核心语言。"
+    },
+    {
+      "id": "p2-e21",
+      "source": "sci-klitzing",
+      "target": "brk-phys-quantum-hall-effect",
+      "relation_type": "authored_or_led",
+      "label": "实验发现",
+      "note": "克劳斯·冯·克利青于 1980 年在硅 MOSFET 中发现整数量子霍尔效应并获 1985 年诺贝尔物理学奖。"
+    },
+    {
+      "id": "p2-e22",
+      "source": "brk-phys-quantum-hall-effect",
+      "target": "brk-graphene-topological",
+      "relation_type": "catalyzed",
+      "label": "范式开启",
+      "note": "陈数拓扑不变量直接催生二维石墨烯半整数量子霍尔效应与拓扑绝缘体前沿。"
     }
   ]
 }

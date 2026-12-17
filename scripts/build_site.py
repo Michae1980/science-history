@@ -3,8 +3,10 @@
 
 from __future__ import annotations
 
+import base64
 import hashlib
 import json
+import re
 import shutil
 from collections import Counter
 from pathlib import Path
@@ -14,6 +16,9 @@ SCHEMA_DIR = ROOT / "schema"
 DATA_DIR = ROOT / "data"
 PROTOTYPE_DIR = ROOT / "prototype"
 SITE_DIR = ROOT / "site"
+
+ASCII_TERM_RE = re.compile(r"[a-z0-9]{2,}")
+CJK_RUN_RE = re.compile(r"[\u4e00-\u9fff]+")
 
 
 def load_json(path: Path) -> dict:
@@ -25,10 +30,52 @@ def era_slug(era_id: str) -> str:
     return era_id.replace("-", "_")
 
 
+def fnv1a_bucket(term: str) -> str:
+    h = 0x811C9DC5
+    for b in term.encode("utf-8"):
+        h ^= b
+        h = (h * 0x01000193) & 0xFFFFFFFF
+    return format(h & 0x0F, "x")
+
+
+def encode_vlq_postings(doc_ids: list[int]) -> str:
+    buf = bytearray()
+    prev = 0
+    for did in doc_ids:
+        delta = did - prev
+        prev = did
+        while True:
+            byte = delta & 0x7F
+            delta >>= 7
+            if delta:
+                buf.append(byte | 0x80)
+            else:
+                buf.append(byte)
+                break
+    return base64.b64encode(bytes(buf)).decode("ascii")
+
+
+def extract_index_terms(text: str, include_cjk_unigrams: bool = False) -> set[str]:
+    low = text.lower()
+    terms: set[str] = set(ASCII_TERM_RE.findall(low))
+    for run in CJK_RUN_RE.findall(low):
+        if len(run) == 1:
+            terms.add(run)
+        else:
+            for i in range(len(run) - 1):
+                terms.add(run[i : i + 2])
+            if include_cjk_unigrams:
+                for ch in run:
+                    terms.add(ch)
+    return terms
+
+
 def build() -> dict:
     taxonomy = load_json(SCHEMA_DIR / "taxonomy.v1.json")
     data_files = sorted(
-        p for p in DATA_DIR.rglob("*.json") if "i18n" not in p.relative_to(DATA_DIR).parts
+        p
+        for p in DATA_DIR.rglob("*.json")
+        if "i18n" not in p.relative_to(DATA_DIR).parts and p.name != "supplements.json"
     )
     if not data_files:
         raise RuntimeError("data/ 目录下未找到任何数据包 JSON 文件")
@@ -36,7 +83,7 @@ def build() -> dict:
     all_nodes_meta: list[dict] = []
     all_edges: list[dict] = []
     docs_by_shard: dict[tuple[str, str], dict[str, dict]] = {}
-    ft_by_shard: dict[tuple[str, str], dict[str, str]] = {}
+    zh_corpus_by_id: dict[str, tuple[str, str]] = {}
     degree_counter: Counter[str] = Counter()
 
     raw_nodes: list[tuple[str, dict]] = []
@@ -63,7 +110,6 @@ def build() -> dict:
             primary_disc_counts[primary_disc] += 1
             shard_key = (primary_disc, era_id)
             docs_by_shard.setdefault(shard_key, {})
-            ft_by_shard.setdefault(shard_key, {})
 
             raw_nodes.append((primary_disc, node))
             nid = node["id"]
@@ -78,21 +124,26 @@ def build() -> dict:
                 "discipline_roles": node.get("discipline_roles") or {},
             }
 
-            ft_parts = [
+            short_parts = [
                 node["title"],
                 node["english_title"],
+                " ".join(node.get("tags", [])),
+                " ".join(node.get("keywords", [])),
+            ]
+            body_parts = [
                 node["year_display"],
                 node["summary"],
                 popular["background"],
                 popular["core_insight"],
                 popular["evolution_chain"],
                 popular["external_impact"],
-                " ".join(node.get("tags", [])),
-                " ".join(node.get("keywords", [])),
                 " ".join((node.get("discipline_roles") or {}).values()),
                 " ".join(c["topic"] + " " + c["takeaway"] for c in scholarly.get("controversies", [])),
             ]
-            ft_by_shard[shard_key][nid] = "\n".join(part for part in ft_parts if part)
+            zh_corpus_by_id[nid] = (
+                " ".join(p for p in short_parts if p),
+                "\n".join(p for p in body_parts if p),
+            )
 
     for primary_disc, node in raw_nodes:
         nid = node["id"]
@@ -216,11 +267,11 @@ def build() -> dict:
 
     # Prepare site directories
     docs_dir = SITE_DIR / "data" / "docs"
-    ft_dir = SITE_DIR / "data" / "ft"
+    idx_dir = SITE_DIR / "data" / "idx"
     if SITE_DIR.exists():
         shutil.rmtree(SITE_DIR)
     docs_dir.mkdir(parents=True, exist_ok=True)
-    ft_dir.mkdir(parents=True, exist_ok=True)
+    idx_dir.mkdir(parents=True, exist_ok=True)
 
     index_payload = {
         "version": taxonomy["version"],
@@ -252,8 +303,7 @@ def build() -> dict:
     for disc_id, era_id in sorted(docs_by_shard.keys()):
         slug = era_slug(f"{disc_id}_{era_id}")
         doc_rel = f"data/docs/docs_{slug}.js"
-        ft_rel = f"data/ft/ft_{slug}.js"
-        shard_rel_paths.extend([doc_rel, ft_rel])
+        shard_rel_paths.append(doc_rel)
 
         (SITE_DIR / doc_rel).write_text(
             f'window.PHYHIST_REGISTER_DOCS({json.dumps(era_id)}, '
@@ -261,18 +311,11 @@ def build() -> dict:
             + ");\n",
             encoding="utf-8",
         )
-        (SITE_DIR / ft_rel).write_text(
-            f'window.PHYHIST_REGISTER_FT({json.dumps(era_id)}, '
-            + json.dumps(ft_by_shard[(disc_id, era_id)], ensure_ascii=False, separators=(",", ":"))
-            + ");\n",
-            encoding="utf-8",
-        )
         era_script_tags.append(f'  <script src="{doc_rel}"></script>')
-        era_script_tags.append(f'  <script src="{ft_rel}"></script>')
 
     # Compile multi-language overlay packs from data/i18n/<lang>/
     i18n_root = DATA_DIR / "i18n"
-    available_langs = ["zh"]
+    en_corpus_by_id: dict[str, str] = {}
     if i18n_root.exists():
         i18n_out_dir = SITE_DIR / "data" / "i18n"
         i18n_out_dir.mkdir(parents=True, exist_ok=True)
@@ -301,6 +344,18 @@ def build() -> dict:
                         "media_captions": nd.get("media_captions") or [],
                         "media_credits": nd.get("media_credits") or [],
                     }
+                    if lang == "en":
+                        epop = nd.get("popular_layer") or {}
+                        en_parts = [
+                            nd.get("title", ""),
+                            nd.get("summary", ""),
+                            epop.get("background", ""),
+                            epop.get("core_insight", ""),
+                            epop.get("evolution_chain", ""),
+                            epop.get("external_impact", ""),
+                            " ".join((nd.get("discipline_roles") or {}).values()),
+                        ]
+                        en_corpus_by_id[nid] = " ".join(p for p in en_parts if p)
                 for eid, ed in (payload.get("edges") or {}).items():
                     edges_ov[eid] = {
                         "label": ed.get("label", ""),
@@ -328,7 +383,60 @@ def build() -> dict:
             shard_rel_paths.extend([idx_rel, doc_rel])
             era_script_tags.append(f'  <script src="{idx_rel}"></script>')
             era_script_tags.append(f'  <script src="{doc_rel}"></script>')
-            available_langs.append(lang)
+
+    # Compile independent supplements layer (data/supplements.json -> site/data/supplements.js)
+    supp_corpus_by_id: dict[str, list[str]] = {}
+    supp_path = DATA_DIR / "supplements.json"
+    supp_payload = load_json(supp_path) if supp_path.exists() else {"version": "1.0.0", "items": []}
+    for it in supp_payload.get("items", []):
+        nid = it.get("node_id")
+        if nid:
+            supp_corpus_by_id.setdefault(nid, []).append(
+                " ".join(
+                    str(it.get(k, ""))
+                    for k in ("title", "title_en", "source_work", "excerpt_zh", "excerpt_en", "reading_note_zh", "reading_note_en")
+                )
+            )
+    supp_rel = "data/supplements.js"
+    (SITE_DIR / supp_rel).write_text(
+        "window.SCIHIST_REGISTER_SUPPLEMENTS("
+        + json.dumps(supp_payload, ensure_ascii=False, separators=(",", ":"))
+        + ");\n",
+        encoding="utf-8",
+    )
+    shard_rel_paths.append(supp_rel)
+
+    # Build bilingual 16-bucket VLQ inverted index (site/data/idx/idx_0.js .. idx_f.js)
+    inverted: dict[str, list[int]] = {}
+    for doc_idx, meta in enumerate(all_nodes_meta):
+        nid = meta["id"]
+        zh_short, zh_body = zh_corpus_by_id.get(nid, ("", ""))
+        terms = extract_index_terms(zh_short, include_cjk_unigrams=True)
+        terms |= extract_index_terms(zh_body, include_cjk_unigrams=False)
+        en_txt = en_corpus_by_id.get(nid, "")
+        if en_txt:
+            terms |= extract_index_terms(en_txt, include_cjk_unigrams=False)
+        for stxt in supp_corpus_by_id.get(nid, []):
+            terms |= extract_index_terms(stxt, include_cjk_unigrams=False)
+        for term in terms:
+            inverted.setdefault(term, []).append(doc_idx)
+
+    idx_buckets: dict[str, dict[str, str]] = {format(i, "x"): {} for i in range(16)}
+    for term, postings in inverted.items():
+        idx_buckets[fnv1a_bucket(term)][term] = encode_vlq_postings(postings)
+
+    idx_term_total = 0
+    for hex_id in sorted(idx_buckets.keys()):
+        bmap = idx_buckets[hex_id]
+        idx_term_total += len(bmap)
+        idx_rel = f"data/idx/idx_{hex_id}.js"
+        shard_rel_paths.append(idx_rel)
+        (SITE_DIR / idx_rel).write_text(
+            f'window.SCIHIST_REGISTER_IDX_BUCKET({json.dumps(hex_id)},'
+            + json.dumps(bmap, ensure_ascii=False, separators=(",", ":"))
+            + ");\n",
+            encoding="utf-8",
+        )
 
     # Render site/index.html from prototype/template.html
     template_path = PROTOTYPE_DIR / "template.html"
@@ -343,7 +451,17 @@ def build() -> dict:
     # Copy modular frontend assets (CSS & view engines) into site/assets/
     site_assets_dir = SITE_DIR / "assets"
     site_assets_dir.mkdir(parents=True, exist_ok=True)
-    modular_files = ("app.css", "i18n-ui.js", "timeline.js", "graph.js", "cosmos.js", "analytics.js", "workbench.js")
+    modular_files = (
+        "app.css",
+        "i18n-ui.js",
+        "timeline.js",
+        "graph.js",
+        "cosmos.js",
+        "analytics.js",
+        "workbench.js",
+        "search-idx.js",
+        "supplements.js",
+    )
     modular_rel_paths: list[str] = []
     modular_digest_chunks: list[str] = []
     for fname in modular_files:
@@ -387,6 +505,8 @@ def build() -> dict:
         "edges": len(all_edges),
         "active_disciplines": active_disciplines,
         "active_eras": active_eras,
+        "idx_terms": idx_term_total,
+        "supplements": len(supp_payload.get("items", [])),
     }
 
 
@@ -394,6 +514,7 @@ if __name__ == "__main__":
     summary = build()
     print(
         f"构建完成: {summary['nodes']} 节点, {summary['edges']} 关联边, "
+        f"倒排词项 {summary['idx_terms']} (16 桶 VLQ), 配套精读 {summary['supplements']} 条, "
         f"激活学科 {', '.join(summary['active_disciplines'])}, "
         f"激活时代 {', '.join(summary['active_eras'])}"
     )

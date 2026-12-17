@@ -37,10 +37,18 @@ const graphSrc = readUtf8("assets/graph.js");
 const cosmosSrc = readUtf8("assets/cosmos.js");
 const analyticsSrc = readUtf8("assets/analytics.js");
 const workbenchSrc = readUtf8("assets/workbench.js");
+const searchIdxSrc = readUtf8("assets/search-idx.js");
+const supplementsUiSrc = readUtf8("assets/supplements.js");
 const indexSrc = readUtf8("data/index.js");
+const supplementsDataSrc = readUtf8("data/supplements.js");
 const enIndexSrc = readUtf8("data/i18n/en_index.js");
 const physEra02DocsSrc = readUtf8("data/docs/docs_physics_era_02.js");
 const swSrc = readUtf8("sw.js");
+const idxBucketsSrc = [];
+for (let h = 0; h < 16; h++) {
+  const hex = h.toString(16);
+  idxBucketsSrc.push({ hex, src: readUtf8(`data/idx/idx_${hex}.js`) });
+}
 
 const htmlBytes = fileSize("index.html");
 const cssBytes = fileSize("assets/app.css");
@@ -56,14 +64,18 @@ assert.ok(html.includes('id="workbenchModal"'), "index.html must include #workbe
 assert.ok(html.includes('src="assets/timeline.js"'), "index.html must load assets/timeline.js");
 assert.ok(html.includes('src="assets/graph.js"'), "index.html must load assets/graph.js");
 assert.ok(html.includes('src="assets/workbench.js"'), "index.html must load assets/workbench.js");
+assert.ok(html.includes('src="assets/search-idx.js"'), "index.html must load assets/search-idx.js");
+assert.ok(html.includes('src="assets/supplements.js"'), "index.html must load assets/supplements.js");
 assert.ok(html.includes('sc.src = "assets/cosmos.js"'), "index.html must lazy-load assets/cosmos.js");
 assert.ok(html.includes('sc.src = "assets/analytics.js"'), "index.html must lazy-load assets/analytics.js");
 assert.ok(!html.includes('<script src="assets/cosmos.js"'), "cosmos.js should be lazy-loaded");
 assert.ok(!html.includes('<script src="assets/analytics.js"'), "analytics.js should be lazy-loaded");
+assert.ok(!html.includes('src="data/ft/'), "legacy data/ft/ scripts should be replaced by 16-bucket idx/");
 assert.ok(html.includes("scihist_nav_dock_v1"), "Nav dock localStorage key missing");
 assert.ok(css.includes(".site-nav-dock"), "app.css missing .site-nav-dock styles");
 assert.ok(css.includes(".ana-page"), "app.css missing .ana-page styles");
 assert.ok(css.includes(".wb-drawer-card"), "app.css missing .wb-drawer-card styles");
+assert.ok(css.includes(".supp-card"), "app.css missing .supp-card styles");
 for (const asset of [
   "./assets/app.css",
   "./assets/i18n-ui.js",
@@ -72,6 +84,11 @@ for (const asset of [
   "./assets/cosmos.js",
   "./assets/analytics.js",
   "./assets/workbench.js",
+  "./assets/search-idx.js",
+  "./assets/supplements.js",
+  "./data/supplements.js",
+  "./data/idx/idx_0.js",
+  "./data/idx/idx_f.js",
 ]) {
   assert.ok(swSrc.includes(asset), `sw.js missing ${asset}`);
 }
@@ -83,6 +100,8 @@ for (const [label, src] of [
   ["assets/cosmos.js", cosmosSrc],
   ["assets/analytics.js", analyticsSrc],
   ["assets/workbench.js", workbenchSrc],
+  ["assets/search-idx.js", searchIdxSrc],
+  ["assets/supplements.js", supplementsUiSrc],
 ]) {
   const hasFetch = src
     .split("\n")
@@ -185,11 +204,18 @@ vm.runInContext(graphSrc, vmCtx, { filename: "site/assets/graph.js" });
 vm.runInContext(cosmosSrc, vmCtx, { filename: "site/assets/cosmos.js" });
 vm.runInContext(analyticsSrc, vmCtx, { filename: "site/assets/analytics.js" });
 vm.runInContext(workbenchSrc, vmCtx, { filename: "site/assets/workbench.js" });
+vm.runInContext(searchIdxSrc, vmCtx, { filename: "site/assets/search-idx.js" });
+vm.runInContext(supplementsUiSrc, vmCtx, { filename: "site/assets/supplements.js" });
+vm.runInContext(supplementsDataSrc, vmCtx, { filename: "site/data/supplements.js" });
+for (const b of idxBucketsSrc) {
+  vm.runInContext(b.src, vmCtx, { filename: `site/data/idx/idx_${b.hex}.js` });
+}
 
 const idx = sandbox.SCIHIST_INDEX;
-assert.ok(idx && Array.isArray(idx.nodes) && idx.nodes.length >= 700, "SCIHIST_INDEX nodes missing");
-assert.ok(Array.isArray(idx.edges) && idx.edges.length >= 1300, "SCIHIST_INDEX edges missing");
-assert.ok(i18nStore.en && Object.keys(i18nStore.en.nodes_meta || {}).length >= 700, "EN i18n overlay incomplete");
+assert.ok(idx && Array.isArray(idx.nodes) && idx.nodes.length >= 766, `SCIHIST_INDEX nodes expected >= 766, got ${idx?.nodes?.length}`);
+assert.ok(Array.isArray(idx.edges) && idx.edges.length >= 1400, `SCIHIST_INDEX edges expected >= 1400, got ${idx?.edges?.length}`);
+assert.ok(i18nStore.en && Object.keys(i18nStore.en.nodes_meta || {}).length >= 766, "EN i18n overlay incomplete");
+assert.equal(sandbox.SCIHIST_SEARCH.getLoadedBucketCount(), 16, "Expected all 16 VLQ index buckets loaded");
 
 for (const [name, methods] of [
   ["SCIHIST_TIMELINE", ["init", "renderTimeline", "renderTimelineMinimap", "hideTlHoverCard", "getLastBaseW"]],
@@ -200,6 +226,8 @@ for (const [name, methods] of [
     "SCIHIST_WORKBENCH",
     ["init", "loadStore", "setEntry", "getEntry", "buildCsv", "buildTopicMarkdown", "buildPathMarkdown", "exportPatchJson", "importPatchJson"],
   ],
+  ["SCIHIST_SEARCH", ["init", "fnv1aBucket", "decodeVlqPostings", "extractTerms", "searchSync", "searchAsync", "getLoadedBucketCount"]],
+  ["SCIHIST_SUPPLEMENTS_UI", ["init", "ensureLoaded", "mountDrawerSupplements", "getItemsForNode", "getTotalCount"]],
 ]) {
   assert.ok(sandbox[name], `Missing window.${name}`);
   for (const m of methods) {
@@ -244,6 +272,7 @@ const sharedCtx = {
   DISC_MAP,
   DOCS: docsStore,
   ERA_MAP,
+  I18N_INDEX: i18nStore,
   IDX: idx,
   IMPACT_MAP,
   KIND_MAP,
@@ -332,6 +361,38 @@ assert.ok(firstEdge, "Expected at least one edge inside era-02 physics sample");
 const pathMd = sandbox.SCIHIST_WORKBENCH.buildPathMarkdown([firstEdge.source, { edge: firstEdge, reverse: false, nodeId: firstEdge.target }]);
 assert.ok(pathMd.includes("## 参考文献索引（BIB）"), "Path Markdown export missing auto-assembled BIB bibliography");
 
+// P2 Verification 1: Bilingual 16-bucket VLQ inverted index search & latency < 50 ms
+sandbox.SCIHIST_SEARCH.init(sharedCtx);
+const searchBench = {};
+for (const [query, expectedId] of [
+  ["牛顿", "sci-newton"],
+  ["Newton", "sci-newton"],
+  ["喀拉拉", "brk-math-kerala-infinite-series"],
+  ["Quantum Hall", "brk-phys-quantum-hall-effect"],
+  ["Langlands", "brk-math-langlands-correspondence"],
+  ["Al-Biruni", "brk-astro-al-biruni-earth-radius"],
+]) {
+  const out = sandbox.SCIHIST_SEARCH.searchSync(query);
+  assert.ok(out.results.length > 0, `Search returned empty for '${query}'`);
+  assert.ok(
+    out.results.some((r) => r.id === expectedId),
+    `Search for '${query}' expected '${expectedId}' in top 8, got: ${out.results.map((r) => r.id).join(", ")}`
+  );
+  assert.ok(out.latencyMs < 50, `Search latency for '${query}' exceeded 50 ms: ${out.latencyMs} ms`);
+  searchBench[query] = out.latencyMs;
+}
+
+// P2 Verification 2: Primary source excerpts & diagram supplements layer
+sandbox.SCIHIST_SUPPLEMENTS_UI.init(sharedCtx);
+const suppTotal = sandbox.SCIHIST_SUPPLEMENTS_UI.getTotalCount();
+assert.equal(suppTotal, 18, `Expected 18 primary source supplements, got ${suppTotal}`);
+const suppSlot = makeEl("drawerSupplementsSlot");
+state.selectedId = "brk-principia";
+sandbox.SCIHIST_SUPPLEMENTS_UI.mountDrawerSupplements("brk-principia", suppSlot, () => {});
+assert.ok(suppSlot.innerHTML.includes("supp-card"), "Supplements slot failed to render .supp-card for brk-principia");
+
+const idxTotalBytes = idxBucketsSrc.reduce((s, b) => s + fileSize(`data/idx/idx_${b.hex}.js`), 0);
+
 console.log(
   JSON.stringify(
     {
@@ -339,8 +400,10 @@ console.log(
       nodes: idx.nodes.length,
       edges: idx.edges.length,
       en_nodes: Object.keys(i18nStore.en.nodes_meta).length,
+      supplements: suppTotal,
       analytics_matrix_sum: matrixSum,
       polymaths: anaData.polymaths.length,
+      search_latency_ms: searchBench,
       budgets: {
         index_html_bytes: htmlBytes,
         app_css_bytes: cssBytes,
@@ -350,6 +413,10 @@ console.log(
         cosmos_js_bytes: fileSize("assets/cosmos.js"),
         analytics_js_bytes: fileSize("assets/analytics.js"),
         workbench_js_bytes: fileSize("assets/workbench.js"),
+        search_idx_js_bytes: fileSize("assets/search-idx.js"),
+        supplements_ui_js_bytes: fileSize("assets/supplements.js"),
+        supplements_data_js_bytes: fileSize("data/supplements.js"),
+        idx_16_buckets_total_bytes: idxTotalBytes,
       },
     },
     null,

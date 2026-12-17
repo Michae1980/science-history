@@ -1014,6 +1014,77 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "brk-math-langlands-correspondence",
+      "title": "朗兰兹纲领系统化与科瓦利斯自守形式大综合",
+      "english_title": "Systematization of the Langlands Program (Corvallis Conference)",
+      "node_kind": "breakthrough",
+      "era_id": "era-07",
+      "primary_discipline": "mathematics",
+      "disciplines": [
+        "mathematics"
+      ],
+      "discipline_roles": {},
+      "year": 1979,
+      "year_display": "1977–1979 年（科瓦利斯文集出版）",
+      "region": "global",
+      "branches": [
+        "arithmetic_number_theory",
+        "algebra_group_theory"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "physics"
+      ],
+      "summary": "1977 年俄勒冈科瓦利斯夏季研讨会及 1979 年两卷本文集将朗兰兹 1967 年致韦伊书信中的猜想系统化为完整纲领，明确建立了伽罗瓦表示、自守形式与 L 函数之间的“函数性”对偶桥梁。",
+      "tags": [
+        "朗兰兹纲领",
+        "自守形式",
+        "L函数",
+        "伽罗瓦表示",
+        "数论大统一"
+      ],
+      "keywords": [
+        "Langlands Program",
+        "Corvallis",
+        "automorphic forms",
+        "L-functions",
+        "functoriality",
+        "Galois representation"
+      ],
+      "popular_layer": {
+        "background": "20 世纪中叶数论（离散多项式方程）与调和分析（连续对称群表示）各自高度专门化，虽然朗兰兹在 1967 年提出了惊人直觉，学界仍缺少一套可供各分支共同协作的系统字典。",
+        "core_insight": "1977 年科瓦利斯会议汇聚博雷尔、卡塞尔曼、德利涅、朗兰兹等核心学者，在 1979 年两卷本文集中清晰界定了朗兰兹对偶群、局部—整体相容性与函数性原理，把非阿贝尔互反律转化为可逐层攻关的纲领蓝图。",
+        "evolution_chain": "这一框架成为过去半个世纪纯粹数学的超级引擎：直接指引了怀尔斯证明费马大定理（模性提升）、洛朗·拉福格与吴宝珠获菲尔兹奖，并衍生出 2024 年获证的几何朗兰兹猜想。",
+        "external_impact": "在理论物理中，威滕与卡普斯汀揭示几何朗兰兹对偶与四维超对称规范场论的电磁 S-对偶惊人一致，架起数论与量子场论的深层通道。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据 Borel & Casselman 主编 1979 年美国数学会《自守形式、表示与 L 函数》（科瓦利斯会议文集）及 2018 年阿贝尔奖官方公告核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-027",
+            "level": "A",
+            "citation": "Borel, A., & Casselman, W. (Eds.) (1979). Automorphic Forms, Representations and L-Functions (Corvallis Proceedings), Proc. Symp. Pure Math. Vol. 33, AMS."
+          },
+          {
+            "id": "P2-BIB-028",
+            "level": "A",
+            "citation": "The Abel Prize 2018 — Robert P. Langlands, Official Citation (Norwegian Academy of Science and Letters)."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-langlands-corvallis.svg",
+          "caption": "朗兰兹纲领伽罗瓦表示、对偶群与自守 L 函数双向对偶结构图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1224,6 +1295,22 @@
       "relation_type": "verified_or_enabled",
       "label": "证明韦伊压轴猜想",
       "note": "彻底解决韦伊 1949 年提出的有限域黎曼假说"
+    },
+    {
+      "id": "p2-e27",
+      "source": "sci-math-langlands",
+      "target": "brk-math-langlands-correspondence",
+      "relation_type": "authored_or_led",
+      "label": "纲领成型",
+      "note": "罗伯特·朗兰兹的构想经 1977–1979 年科瓦利斯会议文集系统化为现代数学大统一纲领。"
+    },
+    {
+      "id": "p2-e28",
+      "source": "brk-math-langlands-correspondence",
+      "target": "brk-math-fermat-last-theorem",
+      "relation_type": "verified_or_enabled",
+      "label": "模性指引",
+      "note": "朗兰兹纲领关于椭圆曲线与模形式对应的深刻预言直接指引了费马大定理的终极证明。"
     }
   ]
 }

@@ -852,6 +852,82 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "brk-cs-postquantum-zkp",
+      "title": "抗量子格密码标准化（FIPS 203–205）与现代零知识证明",
+      "english_title": "Post-Quantum Lattice Standards (FIPS 203–205) & Modern ZKPs",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "computer_info",
+      "disciplines": [
+        "computer_info",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "computer_info": "落地首套抗量子公钥封装与签名国际标准并推动零知识证明走向工程可验证计算",
+        "mathematics": "以高维模格带误差学习（MLWE）与多项式承诺构建量子抗性密码底座"
+      },
+      "year": 2024,
+      "year_display": "2024 年（NIST 首批正式标准发布）",
+      "region": "global",
+      "branches": [
+        "cryptography_security",
+        "algorithms_data_structures"
+      ],
+      "impact_domains": [
+        "computer_info",
+        "mathematics"
+      ],
+      "summary": "面对量子计算秀尔算法对 RSA 与椭圆曲线公钥的长期威胁，NIST 于 2024 年正式发布首批抗量子格密码与哈希签名标准（FIPS 203/204/205），同期简洁非交互零知识证明（zk-SNARK/STARK）迈入大规模可验证计算应用。",
+      "tags": [
+        "后量子密码",
+        "格密码",
+        "NIST FIPS 203",
+        "零知识证明",
+        "密码学"
+      ],
+      "keywords": [
+        "post-quantum cryptography",
+        "ML-KEM",
+        "ML-DSA",
+        "FIPS 203",
+        "lattice cryptography",
+        "zk-SNARK",
+        "zk-STARK"
+      ],
+      "popular_layer": {
+        "background": "一旦容错量子计算机走向实用，支撑全球 HTTPS 加密的 RSA 与椭圆曲线密钥将在多项式时间内失效，且攻击者已可能采取“先截获、后解密”策略威胁长期机密。",
+        "core_insight": "NIST 历时八年全球公开竞赛后正式定稿基于模格带误差学习（MLWE）的 ML-KEM（FIPS 203）与 ML-DSA（FIPS 204）及无状态哈希签名 SLH-DSA（FIPS 205）；与此同时，零知识证明从理论协议演进为毫秒级验证的 zk-SNARK 与抗量子哈希基 zk-STARK。",
+        "evolution_chain": "上承戈德瓦塞尔—米卡利零知识理论与拉格朗日—明可夫斯基高维格几何，下接全球 TLS 协议栈、芯片安全模块与隐私保护云计算的十年期抗量子迁移。",
+        "external_impact": "为金融清算、云基础设施、开源软件签名与去中心化隐私计算筑起面向后量子时代的新一代数学信任护城河。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据美国国家标准与技术研究院 NIST FIPS 203 / 204 / 205（2024 年 8 月正式标准文本）核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-025",
+            "level": "A",
+            "citation": "NIST (2024). FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM); FIPS 204 (ML-DSA); FIPS 205 (SLH-DSA). U.S. Department of Commerce."
+          },
+          {
+            "id": "P2-BIB-026",
+            "level": "B",
+            "citation": "Regev, O. (2009). On Lattices, Learning with Errors, Random Linear Codes, and Cryptography. Journal of the ACM 56(6): Art. 34."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-postquantum-zkp.svg",
+          "caption": "抗量子模格密码标准（FIPS 203–205）与现代零知识证明演进框架",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1038,6 +1114,22 @@
       "relation_type": "built_on",
       "label": "因果模型赋能强化决策",
       "note": "反事实与干预推断为当代强化学习与智能体决策提供理论支撑"
+    },
+    {
+      "id": "p2-e25",
+      "source": "brk-cs-quantum-error-correction",
+      "target": "brk-cs-postquantum-zkp",
+      "relation_type": "catalyzed",
+      "label": "安全驱动",
+      "note": "容错量子纠错进展倒逼密码学界加速完成抗量子格密码国际标准化与协议迁移。"
+    },
+    {
+      "id": "p2-e26",
+      "source": "brk-cs-postquantum-zkp",
+      "target": "imp-cs-ai-society-code-science",
+      "relation_type": "impacted",
+      "label": "信任底座",
+      "note": "抗量子公钥与可验证零知识证明共同筑牢数字经济与可信 AI 时代的安全基础设施。"
     }
   ]
 }

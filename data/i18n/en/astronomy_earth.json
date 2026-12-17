@@ -2010,6 +2010,75 @@
         "Andrea Gates public photo, open license (Wikimedia Commons)",
         "Workbench original vector concept illustration (CC BY 4.0)"
       ]
+    },
+    "brk-astro-surya-siddhanta": {
+      "title": "Surya Siddhanta & Indian Trigonometric Astronomy",
+      "year_display": "ca. 400 CE",
+      "summary": "The classical Sanskrit treatise Surya Siddhanta combined a spherical Earth model, half-chord sine tables, and epicyclic planetary parameters to predict eclipses and planetary longitudes, profoundly shaping South Asian and early Islamic astronomy.",
+      "popular_layer": {
+        "background": "Gupta-era calendrical reform and eclipse prediction demanded repeatable computational manuals combining geometric planetary models with Indian arithmetic.",
+        "core_insight": "Encoded in concise Sanskrit verse, the treatise provided sidereal year lengths, planetary periods, eclipse parallax corrections, and sine/versine calculations that simplified spherical astronomy.",
+        "evolution_chain": "Translated in 8th-century Baghdad as part of the Sindhind tradition, Indian Siddhanta astronomy directly informed al-Khwarizmi's astronomical tables and later Latin translations in Toledo.",
+        "external_impact": "Its trigonometric computational methods governed traditional calendars and eclipse tables across South and Southeast Asia for over a millennium."
+      },
+      "confidence_note": "Verified from the Sanskrit text of the Surya Siddhanta (Burgess 1860 annotated translation) and Pingree (1978).",
+      "controversies": [],
+      "discipline_roles": {
+        "astronomy_earth": "Formulated spherical-Earth eclipse geometry and epicyclic planetary computations",
+        "mathematics": "Applied half-chord sines and versines to spherical astronomical transformations"
+      },
+      "media_captions": [
+        "Surya Siddhanta spherical geodesy, sine ephemerides, and Sindhind transmission"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
+    },
+    "brk-astro-al-biruni-earth-radius": {
+      "title": "Al-Biruni's Trigonometric Measurement of Earth's Radius",
+      "year_display": "1025 CE",
+      "summary": "At Nandana in Punjab, polymath al-Biruni used an astrolabe and trigonometry to measure a mountain's height and the dip angle to the flat horizon, calculating Earth's radius to within roughly 1% of the modern value.",
+      "popular_layer": {
+        "background": "Eratosthenes' classic meridian-arc method required surveying hundreds of kilometers across desert terrain, introducing cumulative distance errors.",
+        "core_insight": "In Kitab Tahdid Nihayat al-Amakin, al-Biruni triangulated a peak's height h from two flat-ground stations, measured the horizon dip angle θ from the summit, and solved R = h cos θ / (1 - cos θ).",
+        "evolution_chain": "Bypassing long overland surveys, his single-station trigonometric geodesy joined the Maragheh and Samarkand observatories at the apex of medieval Islamic mathematical Earth science.",
+        "external_impact": "Al-Biruni's insistence on instrumental precision and explicit error bounds set a lasting benchmark for geodesy, specific-gravity metrology, and empirical Earth observation."
+      },
+      "confidence_note": "Verified from al-Biruni's 1025 treatise Kitab Tahdid Nihayat al-Amakin (Ali 1967 translation) and Kennedy (1973).",
+      "controversies": [],
+      "discipline_roles": {
+        "astronomy_earth": "Measured Earth's radius to within ~1% using summit horizon dip-angle geodesy",
+        "mathematics": "Combined astrolabe sighting with trigonometric identities for precision surveying"
+      },
+      "media_captions": [
+        "Al-Biruni's trigonometric mountain-dip measurement of Earth's radius"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
+    },
+    "brk-astro-su-song-water-clock": {
+      "title": "Su Song's Astronomical Clock Tower & Escapement",
+      "year_display": "1088–1092 CE (Northern Song)",
+      "summary": "Built in Kaifeng by Su Song and Han Gonglian, the 12-meter water-driven astronomical clock tower integrated a steelyard escapement, endless chain drive, motorized armillary sphere, and celestial globe, documented in 47 blueprints in Xin Yixiang Fayao.",
+      "popular_layer": {
+        "background": "Conventional clepsydras drifted with water-level changes, while armillary observations required manual tracking to compensate for Earth's diurnal rotation.",
+        "core_insight": "Su Song's waterwheel buckets tripped a steelyard escapement at regular intervals, powering an endless chain drive that synchronized an observation armillary sphere, a rotating celestial globe, and mechanical timekeeping jacks.",
+        "evolution_chain": "Published in 1092 with 47 mechanical drawings and star charts of 1,464 stars, Xin Yixiang Fayao extended Zhang Heng's water-driven tradition and preceded Guo Shoujing's Yuan-era instruments.",
+        "external_impact": "Historians recognize the tower as a landmark precursor to mechanical clock escapements and modern observatory clock-drives."
+      },
+      "confidence_note": "Verified from Su Song's 1092 Xin Yixiang Fayao and Needham, Wang & Price (1960).",
+      "controversies": [],
+      "discipline_roles": {
+        "astronomy_earth": "Integrated motorized armillary tracking, celestial globe display, and retractable roof dome",
+        "computer_info": "Demonstrated periodic mechanical automation via steelyard escapement and chain-drive transmission"
+      },
+      "media_captions": [
+        "Su Song's astronomical clock tower escapement, chain drive, and motorized armillary sphere"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
     }
   },
   "edges": {
@@ -2608,6 +2677,30 @@
     "esupp-103": {
       "label": "Dynamic evidence of supermassive black holes completes picture of multi-messenger universe",
       "note": "Stellar orbit tracking and EHT shadow imaging jointly push black holes into the era of precise measured astronomy."
+    },
+    "p2-e05": {
+      "label": "Parallel with",
+      "note": "Indian Siddhanta astronomy synthesized geometric planetary models with an independent sine-table computational tradition."
+    },
+    "p2-e06": {
+      "label": "Catalyzed",
+      "note": "Via Baghdad's Sindhind translations, Indian trigonometric astronomy fed into Islamic observatory tables."
+    },
+    "p2-e11": {
+      "label": "Built on",
+      "note": "Al-Biruni improved upon Eratosthenes' meridian survey with a compact summit dip-angle trigonometric method."
+    },
+    "p2-e12": {
+      "label": "Catalyzed",
+      "note": "Central Asian precision astrolabe metrology informed later Maragheh and Samarkand observatory work."
+    },
+    "p2-e15": {
+      "label": "Built on",
+      "note": "Extended Zhang Heng's water-driven armillary tradition with a steelyard escapement and chain drive."
+    },
+    "p2-e16": {
+      "label": "Catalyzed",
+      "note": "Song-era precision astronomical instrumentation paved the way for Guo Shoujing's simplified armilla and Shoushi Calendar."
     }
   }
 }

@@ -230,6 +230,8 @@
   <script src="assets/timeline.js"></script>
   <script src="assets/graph.js"></script>
   <script src="assets/workbench.js"></script>
+  <script src="assets/search-idx.js"></script>
+  <script src="assets/supplements.js"></script>
   <script>
     (function () {
       const IDX = window.SCIHIST_INDEX || window.PHYHIST_INDEX;
@@ -1384,7 +1386,7 @@
 
       function getModuleCtx() {
         return {
-          ACTIVE_DISCIPLINES, DISC_MAP, DOCS, ERA_MAP, IDX, IMPACT_MAP, KIND_MAP, NODE_MAP, REGION_MAP, REL_MAP, TAX,
+          ACTIVE_DISCIPLINES, DISC_MAP, DOCS, ERA_MAP, I18N_INDEX, IDX, IMPACT_MAP, KIND_MAP, NODE_MAP, REGION_MAP, REL_MAP, TAX,
           closeMobileDrawer, drawerEl, escapeHtml, fmtYearTickLoc, getClusterKeyForNode, getEffectiveTier,
           getEraTitleForDisc, getFilteredNodes, isEn, isMobileLayout, locDiscLabel, locDoc, locEdge, locEraRange,
           locImpactLabel, locKindLabel, locRegionLabel, locRelLabel, locShortYear, locSubTitle, locSummary,
@@ -1400,6 +1402,12 @@
         }
         if (window.SCIHIST_GRAPH && typeof window.SCIHIST_GRAPH.init === "function") {
           window.SCIHIST_GRAPH.init(ctx);
+        }
+        if (window.SCIHIST_SEARCH && typeof window.SCIHIST_SEARCH.init === "function") {
+          window.SCIHIST_SEARCH.init(ctx);
+        }
+        if (window.SCIHIST_SUPPLEMENTS_UI && typeof window.SCIHIST_SUPPLEMENTS_UI.init === "function") {
+          window.SCIHIST_SUPPLEMENTS_UI.init(ctx);
         }
         if (window.SCIHIST_WORKBENCH && typeof window.SCIHIST_WORKBENCH.init === "function") {
           window.SCIHIST_WORKBENCH.init(ctx);
@@ -1824,8 +1832,14 @@
             <div style="margin-top:12px;font-weight:700;font-size:12.5px;">${escapeHtml(t("schRefs"))}</div>
             <ol class="source-list">${sourcesHtml}</ol>
           </details>
+          <div id="drawerSupplementsSlot"></div>
           <div id="drawerWorkbenchSlot"></div>
         `;
+        const suppSlot = document.getElementById("drawerSupplementsSlot");
+        if (suppSlot && window.SCIHIST_SUPPLEMENTS_UI) {
+          window.SCIHIST_SUPPLEMENTS_UI.init(getModuleCtx());
+          window.SCIHIST_SUPPLEMENTS_UI.mountDrawerSupplements(n.id, suppSlot, openLightbox);
+        }
         const wbSlot = document.getElementById("drawerWorkbenchSlot");
         if (wbSlot && window.SCIHIST_WORKBENCH) {
           window.SCIHIST_WORKBENCH.init(getModuleCtx());
@@ -1876,60 +1890,7 @@
       const searchDropdown = document.getElementById("searchDropdown");
       let searchFocusIdx = -1;
 
-      function runSearch(query) {
-        const q = query.trim().toLowerCase();
-        if (!q) return [];
-        const tokens = q.split(/\s+/).filter(Boolean);
-        const expanded = new Set(tokens);
-        tokens.forEach((tok) => {
-          Object.entries(TAX.search_aliases || {}).forEach(([alias, targets]) => {
-            if (alias.toLowerCase().includes(tok) || tok.includes(alias.toLowerCase())) {
-              targets.forEach((t) => expanded.add(t.toLowerCase()));
-            }
-          });
-        });
-
-        const scored = [];
-        IDX.nodes.forEach((n) => {
-          const titleL = n.title.toLowerCase();
-          const enTitleL = (n.english_title || "").toLowerCase();
-          const enOv = I18N_INDEX.en?.nodes_meta?.[n.id];
-          const ftL = ((FT[n.id] || "") + " " + (enOv?.title || "") + " " + (enOv?.summary || "")).toLowerCase();
-          let score = 0;
-
-          // Must match either every original token OR at least one expanded alias target
-          const directMatch = tokens.every((t) => titleL.includes(t) || enTitleL.includes(t) || ftL.includes(t));
-          let aliasMatch = false;
-          expanded.forEach((ex) => {
-            if (titleL.includes(ex) || enTitleL.includes(ex)) {
-              aliasMatch = true;
-              score += 24;
-            } else if (ftL.includes(ex)) {
-              aliasMatch = true;
-              score += 5;
-            }
-          });
-
-          if (!directMatch && !aliasMatch) return;
-          if (titleL.includes(q) || enTitleL.includes(q)) score += 70;
-          if (directMatch) score += 30;
-          score += Math.min(10, n.degree);
-          scored.push({ node: n, score });
-        });
-
-        scored.sort((a, b) => b.score - a.score || a.node.year - b.node.year);
-        return scored.slice(0, 8).map((s) => s.node);
-      }
-
-      function renderSearchDropdown() {
-        const q = searchInput.value;
-        searchClear.classList.toggle("visible", q.length > 0);
-        if (!q.trim()) {
-          searchDropdown.classList.remove("open");
-          searchDropdown.innerHTML = "";
-          return;
-        }
-        const results = runSearch(q);
+      function renderSearchResults(results) {
         searchFocusIdx = -1;
         if (!results.length) {
           searchDropdown.innerHTML = `<div class="search-item" style="color:var(--text-faint);">${escapeHtml(t("searchEmpty"))}</div>`;
@@ -1956,6 +1917,21 @@
             searchDropdown.classList.remove("open");
           });
         });
+      }
+
+      function renderSearchDropdown() {
+        const q = searchInput.value;
+        searchClear.classList.toggle("visible", q.length > 0);
+        if (!q.trim()) {
+          searchDropdown.classList.remove("open");
+          searchDropdown.innerHTML = "";
+          return;
+        }
+        if (window.SCIHIST_SEARCH && typeof window.SCIHIST_SEARCH.searchAsync === "function") {
+          window.SCIHIST_SEARCH.searchAsync(q, (results) => {
+            if (searchInput.value === q) renderSearchResults(results);
+          });
+        }
       }
 
       searchInput.addEventListener("input", renderSearchDropdown);

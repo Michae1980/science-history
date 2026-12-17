@@ -752,6 +752,77 @@
         "铸炮",
         "矿业"
       ]
+    },
+    {
+      "id": "brk-chem-indian-wootz-zinc",
+      "title": "印度乌兹坩埚钢与扎瓦尔蒸馏炼锌工艺",
+      "english_title": "Indian Wootz Crucible Steel & Zawar Zinc Distillation",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "chemistry",
+      "disciplines": [
+        "chemistry"
+      ],
+      "discipline_roles": {},
+      "year": 300,
+      "end_year": 1300,
+      "year_display": "约公元 300–1300 年",
+      "region": "indian",
+      "branches": [
+        "alchemy_proto_chemistry",
+        "inorganic_periodic"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "chemistry"
+      ],
+      "summary": "古印度在南亚率先掌握高温密闭坩埚冶炼高碳乌兹钢与拉贾斯坦扎瓦尔倒置曲颈甑规模化蒸馏金属锌工艺，早于欧洲工业炼锌数百年攻克挥发性金属冷凝难题。",
+      "tags": [
+        "乌兹钢",
+        "大马士革钢",
+        "扎瓦尔炼锌",
+        "印度化学",
+        "高温蒸馏"
+      ],
+      "keywords": [
+        "Wootz steel",
+        "Zawar",
+        "zinc distillation",
+        "Rasaratnasamuccaya",
+        "crucible steel"
+      ],
+      "popular_layer": {
+        "background": "金属锌在 907 °C 即沸腾气化，若在敞口炉中冶炼会瞬间重新氧化为氧化锌粉尘，因此古代多数文明只能直接共熔黄铜而难以制得纯金属锌。",
+        "core_insight": "印度扎瓦尔工匠设计出倒置陶质蒸馏甑（tiryakpatana），在还原气氛中使锌蒸气向下导入冷室冷凝成液态纯锌；同期南印度坩埚钢通过精确控碳与缓冷形成带状碳化物微观织构。",
+        "evolution_chain": "乌兹钢锭经印度洋贸易运往西亚锻造成驰名世界的大马士革花纹钢，而印度蒸馏炼锌工艺在 18 世纪经观察报告传至英国布里斯托尔，启发近代工业炼锌。",
+        "external_impact": "两项工艺共同展示了前近代南亚在高温密闭还原、相变冷凝控制与合金显微组织调控上的领先实践，19 世纪法拉第也曾系统剖析乌兹钢成分。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据印度炼丹冶金典籍《水银宝典》（Rasaratnasamuccaya）及 Craddock et al. 对扎瓦尔遗址考古发掘与冶金测年报告核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-007",
+            "level": "A",
+            "citation": "Vagbhata (ca. 1300 CE). Rasaratnasamuccaya (Compendium of Mercurial and Metallurgical Processes), Book 2 & 9."
+          },
+          {
+            "id": "P2-BIB-008",
+            "level": "A",
+            "citation": "Craddock, P. T. et al. (1985). The Early Production of Zinc in India. World Archaeology 15(2): 211–221."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-indian-wootz-zinc.svg",
+          "caption": "印度乌兹坩埚钢碳化物控温与扎瓦尔倒置曲颈甑蒸馏炼锌原理图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -866,6 +937,22 @@
       "relation_type": "parallel_with",
       "label": "东西方外丹与炼金呼应",
       "note": "东晋外丹实验与巴格达炼金学派在东西方各自积累了升华、还原与硫汞化合经验。"
+    },
+    {
+      "id": "p2-e07",
+      "source": "brk-chem-metallurgy-ceramics",
+      "target": "brk-chem-indian-wootz-zinc",
+      "relation_type": "built_on",
+      "label": "工艺跃迁",
+      "note": "在早期冶金炉窑基础上发展出密闭坩埚渗碳与挥发金属冷凝蒸馏技术。"
+    },
+    {
+      "id": "p2-e08",
+      "source": "brk-chem-indian-wootz-zinc",
+      "target": "imp-chem-ancient-metallurgy-warfare",
+      "relation_type": "impacted",
+      "label": "材料输出",
+      "note": "乌兹钢锭与金属锌经印度洋商路深刻影响了欧亚兵器锻造与合金材料工艺。"
     }
   ]
 }

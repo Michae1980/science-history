@@ -815,6 +815,85 @@
         "肿瘤免疫",
         "人类起源"
       ]
+    },
+    {
+      "id": "brk-bio-cryo-em",
+      "title": "冷冻电镜（Cryo-EM）原子级分辨率革命",
+      "english_title": "Cryo-Electron Microscopy Resolution Revolution",
+      "node_kind": "breakthrough",
+      "era_id": "era-08",
+      "primary_discipline": "biology",
+      "disciplines": [
+        "biology",
+        "chemistry",
+        "physics"
+      ],
+      "discipline_roles": {
+        "biology": "无需结晶即可在近生理态解析膜蛋白、核糖体与病毒复合物原子结构",
+        "chemistry": "革新结构生物化学与基于靶点三维构象的理性药物设计",
+        "physics": "融合低温电子光学、直接电子计数传感器与贝叶斯运动校正算法"
+      },
+      "year": 2013,
+      "year_display": "2013 年（2017 诺贝尔化学奖）",
+      "region": "global",
+      "branches": [
+        "molecular_biology",
+        "cell_developmental"
+      ],
+      "impact_domains": [
+        "biology",
+        "medicine_health",
+        "chemistry"
+      ],
+      "summary": "在杜博谢玻璃态速冻、弗兰克单颗粒三维重构与亨德森电子显微奠基之上，2013 年直接电子探测器与运动校正算法实现突破，使冷冻电镜跨入 3 埃级近原子分辨率时代。",
+      "tags": [
+        "冷冻电镜",
+        "结构生物学",
+        "单颗粒重构",
+        "诺贝尔化学奖",
+        "膜蛋白"
+      ],
+      "keywords": [
+        "Cryo-EM",
+        "cryo-electron microscopy",
+        "vitrification",
+        "resolution revolution",
+        "Dubochet",
+        "Frank",
+        "Henderson"
+      ],
+      "popular_layer": {
+        "background": "X 射线晶体学虽然解析了大量蛋白结构，却对难以长出晶体的跨膜离子通道、超大分子机器与多构象柔性复合物长期束手无策。",
+        "core_insight": "冷冻电镜将生物大分子溶液瞬时冻成无冰晶破坏的玻璃态薄冰，借高帧率直接电子探测器逐帧校正电子束漂移，再通过算法把数十万张低信噪比二维投影重构为原子级三维密度图。",
+        "evolution_chain": "2013 年程亦凡等率先以 3.4 埃分辨率解出 TRPV1 离子通道结构，标志“分辨率革命”爆发；2017 年杜博谢、弗兰克与亨德森共获诺贝尔化学奖，并迅速与 AlphaFold 结构预测形成实验—计算双引擎。",
+        "external_impact": "2020 年新冠疫情暴发数周内，科研团队即用冷冻电镜解析出病毒刺突蛋白原子构象，极大加速了 mRNA 疫苗抗原设计与靶向药物研发。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据 2017 年诺贝尔化学奖官方科学背景文献及 Liao et al. (2013) Nature 论文核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-023",
+            "level": "A",
+            "citation": "The Nobel Prize in Chemistry 2017 — Jacques Dubochet, Joachim Frank, Richard Henderson, Official Scientific Background (NobelPrize.org)."
+          },
+          {
+            "id": "P2-BIB-024",
+            "level": "A",
+            "citation": "Liao, M., Cao, E., Julius, D., & Cheng, Y. (2013). Structure of the TRPV1 ion channel determined by electron cryo-microscopy. Nature 504: 107–112."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-cryo-em.svg",
+          "caption": "冷冻电镜玻璃态速冻、直接电子探测与单颗粒近原子三维重构流程",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -961,6 +1040,22 @@
       "relation_type": "impacted",
       "label": "系统编程范式全面落地精准医学",
       "note": "基因编辑、细胞重编程与系统免疫协同把生命科学推向根治性精准医疗时代。"
+    },
+    {
+      "id": "p2-e23",
+      "source": "brk-bio-human-genome-completed",
+      "target": "brk-bio-cryo-em",
+      "relation_type": "catalyzed",
+      "label": "后基因组需求",
+      "note": "基因组序列完成后迫切需要从一维序列跃迁至蛋白质大分子机器的三维原子结构解析。"
+    },
+    {
+      "id": "p2-e24",
+      "source": "brk-bio-cryo-em",
+      "target": "con-bio-programmable-life-systems",
+      "relation_type": "verified_or_enabled",
+      "label": "结构底座",
+      "note": "冷冻电镜与 AI 预测协同为理性蛋白设计与可编程生命系统提供原子级结构验证。"
     }
   ]
 }

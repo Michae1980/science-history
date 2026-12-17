@@ -1220,6 +1220,166 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "brk-math-aryabhatiya",
+      "title": "《阿里亚巴塔历算书》与印度正弦表体系",
+      "english_title": "Aryabhatiya: Place-Value Arithmetic & Sine Tables",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "disciplines": [
+        "mathematics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "mathematics": "奠定印度十进制位值算法、半弦正弦表与不定方程求根法",
+        "astronomy_earth": "以地球自转模型与三角弦表提升日月食与行星历算精度"
+      },
+      "year": 499,
+      "year_display": "公元 499 年",
+      "region": "indian",
+      "branches": [
+        "arithmetic_number_theory",
+        "classical_geometry"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "mathematics"
+      ],
+      "summary": "印度数学家与天文学家阿里亚巴塔在 499 年撰成《阿里亚巴塔历算书》，系统阐述十进制位值算术、π≈3.1416 近似、一次不定方程粉碎法与半弦正弦表，推动古典三角学从弦长迈向正弦函数。",
+      "tags": [
+        "阿里亚巴塔",
+        "印度数学",
+        "正弦表",
+        "十进制",
+        "粉碎法"
+      ],
+      "keywords": [
+        "Aryabhata",
+        "Aryabhatiya",
+        "jya",
+        "sine table",
+        "kuttaka",
+        "place value"
+      ],
+      "popular_layer": {
+        "background": "古希腊天文学依赖繁复的圆弧全弦表进行球面测算，而公元 5 世纪印度天算传统迫切需要更紧凑的数值计算工具与历法方程解法。",
+        "core_insight": "阿里亚巴塔采用半弦（jya）替代全弦，以 24 步差分表给出精确正弦增量，同时给出四位小数圆周率 62832/20000 以及用辗转相除求解线性不定方程的粉碎法（kuttaka）。",
+        "evolution_chain": "该书确立的半弦概念经阿拔斯王朝巴格达学者译为阿拉伯语 jayb，随后拉丁译者意译为 sinus，最终演变为现代三角学通用术语 sine。",
+        "external_impact": "印度半弦正弦表与十进制算术共同构成伊斯兰与近代欧洲天文历法、航海测绘与球面三角学的基础算法工具。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据 499 年《阿里亚巴塔历算书》传世梵文本及 Shukla & Sarma (1976) 校勘英译本核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-001",
+            "level": "A",
+            "citation": "Aryabhata (499 CE). Aryabhatiya, critical edition & trans. K. S. Shukla & K. V. Sarma (1976), Indian National Science Academy."
+          },
+          {
+            "id": "P2-BIB-002",
+            "level": "B",
+            "citation": "Plofker, K. (2009). Mathematics in India. Princeton University Press."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-aryabhatiya.svg",
+          "caption": "《阿里亚巴塔历算书》十进制位值、半弦正弦表与圆周率近似示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-math-kerala-infinite-series",
+      "title": "喀拉拉学派三角函数无穷级数与圆周率展开",
+      "english_title": "Kerala School Infinite Series for Pi & Trigonometry",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "mathematics",
+      "disciplines": [
+        "mathematics",
+        "astronomy_earth"
+      ],
+      "discipline_roles": {
+        "mathematics": "早于欧洲两百余年发现反正切、正弦与余弦无穷幂级数并给出收敛加速余项",
+        "astronomy_earth": "为南印度高精度行星与日月食历算提供高精度三角数值展开"
+      },
+      "year": 1400,
+      "end_year": 1530,
+      "year_display": "约 1400–1530 年",
+      "region": "indian",
+      "branches": [
+        "calculus_analysis",
+        "arithmetic_number_theory"
+      ],
+      "impact_domains": [
+        "mathematics",
+        "astronomy_earth"
+      ],
+      "summary": "以桑伽马格拉玛的玛达瓦为首的南印度喀拉拉学派，在 14 至 16 世纪系统推导出 π/4、正弦与余弦的无穷幂级数展开及收敛加速余项，并在《理趣论》中给出几何细分证明。",
+      "tags": [
+        "喀拉拉学派",
+        "玛达瓦",
+        "无穷级数",
+        "圆周率",
+        "印度数学"
+      ],
+      "keywords": [
+        "Kerala school",
+        "Madhava",
+        "Nilakantha",
+        "Yuktibhasa",
+        "infinite series",
+        "Gregory-Leibniz"
+      ],
+      "popular_layer": {
+        "background": "高精度天文星历要求将圆弧与正弦值精确到小数点后十余位，仅靠有限步割圆与插值法难以高效推进。",
+        "core_insight": "玛达瓦将圆弧切分为无穷小段并利用幂和渐近公式，得出 π/4 = 1 − 1/3 + 1/5 − 1/7 + … 及 sin x、cos x 幂级数，还发明有理数余项校正把 π 算至 11 位有效数字。",
+        "evolution_chain": "尼拉坎塔在《天文精华》（1501）与杰什塔德瓦在《理趣论》（约 1530）中完整保存了该学派的级数推导与几何证明，比格雷戈里、莱布尼茨与牛顿在欧洲独立发现早两百余年。",
+        "external_impact": "喀拉拉学派证明了无穷级数分析思想在非西方文明中具备独立诞生的深厚土壤，改写了现代数学史对微积分前史的全球叙事。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据《天文精华》（1501）与《理趣论》（约 1530）马拉雅拉姆语原典及 Sarma et al. (2008) 校注本核实。",
+        "controversies": [
+          {
+            "topic": "喀拉拉学派无穷级数是否经由耶稣会传教士传入 17 世纪欧洲",
+            "positions": [
+              "部分学者推测 16 世纪驻印度马拉巴尔海岸的耶稣会学者可能接触过喀拉拉历算手稿并间接启发欧洲级数研究。",
+              "主流数学史研究（如 Plofker 2009）指出目前缺乏确凿档案证据证明直接传播，更倾向于印度与欧洲基于各自天文与求积问题独立发现。"
+            ],
+            "takeaway": "无论是否存在间接接触，喀拉拉学派独立创立三角幂级数与收敛加速法的历史优先权已获国际数学史界公认。"
+          }
+        ],
+        "sources": [
+          {
+            "id": "P2-BIB-003",
+            "level": "A",
+            "citation": "Jyeshthadeva (ca. 1530). Ganita-Yukti-Bhasa, critical edition & trans. K. V. Sarma et al. (2008), Springer."
+          },
+          {
+            "id": "P2-BIB-004",
+            "level": "B",
+            "citation": "Plofker, K. (2009). Mathematics in India, Ch. 7: The School of Madhava in Kerala. Princeton University Press."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-kerala-series.svg",
+          "caption": "喀拉拉学派玛达瓦无穷级数、三角幂级数与《理趣论》几何证明框架",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1422,6 +1582,38 @@
       "relation_type": "verified_or_enabled",
       "label": "铸就《几何原本》第五卷",
       "note": "欧几里得直接采纳其比例论与穷竭法编入经典体系"
+    },
+    {
+      "id": "p2-e01",
+      "source": "brk-math-aryabhatiya",
+      "target": "sci-math-brahmagupta",
+      "relation_type": "built_on",
+      "label": "承续",
+      "note": "婆罗摩笈多在《婆罗摩修正体系》中承接并评注阿里亚巴塔的十进制与不定方程传统。"
+    },
+    {
+      "id": "p2-e02",
+      "source": "brk-math-aryabhatiya",
+      "target": "brk-math-al-jabr",
+      "relation_type": "catalyzed",
+      "label": "西传催化",
+      "note": "印度十进制位值与正弦表经巴格达译介融入伊斯兰代数学与天文算表体系。"
+    },
+    {
+      "id": "p2-e03",
+      "source": "sci-math-brahmagupta",
+      "target": "brk-math-kerala-infinite-series",
+      "relation_type": "built_on",
+      "label": "演进",
+      "note": "喀拉拉学派继承印度古典代算与圆内接四边形几何传统，发展出无穷级数求圆周率方法。"
+    },
+    {
+      "id": "p2-e04",
+      "source": "brk-math-kerala-infinite-series",
+      "target": "imp-math-classical-surveying-calendar",
+      "relation_type": "impacted",
+      "label": "历算支撑",
+      "note": "高精度三角幂级数显著提升了南印度天文历法与圆弧测算的数值精度。"
     }
   ]
 }

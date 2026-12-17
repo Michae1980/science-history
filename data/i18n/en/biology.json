@@ -2633,6 +2633,70 @@
       "discipline_roles": {},
       "media_captions": [],
       "media_credits": []
+    },
+    "brk-bio-sushruta-samhita": {
+      "title": "Sushruta Samhita: Surgical Anatomy & Botanical Medicine",
+      "year_display": "ca. 6th–4th c. BCE",
+      "summary": "The foundational Sanskrit surgical treatise Sushruta Samhita cataloged over 300 procedures, 120 surgical instruments, layered cadaveric anatomy, and 700 medicinal plants—including forehead-flap rhinoplasty and cataract couching.",
+      "popular_layer": {
+        "background": "Ancient healing traditions rarely combined systematic anatomical dissection with standardized surgical instrumentation and operative protocols.",
+        "core_insight": "The Sushruta Samhita instructed surgeons to study bones, tendons, and vessels through layered cadaveric observation, detailing cautery, suturing, pedicle-flap nasal reconstruction, and cataract surgery.",
+        "evolution_chain": "Translated into Arabic in 8th-century Baghdad, its reconstructive techniques later stunned European surgeons when reported from India in 1794, directly catalyzing modern plastic surgery.",
+        "external_impact": "Alongside the Huangdi Neijing and the Hippocratic Corpus, it stands as one of Eurasia's three foundational classical medical traditions."
+      },
+      "confidence_note": "Verified from the Sanskrit Sushruta Samhita (Wujastyk 2003) and Meulenbeld (1999).",
+      "controversies": [],
+      "discipline_roles": {},
+      "media_captions": [
+        "Sushruta Samhita cadaveric anatomy, surgical instruments, and botanical classification"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
+    },
+    "brk-bio-canon-of-medicine": {
+      "title": "Ibn Sina's Canon of Medicine & Clinical Trial Rules",
+      "year_display": "1025 CE",
+      "summary": "Completed in 1025 by Ibn Sina (Avicenna), the five-volume Canon of Medicine synthesized Greco-Islamic clinical medicine, articulated seven rules for controlled drug testing, and served as a standard European medical textbook for five centuries.",
+      "popular_layer": {
+        "background": "Medieval pharmacology suffered from unverified remedies and mixed compounding, urgently needing both a unified clinical encyclopedia and criteria to separate true drug effects from coincidence.",
+        "core_insight": "Book II of the Canon laid down seven conditions for testing remedies: purity of the substance, testing on a single simple disease, comparing opposing conditions and dosages, verifying reproducibility, and confirming results in human subjects.",
+        "evolution_chain": "Translated into Latin by Gerard of Cremona in the 12th century, the Canon anchored medical curricula in Paris, Bologna, Padua, and Montpellier until early modern anatomy and physiology superseded it.",
+        "external_impact": "Its controlled-testing principles and contagion isolation measures anticipated core ideas of clinical pharmacology and public-health quarantine."
+      },
+      "confidence_note": "Verified from Ibn Sina's 1025 Al-Qanun fi al-Tibb (Book II) and Siraisi (1987).",
+      "controversies": [],
+      "discipline_roles": {},
+      "media_captions": [
+        "Ibn Sina's Canon of Medicine structure, seven drug-testing rules, and contagion quarantine"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
+    },
+    "brk-bio-cryo-em": {
+      "title": "Cryo-Electron Microscopy Resolution Revolution",
+      "year_display": "2013 (2017 Nobel Prize in Chemistry)",
+      "summary": "Building on vitrification (Dubochet), single-particle reconstruction (Frank), and electron crystallography (Henderson), direct electron detectors and motion-correction algorithms in 2013 propelled Cryo-EM to near-atomic resolution without crystallization.",
+      "popular_layer": {
+        "background": "X-ray crystallography struggled for decades with flexible megadalton complexes and membrane ion channels that resisted forming well-ordered crystals.",
+        "core_insight": "Flash-freezing biomolecules in vitreous ice preserves native conformations; high-frame-rate direct electron detectors correct beam-induced motion so algorithms can reconstruct 3D atomic maps from hundreds of thousands of noisy 2D projections.",
+        "evolution_chain": "The 2013 3.4 Å TRPV1 structure sparked the resolution revolution, recognized by the 2017 Nobel Prize in Chemistry and now paired closely with AI protein structure prediction.",
+        "external_impact": "Within weeks of the 2020 SARS-CoV-2 outbreak, Cryo-EM resolved the viral spike protein, directly accelerating mRNA vaccine antigen engineering and structure-guided drug discovery."
+      },
+      "confidence_note": "Verified from the 2017 Nobel Prize in Chemistry Scientific Background and Liao et al. (2013, Nature).",
+      "controversies": [],
+      "discipline_roles": {
+        "biology": "Resolved atomic structures of membrane proteins, ribosomes, and viral assemblies without crystals",
+        "chemistry": "Transformed structural biochemistry and structure-guided medicinal chemistry",
+        "physics": "Combined cryo-electron optics, direct electron counting sensors, and Bayesian motion correction"
+      },
+      "media_captions": [
+        "Cryo-EM vitrification, direct electron detection, and near-atomic 3D reconstruction"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
     }
   },
   "edges": {
@@ -3335,6 +3399,30 @@
     "eb08-18": {
       "label": "System programming paradigm fully implements precision medicine",
       "note": "Gene editing, cell reprogramming and systemic immunity work together to push life sciences into the era of radical precision medicine."
+    },
+    "p2-e09": {
+      "label": "Parallel with",
+      "note": "Developed in parallel with Hippocratic medicine and the Huangdi Neijing as a systematic classical medical tradition."
+    },
+    "p2-e10": {
+      "label": "Impacted",
+      "note": "Its surgical procedures and botanical pharmacopoeia influenced Arabic medicine and modern reconstructive surgery."
+    },
+    "p2-e13": {
+      "label": "Built on",
+      "note": "Ibn Sina systematized Galenic medicine alongside clinical pharmacology and controlled testing rules."
+    },
+    "p2-e14": {
+      "label": "Challenged/Corrected",
+      "note": "In his Commentary on Anatomy in Avicenna's Canon, Ibn al-Nafis overturned Galenic septal pores and described pulmonary circulation."
+    },
+    "p2-e23": {
+      "label": "Catalyzed",
+      "note": "Post-genomic biology created urgent demand to resolve 3D atomic structures of large biomolecular machines."
+    },
+    "p2-e24": {
+      "label": "Enabled",
+      "note": "Cryo-EM provides experimental atomic validation for rational protein engineering and programmable biology."
     }
   }
 }

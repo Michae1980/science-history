@@ -729,6 +729,76 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "brk-chem-tiangong-kaiwu",
+      "title": "宋应星《天工开物》冶金造纸与化工工艺志",
+      "english_title": "Song Yingxing's Tiangong Kaiwu: Metallurgy & Chemical Crafts",
+      "node_kind": "breakthrough",
+      "era_id": "era-02",
+      "primary_discipline": "chemistry",
+      "disciplines": [
+        "chemistry"
+      ],
+      "discipline_roles": {},
+      "year": 1637,
+      "year_display": "1637 年（明崇祯十年）",
+      "region": "chinese",
+      "branches": [
+        "alchemy_proto_chemistry",
+        "inorganic_periodic"
+      ],
+      "impact_domains": [
+        "engineering_materials",
+        "chemistry"
+      ],
+      "summary": "明末学者宋应星于 1637 年刊行《天工开物》，以 18 卷 123 幅插图系统记录中国古代倭铅（金属锌）泥封冶炼、生熟铁灌钢、竹纸抄造、深井卤水制盐与硝硫提纯等化学工艺，与欧洲《论矿冶》遥相呼应。",
+      "tags": [
+        "宋应星",
+        "天工开物",
+        "倭铅炼锌",
+        "灌钢",
+        "明代化工"
+      ],
+      "keywords": [
+        "Song Yingxing",
+        "Tiangong Kaiwu",
+        "zinc smelting",
+        "metallurgy",
+        "papermaking"
+      ],
+      "popular_layer": {
+        "background": "传统儒家典籍重经史而轻百工，大量成熟的高温冶金、制陶、造纸与化工经验长期依赖口传身授，缺乏定量工序与设备图谱记录。",
+        "core_insight": "宋应星亲访作坊工匠，首次详实记载以炉甘石（碳酸锌矿）泥封罐升温还原制取“倭铅”（金属锌）的方法，并定量描述生铁淋口灌钢、煤炭炼铁、石灰水沤竹造纸及火药配比。",
+        "evolution_chain": "该书 17 世纪末东传日本引发江户兰学与本草工艺热潮，19 世纪经儒莲法译进入欧洲学术界，成为研究前近代东亚应用化学与材料工艺的核心文献。",
+        "external_impact": "与阿格里科拉《论矿冶》分踞欧亚东西两端，共同构成 16 至 17 世纪实用冶金与化工技术实录的双璧。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据明崇祯十年（1637）涂本《天工开物》原刊本及孙任以都（Sun & Sun 1966）英译注释本核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-017",
+            "level": "A",
+            "citation": "宋应星（1637）. 《天工开物》十八卷，明崇祯十年初刻本；E-Tu Zen Sun & Shiou-Chuan Sun (1966) trans., T'ien-Kung K'ai-Wu, Penn State University Press."
+          },
+          {
+            "id": "P2-BIB-018",
+            "level": "B",
+            "citation": "潘吉星（1989）. 《天工开物校注及研究》. 成都：巴蜀书社。"
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-tiangong-kaiwu.svg",
+          "caption": "《天工开物》倭铅泥封冶炼、灌钢法与化工工艺体系图解",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -859,6 +929,22 @@
       "relation_type": "catalyzed",
       "label": "医疗化学传统孕育范·海尔蒙特气体实验",
       "note": "范·海尔蒙特继承并修正帕拉塞尔苏斯学说，迈向定量气体化学。"
+    },
+    {
+      "id": "p2-e17",
+      "source": "brk-chem-de-re-metallica",
+      "target": "brk-chem-tiangong-kaiwu",
+      "relation_type": "parallel_with",
+      "label": "东西双璧",
+      "note": "与阿格里科拉《论矿冶》分踞欧亚东西两端，系统实录前近代冶金与化工工艺。"
+    },
+    {
+      "id": "p2-e18",
+      "source": "brk-chem-tiangong-kaiwu",
+      "target": "imp-chem-mining-pharmacy",
+      "relation_type": "impacted",
+      "label": "工艺传承",
+      "note": "推动东亚采冶、炼锌与实用化工技术标准化传播并启发近代工业史比较研究。"
     }
   ]
 }

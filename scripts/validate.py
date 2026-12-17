@@ -59,7 +59,9 @@ def validate() -> tuple[list[str], list[str]]:
     valid_relations = {r["id"] for r in taxonomy["relation_types"]}
 
     data_files = sorted(
-        p for p in DATA_DIR.rglob("*.json") if "i18n" not in p.relative_to(DATA_DIR).parts
+        p
+        for p in DATA_DIR.rglob("*.json")
+        if "i18n" not in p.relative_to(DATA_DIR).parts and p.name != "supplements.json"
     )
     if not data_files:
         errors.append("data/ 目录下没有任何数据包")
@@ -278,6 +280,46 @@ def validate() -> tuple[list[str], list[str]]:
     if missing_impacts:
         errors.append(f"未覆盖核心影响域: {sorted(missing_impacts)}")
 
+    # Primary source supplements validation (data/supplements.json)
+    supp_path = DATA_DIR / "supplements.json"
+    if not supp_path.exists():
+        errors.append("缺少配套文献层数据文件: data/supplements.json")
+    else:
+        supp_data = load_json(supp_path)
+        supp_items = supp_data.get("items", [])
+        if not supp_items:
+            errors.append("data/supplements.json 中 items 不能为空")
+        seen_supp_ids: set[str] = set()
+        valid_supp_kinds = {"primary_excerpt", "nobel_citation", "lab_diagram"}
+        for it in supp_items:
+            sid = it.get("id", "")
+            if not sid or sid in seen_supp_ids:
+                errors.append(f"supplements.json: 非法或重复条目 ID '{sid}'")
+            seen_supp_ids.add(sid)
+            if it.get("node_id") not in node_map:
+                errors.append(f"supplements.json 条目 {sid}: 绑定了不存在的 node_id '{it.get('node_id')}'")
+            if it.get("kind") not in valid_supp_kinds:
+                errors.append(f"supplements.json 条目 {sid}: 非法 kind '{it.get('kind')}'")
+            for req_f in ("title", "title_en", "source_work", "source_work_en", "excerpt_zh", "excerpt_en", "reading_note_zh", "reading_note_en"):
+                if not isinstance(it.get(req_f), str) or len(it.get(req_f, "").strip()) < 6:
+                    errors.append(f"supplements.json 条目 {sid}: 字段 {req_f} 过短或缺失")
+            dsrc = it.get("diagram_src")
+            if dsrc:
+                if dsrc.startswith("http://") or dsrc.startswith("https://"):
+                    errors.append(f"supplements.json 条目 {sid}: 禁止远程图解外链 '{dsrc}'")
+                else:
+                    if not (PROTOTYPE_DIR / dsrc).exists() or (PROTOTYPE_DIR / dsrc).stat().st_size == 0:
+                        errors.append(f"supplements.json 条目 {sid}: prototype 图解资产缺失 '{dsrc}'")
+                    if not (SITE_DIR / dsrc).exists() or (SITE_DIR / dsrc).stat().st_size == 0:
+                        errors.append(f"supplements.json 条目 {sid}: site 图解资产缺失 '{dsrc}'")
+            s_txt = json.dumps(it, ensure_ascii=False)
+            if has_pua(s_txt):
+                errors.append(f"supplements.json 条目 {sid}: 检测到私用区乱码 (PUA)")
+            if BAD_RHETORIC_RE.search(s_txt):
+                errors.append(f"supplements.json 条目 {sid}: 检测到禁用修辞 '不是…而是…'")
+            if re.search(r"（[^）]*（", s_txt) or re.search(r"）[（(]", s_txt):
+                errors.append(f"supplements.json 条目 {sid}: 检测到括号嵌套或双括号残留")
+
     # Artifact checks
     required_site_files = [
         SITE_DIR / "index.html",
@@ -286,6 +328,7 @@ def validate() -> tuple[list[str], list[str]]:
         SITE_DIR / "sw.js",
         SITE_DIR / "icon.svg",
         SITE_DIR / "data" / "index.js",
+        SITE_DIR / "data" / "supplements.js",
         SITE_DIR / "assets" / "app.css",
         SITE_DIR / "assets" / "i18n-ui.js",
         SITE_DIR / "assets" / "timeline.js",
@@ -293,7 +336,9 @@ def validate() -> tuple[list[str], list[str]]:
         SITE_DIR / "assets" / "cosmos.js",
         SITE_DIR / "assets" / "analytics.js",
         SITE_DIR / "assets" / "workbench.js",
-    ]
+        SITE_DIR / "assets" / "search-idx.js",
+        SITE_DIR / "assets" / "supplements.js",
+    ] + [SITE_DIR / "data" / "idx" / f"idx_{h:x}.js" for h in range(16)]
     for rf in required_site_files:
         if not rf.exists():
             errors.append(f"缺少构建产物: {rf.relative_to(ROOT)}")
@@ -317,7 +362,7 @@ def validate() -> tuple[list[str], list[str]]:
     if index_js.exists() and index_js.stat().st_size >= 1.5 * 1024 * 1024:
         warnings.append(f"index.js 体积较大 ({index_js.stat().st_size} bytes)")
 
-    for shard in list((SITE_DIR / "data" / "docs").glob("*.js")) + list((SITE_DIR / "data" / "ft").glob("*.js")):
+    for shard in list((SITE_DIR / "data" / "docs").glob("*.js")) + list((SITE_DIR / "data" / "idx").glob("*.js")):
         if shard.stat().st_size > 2048 * 1024:
             errors.append(f"分片体积超过 2048 KB: {shard.name}")
 
@@ -351,6 +396,8 @@ def validate() -> tuple[list[str], list[str]]:
             PROTOTYPE_DIR / "cosmos.js",
             PROTOTYPE_DIR / "analytics.js",
             PROTOTYPE_DIR / "workbench.js",
+            PROTOTYPE_DIR / "search-idx.js",
+            PROTOTYPE_DIR / "supplements.js",
             ROOT / "README.md",
         ]
         + list((PROTOTYPE_DIR / "pwa").glob("*"))
@@ -398,10 +445,10 @@ def validate() -> tuple[list[str], list[str]]:
     # Optional Node syntax check
     node_bin = shutil.which("node")
     if node_bin and site_html.exists():
-        js_files = [SITE_DIR / "sw.js", SITE_DIR / "data" / "index.js"]
+        js_files = [SITE_DIR / "sw.js", SITE_DIR / "data" / "index.js", SITE_DIR / "data" / "supplements.js"]
         js_files += sorted((SITE_DIR / "assets").glob("*.js"))
         js_files += sorted((SITE_DIR / "data" / "docs").glob("*.js"))
-        js_files += sorted((SITE_DIR / "data" / "ft").glob("*.js"))
+        js_files += sorted((SITE_DIR / "data" / "idx").glob("*.js"))
         for jf in js_files:
             if jf.exists():
                 res = subprocess.run([node_bin, "--check", str(jf)], capture_output=True, text=True)

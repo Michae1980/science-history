@@ -2889,6 +2889,46 @@
       "discipline_roles": {},
       "media_captions": [],
       "media_credits": []
+    },
+    "brk-chem-indian-wootz-zinc": {
+      "title": "Indian Wootz Crucible Steel & Zawar Zinc Distillation",
+      "year_display": "ca. 300–1300 CE",
+      "summary": "Ancient Indian metallurgists pioneered high-carbon Wootz crucible steel and industrial-scale downward-retort zinc distillation at Zawar in Rajasthan, solving volatile-metal condensation centuries before European zinc smelting.",
+      "popular_layer": {
+        "background": "Metallic zinc boils at 907 °C and instantly re-oxidizes in open furnaces, preventing most ancient civilizations from isolating pure zinc metal beyond cementation brass.",
+        "core_insight": "At Zawar, artisans built inverted clay retorts that condensed rising zinc vapor downward in a reducing atmosphere into pure liquid zinc, while South Indian crucible steel controlled carbon content and slow cooling to create banded carbide microstructures.",
+        "evolution_chain": "Wootz ingots traded across the Indian Ocean supplied West Asian Damascus blades, and 18th-century British industrial zinc smelting drew directly on reports of Indian retort distillation.",
+        "external_impact": "These processes demonstrated advanced pre-modern mastery of reducing atmospheres, vapor condensation, and alloy microstructure—later analyzed chemically by Michael Faraday."
+      },
+      "confidence_note": "Verified from Rasaratnasamuccaya (ca. 1300) and archaeological metallurgical excavations at Zawar (Craddock et al. 1985).",
+      "controversies": [],
+      "discipline_roles": {},
+      "media_captions": [
+        "Indian Wootz crucible steel and Zawar downward-retort zinc distillation"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
+    },
+    "brk-chem-tiangong-kaiwu": {
+      "title": "Song Yingxing's Tiangong Kaiwu: Metallurgy & Chemical Crafts",
+      "year_display": "1637 CE (Late Ming)",
+      "summary": "Published in 1637 with 123 woodblock illustrations, Song Yingxing's Tiangong Kaiwu documented sealed-pot zinc smelting, co-fusion steelmaking, bamboo papermaking, brine salt extraction, and saltpeter refining across late-Ming China.",
+      "popular_layer": {
+        "background": "Classical literati texts rarely recorded workshop techniques, leaving sophisticated metallurgical, ceramic, and chemical processes dependent on oral craft transmission.",
+        "core_insight": "Drawing on direct workshop observation, Song Yingxing provided the earliest detailed Chinese account of sealed-crucible zinc smelting from calamine ore, alongside quantitative recipes for co-fusion steel, lime-retted bamboo paper, and gunpowder.",
+        "evolution_chain": "Circulating widely in Edo Japan and translated into French in the 19th century, Tiangong Kaiwu stands as a primary benchmark for pre-modern East Asian applied chemistry and materials engineering.",
+        "external_impact": "Together with Agricola's De Re Metallica in Europe, it forms a twin Eurasian monument of early modern metallurgical and chemical technology documentation."
+      },
+      "confidence_note": "Verified from the 1637 Ming edition of Tiangong Kaiwu and Sun & Sun (1966) annotated translation.",
+      "controversies": [],
+      "discipline_roles": {},
+      "media_captions": [
+        "Tiangong Kaiwu sealed-pot zinc smelting, co-fusion steel, and chemical craft processes"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
     }
   },
   "edges": {
@@ -3731,6 +3771,22 @@
     "ec08-21": {
       "label": "AI protein prediction and de novo design reshape new drug development",
       "note": "AlphaFold2 and computational protein design are significantly shortening the development cycle of targeted drugs and artificial enzymes."
+    },
+    "p2-e07": {
+      "label": "Built on",
+      "note": "Advanced early furnace metallurgy into sealed crucible carburization and vapor-condensation zinc smelting."
+    },
+    "p2-e08": {
+      "label": "Impacted",
+      "note": "Wootz steel ingots and distilled zinc reshaped Eurasian blade forging and alloy craftsmanship."
+    },
+    "p2-e17": {
+      "label": "Parallel with",
+      "note": "Paralleled Agricola's De Re Metallica as a landmark illustrated compendium of early modern metallurgy and chemical crafts."
+    },
+    "p2-e18": {
+      "label": "Impacted",
+      "note": "Standardized documentation of East Asian metallurgy, zinc smelting, and applied chemical crafts."
     }
   }
 }

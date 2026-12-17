@@ -765,6 +765,147 @@
           "aspect": "landscape"
         }
       ]
+    },
+    {
+      "id": "brk-bio-sushruta-samhita",
+      "title": "《妙闻集》外科解剖与印度本草分类传统",
+      "english_title": "Sushruta Samhita: Surgical Anatomy & Botanical Medicine",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "disciplines": [
+        "biology"
+      ],
+      "discipline_roles": {},
+      "year": -400,
+      "year_display": "约公元前 6–4 世纪",
+      "region": "indian",
+      "branches": [
+        "natural_history_anatomy",
+        "physiology_metabolism"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "biology"
+      ],
+      "summary": "古印度阿育吠陀外科经典《妙闻集》系统记述 300 余种外科手术、120 余种手术器械、尸体浸渍解剖法以及 700 余种药用植物分类，尤以鼻再造皮瓣术与白内障拨除术闻名于世。",
+      "tags": [
+        "妙闻集",
+        "印度医学",
+        "外科解剖",
+        "皮瓣重建",
+        "阿育吠陀"
+      ],
+      "keywords": [
+        "Sushruta Samhita",
+        "Ayurveda",
+        "rhinoplasty",
+        "cataract",
+        "Indian anatomy"
+      ],
+      "popular_layer": {
+        "background": "古代医学往往偏重内科草药与体液思辨，对人体解剖实证和标准化外科器械操作的系统记录十分稀缺。",
+        "core_insight": "《妙闻集》明确要求外科医师通过尸体逐层观察掌握骨骼、肌腱与脉管结构，详细规范了无菌熏蒸、止血结扎、额部带蒂皮瓣鼻再造以及针拨白内障等临床操作。",
+        "evolution_chain": "该书在 8 世纪阿拔斯王朝被译为阿拉伯语（Kitab-i-Susrud），并与欧洲外科传统交汇；1794 年英国《绅士杂志》报道印度额部皮瓣鼻再造术后，直接催生近代欧洲整形外科学。",
+        "external_impact": "与《黄帝内经》、希波克拉底文集共同构成古代欧亚三大独立成熟的古典医学与人体观察体系。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据传世梵文本《妙闻集》（Bhishagratna 译本及 Wujastyk 2003 印度医学文献校注）核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-009",
+            "level": "A",
+            "citation": "Sushruta (ca. 6th–4th c. BCE). Sushruta Samhita, trans. K. L. Bhishagratna (1907–1916); selections in D. Wujastyk (2003), The Roots of Ayurveda, Penguin."
+          },
+          {
+            "id": "P2-BIB-010",
+            "level": "B",
+            "citation": "Meulenbeld, G. J. (1999). A History of Indian Medical Literature, Vol. IA. Groningen: Egbert Forsten."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-sushruta-samhita.svg",
+          "caption": "《妙闻集》解剖实证、标准化外科器械与本草分类体系示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-bio-canon-of-medicine",
+      "title": "伊本·西那《医典》与临床试药七准则",
+      "english_title": "Ibn Sina's Canon of Medicine & Clinical Trial Rules",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "biology",
+      "disciplines": [
+        "biology"
+      ],
+      "discipline_roles": {},
+      "year": 1025,
+      "year_display": "公元 1025 年",
+      "region": "islamic",
+      "branches": [
+        "natural_history_anatomy",
+        "microbiology_immunology"
+      ],
+      "impact_domains": [
+        "medicine_health",
+        "biology"
+      ],
+      "summary": "波斯通才伊本·西那（阿维森纳）在 1025 年完成五卷本《医典》，系统整合希腊—阿拉伯临床医学，提出检验药物疗效的七条对照实验准则与传染病隔离观察，在欧洲医学院沿用逾五百年。",
+      "tags": [
+        "伊本·西那",
+        "阿维森纳",
+        "医典",
+        "临床试验",
+        "伊斯兰医学"
+      ],
+      "keywords": [
+        "Ibn Sina",
+        "Avicenna",
+        "Canon of Medicine",
+        "Al-Qanun",
+        "clinical trial",
+        "quarantine"
+      ],
+      "popular_layer": {
+        "background": "中世纪早期草药配方庞杂且夹杂大量未经验证的民间传说，临床医学急需统一的病理解剖综述与辨别药效真伪的实验标准。",
+        "core_insight": "《医典》第二卷明确提出验证药物疗效的七项条件：药物须纯净无杂质、应针对单一病症测试、须对比不同剂量与相反病征、必须在人体而非仅靠动物验证，并要求疗效可重复出现。",
+        "evolution_chain": "12 世纪由克雷莫纳的杰拉德译为拉丁文后，《医典》成为巴黎、博洛尼亚、帕多瓦与蒙彼利埃等欧洲大学医学院标准教材，直至 17 世纪维萨里与哈维开启近代解剖生理革命。",
+        "external_impact": "其单因素对照试药准则与传染病四十日隔离建议（al-arba'iniyya）成为现代临床药理学与流行病学防控的重要先声。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据伊本·西那 1025 年阿拉伯语原著《医典》（Al-Qanun fi al-Tibb）及 Siraisi (1987) 医学史专著核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-013",
+            "level": "A",
+            "citation": "Ibn Sina (Avicenna) (1025). Al-Qanun fi al-Tibb (The Canon of Medicine), Book II, Tract 1, Ch. 2."
+          },
+          {
+            "id": "P2-BIB-014",
+            "level": "B",
+            "citation": "Siraisi, N. G. (1987). Avicenna in Renaissance Italy: The Canon and Medical Teaching in Italian Universities after 1500. Princeton University Press."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-canon-medicine.svg",
+          "caption": "伊本·西那《医典》五卷结构、临床试药七准则与传染隔离观念图解",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -887,6 +1028,38 @@
       "relation_type": "catalyzed",
       "label": "塑造中世纪对疫病与物种的认知",
       "note": "物种不变与瘴气/自然发生观念长期影响前近代医学对腐败与传染病的解释。"
+    },
+    {
+      "id": "p2-e09",
+      "source": "sci-bio-hippocrates",
+      "target": "brk-bio-sushruta-samhita",
+      "relation_type": "parallel_with",
+      "label": "欧亚并行",
+      "note": "与古希腊希波克拉底医学及中国《黄帝内经》在古典时期并行建立临床与人体观察传统。"
+    },
+    {
+      "id": "p2-e10",
+      "source": "brk-bio-sushruta-samhita",
+      "target": "imp-bio-classical-medicine-herbal",
+      "relation_type": "impacted",
+      "label": "外科与药典",
+      "note": "外科皮瓣技术与本草分类体系经阿拉伯译介及近代临床报道影响了世界外科学发展。"
+    },
+    {
+      "id": "p2-e13",
+      "source": "sci-bio-galen",
+      "target": "brk-bio-canon-of-medicine",
+      "relation_type": "built_on",
+      "label": "系统综合",
+      "note": "伊本·西那在《医典》中系统整合盖伦生理学与临床药理观察并确立试药规范。"
+    },
+    {
+      "id": "p2-e14",
+      "source": "brk-bio-canon-of-medicine",
+      "target": "sci-bio-ibn-al-nafis",
+      "relation_type": "challenged_or_overturned",
+      "label": "评注纠偏",
+      "note": "伊本·纳菲斯在《医典解剖评注》中以实证质疑心室隔膜小孔说并提出肺循环理论。"
     }
   ]
 }

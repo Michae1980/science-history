@@ -664,6 +664,230 @@
         "牵星术",
         "疆域测绘"
       ]
+    },
+    {
+      "id": "brk-astro-surya-siddhanta",
+      "title": "《苏利耶历数书》与印度行星三角天文计算",
+      "english_title": "Surya Siddhanta & Indian Trigonometric Astronomy",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "astronomy_earth",
+      "disciplines": [
+        "astronomy_earth",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "astronomy_earth": "建立球形大地、日月食几何推算与本轮行星周期计算体系",
+        "mathematics": "将半弦正弦与反余弦引入球面天文坐标换算"
+      },
+      "year": 400,
+      "year_display": "约公元 400 年",
+      "region": "indian",
+      "branches": [
+        "ancient_astronomy_cartography",
+        "planetary_solar_system"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "mathematics"
+      ],
+      "summary": "古典印度最具影响力的天文历算典籍《苏利耶历数书》系统采用球形地球观、半弦正弦函数与偏心本轮模型推算行星视运动与日月食时刻，成为印度历法与早期伊斯兰天文学的重要源头。",
+      "tags": [
+        "苏利耶历数书",
+        "印度天文学",
+        "正弦计算",
+        "日月食",
+        "信德欣德"
+      ],
+      "keywords": [
+        "Surya Siddhanta",
+        "Indian astronomy",
+        "Siddhanta",
+        "Sindhind",
+        "eclipse prediction"
+      ],
+      "popular_layer": {
+        "background": "笈多王朝时期印度历法修订与日月食预报需要融合希腊几何本轮思想与印度本土数值算术，形成可重复演算的天文手册。",
+        "core_insight": "全书以韵文编码恒星年长度、行星会合周期、地球直径估算与日食视差修正，并用半弦正弦与正矢函数取代传统弦表，极大简化了球面三角形求算。",
+        "evolution_chain": "8 世纪阿拔斯哈里发曼苏尔在巴格达组织翻译印度历数书（《信德欣德》），直接启发花拉子米编纂阿拉伯首部通用天文表，并经托莱多译介进入欧洲。",
+        "external_impact": "该书确立的三角历算方法塑造了南亚与东南亚千余年的传统历法制定与交食预报体系。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据《苏利耶历数书》传世梵文本及 Burgess (1860) 译注本与 Pingree 印度天文学史研究核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-005",
+            "level": "A",
+            "citation": "Surya-Siddhanta (ca. 400 CE), trans. with notes by E. Burgess (1860), Journal of the American Oriental Society 6: 141–498."
+          },
+          {
+            "id": "P2-BIB-006",
+            "level": "B",
+            "citation": "Pingree, D. (1978). History of Mathematical Astronomy in India. Dictionary of Scientific Biography, Vol. 15."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-surya-siddhanta.svg",
+          "caption": "《苏利耶历数书》球形大地观、半弦历算与巴格达西传路径示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-al-biruni-earth-radius",
+      "title": "比鲁尼山顶俯角法测算地球半径",
+      "english_title": "Al-Biruni's Trigonometric Measurement of Earth's Radius",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "astronomy_earth",
+      "disciplines": [
+        "astronomy_earth",
+        "mathematics"
+      ],
+      "discipline_roles": {
+        "astronomy_earth": "以单山俯角法独立测得地球半径约 6,339.6 公里，误差不足 1%",
+        "mathematics": "将星盘测角与三角函数结合应用于精密大地测量"
+      },
+      "year": 1025,
+      "year_display": "公元 1025 年",
+      "region": "islamic",
+      "branches": [
+        "ancient_astronomy_cartography",
+        "plate_tectonics_geophysics"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "mathematics"
+      ],
+      "summary": "中亚伊斯兰黄金时代通才比鲁尼在南达纳堡（今巴基斯坦旁遮普）借助大型星盘与三角法，先测山高再测山顶至平原地平线的俯角，推算出误差不足 1% 的地球半径。",
+      "tags": [
+        "比鲁尼",
+        "大地测量",
+        "地球半径",
+        "伊斯兰科学",
+        "三角测量"
+      ],
+      "keywords": [
+        "Al-Biruni",
+        "Earth radius",
+        "geodesy",
+        "astrolabe",
+        "Nandana",
+        "dip angle"
+      ],
+      "popular_layer": {
+        "background": "埃拉托色尼的传统方法需要在沙漠中长途丈量跨越数百公里的子午线弧长，耗费巨大人力且易受地形起伏干扰。",
+        "core_insight": "比鲁尼在《确定城市坐标》中提出单站三角新法：先在平地两点用星盘仰角三角法求出山峰高度 h，再登顶测得地平线俯角 θ，利用切线直角三角形公式 R = h cos θ / (1 − cos θ) 算出地球半径。",
+        "evolution_chain": "这一方法无需远征沙漠即可在局部地形完成全球尺度测绘，与花拉子米地图、马拉盖及撒马尔罕天文台共同代表中世纪伊斯兰数理大地测量的高峰。",
+        "external_impact": "比鲁尼的精密测量方法与实验误差意识为后世大地测量学、矿石比重测定和跨文明科学史研究树立了严谨范式。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据比鲁尼 1025 年原著《确定城市坐标》（Kitab Tahdid Nihayat al-Amakin，Jamil Ali 1967 英译本）核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-011",
+            "level": "A",
+            "citation": "Al-Biruni (1025). Kitab Tahdid Nihayat al-Amakin (The Determination of the Coordinates of Cities), trans. J. Ali (1967), American University of Beirut."
+          },
+          {
+            "id": "P2-BIB-012",
+            "level": "B",
+            "citation": "Kennedy, E. S. (1973). A Commentary upon Biruni's Kitab Tahdid al-Amakin. American University of Beirut."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-al-biruni.svg",
+          "caption": "比鲁尼山顶地平俯角法测算地球半径三角几何原理图",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
+    },
+    {
+      "id": "brk-astro-su-song-water-clock",
+      "title": "苏颂水运仪象台与擒纵机械天文钟",
+      "english_title": "Su Song's Astronomical Clock Tower & Escapement",
+      "node_kind": "breakthrough",
+      "era_id": "era-01",
+      "primary_discipline": "astronomy_earth",
+      "disciplines": [
+        "astronomy_earth",
+        "computer_info"
+      ],
+      "discipline_roles": {
+        "astronomy_earth": "集浑仪实测、浑象演示与自动报时于一体，配备可开合观测台顶",
+        "computer_info": "以水轮天衡擒纵机构与链条传动实现周期化机械自动控制"
+      },
+      "year": 1088,
+      "end_year": 1092,
+      "year_display": "1088–1092 年（北宋元祐年间）",
+      "region": "chinese",
+      "branches": [
+        "ancient_astronomy_cartography",
+        "observational_astrophysics"
+      ],
+      "impact_domains": [
+        "astronomy_earth",
+        "engineering_materials"
+      ],
+      "summary": "北宋苏颂与韩公廉在开封建成高约 12 米的水运仪象台，首次将天衡擒纵机构、无级链条传动、浑仪自动跟踪与全天星图记录于《新仪象法要》，代表中古机械天文钟的巅峰。",
+      "tags": [
+        "苏颂",
+        "水运仪象台",
+        "擒纵器",
+        "新仪象法要",
+        "北宋天文"
+      ],
+      "keywords": [
+        "Su Song",
+        "astronomical clock tower",
+        "escapement",
+        "armillary sphere",
+        "Xin Yixiang Fayao"
+      ],
+      "popular_layer": {
+        "background": "传统漏刻水钟易受水位变化影响而走时漂移，且古代浑仪观测需人工手动拨转以对抗地球周日自转。",
+        "core_insight": "苏颂与韩公廉利用受水壶周期性注满触发杠杆擒纵（天衡关舌），使枢轮按固定节拍间歇转动，并通过世界上最早有文献记载的闭环链条传动同步驱动顶层浑仪、中层浑象与底层报时木偶。",
+        "evolution_chain": "1092 年撰成的《新仪象法要》留存 47 幅精密机械分解图与 1,464 颗恒星的墨刻星图，承接汉代张衡与唐代一行水运传统，并启发元代郭守敬简仪与大型天文仪器革新。",
+        "external_impact": "李约瑟将该台视为近代机械钟表擒纵器与现代天文台自动转仪跟踪装置的重要先驱。"
+      },
+      "scholarly_layer": {
+        "confidence": "A",
+        "confidence_note": "据北宋苏颂 1092 年原著《新仪象法要》及 Needham, Wang & Price (1960) 复原研究专著核实。",
+        "controversies": [],
+        "sources": [
+          {
+            "id": "P2-BIB-015",
+            "level": "A",
+            "citation": "苏颂（1092）. 《新仪象法要》三卷，四库全书/守山阁丛书本。"
+          },
+          {
+            "id": "P2-BIB-016",
+            "level": "B",
+            "citation": "Needham, J., Wang, L., & Price, D. J. de S. (1960). Heavenly Clockwork: The Great Astronomical Clocks of Medieval China. Cambridge University Press."
+          }
+        ]
+      },
+      "media": [
+        {
+          "type": "diagram",
+          "src": "assets/diagrams/diag-p2-su-song-clock.svg",
+          "caption": "苏颂水运仪象台天衡擒纵器、链条传动与浑仪自动跟踪结构示意",
+          "credit": "工作台原创矢量概念图（CC BY 4.0）",
+          "aspect": "landscape"
+        }
+      ]
     }
   ],
   "edges": [
@@ -778,6 +1002,54 @@
       "relation_type": "authored_or_led",
       "label": "《灵宪》系统阐发浑天说宇宙图景",
       "note": "张衡解释月食成因并论述天外无穷宇宙，完善东亚浑天坐标体系。"
+    },
+    {
+      "id": "p2-e05",
+      "source": "sci-astro-hipparchus",
+      "target": "brk-astro-surya-siddhanta",
+      "relation_type": "parallel_with",
+      "label": "跨文明呼应",
+      "note": "印度历数书吸收希腊几何天文学参数并以半弦正弦表独立发展出高效计算传统。"
+    },
+    {
+      "id": "p2-e06",
+      "source": "brk-astro-surya-siddhanta",
+      "target": "mil-astro-maragheh-samarkand-observatories",
+      "relation_type": "catalyzed",
+      "label": "算表西传",
+      "note": "印度历数书经巴格达《信德欣德》译介汇入伊斯兰天文台与星表编纂体系。"
+    },
+    {
+      "id": "p2-e11",
+      "source": "brk-astro-earth-circumference",
+      "target": "brk-astro-al-biruni-earth-radius",
+      "relation_type": "built_on",
+      "label": "方法革新",
+      "note": "比鲁尼在古典地球周长测算基础上创制无需长途丈量的山顶俯角三角测法。"
+    },
+    {
+      "id": "p2-e12",
+      "source": "brk-astro-al-biruni-earth-radius",
+      "target": "mil-astro-maragheh-samarkand-observatories",
+      "relation_type": "catalyzed",
+      "label": "精度示范",
+      "note": "中亚精密星盘测角与数理大地测量传统深刻影响了马拉盖与撒马尔罕天文台观测实践。"
+    },
+    {
+      "id": "p2-e15",
+      "source": "sci-astro-zhang-heng",
+      "target": "brk-astro-su-song-water-clock",
+      "relation_type": "built_on",
+      "label": "水运演进",
+      "note": "继承汉代张衡漏水转浑天仪传统并引入天衡擒纵器与链条传动实现精准节拍控制。"
+    },
+    {
+      "id": "p2-e16",
+      "source": "brk-astro-su-song-water-clock",
+      "target": "sci-astro-guo-shoujing",
+      "relation_type": "catalyzed",
+      "label": "仪器启迪",
+      "note": "宋代大型天文台仪器与精密星表实践为元代郭守敬创制简仪和《授时历》奠定基础。"
     }
   ]
 }

@@ -1687,6 +1687,29 @@
         "Historical portrait of Judea Pearl, public domain or open source license (Wikimedia Commons)",
         "Workbench original vector concept illustration (CC BY 4.0)"
       ]
+    },
+    "brk-cs-postquantum-zkp": {
+      "title": "Post-Quantum Lattice Standards (FIPS 203–205) & Modern ZKPs",
+      "year_display": "2024 (NIST Inaugural Standards)",
+      "summary": "Countering Shor's quantum threat to RSA and elliptic-curve cryptography, NIST finalized the first post-quantum standards (FIPS 203/204/205) in 2024, alongside practical succinct zero-knowledge proofs (zk-SNARK/STARK) for verifiable computing.",
+      "popular_layer": {
+        "background": "Fault-tolerant quantum computers threaten to break RSA and ECC in polynomial time, exposing long-lived encrypted traffic to harvest-now-decrypt-later attacks.",
+        "core_insight": "After an eight-year global evaluation, NIST standardized module-lattice ML-KEM (FIPS 203), ML-DSA (FIPS 204), and hash-based SLH-DSA (FIPS 205), while zero-knowledge proofs matured into millisecond-verifiable zk-SNARKs and hash-based post-quantum zk-STARKs.",
+        "evolution_chain": "Building on Goldwasser-Micali interactive proofs and Regev's Learning with Errors (LWE) lattice hardness, these standards drive a decade-long global migration across TLS, hardware security modules, and cloud trust chains.",
+        "external_impact": "Establishes the mathematical security foundation for banking, cloud infrastructure, software supply chains, and privacy-preserving verifiable computation."
+      },
+      "confidence_note": "Verified from NIST FIPS 203, 204, and 205 (August 2024) and Regev (2009, JACM).",
+      "controversies": [],
+      "discipline_roles": {
+        "computer_info": "Delivered the first post-quantum public-key standards and practical verifiable-computing ZKP systems",
+        "mathematics": "Grounded quantum-resistant security in high-dimensional module-lattice LWE hardness"
+      },
+      "media_captions": [
+        "Post-quantum lattice standards (FIPS 203–205) and modern zero-knowledge proofs"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
     }
   },
   "edges": {
@@ -2169,6 +2192,14 @@
     "e-supp2-054-2": {
       "label": "Causal models empower and enhance decision-making",
       "note": "Counterfactual and intervention inference provide theoretical support for contemporary reinforcement learning and agent decision-making"
+    },
+    "p2-e25": {
+      "label": "Catalyzed",
+      "note": "Advances in fault-tolerant quantum error correction accelerated global post-quantum cryptography standardization."
+    },
+    "p2-e26": {
+      "label": "Impacted",
+      "note": "Post-quantum standards and verifiable ZKPs fortify digital-economy and trustworthy-AI security."
     }
   }
 }

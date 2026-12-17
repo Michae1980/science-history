@@ -4372,6 +4372,52 @@
       "discipline_roles": {},
       "media_captions": [],
       "media_credits": []
+    },
+    "brk-phys-spontaneous-symmetry-breaking": {
+      "title": "Spontaneous Symmetry Breaking & Renormalization Group",
+      "year_display": "1971 (1982 / 2008 Nobel Prize in Physics)",
+      "summary": "Kenneth Wilson's 1971 renormalization group (RG) theory merged with spontaneous symmetry breaking to explain why microscopically unrelated systems share identical critical exponents at continuous phase transitions.",
+      "popular_layer": {
+        "background": "Ferromagnets at the Curie point and fluids at the liquid-gas critical point exhibit virtually identical critical power laws despite completely different microscopic interactions, defying classical mean-field theory.",
+        "core_insight": "Wilson iteratively coarse-grained short-wavelength fluctuations, showing that microscopic details flow toward scale-invariant fixed points governed solely by spatial dimensionality and symmetry.",
+        "evolution_chain": "Combining condensed-matter symmetry breaking with RG scaling transformed high-energy physics, illuminating the Higgs mechanism, QCD asymptotic freedom, and modern effective field theory.",
+        "external_impact": "Serves as a foundational framework for phase-transition materials engineering, lattice gauge simulations, and polymer physics."
+      },
+      "confidence_note": "Verified from Wilson (1971, Phys. Rev. B) and the 1982 Nobel Prize in Physics official citation.",
+      "controversies": [],
+      "discipline_roles": {
+        "physics": "Unified condensed-matter critical universality with high-energy effective field theory scaling",
+        "mathematics": "Catalyzed fixed-point dynamical systems and rigorous statistical mechanics"
+      },
+      "media_captions": [
+        "Spontaneous symmetry breaking, RG coarse-graining flow, and critical universality"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
+    },
+    "brk-phys-quantum-hall-effect": {
+      "title": "Integer & Fractional Quantum Hall Effects",
+      "year_display": "1980–1982 (1985 / 1998 Nobel Prize in Physics)",
+      "summary": "Klaus von Klitzing discovered part-per-million quantized Hall resistance plateaus at h/(νe²) in 1980, followed by Tsui, Störmer, and Laughlin's 1982 fractional quantum Hall discovery, inaugurating topological condensed-matter physics.",
+      "popular_layer": {
+        "background": "Standard solid-state theory predicted that impurities and geometry would smear semiconductor transport, making ultra-precise universal plateaus in disordered devices deeply unexpected.",
+        "core_insight": "Von Klitzing observed Hall resistance locked to h/(νe²) in cold, high-field 2D electron gases; Thouless and collaborators (TKNN) showed ν is a topological Chern number immune to local disorder, while fractional plateaus revealed strongly correlated fractional-charge quasiparticles.",
+        "evolution_chain": "Breaking beyond Landau's symmetry-breaking taxonomy, the quantum Hall effects directly launched topological insulators, quantum anomalous Hall states, and topological quantum computing.",
+        "external_impact": "The von Klitzing constant R_K = h/e² became the international quantum resistance standard underpinning the 2019 SI redefinition."
+      },
+      "confidence_note": "Verified from von Klitzing et al. (1980, PRL) and Tsui, Stormer & Gossard (1982, PRL).",
+      "controversies": [],
+      "discipline_roles": {
+        "physics": "Opened topological phases of matter beyond Landau symmetry breaking and revealed fractional quasiparticles",
+        "mathematics": "Established Chern topological invariants as directly measurable physical observables"
+      },
+      "media_captions": [
+        "Quantized Hall resistance plateaus, Chern topological protection, and SI resistance standard"
+      ],
+      "media_credits": [
+        "Workbench original vector concept illustration (CC BY 4.0)"
+      ]
     }
   },
   "edges": {
@@ -5858,6 +5904,22 @@
     "ep0-51": {
       "label": "Empowering two-dimensional device and quantum material design",
       "note": "Quantum states of matter such as graphene and topological insulators are inspiring a revolution in low-power electronic devices and non-dissipative surface conductive materials."
+    },
+    "p2-e19": {
+      "label": "Authored/Led",
+      "note": "Kenneth Wilson published his foundational 1971 RG papers solving critical-phenomena scaling."
+    },
+    "p2-e20": {
+      "label": "Enabled",
+      "note": "Symmetry breaking and RG running couplings underpinned electroweak symmetry breaking and QCD."
+    },
+    "p2-e21": {
+      "label": "Discovered",
+      "note": "Klaus von Klitzing discovered the integer quantum Hall effect in 1980 (1985 Nobel Prize in Physics)."
+    },
+    "p2-e22": {
+      "label": "Catalyzed",
+      "note": "Chern topological invariants launched graphene quantum Hall physics and topological insulators."
     }
   }
 }
