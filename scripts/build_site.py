@@ -343,7 +343,7 @@ def build() -> dict:
     # Copy modular frontend assets (CSS & view engines) into site/assets/
     site_assets_dir = SITE_DIR / "assets"
     site_assets_dir.mkdir(parents=True, exist_ok=True)
-    modular_files = ("app.css", "i18n-ui.js", "timeline.js", "graph.js", "cosmos.js")
+    modular_files = ("app.css", "i18n-ui.js", "timeline.js", "graph.js", "cosmos.js", "analytics.js", "workbench.js")
     modular_rel_paths: list[str] = []
     modular_digest_chunks: list[str] = []
     for fname in modular_files:

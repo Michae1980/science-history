@@ -1,4 +1,4 @@
-const CACHE_NAME = "science-history-pwa-491fb859";
+const CACHE_NAME = "science-history-pwa-69259d4b";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -10,6 +10,8 @@ const CORE_ASSETS = [
   "./assets/timeline.js",
   "./assets/graph.js",
   "./assets/cosmos.js",
+  "./assets/analytics.js",
+  "./assets/workbench.js",
   "./data/docs/docs_astronomy_earth_era_01.js",
   "./data/ft/ft_astronomy_earth_era_01.js",
   "./data/docs/docs_astronomy_earth_era_02.js",

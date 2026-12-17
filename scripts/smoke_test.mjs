@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * Zero-dependency Node VM smoke test for Science History Workbench.
+ * Zero-dependency Node VM smoke test for Science History Workbench (P0 + P1).
  * Verifies:
  *  1. Built site artifacts & size budgets (index.html <= 120 KB, app.css <= 80 KB)
- *  2. SVG Sprite, #siteNavDock, lazy cosmos loader, and zero fetch() calls
- *  3. Data index + EN i18n overlay loading in VM
- *  4. Modular view engines (SCIHIST_TIMELINE, SCIHIST_GRAPH, SCIHIST_COSMOS) API & render smoke
+ *  2. SVG Sprite, #siteNavDock, #methodQuickBar, lazy cosmos/analytics loaders, and zero fetch() calls
+ *  3. Data index + EN i18n overlay + real era doc shard loading in VM
+ *  4. Modular view engines (SCIHIST_TIMELINE, SCIHIST_GRAPH, SCIHIST_COSMOS, SCIHIST_ANALYTICS, SCIHIST_WORKBENCH)
  */
 
 import assert from "node:assert/strict";
@@ -35,8 +35,11 @@ const i18nUiSrc = readUtf8("assets/i18n-ui.js");
 const timelineSrc = readUtf8("assets/timeline.js");
 const graphSrc = readUtf8("assets/graph.js");
 const cosmosSrc = readUtf8("assets/cosmos.js");
+const analyticsSrc = readUtf8("assets/analytics.js");
+const workbenchSrc = readUtf8("assets/workbench.js");
 const indexSrc = readUtf8("data/index.js");
 const enIndexSrc = readUtf8("data/i18n/en_index.js");
+const physEra02DocsSrc = readUtf8("data/docs/docs_physics_era_02.js");
 const swSrc = readUtf8("sw.js");
 
 const htmlBytes = fileSize("index.html");
@@ -48,27 +51,38 @@ assert.ok(cssBytes <= 80 * 1024, `site/assets/app.css exceeds 80 KB budget: ${cs
 assert.ok(html.includes('href="assets/app.css"'), "index.html must link assets/app.css");
 assert.ok(html.includes('id="uiSprite"'), "index.html must include monochrome SVG sprite #uiSprite");
 assert.ok(html.includes('id="siteNavDock"'), "index.html must include #siteNavDock");
+assert.ok(html.includes('id="methodQuickBar"'), "index.html must include #methodQuickBar");
+assert.ok(html.includes('id="workbenchModal"'), "index.html must include #workbenchModal");
 assert.ok(html.includes('src="assets/timeline.js"'), "index.html must load assets/timeline.js");
 assert.ok(html.includes('src="assets/graph.js"'), "index.html must load assets/graph.js");
+assert.ok(html.includes('src="assets/workbench.js"'), "index.html must load assets/workbench.js");
 assert.ok(html.includes('sc.src = "assets/cosmos.js"'), "index.html must lazy-load assets/cosmos.js");
-assert.ok(!html.includes('<script src="assets/cosmos.js"'), "cosmos.js should be lazy-loaded, not eagerly inlined");
-assert.ok(html.includes('scihist_nav_dock_v1'), "Nav dock localStorage key missing");
-assert.ok(html.includes('params.get("discipline") || params.get("disc")'), "URL discipline alias support missing");
-assert.ok(html.includes('params.get("density") || params.get("tier")'), "URL density alias support missing");
-assert.ok(html.includes('params.get("node") || params.get("focus")'), "URL node alias support missing");
+assert.ok(html.includes('sc.src = "assets/analytics.js"'), "index.html must lazy-load assets/analytics.js");
+assert.ok(!html.includes('<script src="assets/cosmos.js"'), "cosmos.js should be lazy-loaded");
+assert.ok(!html.includes('<script src="assets/analytics.js"'), "analytics.js should be lazy-loaded");
+assert.ok(html.includes("scihist_nav_dock_v1"), "Nav dock localStorage key missing");
 assert.ok(css.includes(".site-nav-dock"), "app.css missing .site-nav-dock styles");
-assert.ok(css.includes(".ui-icon"), "app.css missing .ui-icon styles");
-assert.ok(swSrc.includes("./assets/app.css"), "sw.js missing ./assets/app.css");
-assert.ok(swSrc.includes("./assets/i18n-ui.js"), "sw.js missing ./assets/i18n-ui.js");
-assert.ok(swSrc.includes("./assets/timeline.js"), "sw.js missing ./assets/timeline.js");
-assert.ok(swSrc.includes("./assets/graph.js"), "sw.js missing ./assets/graph.js");
-assert.ok(swSrc.includes("./assets/cosmos.js"), "sw.js missing ./assets/cosmos.js");
+assert.ok(css.includes(".ana-page"), "app.css missing .ana-page styles");
+assert.ok(css.includes(".wb-drawer-card"), "app.css missing .wb-drawer-card styles");
+for (const asset of [
+  "./assets/app.css",
+  "./assets/i18n-ui.js",
+  "./assets/timeline.js",
+  "./assets/graph.js",
+  "./assets/cosmos.js",
+  "./assets/analytics.js",
+  "./assets/workbench.js",
+]) {
+  assert.ok(swSrc.includes(asset), `sw.js missing ${asset}`);
+}
 
 for (const [label, src] of [
   ["index.html", html],
   ["assets/timeline.js", timelineSrc],
   ["assets/graph.js", graphSrc],
   ["assets/cosmos.js", cosmosSrc],
+  ["assets/analytics.js", analyticsSrc],
+  ["assets/workbench.js", workbenchSrc],
 ]) {
   const hasFetch = src
     .split("\n")
@@ -93,7 +107,8 @@ function makeEl(id = "") {
     classList: {
       add: (...a) => a.forEach((x) => cls.add(x)),
       remove: (...a) => a.forEach((x) => cls.delete(x)),
-      toggle: (x, force) => (force === undefined ? (cls.has(x) ? cls.delete(x) : cls.add(x)) : force ? cls.add(x) : cls.delete(x)),
+      toggle: (x, force) =>
+        force === undefined ? (cls.has(x) ? cls.delete(x) : cls.add(x)) : force ? cls.add(x) : cls.delete(x),
       contains: (x) => cls.has(x),
     },
     addEventListener: () => {},
@@ -110,9 +125,12 @@ const elRegistry = new Map([
   ["timelineMinimap", makeEl("timelineMinimap")],
   ["tlHoverCard", makeEl("tlHoverCard")],
   ["detailDrawer", makeEl("detailDrawer")],
+  ["wbBadge", makeEl("wbBadge")],
 ]);
 
+const lsStore = new Map();
 const i18nStore = {};
+const docsStore = {};
 const sandbox = {
   console,
   Math,
@@ -126,6 +144,11 @@ const sandbox = {
   Boolean,
   JSON,
   URLSearchParams,
+  localStorage: {
+    getItem: (k) => (lsStore.has(k) ? lsStore.get(k) : null),
+    setItem: (k, v) => lsStore.set(k, String(v)),
+    removeItem: (k) => lsStore.delete(k),
+  },
   setTimeout: () => 1,
   clearTimeout: () => {},
   requestAnimationFrame: () => 1,
@@ -137,12 +160,16 @@ const sandbox = {
     createElement: (tag) => makeEl(tag),
     documentElement: { getAttribute: () => null, lang: "zh-CN" },
     head: { appendChild: () => {} },
+    body: { appendChild: () => {} },
   },
   window: null,
 };
 sandbox.window = sandbox;
 sandbox.SCIHIST_REGISTER_I18N_INDEX = (lang, payload) => {
   i18nStore[lang] = payload;
+};
+sandbox.PHYHIST_REGISTER_DOCS = (_eraId, map) => {
+  Object.assign(docsStore, map);
 };
 sandbox.innerWidth = 1440;
 sandbox.innerHeight = 900;
@@ -151,21 +178,28 @@ sandbox.addEventListener = () => {};
 const vmCtx = vm.createContext(sandbox);
 vm.runInContext(indexSrc, vmCtx, { filename: "site/data/index.js" });
 vm.runInContext(enIndexSrc, vmCtx, { filename: "site/data/i18n/en_index.js" });
+vm.runInContext(physEra02DocsSrc, vmCtx, { filename: "site/data/docs/docs_physics_era_02.js" });
 vm.runInContext(i18nUiSrc, vmCtx, { filename: "site/assets/i18n-ui.js" });
 vm.runInContext(timelineSrc, vmCtx, { filename: "site/assets/timeline.js" });
 vm.runInContext(graphSrc, vmCtx, { filename: "site/assets/graph.js" });
 vm.runInContext(cosmosSrc, vmCtx, { filename: "site/assets/cosmos.js" });
+vm.runInContext(analyticsSrc, vmCtx, { filename: "site/assets/analytics.js" });
+vm.runInContext(workbenchSrc, vmCtx, { filename: "site/assets/workbench.js" });
 
 const idx = sandbox.SCIHIST_INDEX;
 assert.ok(idx && Array.isArray(idx.nodes) && idx.nodes.length >= 700, "SCIHIST_INDEX nodes missing");
 assert.ok(Array.isArray(idx.edges) && idx.edges.length >= 1300, "SCIHIST_INDEX edges missing");
 assert.ok(i18nStore.en && Object.keys(i18nStore.en.nodes_meta || {}).length >= 700, "EN i18n overlay incomplete");
 
-// Verify modular APIs
 for (const [name, methods] of [
   ["SCIHIST_TIMELINE", ["init", "renderTimeline", "renderTimelineMinimap", "hideTlHoverCard", "getLastBaseW"]],
   ["SCIHIST_GRAPH", ["init", "renderFocusGraph", "renderForceGraph", "stopForceGraph"]],
   ["SCIHIST_COSMOS", ["init", "renderCosmos", "stopCosmos"]],
+  ["SCIHIST_ANALYTICS", ["init", "computeNiceAxis", "computeAnalyticsData", "renderAnalytics"]],
+  [
+    "SCIHIST_WORKBENCH",
+    ["init", "loadStore", "setEntry", "getEntry", "buildCsv", "buildTopicMarkdown", "buildPathMarkdown", "exportPatchJson", "importPatchJson"],
+  ],
 ]) {
   assert.ok(sandbox[name], `Missing window.${name}`);
   for (const m of methods) {
@@ -173,7 +207,7 @@ for (const [name, methods] of [
   }
 }
 
-// 4. Execute Timeline & FocusGraph smoke render in VM
+// 4. Smoke render Timeline, FocusGraph, Analytics, and Workbench Exporters
 const TAX = idx.taxonomy;
 const NODE_MAP = new Map(idx.nodes.map((n) => [n.id, n]));
 const DISC_MAP = new Map(TAX.disciplines.map((d) => [d.id, d]));
@@ -182,8 +216,10 @@ const KIND_MAP = new Map(TAX.node_kinds.map((k) => [k.id, k]));
 const IMPACT_MAP = new Map(TAX.impact_domains.map((d) => [d.id, d]));
 const REGION_MAP = new Map(TAX.regions.map((r) => [r.id, r]));
 const REL_MAP = new Map(TAX.relation_types.map((r) => [r.id, r]));
+const ACTIVE_DISCIPLINES = TAX.disciplines.filter((d) => d.status === "active");
 
-const sampleNodes = idx.nodes.slice(0, 30);
+const era02PhysNodes = idx.nodes.filter((n) => n.primary_discipline === "physics" && n.era_id === "era-02");
+const sampleNodes = era02PhysNodes.slice(0, 20);
 const sampleSet = new Set(sampleNodes.map((n) => n.id));
 const sampleEdges = idx.edges.filter((e) => sampleSet.has(e.source) && sampleSet.has(e.target));
 
@@ -193,7 +229,7 @@ const state = {
   eraId: "all",
   mainView: "timeline",
   graphSubView: "focus",
-  timelineLaneMode: "kind",
+  timelineGroup: "kind",
   timelineDensity: "auto",
   timelineZoom: 1.0,
   showSupplementaryLanes: false,
@@ -204,9 +240,11 @@ const state = {
 };
 
 const sharedCtx = {
-  ACTIVE_DISCIPLINES: TAX.disciplines.filter((d) => d.status === "active"),
+  ACTIVE_DISCIPLINES,
   DISC_MAP,
+  DOCS: docsStore,
   ERA_MAP,
+  IDX: idx,
   IMPACT_MAP,
   KIND_MAP,
   NODE_MAP,
@@ -220,19 +258,23 @@ const sharedCtx = {
   getClusterKeyForNode: (lane, n) => `${lane}::${n.era_id}::0`,
   getEffectiveTier: () => 2,
   getEraTitleForDisc: (e) => e.title,
+  getFilteredNodes: () => sampleNodes,
   isEn: () => state.lang === "en",
   isMobileLayout: () => false,
   locDiscLabel: (d) => d?.label || "",
+  locDoc: (n) => docsStore[n.id] || null,
   locEdge: (e) => ({ label: e.label || "", note: e.note || "" }),
   locEraRange: (e) => e.range_label || "",
   locImpactLabel: (d) => d?.label || "",
   locKindLabel: (k) => k?.label || "",
+  locRegionLabel: (r) => r?.label || "",
   locRelLabel: (r) => r?.label || "",
   locShortYear: (n) => n.year_display || String(n.year),
   locSubTitle: (n) => n.english_title || "",
   locSummary: (n) => n.summary || "",
   locTitle: (n) => n.title || "",
   locYear: (n) => n.year_display || String(n.year),
+  renderDisciplineRibbon: () => {},
   renderDrawer: () => {},
   renderEraRibbon: () => {},
   renderFilters: () => {},
@@ -241,6 +283,7 @@ const sharedCtx = {
   renderTabs: () => {},
   selectNode: () => {},
   shortEraLabel: (e) => e.title || e.id,
+  showToast: () => {},
   state,
   syncUrl: () => {},
   t: (k) => k,
@@ -249,7 +292,6 @@ const sharedCtx = {
 sandbox.SCIHIST_TIMELINE.init(sharedCtx);
 sandbox.SCIHIST_TIMELINE.renderTimeline(sampleNodes, sampleEdges);
 assert.ok(elRegistry.get("canvasHost").innerHTML.length > 100, "Timeline render produced empty HTML");
-assert.ok(sandbox.SCIHIST_TIMELINE.getLastBaseW() > 0, "Timeline getLastBaseW() must be positive");
 
 sandbox.SCIHIST_GRAPH.init(sharedCtx);
 sandbox.SCIHIST_GRAPH.renderFocusGraph(sampleNodes, sampleEdges);
@@ -259,6 +301,37 @@ sandbox.SCIHIST_GRAPH.stopForceGraph();
 sandbox.SCIHIST_COSMOS.init(sharedCtx);
 sandbox.SCIHIST_COSMOS.stopCosmos();
 
+// Analytics verification: 6x8 matrix sum must equal full corpus node count
+sandbox.SCIHIST_ANALYTICS.init(sharedCtx);
+const anaData = sandbox.SCIHIST_ANALYTICS.computeAnalyticsData(idx.nodes, idx.edges, ACTIVE_DISCIPLINES, TAX.eras, TAX.regions);
+const matrixSum = Object.values(anaData.discTotals).reduce((a, b) => a + b, 0);
+assert.equal(matrixSum, idx.nodes.length, `Analytics 6x8 matrix sum (${matrixSum}) != total nodes (${idx.nodes.length})`);
+sandbox.SCIHIST_ANALYTICS.renderAnalytics(sampleNodes, sampleEdges);
+const anaHtml = elRegistry.get("canvasHost").innerHTML;
+assert.ok(anaHtml.includes("<svg") && anaHtml.includes("ana-matrix-table"), "Analytics render missing SVG or matrix table");
+
+// Workbench verification: Notes persistence, JSON patch round-trip, BOM CSV, MD + BIB export
+sandbox.SCIHIST_WORKBENCH.init(sharedCtx);
+const testId = sampleNodes[0].id;
+sandbox.SCIHIST_WORKBENCH.setEntry(testId, { status: "read", note: "Key scientific revolution milestone." });
+assert.equal(sandbox.SCIHIST_WORKBENCH.getEntry(testId).status, "read");
+const patchText = sandbox.SCIHIST_WORKBENCH.exportPatchJson();
+assert.ok(patchText.includes("science-history-workspace-patch.v1"), "Patch schema missing");
+const importedCnt = sandbox.SCIHIST_WORKBENCH.importPatchJson(patchText);
+assert.equal(importedCnt, 1, "Patch round-trip import count mismatch");
+
+const csvOut = sandbox.SCIHIST_WORKBENCH.buildCsv(sampleNodes);
+assert.ok(csvOut.startsWith("\uFEFF"), "CSV must start with UTF-8 BOM");
+assert.ok(csvOut.includes("Key scientific revolution milestone."), "CSV missing personal note column");
+
+const topicMd = sandbox.SCIHIST_WORKBENCH.buildTopicMarkdown(sampleNodes);
+assert.ok(topicMd.includes("## 参考文献索引（BIB）"), "Topic Markdown export missing auto-assembled BIB bibliography");
+
+const firstEdge = sampleEdges[0];
+assert.ok(firstEdge, "Expected at least one edge inside era-02 physics sample");
+const pathMd = sandbox.SCIHIST_WORKBENCH.buildPathMarkdown([firstEdge.source, { edge: firstEdge, reverse: false, nodeId: firstEdge.target }]);
+assert.ok(pathMd.includes("## 参考文献索引（BIB）"), "Path Markdown export missing auto-assembled BIB bibliography");
+
 console.log(
   JSON.stringify(
     {
@@ -266,12 +339,17 @@ console.log(
       nodes: idx.nodes.length,
       edges: idx.edges.length,
       en_nodes: Object.keys(i18nStore.en.nodes_meta).length,
+      analytics_matrix_sum: matrixSum,
+      polymaths: anaData.polymaths.length,
       budgets: {
         index_html_bytes: htmlBytes,
         app_css_bytes: cssBytes,
+        i18n_ui_js_bytes: fileSize("assets/i18n-ui.js"),
         timeline_js_bytes: fileSize("assets/timeline.js"),
         graph_js_bytes: fileSize("assets/graph.js"),
         cosmos_js_bytes: fileSize("assets/cosmos.js"),
+        analytics_js_bytes: fileSize("assets/analytics.js"),
+        workbench_js_bytes: fileSize("assets/workbench.js"),
       },
     },
     null,

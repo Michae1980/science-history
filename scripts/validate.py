@@ -291,6 +291,8 @@ def validate() -> tuple[list[str], list[str]]:
         SITE_DIR / "assets" / "timeline.js",
         SITE_DIR / "assets" / "graph.js",
         SITE_DIR / "assets" / "cosmos.js",
+        SITE_DIR / "assets" / "analytics.js",
+        SITE_DIR / "assets" / "workbench.js",
     ]
     for rf in required_site_files:
         if not rf.exists():
@@ -347,6 +349,8 @@ def validate() -> tuple[list[str], list[str]]:
             PROTOTYPE_DIR / "timeline.js",
             PROTOTYPE_DIR / "graph.js",
             PROTOTYPE_DIR / "cosmos.js",
+            PROTOTYPE_DIR / "analytics.js",
+            PROTOTYPE_DIR / "workbench.js",
             ROOT / "README.md",
         ]
         + list((PROTOTYPE_DIR / "pwa").glob("*"))
