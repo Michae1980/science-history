@@ -478,7 +478,16 @@ def build() -> dict:
         shutil.copy2(pwa_dir / fname, SITE_DIR / fname)
 
     core_assets = (
-        ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./data/index.js"]
+        [
+            "./",
+            "./index.html",
+            "./manifest.webmanifest",
+            "./icon.svg",
+            "./assets/bg-light.webp",
+            "./assets/bg-dark.webp",
+            "./assets/brand-mark.png",
+            "./data/index.js",
+        ]
         + [f"./{rel}" for rel in modular_rel_paths]
         + [f"./{rel}" for rel in shard_rel_paths]
     )
